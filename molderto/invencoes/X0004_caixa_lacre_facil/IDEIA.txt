@@ -1,0 +1,26 @@
+X0004 - CAIXA LACRE-FACIL (Tamper-Lock Box) - Exclusivas Molderto
+Status: aguardando teste do Paulo (banca 5/5 de acordo em 27/11/2026, 0h17, depois de 2 voltas de correcao)
+
+PARA QUEM: delivery de doces/salgados e e-commerce (iFood, entregas proprias, lojas virtuais).
+O QUE RESOLVE: lacre de violacao EMBUTIDO, sem etiqueta-lacre (economiza insumo e tempo): a caixa so abre rasgando o ziper, e a tira com a flecha
+fica presa na frente como prova de que foi aberta.
+POR QUE E DIFERENTE: nao existe no Pacdora. ATENCAO: o investigador achou patentes ATIVAS nos EUA da Inno-Pak (US11760532, US12264000) com
+principio parecido (lingueta em fenda + tira de rasgar), mas em bandeja de cantos sanfonados / aba colada. A nossa combinacao (tampa tipo
+correio + aba por fora + flecha com farpas + ziper, aba sem cola) nao aparece igual. ANTES de vender como "Exclusiva": advogado de patentes
+confere a US11760532 e se existe correspondente no INPI.
+
+COMO MONTA
+1. Vincar as linhas azuis (nao forcar a faixa do ziper).
+2. Levantar Frente e Verso; orelhas para dentro; cola (ou dupla-face) no lado impresso das 4 orelhas (area verde).
+3. Levantar cada lateral e apertar contra as orelhas coladas; rolar a lateral interna e encaixar as linguetas no fundo.
+4. Colocar o produto (deixar ~20 mm livres atras da frente, na altura da fenda).
+5. Fechar a tampa: abas laterais por DENTRO das laterais; a aba do lacre desce POR FORA da frente.
+6. Dobrar a flecha 90 graus para dentro e empurrar na fenda da frente ate as farpas passarem. Caixa lacrada.
+CLIENTE: levantar a lingueta do ziper (canto esquerdo da aba, saliente) e puxar para a direita. A tampa abre; a tira de baixo com a flecha
+fica na frente (prova de violacao). A caixa ainda fecha pelas abas laterais da tampa (so atrito).
+
+LOGO: topo da tampa; faixa de cima da aba do lacre (~8-10 mm de area segura) para texto/logo; "PUXE AQUI" na lingueta (so cor).
+Sugestao: imprimir na parte escondida da frente "SE ESTA LENDO ISTO, A CAIXA FOI ABERTA".
+MATERIAL: triplex 350 g, fibra paralela ao ziper. Tamanho de teste: 100x70x40 (6 brigadeiros, bijuteria, capinha) - cabe em A3.
+O QUE O PAULO DEVE CONFERIR: a flecha passa pela fenda sem rasgar as pontas dos alivios e NAO sai puxando a tampa? o ziper rasga reto
+(picote 3/1) e a tira de 5 mm com a flecha nao arrebenta na raiz? da para abrir por algum lado sem rasgar o lacre?

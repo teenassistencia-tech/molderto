@@ -1,0 +1,1194 @@
+﻿codigo_modelo;estrutura;variacao;nome_pt;nome_en;categoria;C;L;A;material_sugerido
+MD-0001;E0002;padrão;Caixa para batom;Lipstick box;Tampa encaixada;25;25;85;Cartão duplex 300 g
+MD-0002;E0002;padrão;Caixa para esmalte;Nail polish box;Tampa encaixada;35;35;85;Cartão duplex 300 g
+MD-0003;E0002;padrão;Caixa para perfume 30 ml;Perfume box 30 ml;Tampa encaixada;40;30;110;Cartão duplex 300 g
+MD-0004;E0002;padrão;Caixa para perfume 100 ml;Perfume box 100 ml;Tampa encaixada;70;40;140;Cartão duplex 300 g
+MD-0005;E0002;padrão;Caixa para creme 50 g;Cream jar box 50 g;Tampa encaixada;60;60;60;Cartão duplex 300 g
+MD-0006;E0002;padrão;Caixa para sabonete;Soap box;Tampa encaixada;90;30;60;Cartão duplex 300 g
+MD-0007;E0002;padrão;Caixa para medicamento P;Medicine box S;Tampa encaixada;50;20;80;Cartão duplex 300 g
+MD-0008;E0002;padrão;Caixa para medicamento M;Medicine box M;Tampa encaixada;70;30;120;Cartão duplex 300 g
+MD-0009;E0002;padrão;Caixa para vela;Candle box;Tampa encaixada;75;75;95;Cartão duplex 300 g
+MD-0010;E0002;padrão;Caixa para película de celular;Phone screen protector box;Tampa encaixada;95;15;185;Cartão duplex 300 g
+MD-0011;E0002;padrão;Caixa para cabo USB;USB cable box;Tampa encaixada;70;25;110;Cartão duplex 300 g
+MD-0012;E0002;padrão;Caixa para chá (10 sachês);Tea box (10 bags);Tampa encaixada;75;45;80;Cartão duplex 300 g
+MD-0013;E0002;padrão;Caixa para sérum 30 ml;Serum box 30 ml;Tampa encaixada;35;35;110;Cartão duplex 300 g
+MD-0014;E0002;padrão;Caixa para caneca;Mug box;Tampa encaixada;100;100;110;Cartão duplex 300 g
+MD-0015;E0002;padrão;Caixa para baralho;Playing cards box;Tampa encaixada;66;20;92;Cartão duplex 300 g
+MD-0016;E0002;visor=retangular;Caixa para perfume 100 ml com visor retangular;Perfume box 100 ml with rectangular window;Tampa encaixada;70;40;140;Cartão duplex 300 g
+MD-0017;E0002;visor=retangular;Caixa para sabonete com visor retangular;Soap box with rectangular window;Tampa encaixada;90;30;60;Cartão duplex 300 g
+MD-0018;E0002;visor=retangular;Caixa para vela com visor retangular;Candle box with rectangular window;Tampa encaixada;75;75;95;Cartão duplex 300 g
+MD-0019;E0002;visor=retangular;Caixa para cabo USB com visor retangular;USB cable box with rectangular window;Tampa encaixada;70;25;110;Cartão duplex 300 g
+MD-0020;E0002;visor=retangular;Caixa para caneca com visor retangular;Mug box with rectangular window;Tampa encaixada;100;100;110;Cartão duplex 300 g
+MD-0021;E0002;visor=redondo;Caixa para esmalte com visor redondo;Nail polish box with round window;Tampa encaixada;35;35;85;Cartão duplex 300 g
+MD-0022;E0002;visor=redondo;Caixa para creme 50 g com visor redondo;Cream jar box 50 g with round window;Tampa encaixada;60;60;60;Cartão duplex 300 g
+MD-0023;E0002;visor=redondo;Caixa para vela com visor redondo;Candle box with round window;Tampa encaixada;75;75;95;Cartão duplex 300 g
+MD-0024;E0002;visor=redondo;Caixa para caneca com visor redondo;Mug box with round window;Tampa encaixada;100;100;110;Cartão duplex 300 g
+MD-0025;E0003;padrão;Caixa para conta-gotas 10 ml;Dropper bottle box 10 ml;Tampa encaixada;28;28;75;Cartão duplex 300 g
+MD-0026;E0003;padrão;Caixa para óleo essencial;Essential oil box;Tampa encaixada;30;30;90;Cartão duplex 300 g
+MD-0027;E0003;padrão;Caixa para frasco 60 ml;Bottle box 60 ml;Tampa encaixada;40;40;100;Cartão duplex 300 g
+MD-0028;E0003;padrão;Caixa para frasco 120 ml;Bottle box 120 ml;Tampa encaixada;50;50;130;Cartão duplex 300 g
+MD-0029;E0003;padrão;Caixa para suplemento;Supplement jar box;Tampa encaixada;80;80;140;Cartão duplex 300 g
+MD-0030;E0003;padrão;Caixa para tubo de creme;Cream tube box;Tampa encaixada;45;35;150;Cartão duplex 300 g
+MD-0031;E0003;padrão;Caixa para pasta de dente;Toothpaste box;Tampa encaixada;45;38;190;Cartão duplex 300 g
+MD-0032;E0003;padrão;Caixa para brinquedo P;Toy box S;Tampa encaixada;60;45;140;Cartão duplex 300 g
+MD-0033;E0003;padrão;Caixa para brinquedo M;Toy box M;Tampa encaixada;90;60;200;Cartão duplex 300 g
+MD-0034;E0003;padrão;Caixa para lâmpada;Light bulb box;Tampa encaixada;62;62;115;Cartão duplex 300 g
+MD-0035;E0003;padrão;Caixa para fone de ouvido;Earphones box;Tampa encaixada;75;30;100;Cartão duplex 300 g
+MD-0036;E0003;padrão;Caixa para carregador;Charger box;Tampa encaixada;60;40;90;Cartão duplex 300 g
+MD-0037;E0003;padrão;Caixa para garrafinha 250 ml;Small bottle box 250 ml;Tampa encaixada;60;60;160;Cartão duplex 300 g
+MD-0038;E0003;padrão;Caixa para difusor;Diffuser box;Tampa encaixada;70;70;120;Cartão duplex 300 g
+MD-0039;E0003;padrão;Caixa para café 250 g;Coffee box 250 g;Tampa encaixada;80;50;170;Cartão duplex 300 g
+MD-0040;E0003;visor=retangular;Caixa para brinquedo P com visor retangular;Toy box S with rectangular window;Tampa encaixada;60;45;140;Cartão duplex 300 g
+MD-0041;E0003;visor=retangular;Caixa para brinquedo M com visor retangular;Toy box M with rectangular window;Tampa encaixada;90;60;200;Cartão duplex 300 g
+MD-0042;E0003;visor=retangular;Caixa para fone de ouvido com visor retangular;Earphones box with rectangular window;Tampa encaixada;75;30;100;Cartão duplex 300 g
+MD-0043;E0003;visor=retangular;Caixa para carregador com visor retangular;Charger box with rectangular window;Tampa encaixada;60;40;90;Cartão duplex 300 g
+MD-0044;E0003;visor=retangular;Caixa para difusor com visor retangular;Diffuser box with rectangular window;Tampa encaixada;70;70;120;Cartão duplex 300 g
+MD-0045;E0003;visor=redondo;Caixa para frasco 120 ml com visor redondo;Bottle box 120 ml with round window;Tampa encaixada;50;50;130;Cartão duplex 300 g
+MD-0046;E0003;visor=redondo;Caixa para suplemento com visor redondo;Supplement jar box with round window;Tampa encaixada;80;80;140;Cartão duplex 300 g
+MD-0047;E0003;visor=redondo;Caixa para lâmpada com visor redondo;Light bulb box with round window;Tampa encaixada;62;62;115;Cartão duplex 300 g
+MD-0048;E0003;visor=redondo;Caixa para garrafinha 250 ml com visor redondo;Small bottle box 250 ml with round window;Tampa encaixada;60;60;160;Cartão duplex 300 g
+MD-0049;E0004;padrão;Caixa para caneca (fundo 1-2-3);Mug box (snap lock);Tampa encaixada;100;100;110;Cartão duplex 350 g
+MD-0050;E0004;padrão;Caixa para vela grande;Large candle box;Tampa encaixada;90;90;110;Cartão duplex 350 g
+MD-0051;E0004;padrão;Caixa para pote de geleia;Jam jar box;Tampa encaixada;80;80;100;Cartão duplex 350 g
+MD-0052;E0004;padrão;Caixa para chinelo;Flip-flop box;Tampa encaixada;120;90;260;Cartão duplex 350 g
+MD-0053;E0004;padrão;Caixa para panetone 500 g;Panettone box 500 g;Tampa encaixada;150;150;130;Cartão duplex 350 g
+MD-0054;E0004;padrão;Caixa para garrafa de azeite;Olive oil bottle box;Tampa encaixada;80;80;280;Cartão duplex 350 g
+MD-0055;E0004;padrão;Caixa para doces P;Sweets box S;Tampa encaixada;80;60;100;Cartão duplex 350 g
+MD-0056;E0004;padrão;Caixa para doces M;Sweets box M;Tampa encaixada;100;80;150;Cartão duplex 350 g
+MD-0057;E0004;padrão;Caixa para doces G;Sweets box L;Tampa encaixada;150;100;200;Cartão duplex 350 g
+MD-0058;E0004;padrão;Caixa para suculenta;Succulent box;Tampa encaixada;90;90;100;Cartão duplex 350 g
+MD-0059;E0004;padrão;Caixa para copo;Glass box;Tampa encaixada;85;85;150;Cartão duplex 350 g
+MD-0060;E0004;padrão;Caixa para brinquedo G;Toy box L;Tampa encaixada;180;120;220;Cartão duplex 350 g
+MD-0061;E0004;padrão;Caixa para biscoitos;Cookie box;Tampa encaixada;120;70;180;Cartão duplex 350 g
+MD-0062;E0004;visor=retangular;Caixa para doces M com visor retangular;Sweets box M with rectangular window;Tampa encaixada;100;80;150;Cartão duplex 350 g
+MD-0063;E0004;visor=retangular;Caixa para doces G com visor retangular;Sweets box L with rectangular window;Tampa encaixada;150;100;200;Cartão duplex 350 g
+MD-0064;E0004;visor=retangular;Caixa para suculenta com visor retangular;Succulent box with rectangular window;Tampa encaixada;90;90;100;Cartão duplex 350 g
+MD-0065;E0004;visor=retangular;Caixa para brinquedo G com visor retangular;Toy box L with rectangular window;Tampa encaixada;180;120;220;Cartão duplex 350 g
+MD-0066;E0004;visor=retangular;Caixa para biscoitos com visor retangular;Cookie box with rectangular window;Tampa encaixada;120;70;180;Cartão duplex 350 g
+MD-0067;E0004;visor=redondo;Caixa para caneca (fundo 1-2-3) com visor redondo;Mug box (snap lock) with round window;Tampa encaixada;100;100;110;Cartão duplex 350 g
+MD-0068;E0004;visor=redondo;Caixa para vela grande com visor redondo;Large candle box with round window;Tampa encaixada;90;90;110;Cartão duplex 350 g
+MD-0069;E0004;visor=redondo;Caixa para pote de geleia com visor redondo;Jam jar box with round window;Tampa encaixada;80;80;100;Cartão duplex 350 g
+MD-0070;E0004;visor=redondo;Caixa para panetone 500 g com visor redondo;Panettone box 500 g with round window;Tampa encaixada;150;150;130;Cartão duplex 350 g
+MD-0071;E0005;padrão;Caixa para pote de mel;Honey jar box;Tampa encaixada;80;80;110;Cartão duplex 350 g
+MD-0072;E0005;padrão;Caixa para whey/suplemento;Supplement tub box;Tampa encaixada;120;120;180;Cartão duplex 350 g
+MD-0073;E0005;padrão;Caixa para garrafa de vinho;Wine bottle box;Tampa encaixada;85;85;330;Cartão duplex 350 g
+MD-0074;E0005;padrão;Caixa para cerveja long neck;Beer bottle box;Tampa encaixada;65;65;240;Cartão duplex 350 g
+MD-0075;E0005;padrão;Caixa para vela pesada;Heavy candle box;Tampa encaixada;100;100;120;Cartão duplex 350 g
+MD-0076;E0005;padrão;Caixa para café 500 g;Coffee box 500 g;Tampa encaixada;100;70;200;Cartão duplex 350 g
+MD-0077;E0005;padrão;Caixa delivery P;Delivery box S;Tampa encaixada;70;50;100;Cartão duplex 350 g
+MD-0078;E0005;padrão;Caixa delivery M;Delivery box M;Tampa encaixada;100;70;140;Cartão duplex 350 g
+MD-0079;E0005;padrão;Caixa delivery G;Delivery box L;Tampa encaixada;140;90;200;Cartão duplex 350 g
+MD-0080;E0005;padrão;Caixa para kit skincare;Skincare kit box;Tampa encaixada;160;80;160;Cartão duplex 350 g
+MD-0081;E0005;padrão;Caixa para caneca térmica;Tumbler box;Tampa encaixada;90;90;210;Cartão duplex 350 g
+MD-0082;E0005;padrão;Caixa para molho/conserva;Sauce jar box;Tampa encaixada;75;75;150;Cartão duplex 350 g
+MD-0083;E0005;padrão;Caixa para sabonete líquido;Liquid soap box;Tampa encaixada;70;70;190;Cartão duplex 350 g
+MD-0084;E0005;padrão;Caixa para ração (amostra);Pet food sample box;Tampa encaixada;110;60;170;Cartão duplex 350 g
+MD-0085;E0005;padrão;Caixa para ferramenta;Tool box;Tampa encaixada;150;60;120;Cartão duplex 350 g
+MD-0086;E0005;visor=retangular;Caixa para café 500 g com visor retangular;Coffee box 500 g with rectangular window;Tampa encaixada;100;70;200;Cartão duplex 350 g
+MD-0087;E0005;visor=retangular;Caixa delivery M com visor retangular;Delivery box M with rectangular window;Tampa encaixada;100;70;140;Cartão duplex 350 g
+MD-0088;E0005;visor=retangular;Caixa delivery G com visor retangular;Delivery box L with rectangular window;Tampa encaixada;140;90;200;Cartão duplex 350 g
+MD-0089;E0005;visor=retangular;Caixa para kit skincare com visor retangular;Skincare kit box with rectangular window;Tampa encaixada;160;80;160;Cartão duplex 350 g
+MD-0090;E0005;visor=retangular;Caixa para ferramenta com visor retangular;Tool box with rectangular window;Tampa encaixada;150;60;120;Cartão duplex 350 g
+MD-0091;E0005;visor=redondo;Caixa para pote de mel com visor redondo;Honey jar box with round window;Tampa encaixada;80;80;110;Cartão duplex 350 g
+MD-0092;E0005;visor=redondo;Caixa para whey/suplemento com visor redondo;Supplement tub box with round window;Tampa encaixada;120;120;180;Cartão duplex 350 g
+MD-0093;E0005;visor=redondo;Caixa para vela pesada com visor redondo;Heavy candle box with round window;Tampa encaixada;100;100;120;Cartão duplex 350 g
+MD-0094;E0005;visor=redondo;Caixa para molho/conserva com visor redondo;Sauce jar box with round window;Tampa encaixada;75;75;150;Cartão duplex 350 g
+MD-0095;E0006;padrão;Caixa gaveta para 2 brigadeiros;Drawer box for 2 brigadeiros;Gaveta;80;40;35;Cartão duplex 300 a 350 g
+MD-0096;E0006;padrão;Caixa gaveta para 4 brigadeiros;Drawer box for 4 brigadeiros;Gaveta;80;80;35;Cartão duplex 300 a 350 g
+MD-0097;E0006;padrão;Caixa gaveta para 6 brigadeiros;Drawer box for 6 brigadeiros;Gaveta;120;80;35;Cartão duplex 300 a 350 g
+MD-0098;E0006;padrão;Caixa gaveta para 12 brigadeiros;Drawer box for 12 brigadeiros;Gaveta;160;120;35;Cartão duplex 300 a 350 g
+MD-0099;E0006;padrão;Caixa gaveta para sabonete;Drawer box for soap;Gaveta;95;65;30;Cartão duplex 300 a 350 g
+MD-0100;E0006;padrão;Caixa gaveta para bijuteria;Drawer box for jewelry;Gaveta;80;50;25;Cartão duplex 300 a 350 g
+MD-0101;E0006;padrão;Caixa gaveta para colar;Drawer box for necklace;Gaveta;180;50;25;Cartão duplex 300 a 350 g
+MD-0102;E0006;padrão;Caixa gaveta para gravata;Drawer box for tie;Gaveta;200;120;50;Cartão duplex 300 a 350 g
+MD-0103;E0006;padrão;Caixa gaveta para meias;Drawer box for socks;Gaveta;200;100;40;Cartão duplex 300 a 350 g
+MD-0104;E0006;padrão;Caixa gaveta para capinha de celular;Drawer box for phone case;Gaveta;180;95;20;Cartão duplex 300 a 350 g
+MD-0105;E0006;padrão;Caixa gaveta para macarons (6);Drawer box for 6 macarons;Gaveta;150;50;50;Cartão duplex 300 a 350 g
+MD-0106;E0006;padrão;Caixa gaveta para trufas (8);Drawer box for 8 truffles;Gaveta;140;70;35;Cartão duplex 300 a 350 g
+MD-0107;E0006;padrão;Caixa gaveta para cartões de visita;Drawer box for business cards;Gaveta;95;55;25;Cartão duplex 300 a 350 g
+MD-0108;E0006;padrão;Caixa gaveta para pen drive;Drawer box for USB drive;Gaveta;80;40;20;Cartão duplex 300 a 350 g
+MD-0109;E0006;padrão;Caixa gaveta para relógio;Drawer box for watch;Gaveta;100;80;60;Cartão duplex 300 a 350 g
+MD-0110;E0006;recorte=nao;Caixa gaveta para 4 brigadeiros sem recorte de dedo;Drawer box for 4 brigadeiros no thumb notch;Gaveta;80;80;35;Cartão duplex 300 a 350 g
+MD-0111;E0006;recorte=nao;Caixa gaveta para 6 brigadeiros sem recorte de dedo;Drawer box for 6 brigadeiros no thumb notch;Gaveta;120;80;35;Cartão duplex 300 a 350 g
+MD-0112;E0006;recorte=nao;Caixa gaveta para sabonete sem recorte de dedo;Drawer box for soap no thumb notch;Gaveta;95;65;30;Cartão duplex 300 a 350 g
+MD-0113;E0006;recorte=nao;Caixa gaveta para bijuteria sem recorte de dedo;Drawer box for jewelry no thumb notch;Gaveta;80;50;25;Cartão duplex 300 a 350 g
+MD-0114;E0006;recorte=nao;Caixa gaveta para colar sem recorte de dedo;Drawer box for necklace no thumb notch;Gaveta;180;50;25;Cartão duplex 300 a 350 g
+MD-0115;E0006;recorte=nao;Caixa gaveta para gravata sem recorte de dedo;Drawer box for tie no thumb notch;Gaveta;200;120;50;Cartão duplex 300 a 350 g
+MD-0116;E0006;recorte=nao;Caixa gaveta para meias sem recorte de dedo;Drawer box for socks no thumb notch;Gaveta;200;100;40;Cartão duplex 300 a 350 g
+MD-0117;E0006;recorte=nao;Caixa gaveta para trufas (8) sem recorte de dedo;Drawer box for 8 truffles no thumb notch;Gaveta;140;70;35;Cartão duplex 300 a 350 g
+MD-0118;E0006;recorte=nao;Caixa gaveta para relógio sem recorte de dedo;Drawer box for watch no thumb notch;Gaveta;100;80;60;Cartão duplex 300 a 350 g
+MD-0119;E0007;padrão;Caixa de presente P;Gift box S;Tampa encaixada;100;100;40;Cartão duplex/triplex 350 g
+MD-0120;E0007;padrão;Caixa de presente M;Gift box M;Tampa encaixada;150;100;50;Cartão duplex/triplex 350 g
+MD-0121;E0007;padrão;Caixa de presente G;Gift box L;Tampa encaixada;220;160;60;Cartão duplex/triplex 350 g
+MD-0122;E0007;padrão;Caixa para camiseta;T-shirt box;Tampa encaixada;280;200;50;Cartão duplex/triplex 350 g
+MD-0123;E0007;padrão;Caixa para 4 doces;Box for 4 sweets;Tampa encaixada;90;90;40;Cartão duplex/triplex 350 g
+MD-0124;E0007;padrão;Caixa para 9 doces;Box for 9 sweets;Tampa encaixada;130;130;40;Cartão duplex/triplex 350 g
+MD-0125;E0007;padrão;Caixa para 12 brigadeiros;Box for 12 brigadeiros;Tampa encaixada;170;130;40;Cartão duplex/triplex 350 g
+MD-0126;E0007;padrão;Caixa para bem-casado (6);Box for 6 wedding sweets;Tampa encaixada;160;110;40;Cartão duplex/triplex 350 g
+MD-0127;E0007;padrão;Caixa para bolo de pote;Jar cake box;Tampa encaixada;85;85;90;Cartão duplex/triplex 350 g
+MD-0128;E0007;padrão;Caixa para joia;Jewelry box;Tampa encaixada;70;70;30;Cartão duplex/triplex 350 g
+MD-0129;E0007;padrão;Caixa para caneta;Pen box;Tampa encaixada;170;45;25;Cartão duplex/triplex 350 g
+MD-0130;E0007;padrão;Caixa para lenço/gravata;Scarf/tie box;Tampa encaixada;200;100;35;Cartão duplex/triplex 350 g
+MD-0131;E0007;padrão;Caixa para convite;Invitation box;Tampa encaixada;160;160;25;Cartão duplex/triplex 350 g
+MD-0132;E0007;padrão;Caixa para sabonetes (3);Box for 3 soaps;Tampa encaixada;200;70;35;Cartão duplex/triplex 350 g
+MD-0133;E0007;padrão;Caixa para cookies;Cookie box;Tampa encaixada;150;150;50;Cartão duplex/triplex 350 g
+MD-0134;E0007;tampa=total;Caixa de presente P tampa total;Gift box S full-depth lid;Tampa encaixada;100;100;40;Cartão duplex/triplex 350 g
+MD-0135;E0007;tampa=total;Caixa de presente M tampa total;Gift box M full-depth lid;Tampa encaixada;150;100;50;Cartão duplex/triplex 350 g
+MD-0136;E0007;tampa=total;Caixa para 4 doces tampa total;Box for 4 sweets full-depth lid;Tampa encaixada;90;90;40;Cartão duplex/triplex 350 g
+MD-0137;E0007;tampa=total;Caixa para 9 doces tampa total;Box for 9 sweets full-depth lid;Tampa encaixada;130;130;40;Cartão duplex/triplex 350 g
+MD-0138;E0007;tampa=total;Caixa para bolo de pote tampa total;Jar cake box full-depth lid;Tampa encaixada;85;85;90;Cartão duplex/triplex 350 g
+MD-0139;E0007;tampa=total;Caixa para joia tampa total;Jewelry box full-depth lid;Tampa encaixada;70;70;30;Cartão duplex/triplex 350 g
+MD-0140;E0007;tampa=total;Caixa para caneta tampa total;Pen box full-depth lid;Tampa encaixada;170;45;25;Cartão duplex/triplex 350 g
+MD-0141;E0007;tampa=total;Caixa para convite tampa total;Invitation box full-depth lid;Tampa encaixada;160;160;25;Cartão duplex/triplex 350 g
+MD-0142;E0007;tampa=total;Caixa para cookies tampa total;Cookie box full-depth lid;Tampa encaixada;150;150;50;Cartão duplex/triplex 350 g
+MD-0143;E0008;dedo=sim;Caixa correio para camiseta;Mailer box for T-shirt;Caixas de envio;300;220;50;Papelão microondulado onda E (1,5 mm)
+MD-0144;E0008;dedo=sim;Caixa correio para 2 camisetas;Mailer box for 2 T-shirts;Caixas de envio;300;220;80;Papelão microondulado onda E (1,5 mm)
+MD-0145;E0008;dedo=sim;Caixa correio e-commerce PP;E-commerce mailer box XS;Caixas de envio;150;100;50;Papelão microondulado onda E (1,5 mm)
+MD-0146;E0008;dedo=sim;Caixa correio e-commerce P;E-commerce mailer box S;Caixas de envio;200;150;60;Papelão microondulado onda E (1,5 mm)
+MD-0147;E0008;dedo=sim;Caixa correio e-commerce M;E-commerce mailer box M;Caixas de envio;250;180;80;Papelão microondulado onda E (1,5 mm)
+MD-0148;E0008;dedo=sim;Caixa correio e-commerce G;E-commerce mailer box L;Caixas de envio;320;240;100;Papelão microondulado onda E (1,5 mm)
+MD-0149;E0008;dedo=sim;Caixa correio para tênis;Mailer box for sneakers;Caixas de envio;330;210;120;Papelão microondulado onda E (1,5 mm)
+MD-0150;E0008;dedo=sim;Caixa correio para livro;Mailer box for book;Caixas de envio;240;170;50;Papelão microondulado onda E (1,5 mm)
+MD-0151;E0008;dedo=sim;Caixa correio para acessórios de celular;Mailer box for phone accessories;Caixas de envio;180;110;40;Papelão microondulado onda E (1,5 mm)
+MD-0152;E0008;dedo=sim;Caixa correio para capinha de celular;Mailer box for phone case;Caixas de envio;180;100;30;Papelão microondulado onda E (1,5 mm)
+MD-0153;E0008;dedo=sim;Caixa correio para kit de cosméticos;Mailer box for cosmetics kit;Caixas de envio;220;160;70;Papelão microondulado onda E (1,5 mm)
+MD-0154;E0008;dedo=sim;Caixa correio para perfume;Mailer box for perfume;Caixas de envio;150;110;80;Papelão microondulado onda E (1,5 mm)
+MD-0155;E0008;dedo=sim;Caixa correio para kit presente;Gift kit mailer box;Caixas de envio;250;200;90;Papelão microondulado onda E (1,5 mm)
+MD-0156;E0008;dedo=sim;Caixa correio para caneca;Mailer box for mug;Caixas de envio;130;130;110;Papelão microondulado onda E (1,5 mm)
+MD-0157;E0008;dedo=sim;Caixa correio para bijuterias;Mailer box for jewelry;Caixas de envio;120;90;30;Papelão microondulado onda E (1,5 mm)
+MD-0158;E0008;dedo=sim;Caixa correio para doces gourmet;Mailer box for gourmet sweets;Caixas de envio;200;200;50;Papelão microondulado onda E (1,5 mm)
+MD-0159;E0008;dedo=sim;Caixa correio assinatura (clube);Subscription mailer box;Caixas de envio;280;200;90;Papelão microondulado onda E (1,5 mm)
+MD-0160;E0008;dedo=sim;Caixa correio para óculos;Mailer box for glasses;Caixas de envio;170;80;60;Papelão microondulado onda E (1,5 mm)
+MD-0161;E0008;dedo=nao;Caixa correio simples P (sem recorte);Plain mailer box S (no notch);Caixas de envio;200;150;60;Papelão microondulado onda E (1,5 mm)
+MD-0162;E0008;dedo=nao;Caixa correio simples M (sem recorte);Plain mailer box M (no notch);Caixas de envio;250;180;80;Papelão microondulado onda E (1,5 mm)
+MD-0163;E0008;dedo=nao;Caixa correio simples G (sem recorte);Plain mailer box L (no notch);Caixas de envio;320;240;100;Papelão microondulado onda E (1,5 mm)
+MD-0164;E0008;dedo=nao;Caixa correio para quadro pequeno;Mailer box for small frame;Caixas de envio;260;210;40;Papelão microondulado onda E (1,5 mm)
+MD-0165;E0009;frente=simples;Bandeja para frutas;Fruit tray;Bandejas;300;200;80;Papelão microondulado onda E (1,5 mm)
+MD-0166;E0009;frente=simples;Bandeja para verduras;Vegetable tray;Bandejas;400;300;100;Papelão microondulado onda E (1,5 mm)
+MD-0167;E0009;frente=simples;Bandeja expositora de produtos;Product display tray;Bandejas;300;200;60;Papelão microondulado onda E (1,5 mm)
+MD-0168;E0009;frente=simples;Bandeja para doces de festa;Party sweets tray;Bandejas;300;200;40;Papelão microondulado onda E (1,5 mm)
+MD-0169;E0009;frente=simples;Bandeja para cupcakes;Cupcake tray;Bandejas;240;160;70;Papelão microondulado onda E (1,5 mm)
+MD-0170;E0009;frente=simples;Bandeja para pães;Bread tray;Bandejas;350;250;90;Papelão microondulado onda E (1,5 mm)
+MD-0171;E0009;frente=simples;Bandeja para salgados;Snack tray;Bandejas;300;200;50;Papelão microondulado onda E (1,5 mm)
+MD-0172;E0009;frente=simples;Bandeja para latas (6 un.);Can tray (6 pcs);Bandejas;205;140;60;Papelão microondulado onda E (1,5 mm)
+MD-0173;E0009;frente=simples;Bandeja para garrafas long neck (6 un.);Long neck bottle tray (6 pcs);Bandejas;190;130;80;Papelão microondulado onda E (1,5 mm)
+MD-0174;E0009;frente=simples;Bandeja organizadora de gaveta P;Drawer organizer tray S;Bandejas;200;100;50;Papelão microondulado onda E (1,5 mm)
+MD-0175;E0009;frente=simples;Bandeja organizadora de gaveta G;Drawer organizer tray L;Bandejas;300;200;60;Papelão microondulado onda E (1,5 mm)
+MD-0176;E0009;frente=simples;Bandeja para mudas e vasinhos;Seedling tray;Bandejas;400;300;80;Papelão microondulado onda E (1,5 mm)
+MD-0177;E0009;frente=simples;Bandeja para ovos de Páscoa;Easter egg tray;Bandejas;300;220;100;Papelão microondulado onda E (1,5 mm)
+MD-0178;E0009;frente=simples;Bandeja para cosméticos (expositor);Cosmetics display tray;Bandejas;250;150;50;Papelão microondulado onda E (1,5 mm)
+MD-0179;E0009;frente=dupla;Bandeja reforçada P (frente dupla);Reinforced tray S (double front);Bandejas;200;150;50;Papelão microondulado onda E (1,5 mm)
+MD-0180;E0009;frente=dupla;Bandeja reforçada M (frente dupla);Reinforced tray M (double front);Bandejas;300;200;60;Papelão microondulado onda E (1,5 mm)
+MD-0181;E0009;frente=dupla;Bandeja reforçada G (frente dupla);Reinforced tray L (double front);Bandejas;400;300;80;Papelão microondulado onda E (1,5 mm)
+MD-0182;E0009;frente=dupla;Bandeja para hortifruti (frente dupla);Produce tray (double front);Bandejas;500;300;120;Papelão microondulado onda E (1,5 mm)
+MD-0183;E0009;frente=dupla;Bandeja para materiais de escritório;Office supplies tray;Bandejas;300;220;60;Papelão microondulado onda E (1,5 mm)
+MD-0184;E0009;frente=dupla;Bandeja para ferramentas;Tool tray;Bandejas;350;200;70;Papelão microondulado onda E (1,5 mm)
+MD-0185;E0009;frente=dupla;Bandeja para delivery (marmitas);Delivery tray (meal boxes);Bandejas;360;240;90;Papelão microondulado onda E (1,5 mm)
+MD-0186;E0009;frente=dupla;Bandeja para kit café da manhã;Breakfast kit tray;Bandejas;350;250;70;Papelão microondulado onda E (1,5 mm)
+MD-0187;E0010;respiro=sim;Caixa de pizza broto 25 cm;Pizza box 25 cm (personal);Alimentos;255;255;40;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0188;E0010;respiro=sim;Caixa de pizza média 30 cm;Pizza box 30 cm (medium);Alimentos;305;305;45;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0189;E0010;respiro=sim;Caixa de pizza grande 35 cm;Pizza box 35 cm (large);Alimentos;355;355;45;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0190;E0010;respiro=sim;Caixa de pizza família 40 cm;Pizza box 40 cm (family);Alimentos;405;405;50;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0191;E0010;respiro=sim;Caixa de pizza mini 20 cm;Pizza box 20 cm (mini);Alimentos;205;205;40;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0192;E0010;respiro=sim;Caixa de esfiha (12 un.);Esfiha box (12 pcs);Alimentos;300;220;40;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0193;E0010;respiro=sim;Caixa de calzone;Calzone box;Alimentos;280;180;60;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0194;E0010;respiro=sim;Caixa de torta salgada;Savory pie box;Alimentos;260;260;60;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0195;E0010;respiro=sim;Caixa de pizza retangular (fatias);Rectangular pizza box;Alimentos;400;250;40;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0196;E0010;respiro=sim;Caixa de porção / petiscos;Snack portion box;Alimentos;220;160;60;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0197;E0010;respiro=sim;Caixa de frango assado;Roast chicken box;Alimentos;260;220;85;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0198;E0010;respiro=sim;Caixa de pastel (4 un.);Pastel box (4 pcs);Alimentos;260;170;45;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0199;E0010;respiro=nao;Caixa de bolo baixo;Low cake box;Alimentos;260;260;80;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0200;E0010;respiro=nao;Caixa de torta doce;Sweet pie box;Alimentos;300;300;70;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0201;E0010;respiro=nao;Caixa de cookies gigantes;Giant cookies box;Alimentos;220;220;40;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0202;E0010;respiro=nao;Caixa de brownies (12 un.);Brownies box (12 pcs);Alimentos;250;190;40;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0203;E0010;respiro=nao;Caixa de pão de mel (12 un.);Honey bread box (12 pcs);Alimentos;230;170;50;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0204;E0010;respiro=nao;Caixa de rosca / panetone baixo;Low sweet bread box;Alimentos;250;250;90;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0205;E0010;respiro=nao;Caixa de doces finos;Fine sweets box;Alimentos;240;180;40;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0206;E0010;respiro=nao;Caixa de salgados de festa (50 un.);Party snacks box (50 pcs);Alimentos;300;300;60;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0207;E0010;respiro=nao;Caixa de pizza doce 30 cm (sem respiro);Sweet pizza box 30 cm (no vents);Alimentos;305;305;45;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0208;E0010;respiro=nao;Caixa de crepe / tapioca;Crepe box;Alimentos;260;200;40;Papelão microondulado onda E (1,5 mm) próprio para alimento
+MD-0209;E0011;abas=encontro;Caixa de envio e-commerce PP;E-commerce shipping box XS;Papelão ondulado;160;110;60;Papelão ondulado onda B (3 mm) kraft
+MD-0210;E0011;abas=encontro;Caixa de envio e-commerce P;E-commerce shipping box S;Papelão ondulado;200;150;100;Papelão ondulado onda B (3 mm) kraft
+MD-0211;E0011;abas=encontro;Caixa de envio e-commerce M;E-commerce shipping box M;Papelão ondulado;300;200;150;Papelão ondulado onda B (3 mm) kraft
+MD-0212;E0011;abas=encontro;Caixa de envio e-commerce G;E-commerce shipping box L;Papelão ondulado;400;300;200;Papelão ondulado onda B (3 mm) kraft
+MD-0213;E0011;abas=encontro;Caixa de envio e-commerce GG;E-commerce shipping box XL;Papelão ondulado;500;350;300;Papelão ondulado onda C (4 mm) kraft
+MD-0214;E0011;abas=encontro;Caixa para livro;Book shipping box;Papelão ondulado;240;170;60;Papelão ondulado onda B (3 mm) kraft
+MD-0215;E0011;abas=encontro;Caixa para 2 livros;Two-book shipping box;Papelão ondulado;250;180;90;Papelão ondulado onda B (3 mm) kraft
+MD-0216;E0011;abas=encontro;Caixa para tênis;Sneaker shipping box;Papelão ondulado;340;220;130;Papelão ondulado onda B (3 mm) kraft
+MD-0217;E0011;abas=encontro;Caixa para bota;Boot shipping box;Papelão ondulado;400;300;140;Papelão ondulado onda B (3 mm) kraft
+MD-0218;E0011;abas=encontro;Caixa para notebook;Laptop shipping box;Papelão ondulado;420;310;80;Papelão ondulado onda B (3 mm) kraft
+MD-0219;E0011;abas=encontro;Caixa para garrafa de vinho;Wine bottle shipping box;Papelão ondulado;100;100;340;Papelão ondulado onda B (3 mm) kraft
+MD-0220;E0011;abas=encontro;Caixa para 6 garrafas long neck;6 long neck bottles box;Papelão ondulado;190;130;240;Papelão ondulado onda B (3 mm) kraft
+MD-0221;E0011;abas=encontro;Caixa de mudança P;Moving box S;Papelão ondulado;400;300;300;Papelão ondulado onda C (4 mm) kraft
+MD-0222;E0011;abas=encontro;Caixa de mudança M;Moving box M;Papelão ondulado;500;350;350;Papelão ondulado onda C (4 mm) kraft
+MD-0223;E0011;abas=encontro;Caixa para arquivo morto;Archive storage box;Papelão ondulado;380;260;280;Papelão ondulado onda B (3 mm) kraft
+MD-0224;E0011;abas=encontro;Caixa para celular (envio);Phone shipping box;Papelão ondulado;200;120;80;Papelão ondulado onda B (3 mm) kraft
+MD-0225;E0011;abas=encontro;Caixa para caneca (envio);Mug shipping box;Papelão ondulado;130;130;130;Papelão ondulado onda B (3 mm) kraft
+MD-0226;E0011;abas=encontro;Caixa cúbica 20 cm;Cube box 20 cm;Papelão ondulado;200;200;200;Papelão ondulado onda B (3 mm) kraft
+MD-0227;E0011;abas=encontro;Caixa cúbica 30 cm;Cube box 30 cm;Papelão ondulado;300;300;300;Papelão ondulado onda B (3 mm) kraft
+MD-0228;E0011;abas=encontro;Caixa para cesta de Natal;Christmas hamper shipping box;Papelão ondulado;350;250;200;Papelão ondulado onda B (3 mm) kraft
+MD-0229;E0011;abas=sobrepostas;Caixa reforçada abas sobrepostas P;Full overlap box S;Papelão ondulado;250;180;150;Papelão ondulado onda B (3 mm) kraft
+MD-0230;E0011;abas=sobrepostas;Caixa reforçada abas sobrepostas M;Full overlap box M;Papelão ondulado;350;250;200;Papelão ondulado onda B (3 mm) kraft
+MD-0231;E0011;abas=sobrepostas;Caixa reforçada para ferramentas;Full overlap tool box;Papelão ondulado;450;250;200;Papelão ondulado onda C (4 mm) kraft
+MD-0232;E0011;abas=sobrepostas;Caixa reforçada para peças pesadas;Full overlap heavy parts box;Papelão ondulado;300;200;200;Papelão ondulado onda C (4 mm) kraft
+MD-0233;E0012;recorte=nao;Bandeja para 4 brigadeiros;Tray for 4 truffles;Bandejas;70;70;25;Cartão triplex 300 g
+MD-0234;E0012;recorte=nao;Bandeja para 6 brigadeiros;Tray for 6 truffles;Bandejas;105;70;25;Cartão triplex 300 g
+MD-0235;E0012;recorte=nao;Bandeja para 9 brigadeiros;Tray for 9 truffles;Bandejas;105;105;25;Cartão triplex 300 g
+MD-0236;E0012;recorte=nao;Bandeja para 12 brigadeiros;Tray for 12 truffles;Bandejas;140;105;25;Cartão triplex 300 g
+MD-0237;E0012;recorte=nao;Bandeja para 20 brigadeiros;Tray for 20 truffles;Bandejas;175;140;25;Cartão triplex 300 g
+MD-0238;E0012;recorte=nao;Bandeja para 4 cupcakes;Tray for 4 cupcakes;Bandejas;150;150;45;Cartão triplex 400 g
+MD-0239;E0012;recorte=nao;Bandeja para 6 cupcakes;Tray for 6 cupcakes;Bandejas;225;150;45;Cartão triplex 400 g
+MD-0240;E0012;recorte=nao;Bandeja para macarons (6);Macaron tray (6);Bandejas;150;50;30;Cartão triplex 300 g
+MD-0241;E0012;recorte=nao;Bandeja para salgados;Snack tray;Bandejas;200;150;35;Cartão triplex 400 g
+MD-0242;E0012;recorte=nao;Bandeja de batata frita;French fries tray;Bandejas;120;80;40;Cartão triplex 300 g
+MD-0243;E0012;recorte=nao;Bandeja para kit de cosméticos;Cosmetics kit tray;Bandejas;180;120;40;Cartão triplex 300 g
+MD-0244;E0012;recorte=nao;Bandeja para cesta de café da manhã;Breakfast basket tray;Bandejas;250;180;60;Cartão triplex 400 g
+MD-0245;E0012;recorte=nao;Bandeja organizadora de mesa;Desk organizer tray;Bandejas;200;100;40;Cartão triplex 400 g
+MD-0246;E0012;recorte=nao;Bandeja para biscoitos;Cookie tray;Bandejas;160;110;30;Cartão triplex 300 g
+MD-0247;E0012;recorte=nao;Bandeja base para caixa de presente;Gift box base tray;Bandejas;150;150;50;Cartão triplex 400 g
+MD-0248;E0012;recorte=nao;Bandeja para sabonetes (3);Soap tray (3);Bandejas;200;75;30;Cartão triplex 300 g
+MD-0249;E0012;recorte=dedo;Bandeja com recorte de dedo P;Tray with finger notch S;Bandejas;120;90;35;Cartão triplex 300 g
+MD-0250;E0012;recorte=dedo;Bandeja com recorte de dedo M;Tray with finger notch M;Bandejas;180;120;40;Cartão triplex 400 g
+MD-0251;E0012;recorte=dedo;Bandeja expositora de balcão;Counter display tray;Bandejas;200;140;45;Cartão triplex 400 g
+MD-0252;E0012;recorte=dedo;Bandeja para doces finos (16);Fine sweets tray (16);Bandejas;140;140;30;Cartão triplex 300 g
+MD-0253;E0012;recorte=dedo;Bandeja para mini panetones (4);Mini panettone tray (4);Bandejas;200;200;60;Cartão triplex 400 g
+MD-0254;E0012;recorte=dedo;Bandeja para trufas (8);Truffle tray (8);Bandejas;140;70;30;Cartão triplex 300 g
+MD-0255;E0013;"recorte=nao; visor=nao";Cinta para sabonete artesanal;Handmade soap band;Gaveta;50;60;25;Cartão duplex 300 g
+MD-0256;E0013;"recorte=nao; visor=nao";Cinta para caixa de brigadeiro (4);Truffle box band (4);Gaveta;40;72;30;Cartão duplex 300 g
+MD-0257;E0013;"recorte=nao; visor=nao";Cinta para caixa de brigadeiro (12);Truffle box band (12);Gaveta;50;142;30;Cartão duplex 300 g
+MD-0258;E0013;"recorte=nao; visor=nao";Cinta para barra de chocolate;Chocolate bar band;Gaveta;60;80;12;Cartão duplex 300 g
+MD-0259;E0013;"recorte=nao; visor=nao";Cinta para pote de vela;Candle jar band;Gaveta;40;80;80;Cartão duplex 300 g
+MD-0260;E0013;"recorte=nao; visor=nao";Cinta para kit de talheres;Cutlery kit band;Gaveta;40;60;25;Cartão duplex 300 g
+MD-0261;E0013;"recorte=nao; visor=nao";Cinta para guardanapo;Napkin band;Gaveta;35;100;20;Cartão duplex 300 g
+MD-0262;E0013;"recorte=nao; visor=nao";Luva para caixa de presente P;Gift box sleeve S;Gaveta;100;100;40;Cartão triplex 300 g
+MD-0263;E0013;"recorte=nao; visor=nao";Luva para caixa de presente M;Gift box sleeve M;Gaveta;150;150;50;Cartão triplex 300 g
+MD-0264;E0013;"recorte=nao; visor=nao";Luva para bandeja de doces;Sweets tray sleeve;Gaveta;180;142;30;Cartão triplex 300 g
+MD-0265;E0013;"recorte=meia; lua; visor=nao";Luva com meia-lua para sabonete;Soap sleeve with thumb notch;Gaveta;90;60;25;Cartão duplex 350 g
+MD-0266;E0013;"recorte=meia; lua; visor=nao";Luva com meia-lua para bandeja de trufas;Truffle tray sleeve with thumb notch;Gaveta;140;72;32;Cartão duplex 350 g
+MD-0267;E0013;"recorte=meia; lua; visor=nao";Luva com meia-lua para caixa de presente;Gift box sleeve with thumb notch;Gaveta;150;150;50;Cartão triplex 300 g
+MD-0268;E0013;"recorte=meia; lua; visor=nao";Luva com meia-lua para meias;Socks sleeve with thumb notch;Gaveta;200;100;30;Cartão duplex 350 g
+MD-0269;E0013;"recorte=nao; visor=retangular";Luva com visor para sabonete;Soap sleeve with window;Gaveta;90;60;25;Cartão duplex 350 g
+MD-0270;E0013;"recorte=nao; visor=retangular";Luva com visor para trufas;Truffle sleeve with window;Gaveta;140;72;32;Cartão duplex 350 g
+MD-0271;E0013;"recorte=nao; visor=retangular";Luva com visor para biscoitos;Cookie sleeve with window;Gaveta;160;110;35;Cartão triplex 300 g
+MD-0272;E0013;"recorte=nao; visor=retangular";Luva com visor para bandeja de macarons;Macaron tray sleeve with window;Gaveta;150;52;32;Cartão duplex 350 g
+MD-0273;E0013;"recorte=nao; visor=redondo";Luva com visor redondo para vela;Candle sleeve with round window;Gaveta;100;80;80;Cartão triplex 300 g
+MD-0274;E0013;"recorte=nao; visor=redondo";Luva com visor redondo para cupcake;Cupcake sleeve with round window;Gaveta;100;90;90;Cartão triplex 300 g
+MD-0275;E0013;"recorte=meia; lua; visor=retangular";Luva com visor e meia-lua para kit;Kit sleeve with window and notch;Gaveta;180;120;40;Cartão triplex 300 g
+MD-0276;E0013;"recorte=meia; lua; visor=retangular";Luva com visor e meia-lua para doces finos;Fine sweets sleeve with window and notch;Gaveta;140;140;32;Cartão triplex 300 g
+MD-0277;E0014;furo=euro;Caixa de pendurar para fone de ouvido;Hanging earphone box;Tampa encaixada;60;25;90;Cartão duplex 300 g
+MD-0278;E0014;furo=euro;Caixa de pendurar para cabo USB;Hanging USB cable box;Tampa encaixada;70;25;110;Cartão duplex 300 g
+MD-0279;E0014;furo=euro;Caixa de pendurar para carregador;Hanging charger box;Tampa encaixada;60;35;100;Cartão duplex 300 g
+MD-0280;E0014;furo=euro;Caixa de pendurar para película de celular;Hanging screen protector box;Tampa encaixada;85;15;170;Cartão duplex 300 g
+MD-0281;E0014;furo=euro;Caixa de pendurar para capinha de celular;Hanging phone case box;Tampa encaixada;90;20;170;Cartão duplex 300 g
+MD-0282;E0014;furo=euro;Caixa de pendurar para pen drive;Hanging flash drive box;Tampa encaixada;45;15;80;Cartão duplex 300 g
+MD-0283;E0014;furo=euro;Caixa de pendurar para bijuteria;Hanging jewelry box;Tampa encaixada;50;20;90;Cartão duplex 300 g
+MD-0284;E0014;furo=euro;Caixa de pendurar para brinco;Hanging earring box;Tampa encaixada;40;15;70;Cartão duplex 300 g
+MD-0285;E0014;furo=euro;Caixa de pendurar para meias;Hanging socks box;Tampa encaixada;100;30;180;Cartão duplex 350 g
+MD-0286;E0014;furo=euro;Caixa de pendurar para pilhas;Hanging batteries box;Tampa encaixada;55;20;80;Cartão duplex 300 g
+MD-0287;E0014;furo=euro;Caixa de pendurar para lâmpada LED;Hanging LED bulb box;Tampa encaixada;65;65;120;Cartão duplex 350 g
+MD-0288;E0014;furo=euro;Caixa de pendurar para ferramenta pequena;Hanging small tool box;Tampa encaixada;60;30;150;Cartão duplex 350 g
+MD-0289;E0014;furo=euro;Caixa de pendurar para pincéis de maquiagem;Hanging makeup brush box;Tampa encaixada;60;20;180;Cartão duplex 300 g
+MD-0290;E0014;furo=euro;Caixa de pendurar para batom;Hanging lipstick box;Tampa encaixada;40;25;100;Cartão duplex 300 g
+MD-0291;E0014;furo=euro;Caixa de pendurar para esmalte;Hanging nail polish box;Tampa encaixada;40;35;95;Cartão duplex 300 g
+MD-0292;E0014;furo=euro;Caixa de pendurar para brinquedo pequeno;Hanging small toy box;Tampa encaixada;80;40;120;Cartão duplex 350 g
+MD-0293;E0014;furo=redondo;Caixa de pendurar para sementes;Hanging seed box;Tampa encaixada;60;15;100;Cartão duplex 300 g
+MD-0294;E0014;furo=redondo;Caixa de pendurar para pirulito/doce;Hanging candy box;Tampa encaixada;50;20;80;Cartão duplex 300 g
+MD-0295;E0014;furo=redondo;Caixa de pendurar para chaveiro;Hanging keychain box;Tampa encaixada;45;20;80;Cartão duplex 300 g
+MD-0296;E0014;furo=redondo;Caixa de pendurar para isca de pesca;Hanging fishing lure box;Tampa encaixada;50;25;140;Cartão duplex 300 g
+MD-0297;E0014;furo=redondo;Caixa de pendurar para cartão-presente;Hanging gift card box;Tampa encaixada;60;15;100;Cartão duplex 300 g
+MD-0298;E0014;furo=redondo;Caixa de pendurar para parafusos;Hanging screws box;Tampa encaixada;55;25;90;Cartão duplex 350 g
+MD-0299;E0001;alca=furos;Sacola P para bijuteria;Small jewelry bag;Sacolas;100;50;150;Papel kraft 150 g
+MD-0300;E0001;alca=furos;Sacola para joia/relógio;Jewelry/watch bag;Sacolas;120;60;160;Papel kraft 150 g
+MD-0301;E0001;alca=furos;Sacola P (presente);Small gift bag;Sacolas;150;70;200;Papel kraft 150 g
+MD-0302;E0001;alca=furos;Sacola para cosméticos;Cosmetics bag;Sacolas;180;80;230;Papel kraft 150 g
+MD-0303;E0001;alca=furos;Sacola M (loja de roupa);Medium boutique bag;Sacolas;250;100;300;Papel kraft 180 g
+MD-0304;E0001;alca=furos;Sacola para vinho (1 garrafa);Wine bag (1 bottle);Sacolas;100;90;350;Papel kraft 180 g
+MD-0305;E0001;alca=furos;Sacola G (roupa/calçado);Large clothing/shoe bag;Sacolas;320;110;400;Papel kraft 180 g
+MD-0306;E0001;alca=furos;Sacola para caixa de sapato;Shoe box bag;Sacolas;360;140;280;Papel kraft 180 g
+MD-0307;E0001;alca=furos;Sacola para ovo de Páscoa;Easter egg bag;Sacolas;200;120;250;Papel kraft 180 g
+MD-0308;E0001;alca=furos;Sacola de Natal M;Christmas bag M;Sacolas;230;90;290;Papel kraft 180 g
+MD-0309;E0001;alca=furos;Sacola para lembrancinha;Party favor bag;Sacolas;90;50;120;Papel offset 150 g
+MD-0310;E0001;alca=furos;Sacola para livro;Book bag;Sacolas;260;80;330;Papel kraft 180 g
+MD-0311;E0001;alca=vazada;Sacola alça vazada M;Die-cut handle bag M;Sacolas;250;90;300;Papel kraft 180 g
+MD-0312;E0001;alca=vazada;Sacola alça vazada para delivery;Die-cut handle delivery bag;Sacolas;300;180;300;Papel kraft 180 g
+MD-0313;E0001;alca=vazada;Sacola alça vazada G;Die-cut handle bag L;Sacolas;350;120;420;Papel kraft 180 g
+MD-0314;E0001;alca=vazada;Sacola alça vazada para marmita;Die-cut handle lunch bag;Sacolas;260;160;260;Papel kraft 180 g
+MD-0315;E0001;alca=vazada;Sacola alça vazada para presente;Die-cut handle gift bag;Sacolas;220;100;280;Papel kraft 180 g
+MD-0316;E0001;alca=vazada;Sacola alça vazada para feira;Die-cut handle market bag;Sacolas;320;200;350;Papel kraft 180 g
+MD-0317;E0001;alca=sem;Sacola sem alça P (padaria);Small bakery bag (no handle);Sacolas;120;70;220;Papel kraft 80 g
+MD-0318;E0001;alca=sem;Sacola sem alça para pão;Bread bag (no handle);Sacolas;140;80;300;Papel kraft 80 g
+MD-0319;E0001;alca=sem;Sacola sem alça para lanche;Snack bag (no handle);Sacolas;160;100;250;Papel kraft 150 g
+MD-0320;E0001;alca=sem;Sacola sem alça para pipoca;Popcorn bag (no handle);Sacolas;100;60;180;Papel kraft 80 g
+MD-0321;E0001;alca=sem;Sacola para alça de papel torcido M;Bag for twisted paper handle M;Sacolas;250;100;320;Papel kraft 180 g
+MD-0322;E0001;alca=sem;Sacola para alça de fita G;Bag for ribbon handle L;Sacolas;320;110;400;Papel kraft 180 g
+MD-0323;E0015;fundo=encontro;Caixa aberta para feira (hortifruti) P;Open produce box S;Papelão ondulado;300;200;150;Papelão ondulado onda B
+MD-0324;E0015;fundo=encontro;Caixa aberta para feira M;Open produce box M;Papelão ondulado;400;300;200;Papelão ondulado onda C
+MD-0325;E0015;fundo=encontro;Caixa organizadora P;Open organizer box S;Papelão ondulado;200;150;100;Papelão ondulado onda B
+MD-0326;E0015;fundo=encontro;Caixa organizadora M;Open organizer box M;Papelão ondulado;300;200;120;Papelão ondulado onda B
+MD-0327;E0015;fundo=encontro;Caixa aberta para estoque de peças;Open parts bin;Papelão ondulado;250;150;120;Papelão ondulado onda B
+MD-0328;E0015;fundo=encontro;Caixa aberta para pães;Open bread box;Papelão ondulado;350;250;120;Papelão ondulado onda B
+MD-0329;E0015;fundo=encontro;Caixa aberta para ovos de Páscoa (expositor);Open Easter egg display box;Papelão ondulado;300;200;100;Papelão ondulado onda B
+MD-0330;E0015;fundo=encontro;Caixa aberta para arquivo;Open file box;Papelão ondulado;350;130;250;Papelão ondulado onda C
+MD-0331;E0015;fundo=encontro;Base de caixa (para tampa avulsa) P;Box base for separate lid S;Papelão ondulado;200;150;80;Papelão ondulado onda B
+MD-0332;E0015;fundo=encontro;Base de caixa (para tampa avulsa) M;Box base for separate lid M;Papelão ondulado;300;220;100;Papelão ondulado onda B
+MD-0333;E0015;fundo=centro;Caixa aberta reforçada para garrafas;Reinforced open bottle box;Papelão ondulado;260;180;250;Papelão ondulado onda C
+MD-0334;E0015;fundo=centro;Caixa aberta reforçada para ferramentas;Reinforced open tool box;Papelão ondulado;350;200;150;Papelão ondulado onda C
+MD-0335;E0015;fundo=centro;Caixa aberta reforçada para frutas;Reinforced open fruit box;Papelão ondulado;400;300;180;Papelão ondulado onda C
+MD-0336;E0015;fundo=centro;Caixa aberta reforçada P;Reinforced open box S;Papelão ondulado;200;150;120;Papelão ondulado onda B
+MD-0337;E0015;fundo=sobrepostas;Caixa aberta fundo duplo para livros;Open double-bottom book box;Papelão ondulado;320;240;200;Papelão ondulado onda C
+MD-0338;E0015;fundo=sobrepostas;Caixa aberta fundo duplo para latas;Open double-bottom can box;Papelão ondulado;280;200;130;Papelão ondulado onda B
+MD-0339;E0015;fundo=sobrepostas;Caixa aberta fundo duplo M;Open double-bottom box M;Papelão ondulado;300;200;150;Papelão ondulado onda B
+MD-0340;E0015;fundo=encontro;Caixa aberta para mudas de planta;Open seedling box;Papelão ondulado;300;200;80;Papelão ondulado onda B
+MD-0341;E0015;fundo=encontro;Caixa aberta para doações;Open donation box;Papelão ondulado;400;300;250;Papelão ondulado onda C
+MD-0342;E0015;fundo=encontro;Bandeja alta de papelão;Tall corrugated tray;Papelão ondulado;350;250;60;Papelão ondulado onda B
+MD-0343;E0016;padrão;Caixa reforçada P (envio pesado);Reinforced box S (heavy shipping);Papelão ondulado;200;150;100;Papelão ondulado onda B
+MD-0344;E0016;padrão;Caixa reforçada M;Reinforced box M;Papelão ondulado;300;200;200;Papelão ondulado onda B
+MD-0345;E0016;padrão;Caixa reforçada G;Reinforced box L;Papelão ondulado;400;300;250;Papelão ondulado onda C
+MD-0346;E0016;padrão;Caixa para livros (fundo reforçado);Book box (reinforced bottom);Papelão ondulado;320;240;220;Papelão ondulado onda C
+MD-0347;E0016;padrão;Caixa para ferramentas;Tool box;Papelão ondulado;350;200;150;Papelão ondulado onda C
+MD-0348;E0016;padrão;Caixa para peças de moto;Motorcycle parts box;Papelão ondulado;300;250;200;Papelão ondulado onda C
+MD-0349;E0016;padrão;Caixa para panelas;Cookware box;Papelão ondulado;350;350;200;Papelão ondulado onda C
+MD-0350;E0016;padrão;Caixa para garrafas (6 un.);Bottle box (6 pcs);Papelão ondulado;260;180;320;Papelão ondulado onda C
+MD-0351;E0016;padrão;Caixa para potes de vidro;Glass jar box;Papelão ondulado;300;200;150;Papelão ondulado onda B
+MD-0352;E0016;padrão;Caixa para azulejos/porcelanato;Tile box;Papelão ondulado;330;330;120;Papelão ondulado onda C
+MD-0353;E0016;padrão;Caixa para notebook (envio);Laptop shipping box;Papelão ondulado;420;320;100;Papelão ondulado onda B
+MD-0354;E0016;padrão;Caixa para impressora 3D (filamentos);3D printer filament box;Papelão ondulado;220;220;220;Papelão ondulado onda B
+MD-0355;E0016;padrão;Caixa para peças de celular (atacado);Phone parts bulk box;Papelão ondulado;300;200;100;Papelão ondulado onda B
+MD-0356;E0016;padrão;Caixa para mudança P;Moving box S;Papelão ondulado;400;300;300;Papelão ondulado onda C
+MD-0357;E0016;padrão;Caixa para mudança M;Moving box M;Papelão ondulado;500;350;350;Papelão ondulado onda C
+MD-0358;E0016;padrão;Caixa cúbica reforçada;Reinforced cube box;Papelão ondulado;300;300;300;Papelão ondulado onda C
+MD-0359;E0016;padrão;Caixa para eletrônicos;Electronics box;Papelão ondulado;350;250;150;Papelão ondulado onda B
+MD-0360;E0016;padrão;Caixa para sapatos (atacado);Bulk shoe box;Papelão ondulado;600;350;300;Papelão ondulado onda C
+MD-0361;E0016;padrão;Caixa para alimentos (fardo);Food bundle box;Papelão ondulado;380;260;200;Papelão ondulado onda C
+MD-0362;E0016;padrão;Caixa para pneus de bicicleta;Bike tire box;Papelão ondulado;450;450;120;Papelão ondulado onda C
+MD-0363;E0017;visor=nao;Caixa de cereal P;Cereal box S;Tampa encaixada;150;50;200;Cartão triplex 350 g
+MD-0364;E0017;visor=nao;Caixa de cereal M;Cereal box M;Tampa encaixada;190;60;270;Cartão triplex 350 g
+MD-0365;E0017;visor=nao;Caixa de cereal G;Cereal box L;Tampa encaixada;200;70;300;Cartão triplex 350 g
+MD-0366;E0017;visor=nao;Caixa de biscoito;Cookie box;Tampa encaixada;120;50;180;Cartão triplex 300 g
+MD-0367;E0017;visor=nao;Caixa de bolacha recheada (pacote);Sandwich cookie box;Tampa encaixada;140;45;60;Cartão triplex 300 g
+MD-0368;E0017;visor=nao;Caixa de sabão em pó;Laundry powder box;Tampa encaixada;200;70;250;Cartão triplex 350 g
+MD-0369;E0017;visor=nao;Caixa de chá (sachês);Tea box (sachets);Tampa encaixada;120;60;70;Cartão triplex 300 g
+MD-0370;E0017;visor=nao;Caixa de mistura para bolo;Cake mix box;Tampa encaixada;130;45;190;Cartão triplex 300 g
+MD-0371;E0017;visor=nao;Caixa de café em cápsulas;Coffee capsule box;Tampa encaixada;120;55;110;Cartão triplex 300 g
+MD-0372;E0017;visor=nao;Caixa de remédio/suplemento;Supplement box;Tampa encaixada;60;40;110;Cartão triplex 300 g
+MD-0373;E0017;visor=nao;Caixa de granola;Granola box;Tampa encaixada;150;55;220;Cartão triplex 350 g
+MD-0374;E0017;visor=nao;Caixa de massa (macarrão);Pasta box;Tampa encaixada;180;40;250;Cartão triplex 300 g
+MD-0375;E0017;visor=nao;Caixa de lenço de papel (vertical);Tissue box (vertical);Tampa encaixada;110;110;130;Cartão triplex 300 g
+MD-0376;E0017;visor=nao;Caixa de kit (lacrada);Sealed kit box;Tampa encaixada;200;60;250;Cartão triplex 350 g
+MD-0377;E0017;visor=nao;Caixa de pipoca de micro-ondas;Microwave popcorn box;Tampa encaixada;160;50;180;Cartão triplex 300 g
+MD-0378;E0017;visor=retangular;Caixa de cereal com visor;Cereal box with window;Tampa encaixada;190;60;270;Cartão triplex 350 g
+MD-0379;E0017;visor=retangular;Caixa de biscoito com visor;Cookie box with window;Tampa encaixada;120;50;180;Cartão triplex 300 g
+MD-0380;E0017;visor=retangular;Caixa de massa com visor;Pasta box with window;Tampa encaixada;180;40;250;Cartão triplex 300 g
+MD-0381;E0017;visor=retangular;Caixa de grãos com visor;Grain box with window;Tampa encaixada;130;50;200;Cartão triplex 300 g
+MD-0382;E0017;visor=retangular;Caixa de doces com visor;Candy box with window;Tampa encaixada;100;40;150;Cartão triplex 300 g
+MD-0383;E0017;visor=redondo;Caixa de chá com visor redondo;Tea box with round window;Tampa encaixada;120;60;120;Cartão triplex 300 g
+MD-0384;E0017;visor=redondo;Caixa de balas com visor redondo;Sweets box with round window;Tampa encaixada;90;40;130;Cartão triplex 300 g
+MD-0385;E0017;visor=redondo;Caixa de brinquedo pequeno com visor redondo;Small toy box with round window;Tampa encaixada;100;50;150;Cartão triplex 300 g
+MD-0386;E0017;visor=retangular;Caixa de meias com visor;Socks box with window;Tampa encaixada;100;30;200;Cartão triplex 300 g
+MD-0387;E0017;visor=nao;Caixa de fósforo grande (lacrada);Large matchbox (sealed);Tampa encaixada;80;30;120;Cartão triplex 300 g
+MD-0388;E0018;tampa=auto;Caixa tampa e fundo P (papelão);Corrugated lid & base box S;Papelão ondulado;200;150;80;Papelão ondulado onda B
+MD-0389;E0018;tampa=auto;Caixa tampa e fundo M (papelão);Corrugated lid & base box M;Papelão ondulado;300;220;100;Papelão ondulado onda B
+MD-0390;E0018;tampa=auto;Caixa tampa e fundo G (papelão);Corrugated lid & base box L;Papelão ondulado;400;300;150;Papelão ondulado onda C
+MD-0391;E0018;tampa=auto;Caixa para cesta de Natal;Christmas hamper box;Papelão ondulado;400;300;150;Papelão ondulado onda B
+MD-0392;E0018;tampa=auto;Caixa para kit café da manhã;Breakfast kit box;Papelão ondulado;350;250;120;Papelão ondulado onda B
+MD-0393;E0018;tampa=auto;Caixa para camisa/roupa;Shirt/clothes box;Papelão ondulado;350;250;80;Papelão ondulado onda E
+MD-0394;E0018;tampa=auto;Caixa para tênis;Sneaker box;Papelão ondulado;330;210;120;Papelão ondulado onda B
+MD-0395;E0018;tampa=auto;Caixa para bota;Boot box;Papelão ondulado;450;300;140;Papelão ondulado onda B
+MD-0396;E0018;tampa=auto;Caixa para quadro/porta-retrato;Picture frame box;Papelão ondulado;350;280;60;Papelão ondulado onda B
+MD-0397;E0018;tampa=auto;Caixa para arquivo morto;Archive box;Papelão ondulado;360;140;250;Papelão ondulado onda C
+MD-0398;E0018;tampa=auto;Caixa para bolo (tampa e fundo);Cake box (lid & base);Papelão ondulado;260;260;120;Papelão ondulado onda B
+MD-0399;E0018;tampa=auto;Caixa presente G (papelão);Large gift box;Papelão ondulado;300;300;150;Papelão ondulado onda B
+MD-0400;E0018;tampa=total;Caixa tampa total para fotos;Full lid photo box;Papelão ondulado;200;150;80;Papelão ondulado onda B
+MD-0401;E0018;tampa=total;Caixa tampa total para ferramentas;Full lid tool box;Papelão ondulado;400;250;120;Papelão ondulado onda C
+MD-0402;E0018;tampa=total;Caixa tampa total para documentos;Full lid document box;Papelão ondulado;330;240;100;Papelão ondulado onda B
+MD-0403;E0018;tampa=total;Caixa tampa total para brinquedos;Full lid toy box;Papelão ondulado;400;300;200;Papelão ondulado onda C
+MD-0404;E0018;tampa=total;Caixa tampa total para kit de ferramentas;Full lid toolkit box;Papelão ondulado;300;200;100;Papelão ondulado onda B
+MD-0405;E0018;tampa=auto;Caixa para pizza congelada (atacado);Frozen pizza bulk box;Papelão ondulado;360;360;150;Papelão ondulado onda B
+MD-0406;E0018;tampa=auto;Caixa para vinho (2 garrafas);Wine box (2 bottles);Papelão ondulado;200;100;330;Papelão ondulado onda B
+MD-0407;E0018;tampa=auto;Caixa para panetone (atacado);Panettone bulk box;Papelão ondulado;400;400;160;Papelão ondulado onda B
+MD-0408;E0019;aba=reta;Envelope para convite 10x15;Invitation envelope 10x15;Envelopes;150;1;100;Papel colorplus 180 g
+MD-0409;E0019;aba=reta;Envelope para convite 15x21 (A5);Invitation envelope A5;Envelopes;210;1;148;Papel colorplus 180 g
+MD-0410;E0019;aba=reta;Envelope tipo DL (carta);DL letter envelope;Envelopes;210;1;100;Papel offset 120 g
+MD-0411;E0019;aba=reta;Envelope tipo C6;C6 envelope;Envelopes;157;1;108;Papel offset 120 g
+MD-0412;E0019;aba=reta;Envelope tipo C5;C5 envelope;Envelopes;220;1;155;Papel offset 120 g
+MD-0413;E0019;aba=reta;Envelope tipo C4 (A4);C4 envelope (A4);Envelopes;297;2;210;Papel offset 120 g
+MD-0414;E0019;aba=reta;Envelope quadrado 15x15;Square envelope 15x15;Envelopes;150;1;150;Papel colorplus 180 g
+MD-0415;E0019;aba=reta;Envelope quadrado 12x12;Square envelope 12x12;Envelopes;120;1;120;Papel colorplus 180 g
+MD-0416;E0019;aba=reta;Envelope para cartão de visita;Business card envelope;Envelopes;90;1;55;Papel offset 120 g
+MD-0417;E0019;aba=reta;Envelope para vale-presente;Gift card envelope;Envelopes;90;2;60;Papel colorplus 180 g
+MD-0418;E0019;aba=reta;Envelope para tag/etiqueta;Tag envelope;Envelopes;80;0;50;Papel offset 120 g
+MD-0419;E0019;aba=reta;Envelope para cartão de agradecimento;Thank-you card envelope;Envelopes;100;1;70;Papel colorplus 180 g
+MD-0420;E0019;aba=reta;Envelope para foto 13x18;Photo envelope 13x18;Envelopes;180;1;130;Papel colorplus 180 g
+MD-0421;E0019;aba=reta;Envelope para dinheiro (casamento);Money envelope (wedding);Envelopes;160;1;75;Papel colorplus 180 g
+MD-0422;E0019;aba=reta;Envelope para CD/DVD;CD/DVD envelope;Envelopes;125;2;125;Papel offset 120 g
+MD-0423;E0019;aba=reta;Envelope grosso para kit de sementes;Thick seed kit envelope;Envelopes;110;5;80;Papel colorplus 180 g
+MD-0424;E0019;aba=bico;Envelope bico para convite 10x15;Pointed-flap invitation envelope 10x15;Envelopes;150;1;100;Papel colorplus 180 g
+MD-0425;E0019;aba=bico;Envelope bico 15x21 (A5);Pointed-flap envelope A5;Envelopes;210;1;148;Papel colorplus 180 g
+MD-0426;E0019;aba=bico;Envelope bico tipo DL;Pointed-flap DL envelope;Envelopes;210;1;100;Papel colorplus 180 g
+MD-0427;E0019;aba=bico;Envelope bico C5;Pointed-flap C5 envelope;Envelopes;220;1;155;Papel colorplus 180 g
+MD-0428;E0019;aba=bico;Envelope bico para cartão de Natal;Pointed-flap Christmas card envelope;Envelopes;150;1;105;Papel colorplus 180 g
+MD-0429;E0019;aba=bico;Envelope bico para carta de casamento;Pointed-flap wedding letter envelope;Envelopes;180;1;130;Papel colorplus 180 g
+MD-0430;E0019;aba=bico;Envelope bico para cartão 12x9;Pointed-flap envelope 12x9;Envelopes;120;1;90;Papel colorplus 180 g
+MD-0431;E0019;aba=bico;Envelope bico grosso (convite com fita);Thick pointed-flap envelope;Envelopes;160;4;110;Papel colorplus 180 g
+MD-0432;E0019;aba=reta;Envelope para certificado (A4);Certificate envelope (A4);Envelopes;297;1;210;Papel colorplus 180 g
+MD-0433;E0020;fenda=moeda;Cofrinho infantil P;Kids money box S;Formatos especiais;60;60;80;Cartão triplex 350 g
+MD-0434;E0020;fenda=moeda;Cofrinho infantil M;Kids money box M;Formatos especiais;80;60;120;Cartão triplex 350 g
+MD-0435;E0020;fenda=moeda;Cofrinho infantil G;Kids money box L;Formatos especiais;100;80;150;Cartão triplex 350 g
+MD-0436;E0020;fenda=moeda;Cofrinho lembrancinha de festa;Party favor money box;Formatos especiais;60;50;70;Cartão triplex 350 g
+MD-0437;E0020;fenda=moeda;Cofrinho cubo;Cube money box;Formatos especiais;70;70;70;Cartão triplex 350 g
+MD-0438;E0020;fenda=moeda;Cofrinho cubo grande;Large cube money box;Formatos especiais;100;100;100;Cartão triplex 350 g
+MD-0439;E0020;fenda=moeda;Cofrinho Dia das Crianças;Children's Day money box;Formatos especiais;70;60;100;Cartão triplex 350 g
+MD-0440;E0020;fenda=moeda;Cofrinho escolar (educação financeira);School savings box;Formatos especiais;80;60;110;Cartão triplex 350 g
+MD-0441;E0020;fenda=moeda;Cofrinho alto;Tall money box;Formatos especiais;60;60;140;Cartão triplex 350 g
+MD-0442;E0020;fenda=moeda;Cofrinho de mesa (caixa de gorjeta);Tip box;Formatos especiais;100;70;90;Cartão triplex 350 g
+MD-0443;E0020;fenda=moeda;Cofrinho campanha solidária;Charity coin box;Formatos especiais;90;70;130;Cartão triplex 350 g
+MD-0444;E0020;fenda=moeda;Cofrinho Páscoa;Easter money box;Formatos especiais;70;70;90;Cartão triplex 350 g
+MD-0445;E0020;fenda=moeda;Cofrinho Natal;Christmas money box;Formatos especiais;80;80;100;Cartão triplex 350 g
+MD-0446;E0020;fenda=moeda;Cofrinho batizado/maternidade;Baby shower money box;Formatos especiais;60;60;90;Cartão triplex 350 g
+MD-0447;E0020;fenda=nota;Cofre de notas M;Note money box M;Formatos especiais;100;80;150;Cartão triplex 350 g
+MD-0448;E0020;fenda=nota;Cofre de notas G;Note money box L;Formatos especiais;120;90;180;Cartão triplex 350 g
+MD-0449;E0020;fenda=nota;Urna de sugestões;Suggestion box;Formatos especiais;120;100;150;Cartão triplex 350 g
+MD-0450;E0020;fenda=nota;Urna de sorteio;Raffle box;Formatos especiais;150;100;150;Cartão triplex 350 g
+MD-0451;E0020;fenda=nota;Caixa de doação (notas);Donation box (notes);Formatos especiais;110;90;160;Cartão triplex 350 g
+MD-0452;E0020;fenda=nota;Cofre de casamento (envelopes);Wedding card box;Formatos especiais;140;100;160;Cartão triplex 350 g
+MD-0453;E0020;fenda=nota;Caixa de votação;Ballot box;Formatos especiais;130;100;180;Cartão triplex 350 g
+MD-0454;E0020;fenda=nota;Cofrinho viagem (meta);Travel savings box;Formatos especiais;100;80;140;Cartão triplex 350 g
+MD-0455;E0020;fenda=nota;Caixa de rifa escolar;School raffle box;Formatos especiais;120;80;120;Cartão triplex 350 g
+MD-0456;E0021;visor=nao;Caixa para 4 brigadeiros;Box for 4 brigadeiros;Alimentos;80;80;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0457;E0021;visor=nao;Caixa para 6 brigadeiros;Box for 6 brigadeiros;Alimentos;120;80;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0458;E0021;visor=nao;Caixa para 9 brigadeiros;Box for 9 brigadeiros;Alimentos;120;120;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0459;E0021;visor=nao;Caixa para 12 brigadeiros;Box for 12 brigadeiros;Alimentos;160;120;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0460;E0021;visor=nao;Caixa para 16 brigadeiros;Box for 16 brigadeiros;Alimentos;160;160;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0461;E0021;visor=nao;Caixa para 20 brigadeiros;Box for 20 brigadeiros;Alimentos;200;160;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0462;E0021;visor=retangular;Caixa 4 doces com visor;4 treats box with window;Alimentos;80;80;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0463;E0021;visor=retangular;Caixa 6 doces com visor;6 treats box with window;Alimentos;120;80;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0464;E0021;visor=retangular;Caixa 9 doces com visor;9 treats box with window;Alimentos;120;120;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0465;E0021;visor=retangular;Caixa 12 doces com visor;12 treats box with window;Alimentos;160;120;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0466;E0021;visor=redondo;Caixa 1 doce gourmet visor redondo;Single gourmet treat round window;Alimentos;60;60;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0467;E0021;visor=redondo;Caixa bem-casado (4) visor redondo;Bem-casado box (4) round window;Alimentos;110;110;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0468;E0021;visor=nao;Caixa de bombons 6;Chocolate box 6;Alimentos;110;75;30;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0469;E0021;visor=nao;Caixa de bombons 12;Chocolate box 12;Alimentos;150;110;30;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0470;E0021;visor=nao;Caixa para 2 cookies;Box for 2 cookies;Alimentos;100;100;30;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0471;E0021;visor=retangular;Caixa para 4 cookies com visor;4 cookies box with window;Alimentos;130;130;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0472;E0021;visor=nao;Caixa de macarons 6;Macaron box 6;Alimentos;150;60;45;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0473;E0021;visor=retangular;Caixa de brownie 4;Brownie box 4;Alimentos;140;140;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0474;E0021;visor=nao;Caixa para 4 cupcakes;Box for 4 cupcakes;Alimentos;170;170;85;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0475;E0021;visor=retangular;Caixa de salgadinhos 20;Party snack box 20;Alimentos;200;150;45;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0476;E0021;visor=nao;Caixa de lembrancinha (sabonetes);Favor box (soaps);Alimentos;100;70;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0477;E0021;visor=retangular;Caixa de bijuterias com visor;Jewelry box with window;Alimentos;100;80;30;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0478;E0021;visor=nao;Caixa de trufas 9;Truffle box 9;Alimentos;120;120;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0479;E0021;visor=retangular;Caixa de pão de mel 4;Honey bread box 4;Alimentos;140;140;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-0480;E0022;grade=2x2;Berço 4 brigadeiros (caixa 80x80);Insert 4 brigadeiros;Alimentos;80;80;15;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0481;E0022;grade=3x2;Berço 6 brigadeiros (caixa 120x80);Insert 6 brigadeiros;Alimentos;120;80;15;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0482;E0022;grade=3x3;Berço 9 brigadeiros (caixa 120x120);Insert 9 brigadeiros;Alimentos;120;120;15;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0483;E0022;grade=4x3;Berço 12 brigadeiros (caixa 160x120);Insert 12 brigadeiros;Alimentos;160;120;15;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0484;E0022;grade=4x4;Berço 16 brigadeiros (caixa 160x160);Insert 16 brigadeiros;Alimentos;160;160;15;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0485;E0022;grade=5x4;Berço 20 brigadeiros (caixa 200x160);Insert 20 brigadeiros;Alimentos;200;160;15;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0486;E0022;grade=5x5;Berço 25 doces (caixa 200x200);Insert 25 treats;Alimentos;200;200;15;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0487;E0022;"grade=3x2; furo=quadrado";Berço 6 bombons quadrados;Insert 6 square chocolates;Alimentos;120;80;15;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0488;E0022;"grade=3x3; furo=quadrado";Berço 9 bombons quadrados;Insert 9 square chocolates;Alimentos;120;120;15;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0489;E0022;"grade=4x3; furo=quadrado";Berço 12 bombons quadrados;Insert 12 square chocolates;Alimentos;160;120;15;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0490;E0022;"grade=2x2; d=60";Berço 4 cupcakes;Insert 4 cupcakes;Alimentos;170;170;40;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0491;E0022;"grade=3x2; d=60";Berço 6 cupcakes;Insert 6 cupcakes;Alimentos;250;170;40;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0492;E0022;"grade=1x1; d=60";Berço 1 cupcake;Insert 1 cupcake;Alimentos;85;85;40;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0493;E0022;"grade=3x2; d=40";Berço 6 macarons em pé / ovinhos;Insert 6 small eggs;Alimentos;150;100;20;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0494;E0022;"grade=2x1; d=70";Berço 2 ovos de Páscoa 250 g;Insert 2 Easter eggs 250 g;Alimentos;170;90;30;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0495;E0022;"grade=3x2; d=40";Berço 6 frascos de 10 ml;Insert 6 vials 10 ml;Alimentos;150;100;30;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0496;E0022;"grade=2x2; d=55";Berço 4 velas aromáticas;Insert 4 scented candles;Alimentos;130;130;25;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0497;E0022;"grade=3x1; d=28";Berço 3 batons/rollon;Insert 3 lipsticks;Alimentos;110;45;30;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0498;E0022;"grade=4x2; d=25";Berço 8 tubetes;Insert 8 candy tubes;Alimentos;140;75;30;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0499;E0022;"grade=2x2; d=70";Berço 4 potes de 200 ml;Insert 4 jars 200 ml;Alimentos;170;170;30;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0500;E0022;grade=3x3;Berço 9 trufas;Insert 9 truffles;Alimentos;120;120;20;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0501;E0022;"grade=2x1; d=75";Berço 2 taças/canecas;Insert 2 mugs;Alimentos;190;95;40;Cartão duplex 300 a 350 g (próprio para alimento ou com forminha)
+MD-0502;E0023;"bolso=um; cartao=sim";Pasta A4 com bolso e cartão;A4 folder with pocket and card slots;Envelopes;210;3;297;Cartão duplex/triplex 300 a 350 g
+MD-0503;E0023;"bolso=dois; cartao=sim";Pasta A4 com 2 bolsos;A4 folder with 2 pockets;Envelopes;210;3;297;Cartão duplex/triplex 300 a 350 g
+MD-0504;E0023;"bolso=um; cartao=nao";Pasta A4 simples com bolso;A4 folder with pocket;Envelopes;210;3;297;Cartão duplex/triplex 300 a 350 g
+MD-0505;E0023;"bolso=um; cartao=sim";Pasta A4 lombada 5 mm;A4 folder 5 mm spine;Envelopes;210;5;297;Cartão duplex/triplex 300 a 350 g
+MD-0506;E0023;"bolso=um; cartao=sim";Pasta A4 lombada 10 mm;A4 folder 10 mm spine;Envelopes;210;10;297;Cartão duplex/triplex 300 a 350 g
+MD-0507;E0023;"bolso=dois; cartao=sim";Pasta A4 2 bolsos lombada 10;A4 folder 2 pockets 10 mm spine;Envelopes;210;10;297;Cartão duplex/triplex 300 a 350 g
+MD-0508;E0023;"bolso=um; cartao=sim";Pasta ofício;Legal folder;Envelopes;216;3;330;Cartão duplex/triplex 300 a 350 g
+MD-0509;E0023;"bolso=um; cartao=sim";Pasta carta (letter);Letter folder;Envelopes;216;3;279;Cartão duplex/triplex 300 a 350 g
+MD-0510;E0023;"bolso=um; cartao=sim";Pasta 9x12 pol.;9x12 in folder;Envelopes;229;3;305;Cartão duplex/triplex 300 a 350 g
+MD-0511;E0023;"bolso=um; cartao=sim";Pasta A5;A5 folder;Envelopes;148;3;210;Cartão duplex/triplex 300 a 350 g
+MD-0512;E0023;"bolso=dois; cartao=nao";Pasta A5 com 2 bolsos;A5 folder with 2 pockets;Envelopes;148;3;210;Cartão duplex/triplex 300 a 350 g
+MD-0513;E0023;"bolso=um; cartao=nao";Pasta para cardápio A4;A4 menu folder;Envelopes;210;3;297;Cartão duplex/triplex 300 a 350 g
+MD-0514;E0023;"bolso=um; cartao=sim";Pasta de orçamento/proposta;Proposal folder;Envelopes;210;3;297;Cartão duplex/triplex 300 a 350 g
+MD-0515;E0023;"bolso=um; cartao=sim";Pasta de evento/congresso;Event folder;Envelopes;210;5;297;Cartão duplex/triplex 300 a 350 g
+MD-0516;E0023;"bolso=dois; cartao=sim";Pasta escolar (matrícula);School enrollment folder;Envelopes;210;5;297;Cartão duplex/triplex 300 a 350 g
+MD-0517;E0023;"bolso=um; cartao=nao";Pasta para certificado A4;A4 certificate folder;Envelopes;210;3;297;Cartão duplex/triplex 300 a 350 g
+MD-0518;E0023;"bolso=um; cartao=nao";Pasta para fotos 15x21;15x21 photo folder;Envelopes;150;3;210;Cartão duplex/triplex 300 a 350 g
+MD-0519;E0023;"bolso=um; cartao=nao";Pasta para fotos 20x25;20x25 photo folder;Envelopes;200;3;250;Cartão duplex/triplex 300 a 350 g
+MD-0520;E0023;"bolso=um; cartao=sim";Pasta imobiliária (contrato);Real estate folder;Envelopes;210;5;297;Cartão duplex/triplex 300 a 350 g
+MD-0521;E0023;"bolso=um; cartao=sim";Pasta para laudo/exame;Medical report folder;Envelopes;230;5;320;Cartão duplex/triplex 300 a 350 g
+MD-0522;E0023;"bolso=dois; cartao=nao";Pasta de apresentação premium;Premium presentation folder;Envelopes;220;6;310;Cartão duplex/triplex 300 a 350 g
+MD-0523;E0023;"bolso=um; cartao=nao";Pasta para convite/kit casamento;Wedding kit folder;Envelopes;160;3;220;Cartão duplex/triplex 300 a 350 g
+MD-0524;E0024;formato=chanfrado;Tag de roupa P;Clothing tag S;Formatos especiais;40;0;70;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0525;E0024;formato=chanfrado;Tag de roupa M;Clothing tag M;Formatos especiais;50;0;90;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0526;E0024;formato=chanfrado;Tag de roupa G;Clothing tag L;Formatos especiais;60;0;100;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0527;E0024;formato=chanfrado;Tag 2x3,5 pol.;2x3.5 in tag;Formatos especiais;51;0;89;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0528;E0024;formato=chanfrado;Tag 2x4 pol.;2x4 in tag;Formatos especiais;51;0;102;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0529;E0024;formato=arredondado;Tag cantos redondos P;Rounded tag S;Formatos especiais;40;0;60;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0530;E0024;formato=arredondado;Tag cantos redondos M;Rounded tag M;Formatos especiais;50;0;80;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0531;E0024;formato=arredondado;Tag de bijuteria;Jewelry tag;Formatos especiais;35;0;55;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0532;E0024;formato=arredondado;Tag de brinco (cartela);Earring card;Formatos especiais;50;0;70;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0533;E0024;formato=reto;Tag quadrada 2,5 pol.;2.5 in square tag;Formatos especiais;64;0;64;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0534;E0024;formato=reto;Tag de preço;Price tag;Formatos especiais;30;0;50;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0535;E0024;formato=chanfrado;Tag de presente;Gift tag;Formatos especiais;45;0;75;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0536;E0024;formato=chanfrado;"Tag ""feito à mão""";Handmade tag;Formatos especiais;40;0;70;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0537;E0024;formato=chanfrado;Tag de garrafa (vinho/cachaça);Bottle neck tag;Formatos especiais;55;0;100;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0538;E0024;formato=arredondado;Tag de lembrancinha;Party favor tag;Formatos especiais;45;0;65;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0539;E0024;"formato=chanfrado; furo=ilhos";Tag com ilhós M;Eyelet tag M;Formatos especiais;50;0;90;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0540;E0024;"formato=chanfrado; furo=ilhos";Tag com ilhós G;Eyelet tag L;Formatos especiais;70;0;110;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0541;E0024;"formato=chanfrado; dobra=sim";Tag dobrada (livrinho) M;Folded tag M;Formatos especiais;50;0;90;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0542;E0024;"formato=arredondado; dobra=sim";Tag dobrada cantos redondos;Rounded folded tag;Formatos especiais;50;0;80;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0543;E0024;"formato=chanfrado; dobra=sim";Tag dobrada com cuidados de lavagem;Folded care tag;Formatos especiais;45;0;80;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0544;E0024;"formato=reto; dobra=sim";Cartão-tag dobrado de mensagem;Folded message tag;Formatos especiais;70;0;100;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0545;E0024;formato=chanfrado;Tag grande de vitrine;Large display tag;Formatos especiais;70;0;110;Cartão 300 a 350 g (kraft, supremo ou couchê fosco)
+MD-0546;E0025;grade=2x2;Divisória 4 garrafas long neck;Divider 4 long neck bottles;Formatos especiais;130;130;120;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0547;E0025;grade=3x2;Divisória 6 garrafas long neck;Divider 6 long neck bottles;Formatos especiais;195;130;120;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0548;E0025;grade=4x3;Divisória 12 garrafas long neck;Divider 12 long neck bottles;Formatos especiais;260;195;120;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0549;E0025;grade=2x1;Divisória 2 vinhos;Divider 2 wine bottles;Formatos especiais;180;90;150;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0550;E0025;grade=3x2;Divisória 6 vinhos;Divider 6 wine bottles;Formatos especiais;270;180;200;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0551;E0025;grade=3x2;Divisória 6 potes de geleia;Divider 6 jam jars;Formatos especiais;210;140;70;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0552;E0025;grade=2x2;Divisória 4 canecas;Divider 4 mugs;Formatos especiais;220;220;100;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0553;E0025;grade=3x3;Divisória 9 velas;Divider 9 candles;Formatos especiais;210;210;80;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0554;E0025;grade=4x3;Divisória 12 frascos de esmalte;Divider 12 nail polish bottles;Formatos especiais;160;120;50;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0555;E0025;grade=3x2;Divisória 6 sabonetes;Divider 6 soaps;Formatos especiais;200;140;40;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0556;E0025;grade=4x4;Divisória 16 bolas de Natal;Divider 16 Christmas balls;Formatos especiais;280;280;80;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0557;E0025;grade=3x3;Divisória 9 bolas de Natal;Divider 9 Christmas balls;Formatos especiais;210;210;80;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0558;E0025;grade=6x5;Divisória 30 ovos;Divider 30 eggs;Formatos especiais;300;250;60;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0559;E0025;grade=3x2;Divisória organizador de gaveta;Drawer organizer divider;Formatos especiais;300;200;60;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0560;E0025;grade=4x2;Divisória 8 temperos;Divider 8 spice jars;Formatos especiais;200;100;90;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0561;E0025;grade=3x2;Divisória 6 cervejas artesanais 600 ml;Divider 6 craft beers 600 ml;Formatos especiais;240;160;200;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0562;E0025;grade=2x2;Divisória 4 perfumes;Divider 4 perfumes;Formatos especiais;140;140;90;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0563;E0025;grade=5x4;Divisória 20 frascos de 10 ml;Divider 20 vials 10 ml;Formatos especiais;150;120;50;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0564;E0025;grade=3x2;Divisória mudança (copos);Moving box glass divider;Formatos especiais;300;200;120;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0565;E0025;grade=4x3;Divisória 12 potes de brigadeiro de colher;Divider 12 dessert pots;Formatos especiais;240;180;60;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0566;E0025;grade=2x2;Divisória 4 mudas/vasos;Divider 4 plant pots;Formatos especiais;220;220;100;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0567;E0025;grade=3x3;Divisória 9 bijuterias;Divider 9 jewelry cells;Formatos especiais;150;150;30;Cartão 400 g (t 0,5) ou micro-ondulado E (t 1,5)
+MD-0568;E0026;tampa=auto;Caixa sem cola para kit presente P;Glueless gift kit box S;Tampa encaixada;150;150;60;Micro-ondulado onda E (1,5 mm)
+MD-0569;E0026;tampa=auto;Caixa sem cola para kit presente M;Glueless gift kit box M;Tampa encaixada;250;180;80;Micro-ondulado onda E (1,5 mm)
+MD-0570;E0026;tampa=auto;Caixa sem cola para kit presente G;Glueless gift kit box L;Tampa encaixada;350;250;100;Micro-ondulado onda E (1,5 mm)
+MD-0571;E0026;tampa=auto;Caixa para cesta de café da manhã;Breakfast basket box;Tampa encaixada;350;250;120;Micro-ondulado onda E (1,5 mm)
+MD-0572;E0026;tampa=auto;Caixa para camiseta dobrada;Folded t-shirt box;Tampa encaixada;300;220;60;Micro-ondulado onda E (1,5 mm)
+MD-0573;E0026;tampa=auto;Caixa para sapato infantil;Kids shoe box;Tampa encaixada;220;140;80;Micro-ondulado onda E (1,5 mm)
+MD-0574;E0026;tampa=auto;Caixa para sapato adulto;Adult shoe box;Tampa encaixada;320;190;110;Micro-ondulado onda E (1,5 mm)
+MD-0575;E0026;tampa=auto;Caixa para bolo pequeno;Small cake box;Tampa encaixada;200;200;100;Micro-ondulado onda E (1,5 mm)
+MD-0576;E0026;tampa=auto;Caixa para torta;Pie box;Tampa encaixada;260;260;90;Micro-ondulado onda E (1,5 mm)
+MD-0577;E0026;tampa=auto;Caixa para 12 doces finos;Box for 12 fine sweets;Tampa encaixada;180;140;40;Micro-ondulado onda E (1,5 mm)
+MD-0578;E0026;tampa=auto;Caixa para kit de cosméticos;Cosmetics kit box;Tampa encaixada;220;160;70;Micro-ondulado onda E (1,5 mm)
+MD-0579;E0026;tampa=auto;Caixa para kit de cervejas (4 long neck deitadas);Box for 4 beer bottles lying;Tampa encaixada;250;250;70;Micro-ondulado onda E (1,5 mm)
+MD-0580;E0026;tampa=auto;Caixa de arquivo / documentos A4;A4 document box;Tampa encaixada;310;225;100;Micro-ondulado onda E (1,5 mm)
+MD-0581;E0026;tampa=auto;Caixa para fotos 10x15;10x15 photo box;Tampa encaixada;160;110;60;Micro-ondulado onda E (1,5 mm)
+MD-0582;E0026;tampa=auto;Caixa para quebra-cabeça;Puzzle box;Tampa encaixada;300;220;60;Micro-ondulado onda E (1,5 mm)
+MD-0583;E0026;tampa=auto;Caixa para panetone;Panettone box;Tampa encaixada;190;190;130;Micro-ondulado onda E (1,5 mm)
+MD-0584;E0026;tampa=total;Caixa tampa total para presente P;Full lid gift box S;Tampa encaixada;150;150;60;Micro-ondulado onda E (1,5 mm)
+MD-0585;E0026;tampa=total;Caixa tampa total para presente M;Full lid gift box M;Tampa encaixada;200;150;60;Micro-ondulado onda E (1,5 mm)
+MD-0586;E0026;tampa=total;Caixa tampa total para roupa de bebê;Baby clothes full lid box;Tampa encaixada;260;200;80;Micro-ondulado onda E (1,5 mm)
+MD-0587;E0026;tampa=total;Caixa tampa total para bijuterias;Jewelry full lid box;Tampa encaixada;120;120;50;Micro-ondulado onda E (1,5 mm)
+MD-0588;E0026;tampa=total;Caixa tampa total para vinho deitado;Lying wine bottle full lid box;Tampa encaixada;340;110;100;Micro-ondulado onda E (1,5 mm)
+MD-0589;E0026;tampa=auto;Caixa sem cola para e-commerce P;Glueless e-commerce box S;Tampa encaixada;200;150;60;Micro-ondulado onda E (1,5 mm)
+MD-0590;E0027;recorte=frente, dedo=sim;Caixa gaveta para bijuterias;Jewelry drawer box;Gaveta;120;120;40;Micro-ondulado onda E (1,5 mm)
+MD-0591;E0027;recorte=frente, dedo=sim;Caixa gaveta para kit presente M;Gift kit drawer box M;Gaveta;200;150;60;Micro-ondulado onda E (1,5 mm)
+MD-0592;E0027;recorte=frente, dedo=sim;Caixa gaveta para kit presente G;Gift kit drawer box L;Gaveta;300;220;80;Micro-ondulado onda E (1,5 mm)
+MD-0593;E0027;recorte=frente, dedo=sim;Caixa gaveta para 9 brigadeiros;Drawer box for 9 brigadeiros;Gaveta;120;120;35;Micro-ondulado onda E (1,5 mm)
+MD-0594;E0027;recorte=frente, dedo=sim;Caixa gaveta para 16 brigadeiros;Drawer box for 16 brigadeiros;Gaveta;160;160;35;Micro-ondulado onda E (1,5 mm)
+MD-0595;E0027;recorte=frente, dedo=sim;Caixa gaveta para relógio;Watch drawer box;Gaveta;110;110;60;Micro-ondulado onda E (1,5 mm)
+MD-0596;E0027;recorte=frente, dedo=sim;Caixa gaveta para perfume;Perfume drawer box;Gaveta;130;110;70;Micro-ondulado onda E (1,5 mm)
+MD-0597;E0027;recorte=frente, dedo=sim;Caixa gaveta para óculos;Glasses drawer box;Gaveta;170;80;50;Micro-ondulado onda E (1,5 mm)
+MD-0598;E0027;recorte=frente, dedo=sim;Caixa gaveta para camiseta;T-shirt drawer box;Gaveta;300;220;60;Micro-ondulado onda E (1,5 mm)
+MD-0599;E0027;recorte=frente, dedo=sim;Caixa gaveta para sabonetes artesanais;Handmade soap drawer box;Gaveta;200;100;40;Micro-ondulado onda E (1,5 mm)
+MD-0600;E0027;recorte=frente, dedo=sim;Caixa gaveta para acessórios de celular;Phone accessories drawer box;Gaveta;180;120;50;Micro-ondulado onda E (1,5 mm)
+MD-0601;E0027;recorte=frente, dedo=sim;Caixa gaveta para fones de ouvido;Earbuds drawer box;Gaveta;100;100;45;Micro-ondulado onda E (1,5 mm)
+MD-0602;E0027;recorte=frente, dedo=sim;Caixa gaveta para chocolates;Chocolate drawer box;Gaveta;200;120;35;Micro-ondulado onda E (1,5 mm)
+MD-0603;E0027;recorte=frente, dedo=sim;Caixa gaveta para kit de maquiagem;Makeup kit drawer box;Gaveta;220;160;60;Micro-ondulado onda E (1,5 mm)
+MD-0604;E0027;recorte=frente, dedo=sim;Caixa gaveta para padrinhos;Groomsmen gift drawer box;Gaveta;250;180;80;Micro-ondulado onda E (1,5 mm)
+MD-0605;E0027;recorte=frente, dedo=sim;Caixa gaveta para velas;Candle drawer box;Gaveta;200;100;90;Micro-ondulado onda E (1,5 mm)
+MD-0606;E0027;recorte=ambas, dedo=sim;Caixa gaveta abre dos dois lados;Drawer box open both ends;Gaveta;200;150;60;Micro-ondulado onda E (1,5 mm)
+MD-0607;E0027;recorte=nao, dedo=nao;Caixa gaveta lisa (fita de puxar);Plain drawer box (pull ribbon);Gaveta;200;150;60;Micro-ondulado onda E (1,5 mm)
+MD-0608;E0027;recorte=frente, dedo=sim;Caixa gaveta para cartões e convites;Cards and invitations drawer box;Gaveta;170;120;40;Micro-ondulado onda E (1,5 mm)
+MD-0609;E0027;recorte=frente, dedo=sim;Caixa gaveta para ferramentas pequenas;Small tools drawer box;Gaveta;250;150;60;Micro-ondulado onda E (1,5 mm)
+MD-0610;E0028;camadas=1;Caixa explosão P;Explosion box S;Caixa surpresa;80;80;80;Cartão duplex 350 g
+MD-0611;E0028;camadas=1;Caixa explosão M;Explosion box M;Caixa surpresa;100;100;100;Cartão duplex 350 g
+MD-0612;E0028;camadas=1;Caixa explosão G;Explosion box L;Caixa surpresa;150;150;120;Cartão duplex 350 g
+MD-0613;E0028;camadas=2;Caixa explosão 2 camadas M;2-layer explosion box M;Caixa surpresa;100;100;100;Cartão duplex 350 g
+MD-0614;E0028;camadas=2;Caixa explosão 2 camadas G;2-layer explosion box L;Caixa surpresa;150;150;120;Cartão duplex 350 g
+MD-0615;E0028;camadas=3;Caixa explosão 3 camadas M;3-layer explosion box M;Caixa surpresa;100;100;100;Cartão duplex 350 g
+MD-0616;E0028;camadas=3;Caixa explosão 3 camadas G;3-layer explosion box L;Caixa surpresa;150;150;140;Cartão duplex 350 g
+MD-0617;E0028;camadas=1;Caixa explosão Dia dos Namorados;Valentine explosion box;Caixa surpresa;100;100;100;Cartão duplex 350 g
+MD-0618;E0028;camadas=2;Caixa explosão Dia das Mães;Mother's Day explosion box;Caixa surpresa;120;120;120;Cartão duplex 350 g
+MD-0619;E0028;camadas=1;Caixa explosão com bombons;Explosion box with chocolates;Caixa surpresa;120;120;80;Cartão duplex 350 g
+MD-0620;E0028;camadas=1;Caixa explosão para mini bolo;Explosion box for mini cake;Caixa surpresa;120;120;120;Cartão duplex 350 g
+MD-0621;E0028;camadas=1;Caixa explosão para cupcake;Explosion box for cupcake;Caixa surpresa;90;90;100;Cartão duplex 350 g
+MD-0622;E0028;camadas=2;Caixa explosão de aniversário;Birthday explosion box;Caixa surpresa;100;100;100;Cartão duplex 350 g
+MD-0623;E0028;camadas=1;Caixa explosão para convite de padrinhos;Groomsmen proposal explosion box;Caixa surpresa;100;100;100;Cartão duplex 350 g
+MD-0624;E0028;camadas=1;Caixa explosão para revelação (chá revelação);Gender reveal explosion box;Caixa surpresa;120;120;120;Cartão duplex 350 g
+MD-0625;E0028;camadas=1;Caixa explosão retangular para fotos;Rectangular photo explosion box;Caixa surpresa;140;100;100;Cartão duplex 350 g
+MD-0626;E0028;camadas=1;Caixa explosão mini (lembrancinha);Mini explosion box (party favor);Caixa surpresa;60;60;60;Cartão duplex 350 g
+MD-0627;E0028;camadas=3;Caixa explosão de formatura;Graduation explosion box;Caixa surpresa;120;120;120;Cartão duplex 350 g
+MD-0628;E0028;camadas=1;Caixa explosão de Natal;Christmas explosion box;Caixa surpresa;100;100;100;Cartão duplex 350 g
+MD-0629;E0028;camadas=2;Caixa explosão de Páscoa;Easter explosion box;Caixa surpresa;120;120;110;Cartão duplex 350 g
+MD-0630;E0029;borda=nao;Cachepô para vaso pote 6;Planter sleeve for pot 6;Formatos especiais;70;70;70;Cartão duplex 350 g
+MD-0631;E0029;borda=nao;Cachepô para vaso pote 9;Planter sleeve for pot 9;Formatos especiais;100;100;100;Cartão duplex 350 g
+MD-0632;E0029;borda=dobrada;Cachepô para vaso pote 11;Planter sleeve for pot 11;Formatos especiais;120;120;110;Cartão duplex 350 g
+MD-0633;E0029;borda=dobrada;Cachepô para orquídea;Orchid planter sleeve;Formatos especiais;140;140;130;Cartão duplex 350 g
+MD-0634;E0029;borda=nao;Cachepô para suculenta;Succulent planter sleeve;Formatos especiais;60;60;60;Cartão duplex 350 g
+MD-0635;E0029;borda=dobrada;Cesta de doces de festa;Party sweets basket;Formatos especiais;140;120;130;Cartão duplex 350 g
+MD-0636;E0029;borda=nao;Porta-lápis / porta-canetas;Pencil holder;Formatos especiais;80;80;100;Cartão duplex 350 g
+MD-0637;E0029;borda=dobrada;Porta-talheres de mesa;Table cutlery holder;Formatos especiais;100;80;120;Cartão duplex 350 g
+MD-0638;E0029;borda=nao;Porta-guardanapos alto;Tall napkin holder;Formatos especiais;90;70;80;Cartão duplex 350 g
+MD-0639;E0029;borda=dobrada;Caixa aberta para kit presente;Open gift kit box;Formatos especiais;140;100;120;Cartão duplex 350 g
+MD-0640;E0029;borda=nao;Embalagem para pipoca (balde quadrado);Square popcorn bucket;Formatos especiais;100;100;140;Cartão duplex 350 g
+MD-0641;E0029;borda=nao;Embalagem para batata frita (porção);French fries portion box;Formatos especiais;90;60;100;Cartão duplex 350 g
+MD-0642;E0029;borda=dobrada;Cachepô para garrafa de vinho;Wine bottle sleeve basket;Formatos especiais;100;100;200;Cartão duplex 350 g
+MD-0643;E0029;borda=dobrada;Organizador de gaveta (cesto);Drawer organizer bin;Formatos especiais;140;100;90;Cartão duplex 350 g
+MD-0644;E0029;borda=nao;Porta-maquiagem de bancada;Makeup brush holder;Formatos especiais;80;80;110;Cartão duplex 350 g
+MD-0645;E0029;borda=dobrada;Cesta de Páscoa (ovo de colher);Easter basket;Formatos especiais;140;140;120;Cartão duplex 350 g
+MD-0646;E0029;borda=nao;Porta-velas aromáticas;Scented candle sleeve;Formatos especiais;80;80;90;Cartão duplex 350 g
+MD-0647;E0029;borda=dobrada;Cesta de Natal pequena;Small Christmas basket;Formatos especiais;140;120;130;Cartão duplex 350 g
+MD-0648;E0029;borda=nao;Embalagem para churros;Churros box;Formatos especiais;70;50;140;Cartão duplex 350 g
+MD-0649;E0029;borda=nao;Expositor de pirulitos;Lollipop stand box;Formatos especiais;80;80;80;Cartão duplex 350 g
+MD-0650;E0030;frente=auto, testeira=auto;Display de balcão P;Counter display S;Display de balcão;150;100;60;Micro-ondulado onda E (1,5 mm)
+MD-0651;E0030;frente=auto, testeira=auto;Display de balcão M;Counter display M;Display de balcão;220;150;80;Micro-ondulado onda E (1,5 mm)
+MD-0652;E0030;frente=auto, testeira=auto;Display de balcão G;Counter display L;Display de balcão;300;200;100;Micro-ondulado onda E (1,5 mm)
+MD-0653;E0030;frente=auto, testeira=auto;Display para chocolates/bombons;Chocolate counter display;Display de balcão;220;150;60;Micro-ondulado onda E (1,5 mm)
+MD-0654;E0030;frente=auto, testeira=auto;Display para balas e pirulitos;Candy counter display;Display de balcão;200;140;70;Micro-ondulado onda E (1,5 mm)
+MD-0655;E0030;frente=auto, testeira=auto;Display para batons;Lipstick counter display;Display de balcão;160;100;60;Micro-ondulado onda E (1,5 mm)
+MD-0656;E0030;frente=auto, testeira=auto;Display para esmaltes;Nail polish counter display;Display de balcão;200;120;70;Micro-ondulado onda E (1,5 mm)
+MD-0657;E0030;frente=auto, testeira=auto;Display para chaveiros;Keychain counter display;Display de balcão;150;100;50;Micro-ondulado onda E (1,5 mm)
+MD-0658;E0030;frente=auto, testeira=auto;Display para capinhas de celular;Phone case counter display;Display de balcão;240;160;90;Micro-ondulado onda E (1,5 mm)
+MD-0659;E0030;frente=auto, testeira=auto;Display para películas e cabos;Screen protector and cable display;Display de balcão;220;150;80;Micro-ondulado onda E (1,5 mm)
+MD-0660;E0030;frente=auto, testeira=auto;Display para sabonetes;Soap counter display;Display de balcão;220;140;60;Micro-ondulado onda E (1,5 mm)
+MD-0661;E0030;frente=auto, testeira=auto;Display para barras de cereal;Cereal bar counter display;Display de balcão;240;150;70;Micro-ondulado onda E (1,5 mm)
+MD-0662;E0030;frente=auto, testeira=auto;Display para trufas;Truffle counter display;Display de balcão;220;160;60;Micro-ondulado onda E (1,5 mm)
+MD-0663;E0030;frente=auto, testeira=auto;Display para óculos de sol;Sunglasses counter display;Display de balcão;250;170;90;Micro-ondulado onda E (1,5 mm)
+MD-0664;E0030;frente=auto, testeira=auto;Display para cartões e tags;Cards and tags counter display;Display de balcão;180;100;80;Micro-ondulado onda E (1,5 mm)
+MD-0665;E0030;frente=auto, testeira=120;Display com testeira alta;Tall header counter display;Display de balcão;220;150;80;Micro-ondulado onda E (1,5 mm)
+MD-0666;E0030;frente=auto, testeira=auto;Display para bijuterias;Jewelry counter display;Display de balcão;200;130;60;Micro-ondulado onda E (1,5 mm)
+MD-0667;E0030;frente=auto, testeira=auto;Display para pilhas e acessórios;Batteries counter display;Display de balcão;180;120;70;Micro-ondulado onda E (1,5 mm)
+MD-0668;E0030;frente=auto, testeira=auto;Display para docinhos de festa;Party sweets counter display;Display de balcão;260;180;60;Micro-ondulado onda E (1,5 mm)
+MD-0669;E0030;frente=auto, testeira=auto;Display para canetas;Pen counter display;Display de balcão;160;110;90;Micro-ondulado onda E (1,5 mm)
+MD-0670;E0031;fecho=reta;Caixa hexagonal para 1 bombom trufado;Hexagonal box for 1 truffle;Formatos especiais;45;45;40;Cartão duplex 300 g
+MD-0671;E0031;fecho=reta;Caixa hexagonal para 3 brigadeiros empilhados;Hexagonal box for 3 stacked brigadeiros;Formatos especiais;45;45;75;Cartão duplex 300 g
+MD-0672;E0031;fecho=reta;Caixa hexagonal para sabonete artesanal;Hexagonal handmade soap box;Formatos especiais;75;75;35;Cartão duplex 300 g
+MD-0673;E0031;fecho=reta;Caixa hexagonal para vela aromática P;Small scented candle hexagonal box;Formatos especiais;70;70;80;Cartão triplex 350 g
+MD-0674;E0031;fecho=reta;Caixa hexagonal para vela aromática G;Large scented candle hexagonal box;Formatos especiais;95;95;105;Cartão triplex 350 g
+MD-0675;E0031;fecho=reta;Caixa hexagonal para chá (sachês);Hexagonal tea sachet box;Formatos especiais;80;80;70;Cartão duplex 300 g
+MD-0676;E0031;fecho=reta;Caixa hexagonal para perfume 50 ml;Hexagonal 50 ml perfume box;Formatos especiais;55;55;120;Cartão triplex 350 g
+MD-0677;E0031;fecho=reta;Caixa hexagonal para creme facial;Hexagonal face cream box;Formatos especiais;65;65;60;Cartão triplex 350 g
+MD-0678;E0031;fecho=reta;Caixa hexagonal para caneca;Hexagonal mug box;Formatos especiais;110;110;105;Cartão triplex 350 g
+MD-0679;E0031;fecho=reta;Caixa hexagonal para mel (pote 300 g);Hexagonal honey jar box;Formatos especiais;80;80;95;Cartão triplex 350 g
+MD-0680;E0031;fecho=reta;Caixa hexagonal lembrancinha de festa;Hexagonal party favor box;Formatos especiais;60;60;60;Cartão duplex 300 g
+MD-0681;E0031;fecho=reta;Caixa hexagonal para macarons (torre);Hexagonal macaron tower box;Formatos especiais;55;55;110;Cartão duplex 300 g
+MD-0682;E0031;fecho=reta;Caixa hexagonal para joia;Hexagonal jewelry box;Formatos especiais;60;60;40;Cartão triplex 350 g
+MD-0683;E0031;fecho=reta;Caixa hexagonal para doce de Páscoa;Hexagonal Easter treat box;Formatos especiais;90;90;90;Cartão duplex 300 g
+MD-0684;E0031;fecho=reta;Caixa hexagonal para panetone mini;Hexagonal mini panettone box;Formatos especiais;100;100;90;Cartão triplex 350 g
+MD-0685;E0031;fecho=reversa;Caixa hexagonal presente P (fecho reverso);Small hexagonal gift box (reverse tuck);Formatos especiais;60;60;50;Cartão duplex 300 g
+MD-0686;E0031;fecho=reversa;Caixa hexagonal presente M (fecho reverso);Medium hexagonal gift box (reverse tuck);Formatos especiais;90;90;80;Cartão triplex 350 g
+MD-0687;E0031;fecho=reversa;Caixa hexagonal presente G (fecho reverso);Large hexagonal gift box (reverse tuck);Formatos especiais;140;140;100;Cartão triplex 350 g
+MD-0688;E0031;fecho=reversa;Caixa hexagonal para chocolate em barra empilhado;Hexagonal stacked chocolate box;Formatos especiais;70;70;100;Cartão duplex 300 g
+MD-0689;E0031;fecho=reversa;Caixa hexagonal para cosmético (frasco);Hexagonal cosmetic bottle box;Formatos especiais;50;50;110;Cartão triplex 350 g
+MD-0690;E0031;fecho=reversa;Caixa hexagonal para cookies;Hexagonal cookie box;Formatos especiais;100;100;60;Cartão duplex 300 g
+MD-0691;E0031;fecho=reversa;Caixa hexagonal para pelúcia pequena;Hexagonal small plush toy box;Formatos especiais;120;120;130;Cartão triplex 350 g
+MD-0692;E0032;fecho=reta;Caixa para fatia de bolo (bolo de 20 cm, 1/8);Cake slice box (20 cm cake, 1/8);Alimentos;100;80;70;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0693;E0032;fecho=reta;Caixa para fatia de bolo (bolo de 25 cm, 1/8);Cake slice box (25 cm cake, 1/8);Alimentos;125;100;80;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0694;E0032;fecho=reta;Caixa para fatia de bolo (bolo de 30 cm, 1/8);Cake slice box (30 cm cake, 1/8);Alimentos;150;120;90;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0695;E0032;fecho=reta;Caixa para fatia de bolo (bolo de 25 cm, 1/10);Cake slice box (25 cm cake, 1/10);Alimentos;125;80;80;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0696;E0032;fecho=reta;Caixa para fatia de bolo (bolo de 30 cm, 1/12);Cake slice box (30 cm cake, 1/12);Alimentos;150;80;90;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0697;E0032;fecho=reta;Caixa para fatia de torta doce;Sweet pie slice box;Alimentos;115;90;55;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0698;E0032;fecho=reta;Caixa para fatia de cheesecake;Cheesecake slice box;Alimentos;110;85;65;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0699;E0032;fecho=reta;Caixa para fatia de torta salgada;Savory pie slice box;Alimentos;120;95;60;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0700;E0032;fecho=reta;Caixa para fatia de bolo alto (naked cake);Tall cake slice box (naked cake);Alimentos;125;95;120;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0701;E0032;fecho=reta;Caixa para fatia de pudim;Flan slice box;Alimentos;100;85;55;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0702;E0032;fecho=reta;Caixa para fatia de bolo de pote (triângulo);Triangle cake box;Alimentos;90;75;60;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0703;E0032;fecho=reta;Caixa para fatia de pizza doce;Sweet pizza slice box;Alimentos;140;110;35;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0704;E0032;fecho=reta;Caixa para fatia de queijo;Cheese wedge box;Alimentos;100;70;50;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0705;E0032;fecho=reta;Caixa triangular para sanduíche;Triangle sandwich box;Alimentos;120;120;70;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0706;E0032;fecho=reta;Caixa fatia lembrancinha (kit festa, 1/12);Party favor slice box (1/12);Alimentos;100;55;60;Cartão duplex 300 g
+MD-0707;E0032;fecho=reversa;Caixa para fatia de bolo de casamento (fecho reverso);Wedding cake slice box (reverse tuck);Alimentos;110;80;90;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0708;E0032;fecho=reversa;Caixa para fatia de bolo (bolo de 25 cm, 1/8, fecho reverso);Cake slice box (25 cm, 1/8, reverse tuck);Alimentos;125;100;80;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0709;E0032;fecho=reversa;Caixa para fatia de torta (fecho reverso);Pie slice box (reverse tuck);Alimentos;115;90;55;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0710;E0032;fecho=reversa;Caixa fatia para brownie triangular;Triangle brownie box;Alimentos;90;70;45;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0711;E0032;fecho=reversa;Caixa fatia para panetone em fatia;Panettone slice box;Alimentos;130;95;110;Cartão duplex 350 g para alimentos (forrar ou usar barreira)
+MD-0712;E0033;fecho=reta;Caixa oitavada para 1 bombom;Octagonal box for 1 bonbon;Formatos especiais;50;50;40;Cartão duplex 300 g
+MD-0713;E0033;fecho=reta;Caixa oitavada para sabonete;Octagonal soap box;Formatos especiais;80;80;35;Cartão duplex 300 g
+MD-0714;E0033;fecho=reta;Caixa oitavada para vela;Octagonal candle box;Formatos especiais;80;80;90;Cartão triplex 350 g
+MD-0715;E0033;fecho=reta;Caixa oitavada para chá;Octagonal tea box;Formatos especiais;85;85;75;Cartão duplex 300 g
+MD-0716;E0033;fecho=reta;Caixa oitavada para perfume;Octagonal perfume box;Formatos especiais;60;60;120;Cartão triplex 350 g
+MD-0717;E0033;fecho=reta;Caixa oitavada para creme;Octagonal cream jar box;Formatos especiais;70;70;60;Cartão triplex 350 g
+MD-0718;E0033;fecho=reta;Caixa oitavada para caneca;Octagonal mug box;Formatos especiais;115;115;105;Cartão triplex 350 g
+MD-0719;E0033;fecho=reta;Caixa oitavada para mel;Octagonal honey jar box;Formatos especiais;85;85;100;Cartão triplex 350 g
+MD-0720;E0033;fecho=reta;Caixa oitavada lembrancinha;Octagonal party favor box;Formatos especiais;65;65;60;Cartão duplex 300 g
+MD-0721;E0033;fecho=reta;Caixa oitavada para doces de Natal;Octagonal Christmas treats box;Formatos especiais;110;110;80;Cartão duplex 300 g
+MD-0722;E0033;fecho=reta;Caixa oitavada para ovo de Páscoa 250 g;Octagonal 250 g Easter egg box;Formatos especiais;130;130;170;Cartão triplex 350 g
+MD-0723;E0033;fecho=reta;Caixa oitavada para queijo (meia peça);Octagonal half cheese box;Formatos especiais;120;120;70;Cartão triplex 350 g
+MD-0724;E0033;fecho=reta;Caixa oitavada para joia;Octagonal jewelry box;Formatos especiais;65;65;40;Cartão triplex 350 g
+MD-0725;E0033;fecho=reta;Caixa oitavada para bala de goma;Octagonal gummy candy box;Formatos especiais;75;75;100;Cartão duplex 300 g
+MD-0726;E0033;fecho=reta;Caixa oitavada para chocolate quente (kit);Octagonal hot chocolate kit box;Formatos especiais;100;100;120;Cartão triplex 350 g
+MD-0727;E0033;fecho=reversa;Caixa oitavada presente P (fecho reverso);Small octagonal gift box (reverse tuck);Formatos especiais;70;70;60;Cartão duplex 300 g
+MD-0728;E0033;fecho=reversa;Caixa oitavada presente M (fecho reverso);Medium octagonal gift box (reverse tuck);Formatos especiais;100;100;80;Cartão triplex 350 g
+MD-0729;E0033;fecho=reversa;Caixa oitavada presente G (fecho reverso);Large octagonal gift box (reverse tuck);Formatos especiais;160;160;100;Cartão triplex 350 g
+MD-0730;E0033;fecho=reversa;Caixa oitavada para cookies;Octagonal cookie box;Formatos especiais;110;110;60;Cartão duplex 300 g
+MD-0731;E0033;fecho=reversa;Caixa oitavada para cosmético (frasco);Octagonal cosmetic bottle box;Formatos especiais;55;55;110;Cartão triplex 350 g
+MD-0732;E0033;fecho=reversa;Caixa oitavada para pelúcia pequena;Octagonal small plush box;Formatos especiais;130;130;130;Cartão triplex 350 g
+MD-0733;E0034;fecho=reta;Caixa pentagonal para 1 brigadeiro gourmet;Pentagon box for 1 gourmet truffle;Formatos especiais;45;45;40;Cartão duplex 300 g
+MD-0734;E0034;fecho=reta;Caixa pentagonal para 4 bombons;Pentagon box for 4 chocolates;Formatos especiais;70;70;40;Cartão duplex 300 g
+MD-0735;E0034;fecho=reta;Caixa pentagonal para sabonete artesanal;Pentagon handmade soap box;Formatos especiais;75;75;45;Cartão duplex 300 g
+MD-0736;E0034;fecho=reta;Caixa pentagonal para vela aromática;Pentagon scented candle box;Formatos especiais;80;80;95;Cartão triplex 350 g
+MD-0737;E0034;fecho=reta;Caixa pentagonal para xícara;Pentagon mug box;Formatos especiais;110;110;105;Cartão triplex 350 g
+MD-0738;E0034;fecho=reta;Caixa pentagonal para chá (sachês);Pentagon tea sachet box;Formatos especiais;70;70;80;Cartão duplex 300 g
+MD-0739;E0034;fecho=reta;Caixa pentagonal para lembrancinha de festa P;Pentagon party favor box S;Formatos especiais;60;60;60;Cartão duplex 300 g
+MD-0740;E0034;fecho=reta;Caixa pentagonal para lembrancinha de festa M;Pentagon party favor box M;Formatos especiais;90;90;80;Cartão duplex 300 g
+MD-0741;E0034;fecho=reta;Caixa pentagonal para presente G;Pentagon gift box L;Formatos especiais;140;140;100;Cartão triplex 350 g
+MD-0742;E0034;fecho=reta;Caixa pentagonal para perfume;Pentagon perfume box;Formatos especiais;60;60;120;Cartão triplex 350 g
+MD-0743;E0034;fecho=reversa;Caixa pentagonal para cookies;Pentagon cookie box;Formatos especiais;100;100;50;Cartão duplex 300 g
+MD-0744;E0034;fecho=reversa;Caixa pentagonal para cosmético (frasco);Pentagon cosmetic bottle box;Formatos especiais;55;55;110;Cartão triplex 350 g
+MD-0745;E0034;fecho=reversa;Caixa pentagonal para joia / bijuteria;Pentagon jewelry box;Formatos especiais;60;60;35;Cartão triplex 350 g
+MD-0746;E0034;fecho=reversa;Caixa pentagonal para macarons (6);Pentagon box for 6 macarons;Formatos especiais;55;55;85;Cartão duplex 300 g
+MD-0747;E0034;fecho=reversa;Caixa pentagonal para pelúcia pequena;Pentagon small plush box;Formatos especiais;130;130;130;Cartão triplex 350 g
+MD-0748;E0034;fecho=reversa;Caixa pentagonal para ovo de Páscoa P;Pentagon Easter egg box S;Formatos especiais;110;110;140;Cartão triplex 350 g
+MD-0749;E0034;visor=retangular;Caixa pentagonal com visor para vela;Pentagon candle box with window;Formatos especiais;90;90;100;Cartão triplex 350 g
+MD-0750;E0034;visor=retangular;Caixa pentagonal com visor para doces sortidos;Pentagon assorted sweets box with window;Formatos especiais;120;120;90;Cartão duplex 300 g
+MD-0751;E0034;visor=retangular;Caixa pentagonal com visor para brinquedo pequeno;Pentagon small toy box with window;Formatos especiais;110;110;140;Cartão triplex 350 g
+MD-0752;E0034;visor=redondo;Caixa pentagonal com visor redondo para ovo de Páscoa;Pentagon Easter egg box with round window;Formatos especiais;120;120;150;Cartão triplex 350 g
+MD-0753;E0034;visor=redondo;Caixa pentagonal com visor redondo para bala de coco;Pentagon coconut candy box with round window;Formatos especiais;80;80;90;Cartão duplex 300 g
+MD-0754;E0034;visor=redondo;Caixa pentagonal com visor redondo para cupcake;Pentagon cupcake box with round window;Formatos especiais;90;90;95;Cartão duplex 300 g
+MD-0755;E0034;"fecho=reversa; visor=retangular";Caixa pentagonal com visor para perfume;Pentagon perfume box with window;Formatos especiais;75;75;140;Cartão triplex 350 g
+MD-0756;E0034;"fecho=reversa; visor=redondo";Caixa pentagonal com visor redondo para pelúcia;Pentagon plush box with round window;Formatos especiais;140;140;140;Cartão triplex 350 g
+MD-0757;E0031;visor=retangular;Caixa sextavada com visor para doces;Hexagonal sweets box with window;Formatos especiais;100;100;90;Cartão duplex 300 g
+MD-0758;E0031;visor=retangular;Caixa sextavada com visor para vela;Hexagonal candle box with window;Formatos especiais;90;90;110;Cartão triplex 350 g
+MD-0759;E0031;visor=redondo;Caixa sextavada com visor redondo para ovo de Páscoa;Hexagonal Easter egg box with round window;Formatos especiais;130;130;150;Cartão triplex 350 g
+MD-0760;E0031;visor=redondo;Caixa sextavada com visor redondo para panetone P;Hexagonal small panettone box with round window;Formatos especiais;120;120;120;Cartão triplex 350 g
+MD-0761;E0031;"fecho=reversa; visor=retangular";Caixa sextavada com visor para perfume;Hexagonal perfume box with window;Formatos especiais;70;70;140;Cartão triplex 350 g
+MD-0762;E0031;"fecho=reversa; visor=redondo";Caixa sextavada com visor redondo para pelúcia;Hexagonal plush box with round window;Formatos especiais;140;140;140;Cartão triplex 350 g
+MD-0763;E0033;visor=retangular;Caixa oitavada com visor para doces;Octagonal sweets box with window;Formatos especiais;120;120;90;Cartão duplex 300 g
+MD-0764;E0033;visor=retangular;Caixa oitavada com visor para cookies;Octagonal cookie box with window;Formatos especiais;140;140;90;Cartão duplex 300 g
+MD-0765;E0033;visor=redondo;Caixa oitavada com visor redondo para panetone;Octagonal panettone box with round window;Formatos especiais;160;160;130;Cartão triplex 350 g
+MD-0766;E0033;"fecho=reversa; visor=redondo";Caixa oitavada com visor redondo para ovo de Páscoa;Octagonal Easter egg box with round window;Formatos especiais;150;150;160;Cartão triplex 350 g
+MD-0767;E0035;topo=abas;Caixa de envio fundo automático PP;Crash lock shipping box XS;Papelão ondulado;120;80;80;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0768;E0035;topo=abas;Caixa de envio fundo automático P;Crash lock shipping box S;Papelão ondulado;160;110;100;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0769;E0035;topo=abas;Caixa de envio fundo automático M;Crash lock shipping box M;Papelão ondulado;220;160;150;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0770;E0035;topo=abas;Caixa de envio fundo automático G;Crash lock shipping box L;Papelão ondulado;300;200;200;Papelão ondulado onda B (3 mm) kraft
+MD-0771;E0035;topo=abas;Caixa de envio fundo automático GG;Crash lock shipping box XL;Papelão ondulado;400;300;250;Papelão ondulado onda B (3 mm) kraft
+MD-0772;E0035;topo=abas;Caixa fundo automático para livros;Crash lock book box;Papelão ondulado;240;130;110;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0773;E0035;topo=abas;Caixa fundo automático para tênis;Crash lock sneaker box;Papelão ondulado;330;200;160;Papelão ondulado onda B (3 mm) kraft
+MD-0774;E0035;topo=abas;Caixa fundo automático para garrafas de vinho (2);Crash lock box for 2 wine bottles;Papelão ondulado;180;90;330;Papelão ondulado onda B (3 mm) kraft
+MD-0775;E0035;topo=abas;Caixa fundo automático para mudança P;Crash lock moving box S;Papelão ondulado;350;250;250;Papelão ondulado onda B (3 mm) kraft
+MD-0776;E0035;topo=abas;Caixa fundo automático para kit presente;Crash lock gift kit box;Papelão ondulado;250;150;125;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0777;E0035;topo=abas;Caixa fundo automático para cosméticos (kit);Crash lock cosmetics kit box;Papelão ondulado;200;120;110;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0778;E0035;topo=abas;Caixa fundo automático para eletrônicos P;Crash lock electronics box S;Papelão ondulado;180;110;100;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0779;E0035;topo=encaixada;Caixa de papelão fundo automático e tampa P;Crash lock tuck top carton S;Papelão ondulado;150;100;100;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0780;E0035;topo=encaixada;Caixa de papelão fundo automático e tampa M;Crash lock tuck top carton M;Papelão ondulado;220;160;150;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0781;E0035;topo=encaixada;Caixa de papelão fundo automático e tampa G;Crash lock tuck top carton L;Papelão ondulado;300;200;200;Papelão ondulado onda B (3 mm) kraft
+MD-0782;E0035;topo=encaixada;Caixa fundo automático para garrafa de vinho;Crash lock wine bottle box;Papelão ondulado;95;95;330;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0783;E0035;topo=encaixada;Caixa fundo automático para cachaça;Crash lock cachaça bottle box;Papelão ondulado;90;90;300;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0784;E0035;topo=encaixada;Caixa fundo automático para panela;Crash lock cookware box;Papelão ondulado;280;200;160;Papelão ondulado onda B (3 mm) kraft
+MD-0785;E0035;topo=encaixada;Caixa fundo automático para luminária;Crash lock lamp box;Papelão ondulado;200;200;300;Papelão ondulado onda B (3 mm) kraft
+MD-0786;E0035;topo=encaixada;Caixa fundo automático para fone de ouvido;Crash lock headphone box;Papelão ondulado;200;100;200;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0787;E0035;topo=encaixada;Caixa fundo automático para 4 canecas;Crash lock box for 4 mugs;Papelão ondulado;220;110;100;Papelão ondulado onda B (3 mm) kraft
+MD-0788;E0035;topo=encaixada;Caixa fundo automático para azeite (2);Crash lock box for 2 olive oil bottles;Papelão ondulado;130;65;300;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0789;E0036;fecho=reta;Caixa de papelão tampa encaixada P;Corrugated tuck end box S;Papelão ondulado;150;80;100;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0790;E0036;fecho=reta;Caixa de papelão tampa encaixada M;Corrugated tuck end box M;Papelão ondulado;220;120;160;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0791;E0036;fecho=reta;Caixa de papelão tampa encaixada G;Corrugated tuck end box L;Papelão ondulado;300;150;250;Papelão ondulado onda B (3 mm) kraft
+MD-0792;E0036;fecho=reta;Caixa de papelão para garrafa de vinho;Corrugated wine bottle box;Papelão ondulado;95;95;330;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0793;E0036;fecho=reta;Caixa de papelão para cachaça;Corrugated cachaça box;Papelão ondulado;90;90;300;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0794;E0036;fecho=reta;Caixa de papelão para perfume grande;Corrugated large perfume box;Papelão ondulado;100;70;150;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0795;E0036;fecho=reta;Caixa de papelão para caneca;Corrugated mug box;Papelão ondulado;120;95;110;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0796;E0036;fecho=reta;Caixa de papelão para smartphone;Corrugated smartphone box;Papelão ondulado;180;100;70;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0797;E0036;fecho=reta;Caixa de papelão para lâmpada / luminária pequena;Corrugated small lamp box;Papelão ondulado;120;120;180;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0798;E0036;fecho=reta;Caixa de papelão para brinquedo;Corrugated toy box;Papelão ondulado;250;100;200;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0799;E0036;fecho=reta;Caixa de papelão para tênis infantil;Corrugated kids shoe box;Papelão ondulado;220;140;90;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0800;E0036;fecho=reta;Caixa de papelão para ferramenta;Corrugated tool box;Papelão ondulado;300;120;100;Papelão ondulado onda B (3 mm) kraft
+MD-0801;E0036;fecho=reversa;Caixa de papelão tampa reversa P;Corrugated reverse tuck box S;Papelão ondulado;150;80;100;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0802;E0036;fecho=reversa;Caixa de papelão tampa reversa M;Corrugated reverse tuck box M;Papelão ondulado;220;120;160;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0803;E0036;fecho=reversa;Caixa de papelão tampa reversa G;Corrugated reverse tuck box L;Papelão ondulado;300;150;250;Papelão ondulado onda B (3 mm) kraft
+MD-0804;E0036;fecho=reversa;Caixa de papelão para garrafa térmica;Corrugated thermos box;Papelão ondulado;100;100;320;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0805;E0036;fecho=reversa;Caixa de papelão para eletrônico;Corrugated electronics box;Papelão ondulado;200;150;80;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0806;E0036;fecho=reversa;Caixa de papelão para vela aromática;Corrugated candle box;Papelão ondulado;100;100;120;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0807;E0036;fecho=reversa;Caixa de papelão para óleo / azeite;Corrugated oil bottle box;Papelão ondulado;75;75;300;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0808;E0036;fecho=reversa;Caixa de papelão para kit de pincéis;Corrugated brush kit box;Papelão ondulado;220;80;70;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0809;E0036;fecho=reversa;Caixa de papelão para fone sem fio;Corrugated wireless earbuds box;Papelão ondulado;120;80;70;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-0810;E0037;padrão;Caixa pirâmide P (lembrancinha);Pyramid box S (party favor);Formatos especiais;50;50;50;Cartão duplex 300 g
+MD-0811;E0037;padrão;Caixa pirâmide para bombom;Pyramid chocolate box;Formatos especiais;60;60;60;Cartão duplex 300 g
+MD-0812;E0037;padrão;Caixa pirâmide para 4 brigadeiros;Pyramid box for 4 truffles;Formatos especiais;70;70;70;Cartão duplex 300 g para alimentos
+MD-0813;E0037;padrão;Caixa pirâmide M;Pyramid box M;Formatos especiais;80;80;90;Cartão duplex 300 g
+MD-0814;E0037;padrão;Caixa pirâmide G;Pyramid box L;Formatos especiais;110;110;120;Cartão triplex 350 g
+MD-0815;E0037;padrão;Caixa pirâmide GG;Pyramid box XL;Formatos especiais;150;150;160;Cartão triplex 350 g
+MD-0816;E0037;padrão;Caixa pirâmide para joia (anel);Pyramid ring box;Formatos especiais;50;50;60;Cartão triplex 350 g
+MD-0817;E0037;padrão;Caixa pirâmide para vela;Pyramid candle box;Formatos especiais;80;80;110;Cartão triplex 350 g
+MD-0818;E0037;padrão;Caixa pirâmide para sabonete artesanal;Pyramid handmade soap box;Formatos especiais;70;70;60;Cartão duplex 300 g
+MD-0819;E0037;padrão;Caixa pirâmide para chá (sachês);Pyramid tea bag box;Formatos especiais;80;80;80;Cartão duplex 300 g para alimentos
+MD-0820;E0037;padrão;Caixa pirâmide de Natal (enfeite);Christmas pyramid box (ornament);Formatos especiais;60;60;90;Cartão duplex 300 g
+MD-0821;E0037;padrão;Caixa pirâmide de Páscoa;Easter pyramid box;Formatos especiais;90;90;100;Cartão duplex 300 g para alimentos
+MD-0822;E0037;padrão;Caixa pirâmide alta (obelisco);Tall pyramid box (obelisk);Formatos especiais;60;60;150;Cartão triplex 350 g
+MD-0823;E0037;padrão;Caixa pirâmide baixa;Low pyramid box;Formatos especiais;100;100;50;Cartão duplex 300 g
+MD-0824;E0037;padrão;Caixa pirâmide retangular P;Rectangular pyramid box S;Formatos especiais;80;50;60;Cartão duplex 300 g
+MD-0825;E0037;padrão;Caixa pirâmide retangular M;Rectangular pyramid box M;Formatos especiais;120;70;80;Cartão duplex 300 g
+MD-0826;E0037;padrão;Caixa pirâmide retangular G;Rectangular pyramid box L;Formatos especiais;160;100;110;Cartão triplex 350 g
+MD-0827;E0037;padrão;Caixa pirâmide para macarons (3);Pyramid box for 3 macarons;Formatos especiais;60;60;70;Cartão duplex 300 g para alimentos
+MD-0828;E0037;padrão;Caixa pirâmide para lembrança de casamento;Wedding favor pyramid box;Formatos especiais;55;55;65;Cartão duplex 300 g
+MD-0829;E0037;padrão;Caixa pirâmide para cosmético;Pyramid cosmetics box;Formatos especiais;70;70;90;Cartão triplex 350 g
+MD-0830;E0038;fundo=encaixado;Caixa com alça P (lembrancinha);Gable box S (party favor);Formatos especiais;80;50;80;Cartão duplex 300 g
+MD-0831;E0038;fundo=encaixado;Caixa com alça M;Gable box M;Formatos especiais;120;70;110;Cartão triplex 350 g
+MD-0832;E0038;fundo=automatico;Caixa com alça G;Gable box L;Formatos especiais;180;90;150;Cartão triplex 350 g
+MD-0833;E0038;fundo=encaixado;Caixa com alça para 1 cupcake;Gable box for 1 cupcake;Formatos especiais;80;80;90;Cartão duplex 300 g para alimentos
+MD-0834;E0038;fundo=automatico;Caixa com alça para 2 cupcakes;Gable box for 2 cupcakes;Formatos especiais;160;80;90;Cartão duplex 300 g para alimentos
+MD-0835;E0038;fundo=encaixado;Caixa com alça para brigadeiros (kit festa);Gable party box for truffles;Formatos especiais;100;60;70;Cartão duplex 300 g para alimentos
+MD-0836;E0038;fundo=encaixado;Caixa casinha com alça (festa infantil);House gable box (kids party);Formatos especiais;90;60;90;Cartão duplex 300 g
+MD-0837;E0038;fundo=encaixado;Caixa com alça para pão de mel;Gable box for honey cakes;Formatos especiais;110;60;80;Cartão duplex 300 g para alimentos
+MD-0838;E0038;fundo=automatico;Caixa com alça para lanche escolar;Lunch gable box;Formatos especiais;160;90;110;Cartão duplex 300 g para alimentos
+MD-0839;E0038;fundo=automatico;Caixa com alça para delivery de doces;Sweets delivery gable box;Formatos especiais;200;120;120;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0840;E0038;fundo=automatico;Caixa com alça para vinho;Wine gable box;Formatos especiais;100;100;320;Cartão triplex 350 g
+MD-0841;E0038;fundo=automatico;Caixa com alça para presente;Gift gable box;Formatos especiais;150;90;140;Cartão triplex 350 g
+MD-0842;E0038;fundo=encaixado;Caixa com alça para sabonetes;Soap gable box;Formatos especiais;100;60;90;Cartão duplex 300 g
+MD-0843;E0038;fundo=automatico;Caixa com alça para cosméticos (kit);Cosmetics kit gable box;Formatos especiais;180;80;150;Cartão triplex 350 g
+MD-0844;E0038;fundo=encaixado;Caixa com alça de Páscoa;Easter gable box;Formatos especiais;120;80;110;Cartão duplex 300 g para alimentos
+MD-0845;E0038;fundo=automatico;Caixa com alça de Natal;Christmas gable box;Formatos especiais;160;90;160;Cartão triplex 350 g
+MD-0846;E0038;fundo=encaixado;Caixa com alça para pipoca (festa);Popcorn party gable box;Formatos especiais;90;60;110;Cartão duplex 300 g para alimentos
+MD-0847;E0038;fundo=encaixado;Caixa com alça Dia das Mães;Mother's Day gable box;Formatos especiais;110;70;100;Cartão triplex 350 g
+MD-0848;E0038;fundo=automatico;Caixa com alça para frutas;Fruit gable box;Formatos especiais;200;140;130;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0849;E0038;fundo=automatico;Caixa com alça para padaria (pães);Bakery gable box;Formatos especiais;220;140;120;Cartão duplex 300 g para alimentos
+MD-0850;E0038;fundo=encaixado;Caixa com alça para chaveiro/brinde;Keychain gift gable box;Formatos especiais;70;40;70;Cartão duplex 300 g
+MD-0851;E0038;fundo=automatico;Caixa com alça para garrafa térmica;Thermos gable box;Formatos especiais;100;100;280;Cartão triplex 350 g
+MD-0852;E0039;inclinacao=15;Barca de delivery P;Food boat S;Bandejas;100;70;35;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0853;E0039;inclinacao=15;Barca de delivery M;Food boat M;Bandejas;150;100;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0854;E0039;inclinacao=15;Barca de delivery G;Food boat L;Bandejas;200;140;55;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0855;E0039;inclinacao=15;Barca para batata frita P;French fries boat S;Bandejas;110;70;40;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0856;E0039;inclinacao=15;Barca para batata frita G;French fries boat L;Bandejas;160;100;50;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0857;E0039;inclinacao=20;Barca para açaí / sorvete;Açaí / ice cream boat;Bandejas;130;90;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0858;E0039;inclinacao=15;Bandeja para pastel;Pastel tray;Bandejas;180;90;30;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0859;E0039;inclinacao=15;Bandeja para cachorro-quente;Hot dog tray;Bandejas;190;70;40;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0860;E0039;inclinacao=15;Bandeja para porção (petisco);Snack portion tray;Bandejas;150;110;40;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0861;E0039;inclinacao=15;Bandeja para salgadinhos de festa (20);Party snacks tray (20);Bandejas;200;140;40;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0862;E0039;inclinacao=15;Bandeja para doces (6);Tray for 6 sweets;Bandejas;110;75;25;Cartão duplex 300 g para alimentos
+MD-0863;E0039;inclinacao=15;Bandeja para docinhos (12);Tray for 12 sweets;Bandejas;150;115;25;Cartão duplex 300 g para alimentos
+MD-0864;E0039;inclinacao=20;Bandeja para frutas;Fruit tray;Bandejas;200;140;50;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0865;E0039;inclinacao=10;Bandeja para sushi (8 peças);Sushi tray (8 pcs);Bandejas;180;90;30;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0866;E0039;inclinacao=15;Bandeja para churros;Churros tray;Bandejas;170;70;35;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0867;E0039;inclinacao=15;Bandeja para crepe / tapioca;Crepe / tapioca tray;Bandejas;200;100;40;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0868;E0039;inclinacao=20;Barca para frango frito;Fried chicken boat;Bandejas;180;120;60;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0869;E0039;inclinacao=15;Bandeja para mini pizzas (4);Tray for 4 mini pizzas;Bandejas;200;200;30;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0870;E0039;inclinacao=25;Cesta aberta para pães;Open bread basket;Bandejas;220;150;60;Cartão duplex 300 g para alimentos
+MD-0871;E0039;inclinacao=15;Bandeja expositora para cosméticos;Cosmetics display tray;Bandejas;200;120;40;Cartão triplex 350 g
+MD-0872;E0039;inclinacao=15;Bandeja para brownie (2);Tray for 2 brownies;Bandejas;140;80;35;Cartão duplex 300 g para alimentos
+MD-0873;E0039;inclinacao=15;Barca para camarão / frutos do mar;Shrimp / seafood boat;Bandejas;170;110;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0874;E0040;padrão;Caixa de hambúrguer P (smash);Burger box S (smash);Alimentos;90;90;40;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0875;E0040;padrão;Caixa de hambúrguer M;Burger box M;Alimentos;110;110;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0876;E0040;padrão;Caixa de hambúrguer G;Burger box L;Alimentos;130;130;55;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0877;E0040;padrão;Caixa de hambúrguer duplo;Double burger box;Alimentos;120;120;60;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0878;E0040;tampa=30;Caixa de hambúrguer tampa baixa;Burger box low lid;Alimentos;110;110;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0879;E0040;padrão;Caixa concha para sanduíche natural;Clamshell for sandwich;Alimentos;150;80;50;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0880;E0040;padrão;Caixa concha para cachorro-quente;Hot dog clamshell;Alimentos;200;80;50;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0881;E0040;padrão;Caixa concha para pastel;Pastel clamshell;Alimentos;200;100;35;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0882;E0040;padrão;Caixa concha para salada;Salad clamshell;Alimentos;160;120;55;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0883;E0040;padrão;Caixa concha para marmita P;Lunch clamshell S;Alimentos;160;120;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0884;E0040;padrão;Caixa concha para porção de batata;Fries clamshell;Alimentos;140;100;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0885;E0040;padrão;Caixa concha para doces (4);Clamshell for 4 sweets;Alimentos;100;100;30;Cartão duplex 300 g para alimentos
+MD-0886;E0040;padrão;Caixa concha para fatia de torta;Pie slice clamshell;Alimentos;120;100;60;Cartão duplex 300 g para alimentos
+MD-0887;E0040;padrão;Caixa concha para wrap / burrito;Wrap / burrito clamshell;Alimentos;190;80;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0888;E0040;padrão;Caixa concha para nuggets;Nuggets clamshell;Alimentos;120;90;40;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0889;E0040;padrão;Caixa concha para crepe;Crepe clamshell;Alimentos;180;90;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0890;E0040;tampa=25;Caixa concha para cookies (2);Clamshell for 2 cookies;Alimentos;110;110;35;Cartão duplex 300 g para alimentos
+MD-0891;E0040;padrão;Caixa concha para brownie;Brownie clamshell;Alimentos;100;80;40;Cartão duplex 300 g para alimentos
+MD-0892;E0040;padrão;Caixa concha para sushi (combo);Sushi combo clamshell;Alimentos;180;120;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0893;E0040;padrão;Caixa concha para hot-roll;Hot roll clamshell;Alimentos;150;100;45;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0894;E0041;frente=recortada;Copo de batata frita kids;Kids fries scoop;Alimentos;60;30;70;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0895;E0041;frente=recortada;Copo de batata frita P;Fries scoop S;Alimentos;70;35;90;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0896;E0041;frente=recortada;Copo de batata frita M;Fries scoop M;Alimentos;90;45;110;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0897;E0041;frente=recortada;Copo de batata frita G;Fries scoop L;Alimentos;110;55;130;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0898;E0041;frente=recortada;Copo de batata rústica / mandioca frita;Potato wedges scoop;Alimentos;100;55;110;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0899;E0041;frente=recortada;Copo de polenta / aipim frito;Fried polenta scoop;Alimentos;90;50;100;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0900;E0041;frente=recortada;Copo de churros;Churros scoop;Alimentos;70;40;130;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0901;E0041;frente=recortada;Copo de onion rings;Onion rings scoop;Alimentos;110;60;100;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0902;E0041;frente=recortada;Copo de nuggets / frango frito;Chicken nuggets scoop;Alimentos;100;60;100;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0903;E0041;frente=recortada;Copo de pastelzinho / salgadinhos;Mini snacks scoop;Alimentos;90;50;90;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0904;E0041;frente=recortada;Copo de camarão empanado;Fried shrimp scoop;Alimentos;100;55;100;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0905;E0041;frente=recortada;Copo de batata frita combo (grande);Large combo fries scoop;Alimentos;120;60;150;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0906;E0041;frente=reta;Copo de pipoca P;Popcorn box S;Alimentos;60;40;100;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0907;E0041;frente=reta;Copo de pipoca M;Popcorn box M;Alimentos;80;50;130;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0908;E0041;frente=reta;Copo de pipoca G;Popcorn box L;Alimentos;100;60;160;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0909;E0041;frente=reta;Copo de pipoca para festa infantil;Kids party popcorn box;Alimentos;60;40;90;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0910;E0041;frente=reta;Copo de pipoca gourmet;Gourmet popcorn box;Alimentos;80;60;120;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0911;E0041;frente=reta;Copo de algodão-doce / doces de festa;Party treats box;Alimentos;70;50;110;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0912;E0041;frente=reta;Copo de amendoim / castanhas;Nuts snack box;Alimentos;60;35;80;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0913;E0041;frente=reta;Copo de pipoca cinema (balde);Movie popcorn bucket;Alimentos;120;80;180;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0914;E0041;frente=reta;Copo de chips / batata palha;Chips snack box;Alimentos;80;45;110;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0915;E0041;frente=reta;Porta-talheres / porta-guardanapos de mesa;Cutlery / napkin holder;Alimentos;90;50;80;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0916;E0041;frente=recortada; inclinacao=15;Copo de batata frita aberto (boca larga) M;Wide fries scoop M;Alimentos;80;45;100;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0917;E0041;frente=reta; inclinacao=5;Copo de pipoca reto (quase cilindro) M;Straight popcorn box M;Alimentos;80;50;130;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-0918;E0042;janela=nao;Caixa travesseiro para bombom;Pillow box for chocolates;Travesseiro;100;60;20;Cartão duplex/triplex 300 g
+MD-0919;E0042;janela=nao;Caixa travesseiro para cookie;Pillow box for cookies;Travesseiro;160;90;30;Cartão duplex/triplex 300 g
+MD-0920;E0042;janela=nao;Caixa travesseiro para brownie;Pillow box for brownie;Travesseiro;140;90;35;Cartão duplex/triplex 300 g
+MD-0921;E0042;janela=nao;Caixa travesseiro para bijuteria;Pillow box for jewelry;Travesseiro;90;60;20;Cartão duplex/triplex 300 g
+MD-0922;E0042;janela=nao;Caixa travesseiro para cartão-presente;Gift card pillow box;Travesseiro;110;70;15;Cartão duplex/triplex 300 g
+MD-0923;E0042;janela=nao;Caixa travesseiro lembrancinha P;Party favor pillow box S;Travesseiro;80;50;18;Cartão duplex/triplex 300 g
+MD-0924;E0042;janela=nao;Caixa travesseiro lembrancinha M;Party favor pillow box M;Travesseiro;120;70;25;Cartão duplex/triplex 300 g
+MD-0925;E0042;janela=nao;Caixa travesseiro lembrancinha G;Party favor pillow box L;Travesseiro;180;100;35;Cartão duplex/triplex 300 g
+MD-0926;E0042;janela=nao;Caixa travesseiro para sabonete;Soap pillow box;Travesseiro;120;80;30;Cartão kraft 300 g
+MD-0927;E0042;janela=nao;Caixa travesseiro para meias;Socks pillow box;Travesseiro;220;120;40;Cartão kraft 300 g
+MD-0928;E0042;janela=nao;Caixa travesseiro para gravata;Tie pillow box;Travesseiro;260;90;30;Cartão duplex/triplex 300 g
+MD-0929;E0042;janela=nao;Caixa travesseiro para pen drive / fone;USB / earphones pillow box;Travesseiro;100;60;20;Cartão duplex/triplex 300 g
+MD-0930;E0042;janela=nao;Caixa travesseiro para chocolate em barra;Chocolate bar pillow box;Travesseiro;180;90;25;Cartão duplex/triplex 300 g
+MD-0931;E0042;janela=nao;Caixa travesseiro de Natal;Christmas pillow box;Travesseiro;150;90;30;Cartão duplex/triplex 300 g
+MD-0932;E0042;janela=nao;Caixa travesseiro para mini panetone;Mini panettone pillow box;Travesseiro;200;120;50;Cartão duplex/triplex 300 g
+MD-0933;E0042;janela=nao;Caixa travesseiro para semijoia (anel/brinco);Ring / earring pillow box;Travesseiro;70;50;15;Cartão duplex/triplex 300 g
+MD-0934;E0042;janela=sim;Caixa travesseiro com janela para cookie;Windowed pillow box for cookies;Travesseiro;160;90;30;Cartão duplex/triplex 300 g
+MD-0935;E0042;janela=sim;Caixa travesseiro com janela para doces;Windowed pillow box for sweets;Travesseiro;200;110;35;Cartão duplex/triplex 300 g
+MD-0936;E0042;janela=sim;Caixa travesseiro com janela para bem-casado;Windowed pillow box for wedding favors;Travesseiro;180;100;30;Cartão duplex/triplex 300 g
+MD-0937;E0042;janela=sim;Caixa travesseiro com janela para macarons;Windowed pillow box for macarons;Travesseiro;220;120;40;Cartão duplex/triplex 300 g
+MD-0938;E0042;janela=sim;Caixa travesseiro com janela para meias;Windowed pillow box for socks;Travesseiro;240;130;40;Cartão kraft 300 g
+MD-0939;E0042;janela=sim;Caixa travesseiro com janela para cosmético;Windowed cosmetic pillow box;Travesseiro;180;110;35;Cartão duplex/triplex 300 g
+MD-0940;E0043;boca=reta;Cone de pipoca P;Popcorn cone S;Alimentos;60;0;120;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0941;E0043;boca=reta;Cone de pipoca M;Popcorn cone M;Alimentos;80;0;150;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0942;E0043;boca=reta;Cone de pipoca G;Popcorn cone L;Alimentos;100;0;200;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0943;E0043;boca=reta;Cone de batata frita M;French fries cone M;Alimentos;80;0;160;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0944;E0043;boca=reta;Cone de batata frita G;French fries cone L;Alimentos;100;0;190;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0945;E0043;boca=reta;Cone de churros;Churros cone;Alimentos;60;0;160;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0946;E0043;boca=reta;Cone de amendoim / castanhas;Nuts cone;Alimentos;50;0;110;Kraft 200 g
+MD-0947;E0043;boca=reta;Cone de pipoca para festa infantil;Kids party popcorn cone;Alimentos;70;0;130;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0948;E0043;boca=reta;Cone de doces / balas para festa;Party candy cone;Alimentos;60;0;140;Papel 180 g (couché ou offset)
+MD-0949;E0043;boca=reta;Cone de pétalas / arroz para casamento;Wedding petal cone;Alimentos;50;0;150;Papel 180 g (couché ou offset)
+MD-0950;E0043;boca=reta;Cone de flores (buquê pequeno);Small bouquet cone;Alimentos;120;0;250;Kraft 200 g
+MD-0951;E0043;boca=reta;Cone de batata palha / chips;Chips cone;Alimentos;70;0;140;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0952;E0043;boca=reta;Cone de camarão / porção frita;Fried snack cone;Alimentos;90;0;170;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0953;E0043;boca=reta;Cone de algodão-doce;Cotton candy cone;Alimentos;70;0;180;Papel 180 g (couché ou offset)
+MD-0954;E0043;boca=inclinada;Cone de crepe;Crepe cone;Alimentos;90;0;170;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0955;E0043;boca=inclinada;Cone de sorvete (luva de casquinha);Ice cream cone sleeve;Alimentos;60;0;120;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0956;E0043;boca=inclinada;Cone de pizza (pizza cone);Pizza cone;Alimentos;80;0;180;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0957;E0043;boca=inclinada;Cone de açaí / sobremesa;Dessert cone;Alimentos;80;0;150;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0958;E0043;boca=inclinada;Cone de tapioca / wrap;Wrap cone;Alimentos;90;0;190;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0959;E0043;boca=inclinada;Cone de batata frita com frente baixa;Low-front fries cone;Alimentos;90;0;170;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0960;E0043;boca=inclinada;Cone de salada de frutas;Fruit salad cone;Alimentos;90;0;160;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0961;E0043;boca=inclinada;Cone de pastel / salgado;Pastry cone;Alimentos;80;0;160;Papel cartão 250 g para alimentos com barreira (PE)
+MD-0962;E0044;tampa=auto;Caixa flip-top para baralho / cartas;Flip-top box for playing cards;Tampa encaixada;66;22;92;Cartão duplex/triplex 300–350 g
+MD-0963;E0044;tampa=auto;Caixa flip-top para baralho grande (tarô);Flip-top box for tarot cards;Tampa encaixada;72;30;122;Cartão duplex/triplex 300–350 g
+MD-0964;E0044;tampa=auto;Caixa flip-top para cartas de jogo (100 cartas);Flip-top box for 100 game cards;Tampa encaixada;68;40;94;Cartão duplex/triplex 300–350 g
+MD-0965;E0044;tampa=50;Caixa flip-top para incenso;Flip-top incense box;Tampa encaixada;45;25;210;Cartão duplex/triplex 300–350 g
+MD-0966;E0044;tampa=auto;Caixa flip-top para giz de cera;Flip-top crayon box;Tampa encaixada;90;20;100;Cartão duplex/triplex 300–350 g
+MD-0967;E0044;tampa=45;Caixa flip-top para lápis de cor (12);Flip-top box for 12 colored pencils;Tampa encaixada;95;15;180;Cartão duplex/triplex 300–350 g
+MD-0968;E0044;tampa=auto;Caixa flip-top para sachês de chá (10);Flip-top box for 10 tea bags;Tampa encaixada;75;35;70;Cartão duplex/triplex 300–350 g
+MD-0969;E0044;tampa=auto;Caixa flip-top para chá a granel;Flip-top loose tea box;Tampa encaixada;80;50;120;Cartão duplex/triplex 300–350 g
+MD-0970;E0044;tampa=auto;Caixa flip-top para cigarrilha;Flip-top cigarillo box;Tampa encaixada;55;22;90;Cartão duplex/triplex 300–350 g
+MD-0971;E0044;tampa=auto;Caixa flip-top para palitos de fósforo longos;Flip-top box for long matches;Tampa encaixada;60;20;110;Cartão duplex/triplex 300–350 g
+MD-0972;E0044;tampa=25;Caixa flip-top para kit de 2 batons;Flip-top box for 2 lipsticks;Tampa encaixada;50;25;90;Cartão duplex/triplex 300–350 g
+MD-0973;E0044;tampa=40;Caixa flip-top para rímel / delineador;Flip-top mascara box;Tampa encaixada;35;30;140;Cartão duplex/triplex 300–350 g
+MD-0974;E0044;tampa=auto;Caixa flip-top para perfume 30 ml;Flip-top box for 30 ml perfume;Tampa encaixada;45;45;110;Cartão duplex/triplex 300–350 g
+MD-0975;E0044;tampa=auto;Caixa flip-top para sérum / óleo (conta-gotas);Flip-top serum dropper box;Tampa encaixada;38;38;115;Cartão duplex/triplex 300–350 g
+MD-0976;E0044;tampa=50;Caixa flip-top para pincéis de maquiagem;Flip-top makeup brush box;Tampa encaixada;80;25;170;Cartão duplex/triplex 300–350 g
+MD-0977;E0044;tampa=45;Caixa flip-top para chocolate em barra;Flip-top chocolate bar box;Tampa encaixada;90;20;160;Cartão duplex/triplex 300–350 g
+MD-0978;E0044;tampa=auto;Caixa flip-top para bombons (6);Flip-top box for 6 bonbons;Tampa encaixada;100;35;75;Cartão duplex/triplex 300–350 g
+MD-0979;E0044;tampa=auto;Caixa flip-top para balas / pastilhas;Flip-top mint box;Tampa encaixada;50;20;70;Cartão duplex/triplex 300–350 g
+MD-0980;E0044;tampa=20;Caixa flip-top para cartões de visita;Flip-top business card box;Tampa encaixada;92;25;57;Cartão duplex/triplex 300–350 g
+MD-0981;E0044;tampa=auto;Caixa flip-top para pendrive / fone;Flip-top box for USB drive / earbuds;Tampa encaixada;60;30;90;Cartão duplex/triplex 300–350 g
+MD-0982;E0044;tampa=auto;Caixa flip-top para cabo de celular;Flip-top phone cable box;Tampa encaixada;80;40;110;Cartão duplex/triplex 300–350 g
+MD-0983;E0044;tampa=55;Caixa flip-top para vela palito;Flip-top taper candle box;Tampa encaixada;50;30;220;Cartão duplex/triplex 300–350 g
+MD-0984;E0044;tampa=auto;Caixa flip-top para sabonete em barra;Flip-top soap bar box;Tampa encaixada;90;35;65;Cartão duplex/triplex 300–350 g
+MD-0985;E0044;tampa=auto;Caixa flip-top para lembrancinha P;Flip-top favor box S;Tampa encaixada;60;30;90;Cartão duplex/triplex 300–350 g
+MD-0986;E0044;tampa=auto;Caixa flip-top para lembrancinha M;Flip-top favor box M;Tampa encaixada;90;40;130;Cartão duplex/triplex 300–350 g
+MD-0987;E0044;tampa=auto;Caixa flip-top para lembrancinha G;Flip-top favor box L;Tampa encaixada;120;50;170;Cartão duplex/triplex 300–350 g
+MD-0988;E0045;recorte=nao;Bandeja estanque para brigadeiros (12);Leak-proof tray for 12 truffles;Bandejas;140;105;25;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0989;E0045;recorte=nao;Bandeja estanque para doces finos (20);Leak-proof tray for 20 fine sweets;Bandejas;180;140;25;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0990;E0045;recorte=dedo;Bandeja estanque para bolo de pote / pudim (4);Leak-proof tray for 4 dessert cups;Bandejas;160;160;45;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0991;E0045;recorte=nao;Bandeja estanque para fatia de torta;Leak-proof pie slice tray;Bandejas;130;100;40;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0992;E0045;recorte=nao;Bandeja estanque para salgados fritos (porção P);Leak-proof fried snack tray S;Bandejas;150;100;35;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0993;E0045;recorte=nao;Bandeja estanque para salgados fritos (porção G);Leak-proof fried snack tray L;Bandejas;220;150;45;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0994;E0045;recorte=nao;Bandeja estanque para batata frita com molho;Leak-proof fries and sauce tray;Bandejas;160;110;40;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0995;E0045;recorte=nao;Bandeja estanque para pastel;Leak-proof pastel tray;Bandejas;200;120;30;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0996;E0045;recorte=nao;Bandeja estanque para churros com doce de leite;Leak-proof churros tray;Bandejas;200;90;30;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0997;E0045;recorte=nao;Bandeja estanque para frutas picadas;Leak-proof cut fruit tray;Bandejas;170;120;45;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0998;E0045;recorte=dedo;Bandeja estanque para morangos com chocolate;Leak-proof chocolate strawberry tray;Bandejas;180;120;35;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-0999;E0045;recorte=nao;Bandeja estanque para cachorro-quente;Leak-proof hot dog tray;Bandejas;200;80;35;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1000;E0045;recorte=nao;Bandeja estanque para petiscos / porção de bar;Leak-proof bar snack tray;Bandejas;200;150;40;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1001;E0045;recorte=nao;Bandeja estanque para sushi (8 peças);Leak-proof sushi tray (8 pcs);Bandejas;170;100;30;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1002;E0045;recorte=nao;Bandeja estanque para pão de queijo;Leak-proof cheese bread tray;Bandejas;160;120;40;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1003;E0045;recorte=nao;Bandeja estanque para cookies (6);Leak-proof cookie tray (6);Bandejas;180;120;25;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1004;E0045;recorte=nao;Bandeja estanque para mini pizzas (4);Leak-proof mini pizza tray (4);Bandejas;200;200;30;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1005;E0045;recorte=dedo;Bandeja estanque para tortinhas (6);Leak-proof tartlet tray (6);Bandejas;200;140;35;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1006;E0045;recorte=nao;Bandeja estanque para ovos de codorna / conservas;Leak-proof pickles tray;Bandejas;140;100;35;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1007;E0045;recorte=dedo;Bandeja estanque para sobremesa de festa;Leak-proof party dessert tray;Bandejas;240;160;40;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1008;E0045;recorte=nao;Bandeja estanque P (organizador / feira);Leak-proof tray S (organizer / market);Bandejas;120;90;30;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1009;E0045;recorte=nao;Bandeja estanque M (organizador / feira);Leak-proof tray M (organizer / market);Bandejas;180;130;40;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1010;E0045;recorte=nao;Bandeja estanque G (organizador / feira);Leak-proof tray L (organizer / market);Bandejas;260;180;50;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1011;E0045;recorte=nao;Bandeja estanque para mudas / vasinhos;Leak-proof seedling tray;Bandejas;220;150;50;Cartão SBS/GC1 250–300 g (alimento úmido: com barreira PE)
+MD-1012;E0046;fundo=encaixado;Caixa fecho flor para lembrancinha (bombom, sabonete);Flower lock box for party favor (chocolate, soap);Formatos especiais;50;50;50;Cartão duplex/triplex 300 g
+MD-1013;E0046;fundo=encaixado;Caixa fecho flor para mini presente;Flower lock box for mini gift;Formatos especiais;55;55;55;Cartão duplex/triplex 300 g
+MD-1014;E0046;fundo=encaixado;Caixa fecho flor para 4 brigadeiros;Flower lock box for 4 truffles;Formatos especiais;60;60;60;Cartão duplex/triplex 300 g
+MD-1015;E0046;fundo=encaixado;Caixa fecho flor para vela pequena;Flower lock box for small candle;Formatos especiais;60;60;80;Cartão duplex/triplex 300 g
+MD-1016;E0046;fundo=encaixado;Caixa fecho flor para sabonete artesanal;Flower lock box for handmade soap;Formatos especiais;65;65;45;Cartão duplex/triplex 300 g
+MD-1017;E0046;fundo=encaixado;Caixa fecho flor para doces e balas;Flower lock box for treats and candies;Formatos especiais;70;70;90;Cartão duplex/triplex 300 g
+MD-1018;E0046;fundo=encaixado;Caixa fecho flor para cupcake;Flower lock box for cupcake;Formatos especiais;70;70;70;Cartão duplex/triplex 300 g
+MD-1019;E0046;fundo=encaixado;Caixa fecho flor para vela aromática;Flower lock box for scented candle;Formatos especiais;75;75;100;Cartão duplex/triplex 300 g
+MD-1020;E0046;fundo=encaixado;Caixa fecho flor para presente pequeno;Flower lock box for small gift;Formatos especiais;80;80;80;Cartão duplex/triplex 300 g
+MD-1021;E0046;fundo=encaixado;Caixa fecho flor para perfume / difusor;Flower lock box for perfume / diffuser;Formatos especiais;80;80;120;Cartão duplex/triplex 300 g
+MD-1022;E0046;fundo=encaixado;Caixa fecho flor para bijuteria e acessórios;Flower lock box for jewelry and accessories;Formatos especiais;85;85;60;Cartão duplex/triplex 300 g
+MD-1023;E0046;fundo=encaixado;Caixa fecho flor para caneca pequena;Flower lock box for small mug;Formatos especiais;90;90;90;Cartão duplex/triplex 350 g
+MD-1024;E0046;fundo=encaixado;Caixa fecho flor para caneca;Flower lock box for mug;Formatos especiais;90;90;110;Cartão duplex/triplex 350 g
+MD-1025;E0046;fundo=encaixado;Caixa fecho flor para presente médio;Flower lock box for medium gift;Formatos especiais;100;100;100;Cartão duplex/triplex 350 g
+MD-1026;E0046;fundo=encaixado;Caixa fecho flor para kit presente;Flower lock box for gift kit;Formatos especiais;100;100;120;Cartão duplex/triplex 350 g
+MD-1027;E0046;fundo=encaixado;Caixa fecho flor para cookies;Flower lock box for cookies;Formatos especiais;100;100;60;Cartão duplex/triplex 350 g
+MD-1028;E0046;fundo=encaixado;Caixa fecho flor para pelúcia pequena;Flower lock box for small plush;Formatos especiais;110;110;110;Cartão duplex/triplex 350 g
+MD-1029;E0046;fundo=encaixado;Caixa fecho flor para kit spa;Flower lock box for spa kit;Formatos especiais;120;120;80;Cartão duplex/triplex 350 g
+MD-1030;E0046;fundo=encaixado;Caixa fecho flor para presente grande;Flower lock box for large gift;Formatos especiais;120;120;120;Cartão duplex/triplex 350 g
+MD-1031;E0046;fundo=encaixado;Caixa fecho flor para cesta de mimos;Flower lock box for treat basket;Formatos especiais;140;140;100;Cartão duplex/triplex 350 g
+MD-1032;E0047;borda=reta;Saia para mini cupcake;Wrapper for mini cupcake;Alimentos;35;45;28;Papel cartão 240-300 g (fibra na geratriz)
+MD-1033;E0047;borda=reta;Saia para cupcake pequeno;Wrapper for small cupcake;Alimentos;40;52;30;Papel cartão 240-300 g (fibra na geratriz)
+MD-1034;E0047;borda=reta;Saia para cupcake padrão P;Wrapper for standard cupcake S;Alimentos;45;60;35;Papel cartão 240-300 g (fibra na geratriz)
+MD-1035;E0047;borda=reta;Saia para cupcake padrão;Wrapper for standard cupcake;Alimentos;50;68;40;Papel cartão 240-300 g (fibra na geratriz)
+MD-1036;E0047;borda=reta;Saia para cupcake alto;Wrapper for tall cupcake;Alimentos;50;65;45;Papel cartão 240-300 g (fibra na geratriz)
+MD-1037;E0047;borda=reta;Saia para cupcake M;Wrapper for cupcake M;Alimentos;55;72;42;Papel cartão 240-300 g (fibra na geratriz)
+MD-1038;E0047;borda=reta;Saia para cupcake jumbo;Wrapper for jumbo cupcake;Alimentos;60;80;48;Papel cartão 240-300 g (fibra na geratriz)
+MD-1039;E0047;borda=reta;Saia para muffin grande;Wrapper for large muffin;Alimentos;65;85;50;Papel cartão 240-300 g (fibra na geratriz)
+MD-1040;E0047;borda=reta;Saia para mini bolo;Wrapper for mini cake;Alimentos;70;90;50;Papel cartão 240-300 g (fibra na geratriz)
+MD-1041;E0047;borda=reta;Saia para brigadeiro gourmet de festa;Wrapper for party truffle cup;Alimentos;45;58;30;Papel cartão 240-300 g (fibra na geratriz)
+MD-1042;E0047;borda=reta;Saia para bolo de pote / mini bolo G;Wrapper for mini cake L;Alimentos;80;100;55;Papel cartão 240-300 g (fibra na geratriz)
+MD-1043;E0047;borda=ondulada;Saia para mini cupcake borda ondulada;Wrapper for mini cupcake wavy edge;Alimentos;35;45;28;Papel cartão 240-300 g (fibra na geratriz)
+MD-1044;E0047;borda=ondulada;Saia para cupcake pequeno borda ondulada;Wrapper for small cupcake wavy edge;Alimentos;40;52;30;Papel cartão 240-300 g (fibra na geratriz)
+MD-1045;E0047;borda=ondulada;Saia para cupcake padrão P borda ondulada;Wrapper for standard cupcake S wavy edge;Alimentos;45;60;35;Papel cartão 240-300 g (fibra na geratriz)
+MD-1046;E0047;borda=ondulada;Saia para cupcake padrão borda ondulada;Wrapper for standard cupcake wavy edge;Alimentos;50;68;40;Papel cartão 240-300 g (fibra na geratriz)
+MD-1047;E0047;borda=ondulada;Saia para cupcake alto borda ondulada;Wrapper for tall cupcake wavy edge;Alimentos;50;65;45;Papel cartão 240-300 g (fibra na geratriz)
+MD-1048;E0047;borda=ondulada;Saia para cupcake M borda ondulada;Wrapper for cupcake M wavy edge;Alimentos;55;72;42;Papel cartão 240-300 g (fibra na geratriz)
+MD-1049;E0047;borda=ondulada;Saia para cupcake jumbo borda ondulada;Wrapper for jumbo cupcake wavy edge;Alimentos;60;80;48;Papel cartão 240-300 g (fibra na geratriz)
+MD-1050;E0047;borda=ondulada;Saia para muffin grande borda ondulada;Wrapper for large muffin wavy edge;Alimentos;65;85;50;Papel cartão 240-300 g (fibra na geratriz)
+MD-1051;E0047;borda=ondulada;Saia para mini bolo borda ondulada;Wrapper for mini cake wavy edge;Alimentos;70;90;50;Papel cartão 240-300 g (fibra na geratriz)
+MD-1052;E0047;borda=ondulada;Saia para brigadeiro gourmet de festa borda ondulada;Wrapper for party truffle cup wavy edge;Alimentos;45;58;30;Papel cartão 240-300 g (fibra na geratriz)
+MD-1053;E0047;borda=ondulada;Saia para bolo de pote / mini bolo G borda ondulada;Wrapper for mini cake L wavy edge;Alimentos;80;100;55;Papel cartão 240-300 g (fibra na geratriz)
+MD-1054;E0047;borda=escalope;Saia para mini cupcake borda escalope;Wrapper for mini cupcake scalloped edge;Alimentos;35;45;28;Papel cartão 240-300 g (fibra na geratriz)
+MD-1055;E0047;borda=escalope;Saia para cupcake padrão P borda escalope;Wrapper for standard cupcake S scalloped edge;Alimentos;45;60;35;Papel cartão 240-300 g (fibra na geratriz)
+MD-1056;E0047;borda=escalope;Saia para cupcake padrão borda escalope;Wrapper for standard cupcake scalloped edge;Alimentos;50;68;40;Papel cartão 240-300 g (fibra na geratriz)
+MD-1057;E0047;borda=escalope;Saia para cupcake M borda escalope;Wrapper for cupcake M scalloped edge;Alimentos;55;72;42;Papel cartão 240-300 g (fibra na geratriz)
+MD-1058;E0047;borda=escalope;Saia para cupcake jumbo borda escalope;Wrapper for jumbo cupcake scalloped edge;Alimentos;60;80;48;Papel cartão 240-300 g (fibra na geratriz)
+MD-1059;E0047;borda=escalope;Saia para mini bolo borda escalope;Wrapper for mini cake scalloped edge;Alimentos;70;90;50;Papel cartão 240-300 g (fibra na geratriz)
+MD-1060;E0048;frente=auto;Display destacável para balas e pirulitos P;Tear-away display for candy and lollipops S;Display de balcão;60;40;80;Cartão duplex/triplex 300-350 g
+MD-1061;E0048;frente=auto;Display destacável para balas e chicletes;Tear-away display for candy and gum;Display de balcão;80;50;100;Cartão duplex/triplex 300-350 g
+MD-1062;E0048;frente=auto;Display destacável para chocolates em barra P;Tear-away display for chocolate bars S;Display de balcão;90;60;110;Cartão duplex/triplex 300-350 g
+MD-1063;E0048;frente=auto;Display destacável para sachês e amostras;Tear-away display for sachets and samples;Display de balcão;100;60;120;Cartão duplex/triplex 300-350 g
+MD-1064;E0048;frente=auto;Display destacável para chocolates e bombons;Tear-away display for chocolates and bonbons;Display de balcão;120;70;140;Cartão duplex/triplex 300-350 g
+MD-1065;E0048;frente=auto;Display destacável para cosméticos (batom, gloss);Tear-away display for cosmetics (lipstick, gloss);Display de balcão;130;80;150;Cartão duplex/triplex 300-350 g
+MD-1066;E0048;frente=auto;Display destacável para acessórios de celular;Tear-away display for phone accessories;Display de balcão;140;90;150;Cartão duplex/triplex 300-350 g
+MD-1067;E0048;frente=auto;Display destacável para esmaltes;Tear-away display for nail polish;Display de balcão;150;100;160;Cartão duplex/triplex 300-350 g
+MD-1068;E0048;frente=auto;Display destacável para pilhas e acessórios;Tear-away display for batteries and accessories;Display de balcão;160;90;180;Cartão duplex/triplex 300-350 g
+MD-1069;E0048;frente=auto;Display destacável para snacks e barras de cereal;Tear-away display for snacks and cereal bars;Display de balcão;180;90;180;Cartão duplex/triplex 300-350 g
+MD-1070;E0048;frente=auto;Display destacável para biscoitos em pacote;Tear-away display for packaged cookies;Display de balcão;200;100;200;Cartão duplex/triplex 300-350 g
+MD-1071;E0048;frente=auto;Display destacável para balcão de farmácia;Tear-away display for pharmacy counter;Display de balcão;220;120;220;Cartão duplex/triplex 300-350 g
+MD-1072;E0048;frente=60;Display destacável para chocolates (frente alta);Tear-away display for chocolates (tall front);Display de balcão;120;70;140;Cartão duplex/triplex 300-350 g
+MD-1073;E0048;frente=90;Display destacável para snacks (frente alta);Tear-away display for snacks (tall front);Display de balcão;180;90;180;Cartão duplex/triplex 300-350 g
+MD-1074;E0048;frente=30;Display destacável para chaveiros e bijuteria (frente baixa);Tear-away display for keychains and jewelry (low front);Display de balcão;100;60;120;Cartão duplex/triplex 300-350 g
+MD-1075;E0048;frente=auto;Display destacável para brigadeiros embalados;Tear-away display for wrapped truffles;Display de balcão;80;60;100;Cartão duplex/triplex 300-350 g
+MD-1076;E0048;frente=auto;Display destacável para sabonetes;Tear-away display for soaps;Display de balcão;150;80;130;Cartão duplex/triplex 300-350 g
+MD-1077;E0048;frente=auto;Display destacável para papelaria (canetas, adesivos);Tear-away display for stationery (pens, stickers);Display de balcão;250;120;200;Cartão duplex/triplex 300-350 g
+MD-1078;E0048;frente=auto;Display destacável para temperos em sachê;Tear-away display for seasoning sachets;Display de balcão;110;70;130;Cartão duplex/triplex 300-350 g
+MD-1079;E0048;frente=auto;Display destacável para fones e cabos;Tear-away display for earphones and cables;Display de balcão;170;100;170;Cartão duplex/triplex 300-350 g
+MD-1080;E0049;fixacao=4cantos;Porta gift card (cartão PVC);Gift card holder (PVC card);Envelopes;85,6;1;54;Cartão duplex/triplex 250-350 g
+MD-1081;E0049;fixacao=4cantos;Porta-cartão de visita;Business card holder;Envelopes;90;0;50;Cartão duplex/triplex 250-350 g
+MD-1082;E0049;fixacao=2cantos;Porta-cartão de visita com 2 cantos;Business card holder, 2 corners;Envelopes;90;0;50;Cartão duplex/triplex 250-350 g
+MD-1083;E0049;fixacao=4cantos;Porta vale-presente de papel;Paper gift voucher holder;Envelopes;85;0;55;Cartão duplex/triplex 250-350 g
+MD-1084;E0049;fixacao=4cantos;Porta-cartão padrão EUA 114x89 (cartão 100x75);US-size card holder 114x89;Envelopes;100;0;75;Cartão duplex/triplex 250-350 g
+MD-1085;E0049;fixacao=4cantos;Porta vale-presente A7;A7 gift voucher holder;Envelopes;105;0;74;Cartão duplex/triplex 250-350 g
+MD-1086;E0049;fixacao=4cantos;Porta vale-presente A6;A6 gift voucher holder;Envelopes;148;0;105;Cartão duplex/triplex 250-350 g
+MD-1087;E0049;fixacao=4cantos;Porta ingresso de evento;Event ticket holder;Envelopes;150;0;55;Cartão duplex/triplex 250-350 g
+MD-1088;E0049;fixacao=4cantos;Porta-cartão com lombada para kit de cartões;Card holder with spine for card set;Envelopes;85,6;4;54;Cartão duplex/triplex 250-350 g
+MD-1089;E0049;fixacao=4cantos;Porta cartão-fidelidade;Loyalty card holder;Envelopes;85,6;0;54;Cartão duplex/triplex 250-350 g
+MD-1090;E0049;fixacao=4cantos;Porta cartão de chave de hotel;Hotel key card holder;Envelopes;85,6;1;54;Cartão duplex/triplex 250-350 g
+MD-1091;E0049;fixacao=2cantos;Porta gift card econômico (2 cantos);Budget gift card holder (2 corners);Envelopes;85,6;1;54;Cartão duplex/triplex 250-350 g
+MD-1092;E0049;fixacao=4cantos;Porta cartão de agradecimento;Thank-you card holder;Envelopes;100;0;70;Cartão duplex/triplex 250-350 g
+MD-1093;E0049;fixacao=4cantos;Porta foto 3x4 / polaroid mini;Mini photo holder;Envelopes;54;0;86;Cartão duplex/triplex 250-350 g
+MD-1094;E0049;fixacao=4cantos;Porta foto instantânea;Instant photo holder;Envelopes;86;0;108;Cartão duplex/triplex 250-350 g
+MD-1095;E0049;fixacao=4cantos;Porta convite pequeno;Small invitation holder;Envelopes;120;0;85;Cartão duplex/triplex 250-350 g
+MD-1096;E0049;fixacao=4cantos;Porta cartão de crédito corporativo;Corporate card holder;Envelopes;85,6;1;54;Cartão duplex/triplex 250-350 g
+MD-1097;E0049;fixacao=4cantos;Porta cupom de desconto;Discount coupon holder;Envelopes;90;0;60;Cartão duplex/triplex 250-350 g
+MD-1098;E0049;fixacao=4cantos;Porta certificado de garantia pequeno;Small warranty card holder;Envelopes;100;0;65;Cartão duplex/triplex 250-350 g
+MD-1099;E0049;fixacao=4cantos;Porta chip/cartão SIM de loja de celular;SIM card holder (phone shop);Envelopes;85,6;1;54;Cartão duplex/triplex 250-350 g
+MD-1100;E0049;fixacao=2cantos;Porta vale-presente quadrado;Square gift voucher holder;Envelopes;80;0;80;Cartão duplex/triplex 250-350 g
+MD-1101;E0049;fixacao=4cantos;Porta gift card com lombada larga (cartão + brinde fino);Gift card holder, wide spine;Envelopes;85,6;3;54;Cartão duplex/triplex 250-350 g
+MD-1102;E0050;visor=nao;Caixa long neck 355 ml;Long neck bottle box 355 ml;Formatos especiais;62;62;230;Cartão triplex 350 g
+MD-1103;E0050;visor=nao;Caixa garrafa de vinho 750 ml (Bordeaux);Wine bottle box 750 ml (Bordeaux);Formatos especiais;80;80;305;Cartão triplex 400-450 g ou micro-ondulado E
+MD-1104;E0050;visor=nao;Caixa garrafa de espumante 750 ml;Sparkling wine bottle box 750 ml;Formatos especiais;94;94;315;Cartão triplex 400-450 g ou micro-ondulado E
+MD-1105;E0050;visor=nao;Caixa garrafa de cachaça 700 ml;Cachaça bottle box 700 ml;Formatos especiais;82;82;290;Cartão triplex 350 g
+MD-1106;E0050;visor=nao;Caixa garrafa de azeite 500 ml;Olive oil bottle box 500 ml;Formatos especiais;62;62;265;Cartão triplex 350 g
+MD-1107;E0050;visor=nao;Caixa garrafa de azeite 250 ml;Olive oil bottle box 250 ml;Formatos especiais;52;52;215;Cartão triplex 350 g
+MD-1108;E0050;visor=nao;Caixa garrafa de licor 375 ml;Liqueur bottle box 375 ml;Formatos especiais;68;68;230;Cartão triplex 350 g
+MD-1109;E0050;visor=nao;Caixa cerveja artesanal 600 ml;Craft beer bottle box 600 ml;Formatos especiais;80;80;295;Cartão triplex 350 g
+MD-1110;E0050;visor=nao;Caixa garrafa de vinho Borgonha 750 ml;Burgundy wine bottle box 750 ml;Formatos especiais;86;86;300;Cartão triplex 400-450 g ou micro-ondulado E
+MD-1111;E0050;visor=nao;Caixa padrão de mercado 102x102x381;Market standard wine box 102x102x381;Formatos especiais;102;102;381;Cartão triplex 400-450 g ou micro-ondulado E
+MD-1112;E0050;visor=nao;Caixa garrafa de gin 750 ml;Gin bottle box 750 ml;Formatos especiais;90;90;300;Cartão triplex 400-450 g ou micro-ondulado E
+MD-1113;E0050;visor=nao;Caixa garrafa de whisky 1 L;Whisky bottle box 1 L;Formatos especiais;96;96;320;Cartão triplex 400-450 g ou micro-ondulado E
+MD-1114;E0050;visor=nao;Caixa garrafinha de cachaça 160 ml;Mini cachaça bottle box 160 ml;Formatos especiais;52;52;175;Cartão triplex 350 g
+MD-1115;E0050;visor=nao;Caixa garrafa de suco 300 ml;Juice bottle box 300 ml;Formatos especiais;62;62;200;Cartão triplex 350 g
+MD-1116;E0050;visor=nao;Caixa garrafa de kombucha 500 ml;Kombucha bottle box 500 ml;Formatos especiais;72;72;240;Cartão triplex 350 g
+MD-1117;E0050;visor=nao;Caixa garrafa de vinho do Porto 500 ml;Port wine bottle box 500 ml;Formatos especiais;72;72;280;Cartão triplex 350 g
+MD-1118;E0050;visor=redondo;Caixa com visor redondo, garrafa de vinho 750 ml (Bordeaux);Wine bottle box with round window 750 ml (Bordeaux);Formatos especiais;80;80;305;Cartão triplex 400-450 g ou micro-ondulado E
+MD-1119;E0050;visor=redondo;Caixa com visor redondo, garrafa de espumante 750 ml;Sparkling wine bottle box with round window 750 ml;Formatos especiais;94;94;315;Cartão triplex 400-450 g ou micro-ondulado E
+MD-1120;E0050;visor=redondo;Caixa com visor redondo, garrafa de cachaça 700 ml;Cachaça bottle box with round window 700 ml;Formatos especiais;82;82;290;Cartão triplex 350 g
+MD-1121;E0050;visor=redondo;Caixa com visor redondo, garrafa de azeite 500 ml;Olive oil bottle box with round window 500 ml;Formatos especiais;62;62;265;Cartão triplex 350 g
+MD-1122;E0050;visor=redondo;Caixa com visor redondo, cerveja artesanal 600 ml;Craft beer bottle box with round window 600 ml;Formatos especiais;80;80;295;Cartão triplex 350 g
+MD-1123;E0050;visor=redondo;Caixa com visor redondo, garrafa de gin 750 ml;Gin bottle box with round window 750 ml;Formatos especiais;90;90;300;Cartão triplex 400-450 g ou micro-ondulado E
+MD-1124;E0051;fundo=encaixado;Caixa milk lembrancinha P, fundo encaixado;Milk carton box party favor S, tuck bottom;Formatos especiais;50;50;80;Cartão triplex 300-350 g
+MD-1125;E0051;fundo=encaixado;Caixa milk docinhos (6 brigadeiros), fundo encaixado;Milk carton box sweets (6 brigadeiros), tuck bottom;Formatos especiais;55;55;95;Cartão triplex 300-350 g
+MD-1126;E0051;fundo=encaixado;Caixa milk festa infantil M, fundo encaixado;Milk carton box kids party M, tuck bottom;Formatos especiais;60;60;100;Cartão triplex 300-350 g
+MD-1127;E0051;fundo=encaixado;Caixa milk festa M, fundo encaixado;Milk carton box party M, tuck bottom;Formatos especiais;65;65;110;Cartão triplex 300-350 g
+MD-1128;E0051;fundo=encaixado;Caixa milk kit pipoca/guloseimas, fundo encaixado;Milk carton box popcorn/treats kit, tuck bottom;Formatos especiais;65;65;130;Cartão triplex 300-350 g
+MD-1129;E0051;fundo=encaixado;Caixa milk chocolate e balas, fundo encaixado;Milk carton box chocolates and candies, tuck bottom;Formatos especiais;68;68;130;Cartão triplex 300-350 g
+MD-1130;E0051;fundo=encaixado;Caixa milk retangular para cartão, fundo encaixado;Milk carton box rectangular for gift card, tuck bottom;Formatos especiais;70;50;110;Cartão triplex 300-350 g
+MD-1131;E0051;fundo=encaixado;Caixa milk retangular confeitos, fundo encaixado;Milk carton box rectangular sprinkles, tuck bottom;Formatos especiais;80;55;120;Cartão triplex 300-350 g
+MD-1132;E0051;fundo=encaixado;Caixa milk mini milk de mesa, fundo encaixado;Milk carton box mini table milk box, tuck bottom;Formatos especiais;48;48;65;Cartão triplex 300-350 g
+MD-1133;E0051;fundo=encaixado;Caixa milk cupcake único, fundo encaixado;Milk carton box single cupcake, tuck bottom;Formatos especiais;60;60;90;Cartão triplex 300-350 g
+MD-1134;E0051;fundo=encaixado;Caixa milk pirulitos, fundo encaixado;Milk carton box lollipops, tuck bottom;Formatos especiais;50;50;120;Cartão triplex 300-350 g
+MD-1135;E0051;fundo=automatico;Caixa milk lembrancinha P, fundo automático;Milk carton box party favor S, crash lock bottom;Formatos especiais;50;50;80;Cartão triplex 300-350 g
+MD-1136;E0051;fundo=automatico;Caixa milk docinhos (6 brigadeiros), fundo automático;Milk carton box sweets (6 brigadeiros), crash lock bottom;Formatos especiais;55;55;95;Cartão triplex 300-350 g
+MD-1137;E0051;fundo=automatico;Caixa milk festa infantil M, fundo automático;Milk carton box kids party M, crash lock bottom;Formatos especiais;60;60;100;Cartão triplex 300-350 g
+MD-1138;E0051;fundo=automatico;Caixa milk festa M, fundo automático;Milk carton box party M, crash lock bottom;Formatos especiais;65;65;110;Cartão triplex 300-350 g
+MD-1139;E0051;fundo=automatico;Caixa milk kit pipoca/guloseimas, fundo automático;Milk carton box popcorn/treats kit, crash lock bottom;Formatos especiais;65;65;130;Cartão triplex 300-350 g
+MD-1140;E0051;fundo=automatico;Caixa milk chocolate e balas, fundo automático;Milk carton box chocolates and candies, crash lock bottom;Formatos especiais;68;68;130;Cartão triplex 300-350 g
+MD-1141;E0051;fundo=automatico;Caixa milk retangular para cartão, fundo automático;Milk carton box rectangular for gift card, crash lock bottom;Formatos especiais;70;50;110;Cartão triplex 300-350 g
+MD-1142;E0051;fundo=automatico;Caixa milk retangular confeitos, fundo automático;Milk carton box rectangular sprinkles, crash lock bottom;Formatos especiais;80;55;120;Cartão triplex 300-350 g
+MD-1143;E0051;fundo=automatico;Caixa milk mini milk de mesa, fundo automático;Milk carton box mini table milk box, crash lock bottom;Formatos especiais;48;48;65;Cartão triplex 300-350 g
+MD-1144;E0051;fundo=automatico;Caixa milk cupcake único, fundo automático;Milk carton box single cupcake, crash lock bottom;Formatos especiais;60;60;90;Cartão triplex 300-350 g
+MD-1145;E0051;fundo=automatico;Caixa milk pirulitos, fundo automático;Milk carton box lollipops, crash lock bottom;Formatos especiais;50;50;120;Cartão triplex 300-350 g
+MD-1146;E0052;borda=petala; inclinacao=20;Forminha 4 pétalas para brigadeiro;Candy cup 4 petals for brigadeiro;Alimentos;25;25;16;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1147;E0052;borda=petala; inclinacao=20;Forminha 4 pétalas para brigadeiro gourmet;Candy cup 4 petals for gourmet brigadeiro;Alimentos;28;28;18;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1148;E0052;borda=petala; inclinacao=20;Forminha 4 pétalas para doce fino;Candy cup 4 petals for fine sweet;Alimentos;30;30;20;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1149;E0052;borda=petala; inclinacao=20;Forminha 4 pétalas para trufa;Candy cup 4 petals for truffle;Alimentos;32;32;20;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1150;E0052;borda=petala; inclinacao=20;Forminha 4 pétalas para camafeu / bombom grande;Candy cup 4 petals for large bonbon;Alimentos;38;38;22;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1151;E0052;borda=petala; inclinacao=20;Forminha 4 pétalas para pão de mel mini;Candy cup 4 petals for mini honey cake;Alimentos;45;45;24;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1152;E0052;borda=petala; inclinacao=20;Forminha 4 pétalas para docinho retangular (barra);Candy cup 4 petals for rectangular sweet (bar);Alimentos;40;25;18;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1153;E0052;borda=petala; inclinacao=20;Forminha 4 pétalas para macaron;Candy cup 4 petals for macaron;Alimentos;40;40;20;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1154;E0052;borda=reta; inclinacao=20;Forminha borda reta para brigadeiro;Candy cup straight rim for brigadeiro;Alimentos;25;25;16;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1155;E0052;borda=reta; inclinacao=20;Forminha borda reta para brigadeiro gourmet;Candy cup straight rim for gourmet brigadeiro;Alimentos;28;28;18;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1156;E0052;borda=reta; inclinacao=20;Forminha borda reta para doce fino;Candy cup straight rim for fine sweet;Alimentos;30;30;20;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1157;E0052;borda=reta; inclinacao=20;Forminha borda reta para trufa;Candy cup straight rim for truffle;Alimentos;32;32;20;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1158;E0052;borda=reta; inclinacao=20;Forminha borda reta para camafeu / bombom grande;Candy cup straight rim for large bonbon;Alimentos;38;38;22;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1159;E0052;borda=reta; inclinacao=20;Forminha borda reta para pão de mel mini;Candy cup straight rim for mini honey cake;Alimentos;45;45;24;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1160;E0052;borda=reta; inclinacao=20;Forminha borda reta para docinho retangular (barra);Candy cup straight rim for rectangular sweet (bar);Alimentos;40;25;18;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1161;E0052;borda=reta; inclinacao=20;Forminha borda reta para macaron;Candy cup straight rim for macaron;Alimentos;40;40;20;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1162;E0052;borda=petala; inclinacao=10;Forminha 4 pétalas parede mais em pé (10°) para brigadeiro;Candy cup 4 petals steeper wall (10°) for brigadeiro;Alimentos;25;25;16;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1163;E0052;borda=petala; inclinacao=10;Forminha 4 pétalas parede mais em pé (10°) para brigadeiro gourmet;Candy cup 4 petals steeper wall (10°) for gourmet brigadeiro;Alimentos;28;28;18;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1164;E0052;borda=petala; inclinacao=10;Forminha 4 pétalas parede mais em pé (10°) para doce fino;Candy cup 4 petals steeper wall (10°) for fine sweet;Alimentos;30;30;20;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1165;E0052;borda=petala; inclinacao=10;Forminha 4 pétalas parede mais em pé (10°) para trufa;Candy cup 4 petals steeper wall (10°) for truffle;Alimentos;32;32;20;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1166;E0052;borda=petala; inclinacao=10;Forminha 4 pétalas parede mais em pé (10°) para camafeu / bombom grande;Candy cup 4 petals steeper wall (10°) for large bonbon;Alimentos;38;38;22;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1167;E0052;borda=petala; inclinacao=10;Forminha 4 pétalas parede mais em pé (10°) para pão de mel mini;Candy cup 4 petals steeper wall (10°) for mini honey cake;Alimentos;45;45;24;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1168;E0052;borda=petala; inclinacao=10;Forminha 4 pétalas parede mais em pé (10°) para docinho retangular (barra);Candy cup 4 petals steeper wall (10°) for rectangular sweet (bar);Alimentos;40;25;18;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1169;E0052;borda=petala; inclinacao=10;Forminha 4 pétalas parede mais em pé (10°) para macaron;Candy cup 4 petals steeper wall (10°) for macaron;Alimentos;40;40;20;Papel couchê 150-180 g ou cartão 240-250 g (próprio p/ alimento)
+MD-1170;E0053;n=3;Pirâmide triangular para bombom;Triangular pyramid box for a chocolate bonbon;Formatos especiais;60;60;70;Cartão duplex/triplex 300-350 g
+MD-1171;E0053;n=3;Pirâmide triangular para lembrancinha de festa;Triangular pyramid box for a party favor;Formatos especiais;50;50;60;Cartão duplex/triplex 300-350 g
+MD-1172;E0053;n=3;Pirâmide triangular para 3 brigadeiros;Triangular pyramid box for 3 brigadeiros;Formatos especiais;80;80;100;Cartão duplex/triplex 300-350 g
+MD-1173;E0053;n=3;Pirâmide triangular de presente M;Triangular pyramid gift box M;Formatos especiais;110;110;140;Cartão duplex/triplex 300-350 g
+MD-1174;E0053;n=3;Pirâmide triangular para sabonete artesanal;Triangular pyramid box for handmade soap;Formatos especiais;70;70;80;Cartão duplex/triplex 300-350 g
+MD-1175;E0053;n=3;Pirâmide triangular para vela aromática;Triangular pyramid box for scented candle;Formatos especiais;100;100;90;Cartão duplex/triplex 300-350 g
+MD-1176;E0053;n=3;Pirâmide triangular de presente G;Triangular pyramid gift box L;Formatos especiais;140;140;180;Cartão duplex/triplex 300-350 g
+MD-1177;E0053;n=5;Pirâmide pentagonal para bombom;Pentagonal pyramid box for a chocolate bonbon;Formatos especiais;60;60;70;Cartão duplex/triplex 300-350 g
+MD-1178;E0053;n=5;Pirâmide pentagonal para joia/bijuteria;Pentagonal pyramid box for jewelry;Formatos especiais;80;80;100;Cartão duplex/triplex 300-350 g
+MD-1179;E0053;n=5;Pirâmide pentagonal de presente M;Pentagonal pyramid gift box M;Formatos especiais;110;110;140;Cartão duplex/triplex 300-350 g
+MD-1180;E0053;n=5;Pirâmide pentagonal baixa para doces finos;Low pentagonal pyramid box for fine sweets;Formatos especiais;70;70;60;Cartão duplex/triplex 300-350 g
+MD-1181;E0053;n=5;Pirâmide pentagonal de presente G;Pentagonal pyramid gift box L;Formatos especiais;140;140;160;Cartão duplex/triplex 300-350 g
+MD-1182;E0053;n=6;Pirâmide hexagonal para bombom;Hexagonal pyramid box for a chocolate bonbon;Formatos especiais;60;60;70;Cartão duplex/triplex 300-350 g
+MD-1183;E0053;n=6;Pirâmide hexagonal para lembrancinha de batizado;Hexagonal pyramid box for a christening favor;Formatos especiais;80;80;100;Cartão duplex/triplex 300-350 g
+MD-1184;E0053;n=6;Pirâmide hexagonal para cupcake;Hexagonal pyramid box for a cupcake;Formatos especiais;100;100;80;Cartão duplex/triplex 300-350 g
+MD-1185;E0053;n=6;Pirâmide hexagonal de presente M;Hexagonal pyramid gift box M;Formatos especiais;110;110;140;Cartão duplex/triplex 300-350 g
+MD-1186;E0053;n=6;Pirâmide hexagonal de presente G;Hexagonal pyramid gift box L;Formatos especiais;140;140;180;Cartão duplex/triplex 300-350 g
+MD-1187;E0053;n=6;Pirâmide hexagonal para ovo de Páscoa pequeno (150 g);Hexagonal pyramid box for a small Easter egg (150 g);Formatos especiais;90;90;120;Cartão duplex/triplex 300-350 g
+MD-1188;E0053;n=8;Pirâmide octogonal para bombom;Octagonal pyramid box for a chocolate bonbon;Formatos especiais;80;80;100;Cartão duplex/triplex 300-350 g
+MD-1189;E0053;n=8;Pirâmide octogonal para doce de festa;Octagonal pyramid box for a party sweet;Formatos especiais;100;100;80;Cartão duplex/triplex 300-350 g
+MD-1190;E0053;n=8;Pirâmide octogonal de presente M;Octagonal pyramid gift box M;Formatos especiais;110;110;140;Cartão duplex/triplex 300-350 g
+MD-1191;E0053;n=8;Pirâmide octogonal de presente G;Octagonal pyramid gift box L;Formatos especiais;140;140;180;Cartão duplex/triplex 300-350 g
+MD-1192;E0053;n=8;Pirâmide octogonal para enfeite de Natal;Octagonal pyramid box for a Christmas ornament;Formatos especiais;120;120;100;Cartão duplex/triplex 300-350 g
+MD-1193;E0053;n=3;Pirâmide triangular alta para pirulito de chocolate;Tall triangular pyramid box for chocolate lollipop;Formatos especiais;90;90;150;Cartão duplex/triplex 300-350 g
