@@ -1,0 +1,12 @@
+Rodada 2 da banca (lote 27b): pareceres dos outros e correções já aplicadas. Responda em até ~150 palavras por estrutura: concorda/discorda/muda de veredito e solução final (APROVO/REPROVO). Arquivos regenerados em /home/claude/Molderto/exemplos/ (E0041_*, E0042_*); teste automático OK.
+
+PARECERES RODADA 1
+- VINCO: E0041 APROVO (melhorias: aba começa 5 mm abaixo da boca mas o texto diz "alinhar a borda"; fresta de 5 mm no pé dos cantos, vaza manteiga; cola sobre PE). E0042 APROVO (geometria confere; produto não cabe em CxLxA, mostrar "cabe até"; nota de trinca na dobra lateral; sem verniz na faixa de cola).
+- CORTE: E0041 APROVO (melhorias: alívio Ø1,5 no canto do fundo; arcos facetados das pontas das abas; avisar base de corte 30x60). E0042 APROVO (alívio Ø3 no limite p/ lâmina 2 pt e plotter -> R2; janela deslocada 9,7 mm -> centralizar; pontas convexas de 60° das lentes sem raio).
+- ARTE: E0041 APROVO (melhorias: declarar area_logo abaixo do arco; ids PE="Parede direita"/PD="Parede esquerda" confusos). E0042 REPROVO só na janela=sim [BLOQUEIA]: area_logo nulo e logo espremida numa tira de ~25 mm por causa da janela deslocada.
+- INVESTIGADOR: ambas estruturas comuns de mercado (pode fazer igual), tecnicamente IGUAL/MELHOR que o Pacdora (lente exata, alívio, janela paramétrica; inclinação 5–15° e frente reta/recortada). FALTA: copo sem cola/com trava, fundo travado p/ copos grandes, travesseiro com alça e com aba de trava, janela coração/oval/círculo, presets com nome de uso, mockup 3D com arte, DXF.
+
+CORREÇÕES APLICADAS
+- E0041: area_logo declarada (faixa abaixo do arco; parede inteira na boca reta); texto de montagem corrigido (aba começa 5 mm abaixo da boca, alinhar as bordas das paredes) + nota "cartão com PE: hot-melt/fita dupla face, área de cola sem verniz; não indicado para líquidos".
+- E0042: alívio passou para R2 (Ø4); janela centralizada; area_logo declarada (faixa entre janela e borda livre / faixa central sem janela); parâmetro e texto "produto cabe até" (100x60x20 -> 90x43x10; 160x90x30 -> 145x65x15; 220x120x40 -> 200x87x20); nota sem verniz e evitar chapado escuro na dobra lateral.
+- NÃO aplicado (fica como ideia, pede mexer na biblioteca já aprovada da E0039/E0040): alívio no canto do fundo, aba até 2 mm do pé, arcos com mais segmentos, troca de ids PE/PD; R1 nas pontas das lentes; variações do investigador (vão para a fila). Discorde se algum destes for bloqueante.
