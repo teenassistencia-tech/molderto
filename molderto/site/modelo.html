@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faca de embalagem – Molderto</title>
+<meta name="description" content="Faca (dieline) de embalagem com medidas ajustáveis. Baixe em SVG e PDF, escala 1:1.">
+
+<meta property="og:title" content="Faca de embalagem – Molderto">
+<meta property="og:description" content="Faca (dieline) de embalagem com medidas ajustáveis. Baixe em SVG e PDF, escala 1:1.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://molderto.com/modelo">
+<meta property="og:image" content="https://molderto.com/img/og.png">
+<meta name="theme-color" content="#F5F2EC">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=2026-11-27h">
+<script src="/config.js?v=2026-11-27h"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="wrap">
+<a class="logo" href="/" aria-label="Molderto – início"><span>MOLDER<b>TO</b></span><i></i></a>
+<button class="burguer" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="menu" id="menu" aria-label="Principal"><a href="/">Início</a><a href="/catalogo" aria-current="page">Catálogo</a><a href="/sob-medida">Sob medida</a><a href="/precos">Preços</a><a href="/contato">Contato</a><span class="idiomas"><a href="/modelo" hreflang="pt-BR" aria-current="true">PT</a><a href="/en/" hreflang="en" lang="en">EN</a><a href="/es/" hreflang="es" lang="es">ES</a></span><a class="cta" data-assinar href="/assinar">Assinar</a></nav>
+</div></header>
+<main id="conteudo">
+
+<div class="wrap">
+<div class="migalha"><a href="/catalogo">Catálogo</a> › <a id="m-cat" href="/catalogo">…</a> › <span id="m-nome">…</span></div>
+<div class="titulo-modelo" style="margin-top:10px"><h1 id="t-nome">Carregando…</h1><p class="muted" id="t-sub" style="margin:0"></p></div>
+<div class="modelo">
+<div class="palco">
+<div class="palco-topo"><span class="leg"><span><i class="c"></i>Corte</span> &nbsp; <span><i class="v"></i>Vinco</span> &nbsp; <span><i class="g"></i>Cola</span></span><div class="vistas" role="group" aria-label="Tipo de vista"><button type="button" id="v-faca" aria-pressed="true">Faca</button><button type="button" id="v-3d" aria-pressed="false">3D</button></div><button class="btn btn-esc bt-pdf" type="button" id="bt-pdf" disabled>Baixar PDF</button></div>
+<div class="desenho" id="desenho"><div class="svgbox" id="svgbox"></div>
+<canvas class="c3d" id="c3d" hidden role="img" aria-label="Prévia 3D da caixa dobrada"></canvas>
+<div class="ctl3d" id="ctl3d" hidden><label for="r3d">Dobrar</label><input type="range" id="r3d" min="0" max="100" value="100"><span class="muted" title="Prévia simplificada, sem espessura">Arraste para girar</span></div>
+<div class="zoom"><button type="button" id="z-mais" aria-label="Aproximar">+</button><button type="button" id="z-menos" aria-label="Afastar">−</button><button type="button" id="z-0" aria-label="Ver tudo" style="font-size:15px">⤢</button></div>
+<div class="selo-erro" id="selo-erro" hidden>Medida inválida – veja o aviso</div>
+<div class="carregando" id="carregando"><div><div class="giro"></div><span id="carr-msg">Preparando o gerador…</span></div></div>
+</div></div>
+<div class="painel">
+<form class="caixa" id="form-medidas" novalidate>
+<h3 style="margin-bottom:12px">Medidas internas</h3>
+<div class="linha3">
+<div class="campo"><label for="f-C">C (mm)</label><input id="f-C" inputmode="decimal" type="text" autocomplete="off"></div>
+<div class="campo" id="campo-L"><label for="f-L">L (mm)</label><input id="f-L" inputmode="decimal" type="text" autocomplete="off"></div>
+<div class="campo"><label for="f-A">A (mm)</label><input id="f-A" inputmode="decimal" type="text" autocomplete="off"></div>
+</div>
+<p class="muted pequeno" id="rot-dica" style="margin:-6px 0 12px"></p>
+<div class="campo"><label for="f-t">Espessura do material (mm)</label><input id="f-t" inputmode="decimal" type="text" autocomplete="off"><p class="muted pequeno" id="t-dica" style="margin:6px 0 0"></p></div>
+<div id="variacoes"></div>
+<button class="btn btn-esc" type="submit" style="width:100%">Desenhar faca</button>
+</form>
+<div class="erro" id="erro" role="alert" hidden></div>
+<div class="caixa">
+<div class="baixar2"><button class="btn btn-sec" id="b-pdf" type="button" disabled>Baixar PDF</button><button class="btn btn-sec" id="b-svg" type="button" disabled>Baixar SVG</button></div>
+<p class="selo-gratis" style="margin:8px 0 12px">Grátis, com marca d'água “molderto.com – versão gratuita”, para prova e avaliação. A marca fica numa camada própria (“Marca”), separada do corte e do vinco.</p>
+<a class="btn btn-pri" data-assinar data-assinar-longo href="/assinar" style="width:100%">Assinar R$ 29,90/mês – baixar sem marca d'água</a>
+</div>
+<div class="caixa info"><h3>Detalhes</h3><dl id="info"><dt>Material sugerido</dt><dd id="m-mat"></dd></dl><p class="muted pequeno" style="margin:10px 0 0">Escala 1:1 (1 unidade = 1 mm). Imprima ou corte em 100%. Confira a medida com uma prova antes da produção.</p></div>
+<div class="caixa montagem"><h3>Montagem</h3><ol id="montagem"></ol></div>
+<p class="muted pequeno">Precisa de outra estrutura? <a href="/sob-medida">Peça sob medida</a>.</p>
+</div>
+</div>
+</div>
+<div class="barra-cel" id="barra-cel"><a class="btn btn-sec" href="#form-medidas" id="bc-med">Medidas</a><button class="btn btn-esc" type="button" id="bc-pdf" disabled>Baixar PDF</button></div>
+
+</main>
+<footer class="rodape"><div class="wrap">
+<div><a class="logo" href="/" style="font-size:18px"><span>MOLDER<b>TO</b></span><i></i></a>
+<p style="margin-top:12px">Facas (dielines) de embalagem com medidas ajustáveis, prontas para a gráfica e para a plotter de recorte.</p>
+<p class="pequeno muted">© <span id="ano">2026</span> Molderto · molderto.com</p></div>
+<div><strong>Site</strong><ul><li><a href="/catalogo">Catálogo</a></li><li><a href="/facas/tampa-encaixada">Facas de tampa encaixada</a></li><li><a href="/facas/caixas-de-envio">Caixas de envio</a></li><li><a href="/facas/papelao-ondulado">Papelão ondulado</a></li><li><a href="/sob-medida">Sob medida</a></li><li><a href="/precos">Preços</a></li><li><a href="/assinar">Assinar</a></li></ul></div>
+<div><strong>Ajuda</strong><ul><li><a href="/contato">Contato</a></li><li><a data-email href="mailto:contato@molderto.com">contato@molderto.com</a></li><li><a href="/termos">Termos de uso</a></li><li><a href="/privacidade">Privacidade</a></li></ul></div>
+</div></footer>
+<script src="/assets/site.js?v=2026-11-27h" defer></script><script src="/assets/previa3d.js?v=2026-11-27h" defer></script><script src="/assets/modelo.js?v=2026-11-27h" defer></script>
+</body>
+</html>

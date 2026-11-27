@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assinar – Molderto</title>
+<meta name="description" content="Assinatura Molderto R$ 29,90/mês: baixe as facas sem marca d&#x27;água. Entre na lista de assinantes fundadores.">
+<link rel="canonical" href="https://molderto.com/assinar">
+<meta property="og:title" content="Assinar – Molderto">
+<meta property="og:description" content="Assinatura Molderto R$ 29,90/mês: baixe as facas sem marca d&#x27;água. Entre na lista de assinantes fundadores.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://molderto.com/assinar">
+<meta property="og:image" content="https://molderto.com/img/og.png">
+<meta name="theme-color" content="#F5F2EC">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=2026-11-26b">
+<script src="/config.js?v=2026-11-26b"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="wrap">
+<a class="logo" href="/" aria-label="Molderto – início"><span>MOLDER<b>TO</b></span><i></i></a>
+<button class="burguer" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="menu" id="menu" aria-label="Principal"><a href="/">Início</a><a href="/catalogo">Catálogo</a><a href="/sob-medida">Sob medida</a><a href="/precos">Preços</a><a href="/contato">Contato</a><a class="cta" data-assinar href="/assinar">Assinar</a></nav>
+</div></header>
+<main id="conteudo">
+
+<section style="padding-top:32px"><div class="wrap" style="max-width:720px">
+<span class="etiqueta">Lançamento</span>
+<h1>Assinatura Molderto</h1>
+<p class="sub">R$ 29,90 por mês para baixar todas as facas sem marca d'água, em SVG e PDF, e pedir facas sob medida por R$ 5,00.</p>
+<div class="aviso" style="margin:18px 0">O pagamento online está sendo ativado nestes dias. Entre na lista de assinantes fundadores: você recebe o link de pagamento por e-mail assim que estiver pronto, antes de todo mundo.</div>
+<form class="caixa" id="f-fund">
+<div class="campo"><label for="fn">Seu nome</label><input id="fn" required autocomplete="name"></div>
+<div class="campo"><label for="fe">Seu e-mail</label><input id="fe" type="email" required autocomplete="email"></div>
+<div class="campo"><label for="fu">Para que vai usar? (opcional)</label><input id="fu" placeholder="gráfica, papelaria personalizada, loja, design…"></div>
+<button class="btn btn-pri" type="submit" style="width:100%">Entrar na lista pelo e-mail</button>
+<p class="muted pequeno" style="margin:10px 0 0">Abre o seu aplicativo de e-mail com a mensagem pronta para <span data-email></span>. É só enviar.</p>
+</form>
+<div class="ok" id="fund-ok" hidden style="margin-top:14px">Pronto! Se o seu e-mail não abriu, envie uma mensagem para <a data-email href="mailto:contato@molderto.com">contato@molderto.com</a> com o assunto “Lista de assinantes fundadores”.</div>
+</div></section>
+<script>
+document.getElementById('f-fund').addEventListener('submit', function (e) {
+  e.preventDefault();
+  if (!this.reportValidity()) return;
+  var n = document.getElementById('fn').value.trim(), m = document.getElementById('fe').value.trim(), u = document.getElementById('fu').value.trim();
+  location.href = mtMailto('Lista de assinantes fundadores – Molderto', 'Olá! Quero entrar na lista de assinantes fundadores do Molderto (R$ 29,90/mês).\n\nNome: ' + n + '\nE-mail: ' + m + (u ? '\nUso: ' + u : '') + '\n');
+  document.getElementById('fund-ok').hidden = false;
+});
+</script>
+
+</main>
+<footer class="rodape"><div class="wrap">
+<div><a class="logo" href="/" style="font-size:18px"><span>MOLDER<b>TO</b></span><i></i></a>
+<p style="margin-top:12px">Facas (dielines) de embalagem com medidas ajustáveis, prontas para a gráfica e para a plotter de recorte.</p>
+<p class="pequeno muted">© <span id="ano">2026</span> Molderto · molderto.com</p></div>
+<div><strong>Site</strong><ul><li><a href="/catalogo">Catálogo</a></li><li><a href="/sob-medida">Sob medida</a></li><li><a href="/precos">Preços</a></li><li><a href="/assinar">Assinar</a></li></ul></div>
+<div><strong>Ajuda</strong><ul><li><a href="/contato">Contato</a></li><li><a data-email href="mailto:contato@molderto.com">contato@molderto.com</a></li><li><a href="/termos">Termos de uso</a></li><li><a href="/privacidade">Privacidade</a></li></ul></div>
+</div></footer>
+<script src="/assets/site.js?v=2026-11-26b" defer></script>
+</body>
+</html>
