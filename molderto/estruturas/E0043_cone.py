@@ -89,7 +89,9 @@ def build(C, L, A, t=0.35, boca='reta'):
     dth = (wl / 2) / r1
     alogo = [(R(rr * math.cos(thc + sgn * dth * (r0 / r1 if rr == r0 else 1))), R(rr * math.sin(thc + sgn * dth * (r0 / r1 if rr == r0 else 1))))
              for rr, sgn in ((r0, -1), (r1, -1), (r1, 1), (r0, 1))]
-    pc.art.append({'panel': 'CONE', 'up3d': up, 'principal': True, 'area_logo': alogo,
+    face_vis = Polygon(pts).difference(over_p.buffer(0.01)).buffer(0)   # (28/11, revisao geral - arte) face visivel = setor sem a faixa de sobreposicao (fica por dentro)
+    if face_vis.geom_type != 'Polygon': face_vis = max(face_vis.geoms, key=lambda q: q.area)
+    pc.art.append({'panel': 'CONE', 'up3d': up, 'principal': True, 'area_logo': alogo, 'poligono': [(R(x), R(y)) for x, y in face_vis.exterior.coords[:-1]],
                    'nota': 'superficie conica: a arte e um setor (desenhar em arco); para_cima = direcao da ponta para a boca na frente; logo na frente (lado oposto a costura)'})
     pc.box = {'bbox': (-s, s, -s, s, 0, A), 'faces': [], 'teste_curvo': _teste_cone(C, A, t, Rb, s, sa, ca, TH, tho, D, h)}
     pc.checks += [('geratriz = raiz(A^2 + R^2)', s, math.hypot(A, Rb), 0.01),

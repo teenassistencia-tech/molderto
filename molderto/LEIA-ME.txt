@@ -1,0 +1,294 @@
+﻿MOLDERTO (molderto.com / molderto.com.br) - biblioteca de estruturas (facas parametricas)
+Iniciada em 25/11/2026. Dono: Paulo (Teen Assistencia). Trabalho de madrugada feito pelo Claude.
+
+CONTAS E DOMINIOS (sem senhas aqui, nunca)
+- molderto.com.br: Registro.br, conta do Paulo (CPF do Paulo, e-mail faccionblink.cripto@gmail.com).
+  Pedido 32733435, pago em 25/11/2026 (pedido de pagamento 48378944, R$ 40,00, plano 1 ano).
+  Login do registro.br: codigo de usuario PABFA30.
+- molderto.com: Cloudflare, conta com o e-mail teenassistencia@gmail.com.
+  Registrado e pago em 25/11/2026 (US$ 11,17/ano, renovacao automatica ligada, vence 25/11/2027).
+- E-mail do site: contato@molderto.com = caixa no Zoho Mail (plano gratis), criada 25/11/2026.
+  Conta Zoho cadastrada com teenassistencia@gmail.com (organizacao "Molderto"). Envia e recebe como contato@.
+  Webmail: mail.zoho.com | Admin: mailadmin.zoho.com
+  DNS na Cloudflare: MX mx/mx2/mx3.zoho.com, SPF zohomail.com, DKIM seletor zmail (verificado).
+  (O Zoho da SOS Abrigos e OUTRA conta - nunca misturar.)
+  NAVEGADORES: Zoho do MOLDERTO = navegador do app do Claude (painel lateral).
+               Zoho da SOS = Chrome. Assim os dois ficam logados ao mesmo tempo.
+
+BANCA (4 agentes que revisam cada faca e cada layout do site)
+- Vinco, Corte, Arte e o INVESTIGADOR DO PACDORA (pedido do Paulo, 25/11).
+- O investigador compara o nosso layout (faca ou tela do site) com o equivalente publico do pacdora.com e diz:
+  se ficou igual/melhor e o que falta para ficar igual ou melhor.
+- Regra do Paulo (25/11): caixa comum de mercado (FEFCO, ECMA, tampa encaixada, mailer, sacola...) e livre:
+  fazemos a MESMA estrutura que o Pacdora tem. Nao baixamos nem republicamos os arquivos, imagens,
+  3D ou textos deles (sao conteudo deles); cada faca sai do nosso gerador. Desenho criativo exclusivo
+  deles (formato inventado, com nome proprio) ganha uma versao nossa diferente.
+- Vale tambem para as telas do site: toda vez que o Claude mexer no layout, o investigador compara antes de mostrar ao Paulo.
+
+PEDIDO SOB MEDIDA POR E-MAIL (regra do Paulo)
+- Sempre pedir ao cliente o maximo de detalhe: o que vai dentro (produto e medidas do produto),
+  medidas internas desejadas (C x L x A em mm), material/gramatura, quantidade, se tera impressao,
+  fotos ou links de uma embalagem parecida, fotos do produto com uma regua/fita metrica, como fecha
+  (tampa, aba, ima, fita), se precisa de visor, alca, divisoria ou berco, e prazo.
+- Se algo ficar confuso, PERGUNTAR antes de fazer. Nunca adivinhar medida.
+- Toda resposta ao cliente so sai com o OK do Paulo.
+
+Cada estrutura = um gerador Python (E0001_..., E0002_...) que recebe medidas (C x L x A em mm, espessura do material)
+e gera a faca planificada em escala 1:1:
+- PDF (impressao/grafica) e SVG (corte) com:
+  corte: linha continua CMYK 0/100/100/0, 0,2 mm (padrao do Paulo)
+  vinco: tracejado CMYK 100/0/0/0, 0,2 mm
+  cola: area verde clara
+- JSON com os paineis, as dobras (para o 3D do site girar e montar a caixa) e as faces de arte (logo/arte do cliente)
+- revisoes\ = conversa da banca (especialistas em vinco, corte e arte) de cada estrutura
+E0001 = sacola de papel (a mesma da sacola 100x50x200 feita em 25/11).
+CATALOGO.csv = estruturas | MODELOS.csv = catalogo do site (MD-0001...)
+
+REGRAS DO NEGOCIO
+- Assinatura R$ 29,90/mes (Brasil). Gratis: ve, ajusta e gira em 3D; baixa so com marca d'agua.
+- No site o cliente pode subir a logo ou criar a arte direto na caixa e ver em 3D.
+- Sob medida: R$ 5,00 assinante / R$ 14,99 avulso, ate 3 variacoes, codigo tipo #156162.
+  Autorizacao OBRIGATORIA (antes de pagar) para publicar no catalogo, sem dados nem arte do cliente.
+- Modelo privado: R$ 49,90 (nao vai para o catalogo).
+
+- Exclusivas Molderto (invencoes): so entram no catalogo depois do teste fisico aprovado pelo Paulo.
+
+PADRAO TECNICO DA BIBLIOTECA (desde 25/11/2026, rodada 1)
+- estruturas\molderto.py = biblioteca comum (desenho PDF/SVG/PNG/JSON + TESTE AUTOMATICO).
+  estruturas\molderto_pecas.py = pecas reutilizadas (corpo colado de 4 paineis, tampa encaixada, bandeja colada).
+  Rodar: python E0NNN_nome.py C L A [t] [--var chave=valor]   (sem medidas gera os 3 exemplos P, M, G)
+  Precisa de: pip install reportlab shapely pypdf numpy  + pdftoppm (poppler) para o PNG.
+- C x L x A = medidas INTERNAS. Vinco a vinco = interna + t. Vincos escalonados 1t por camada. Folga 0,5 mm por lado.
+- Vista = lado externo (impresso). Dobra "angulo positivo" = para longe de quem olha.
+- PDF com camadas: Arte, Cola, Vinco, Corte, Textos. SVG com os mesmos grupos (1 unidade = 1 mm).
+- JSON: paineis (poligono, pai, dobra eixo/angulo), corte, vincos, cola, arte (faces, para_cima, area_segura,
+  poligono_sangria, sem_arte com tipo proibido/escondido_aceita_sangria, visivel_so_cor, face principal da logo).
+- Teste automatico: contorno fechado; sem sobreposicao plana; vincos na divisa; medidas; montagem 3D virtual
+  (espessura zero, tolerancia t + 0,5 mm); cola encosta no alvo; area "recebe cola" = pouso real; arte dentro da faca.
+  box['planos_extra'] = planos internos (camadas roladas, abas recuadas) aceitos na montagem virtual.
+  estruturas\molderto_ondulado.py = caixas sem cola de paredes duplas (E0008 correio, E0009 bandeja, E0010 pizza).
+  LIMITE CONHECIDO: nao simula camadas nem o estado achatado (foi a banca que pegou 2 erros no fundo automatico).
+- So entra em MODELOS.csv medida que passa no gerador + teste.
+
+LICOES DA BANCA (valem para as proximas estruturas)
+- Aba vizinha de tampa nunca passa do proprio vinco: cunha em V de refugo, sem canal paralelo < 2 mm.
+- Fundo automatico: diagonal longe da emenda; abinha a 0 grau armada / 180 achatada; aba de cola lateral chanfrada a 45 na base.
+- Canto interno de trava sempre com raio >= 1 mm; encaixe de lingua com 1,5 mm de espaco para subir as camadas.
+- Peca vista por baixo: nomes esquerda/direita conforme a caixa MONTADA.
+- Cola recuada 2 mm do vinco; sangria da face entra em aba escondida, nunca em cola.
+- (rodada 2) Fenda/furo nunca a menos de 2 mm de um vinco: se ficar perto, a fenda ATRAVESSA o vinco e o vinco e interrompido
+  (a biblioteca ja interrompe o vinco 0,5 mm antes de qualquer corte fechado; JSON tem 'vincos_tracado').
+- (rodada 2) Area segura da arte desconta todo corte/area proibida + 3 mm e exporta buracos ('area_segura_furos'); fendas sempre em sem_arte.
+- (rodada 2) Ondulado: dobra de 180 graus (rolagem, tampa sobre parede dupla) = VINCO DUPLO com faixa da largura do vao entre camadas.
+  Quando uma camada passa por baixo da tampa, subir o vinco da tampa 1t. Dobra 180 chapada em onda B racha: evitar.
+- (rodada 2) Lingueta de travamento so precisa atravessar o fundo; mais comprida sobra por baixo e a caixa manca.
+
+- (rodada 3) Peca que se TRANSFORMA: o teste 3D so ve o modo fechado; a banca tem que conferir o outro modo (choque de abas com linguetas
+  espetadas para dentro, qual vinco gira, faixa entre 2 vincos). Texto de montagem errado = caixa que nao funciona: conferir passo a passo.
+- (rodada 3) Fenda entre abas de ondulado: largura 2t com fundo RETO no vinco (pontas de 45 graus rasgam e nao dobram em lamina).
+- (rodada 3) Aba de cola de bandeja comeca 1,5 mm acima do vinco da base, cunha >= 15 graus (fresta < espessura da lamina nao sai na faca).
+- (rodada 3) Recorte de dedo/meia-lua: quinas R2 onde o arco encontra a borda (molderto_pecas.recorte_meia_lua).
+- (rodada 3) Visor nunca come a face da logo: reservar faixa de logo (luva: max(20; 0,3 C)).
+- (rodada 3) Cola nunca em volta de furo (aba dupla de pendurar: cola em U); furo de pendurar com ponte >= 7 mm ate a dobra.
+- (rodada 3) Parede de 2-3 camadas: aba da tampa que desce por dentro precisa de faixa entre 2 vincos (largura = camadas x t + 0,5).
+- (rodada 3) Biblioteca: teste de cola usa a area de cola real; box['bbox_cobertura'] = faces exigidas so no corpo (aba de pendurar fora);
+  legenda mostra a variacao em linha propria; texto-guia "LOGO AQUI" nunca cai em furo/recorte.
+
+PENDENCIAS / IDEIAS (anotadas pela banca, ainda nao feitas)
+- Arcos verdadeiros (hoje polilinha >= 0,8 mm), unir cortes soltos de 0,4 mm ao contorno, DXF, TrimBox/BleedBox.
+- Variacoes: recorte de dedo, aba euro (5o painel), gancho na ponta das fendas, espessura selecionavel no site,
+  aviso de formato minimo de folha (varias facas M/G nao cabem em A4/A3).
+- E0001 (sacola) ainda no formato antigo: converter para o padrao novo (JSON + teste) antes de gerar modelos.
+- Ideias da rodada 2: travas (dentes) na lingueta da tampa do correio; variacao sem abas laterais (FEFCO 0426); alca vazada e frente
+  rebaixada (expositor) na bandeja; pizza sextavada, fatia, parede simples economica, onda B com outro fecho; seta da onda desenhada; DXF.
+- Proximas estruturas sugeridas pelo investigador: gaveta e tampa-e-fundo de parede dupla SEM cola, caixa com aba euro e
+  visor, caixa correio/mailer, bandeja de cantos travados sem cola, bandeja 6 cantos com tampa articulada, travesseiro,
+  caixa com alca (gable), display de balcao, luva/cinta aberta.
+- Pacdora: as paginas de detalhe dos modelos nao abrem para leitura automatica (robots.txt); o investigador so ve o texto das
+  paginas de categoria. Para comparar traco a traco, o Paulo pode abrir um modelo no navegador e descrever/mostrar.
+- Ideias da rodada 3: E0011 logo no topo (0203 aba externa como face), margem 2t junto a vinco no ondulado, onda B/C/BC com t automatico, emenda grampeada/sem aba,
+  alca vazada; E0012 snap-lock sem cola, divisorias, impressao interna; E0013 aba de cola em BS, orientacao C|L, 2 pecas para folha pequena, cinta com encaixe;
+  E0014 cantos R3, furo borboleta/slot, fundo automatico/1-2-3, janela; X0001 alivio O1,5 nos cantos, ombro de gancho, faces de verso (saia);
+  X0002 furinho O1 nas cantoneiras, faixa 2 mm se 1,3 nao dobrar, face interna (moldura), cantoneira "assinatura Molderto".
+- Pacdora tem e nos ainda nao (investigador, rodada 3): luva + bandeja (gaveta) com fita/alca; FEFCO 0200, 0204, 0211, 0215; bandeja snap-lock sem cola;
+  bandeja de comida de parede inclinada (trapezio/hamburguer/frango); divisorias/inserts; pendurar triangular/poligonal; caixa travesseiro; hexagonal.
+- Pedido de folha: varias facas M/G pedem A3/SRA3 - o site deve mostrar o formato minimo de folha.
+
+INVENCOES (Exclusivas Molderto) - invencoes\X0NNN_nome\ (gerador, PDF/SVG/PNG/JSON, IDEIA.txt, revisao.md); indice INVENCOES.csv.
+- So entram no catalogo (MODELOS.csv) depois que o Paulo montar e disser "aprovo". Ate la: "aguardando teste do Paulo".
+- 26/11: X0001 Caixa Vira-Pedestal e X0002 Caixa Presente Porta-Foto (banca 5/5 de acordo) -> kit de teste fisico da manha.
+- (rodada 4) Meia-lua no fundo de fenda: NUNCA por fillet nos cantos das abas (vira corte tangente sobre o vinco e furo de canto 6x6). Se fizer, arco concavo com centro no vinco.
+- (rodada 4) Antes de ordem de montagem com cola: conferir qual face encosta em qual (quem dobra por ultimo fica por fora). Sacola: foles -> Verso -> cola -> Frente.
+- (rodada 4) Parede/aba coberta por tampa ou por outra aba: arte so na faixa visivel (art['visivel']) e o resto 'evitar_texto'.
+- (rodada 4) Envelope/abas de 180 graus em volta de conteudo: somar a espessura do conteudo nas abas.
+- (rodada 4) Ondulado: aba de canto comeca t+1 acima do vinco e cola recua t+1 da dobra. Legenda mostra a folha minima.
+- (rodada 4) vincos_extra = vinco entre 2 paineis que nao sao pai/filho (fecha laco, ex.: reforco da sacola) ou vinco de achatar dentro de um painel.
+
+- (rodada 6) Peca que muda de estado (caixa explosao): o lado que aparece ABERTO e o verso do papel -> criar faces lado='verso' com para_cima_plano
+  (estado aberto) e faixa visivel; camada interna cobre a de fora quando aberta. Paredes que devem cair: "quebrar o vinco nos 2 sentidos".
+- (rodada 6) Luva/tubo em ondulado: a aba de cola (t) fica entre Base e Lado da emenda -> Base + t e Lado da emenda com altura cheia.
+- (rodada 6) Gaveta: pegada so na ponta da frente (orienta a gaveta e a logo); sem pegada, dizer na montagem.
+- (rodada 6) Borda dobrada 180 graus: colar (verso, recuo 2 mm) e a aba de cola lateral termina abaixo da borda.
+- (rodada 6) Lateral inclinada (display): canto agudo com R3 (e R2 no obtuso); abas de cola terminam abaixo do raio. Testeira: onda vertical.
+- (rodada 6) Testeira/painel em que so a parte de cima aparece: arte em 'visivel' na faixa de cima, resto evitar_texto.
+- (rodada 6) Investigador: paginas de dielines do pacdora.com montam em JavaScript; as paginas publicas uteis sao /tools/<tipo>-template.
+- Pacdora tem e nos ainda nao (rodada 6): janela em gaveta/tampa e fundo/tampa encaixada, travesseiro, gable com alca, poligonais (explosao hexagonal,
+  sextavada com tampa), display com berco/2 degraus, blind box. Ideias r6: tampa=lisa (E0026), alivio O2 na raiz das paredes (E0028), cachepo afunilado/dreno.
+
+- (rodada 7) estruturas\molderto_prisma.py = caixa PRISMA de base poligonal convexa (hexagonal E0031, fatia E0032, octogonal E0033...) com tampa encaixada nas 2 pontas.
+  Teste 3D NOVO por planos quaisquer: box['planos3d'] = {nome: (normal para fora, d)} + box['faces3d'] (poligonos 3D exigidos) -> molderto._secao5_planos.
+  Serve tambem para paredes inclinadas (display, hamburguer, piramide, casinha/gable). Panel.cover = poligono cheio so para a cobertura (folga proposital).
+- (rodada 7) Canto agudo de tampa (< 90 graus): sem chanfro por casco convexo (apagava o recuo); a borda segue a linha recuada desde o vinco.
+- (rodada 7) Lingueta em canto da tampa < 80 graus: comeca d = (t/2 + 0,5 + 1,5)/sen(angulo) atras do canto (ponta >= 1,5 mm da face interna da parede vizinha).
+- (rodada 7) Fecho reverso / lingueta que desce ao lado da EMENDA: a aba de cola (t) esta por dentro ali -> recuar a borda da tampa desse lado e + t (1,1 mm).
+- (rodada 7) Cunha entre tampa e aba de po vizinha na faca: >= 20 graus, pe da aba 1,5 mm depois do vertice. Aba de po < 300 mm2 nao sustenta: suprimir.
+- (rodada 7) Aba de po em ponta de 45 graus: limitar altura (Dmax = min(0,42C; C/2 - 10)) para a ponta ter >= 7 mm de largura a 3 mm do fim.
+- (rodada 7) Pontas de vinco da lingueta tem que ser VERTICES exatos da tampa (arredondamento separa as pecas no contorno).
+- Pacdora tem e nos ainda nao (rodada 7): visor nas prismas (1o: fatia), fatia de tampa basculante, tampa e fundo poligonais (hex/oct), fecho flor (petalas),
+  fendas de trava nas prismas, DXF, cotas com 1 casa decimal, previa 3D. Ideias r7: dado da emenda no JSON (site emenda a textura), 2o para_cima na tampa da fatia,
+  logo na tampa quando a parede tem < 35 mm de largura, editor com faixa unica nas prismas, R1 no canto de 68 graus da tampa da fatia.
+
+- (27/11, rodada 20h48) estruturas\molderto_inclinada.py = bandeja de PAREDES INCLINADAS (E0039 barca, E0040 hamburguer). Abas de cola desenhadas pelo POUSO na parede vizinha
+  (recuo 5 mm da borda: com R3 na borda, menos que ~4 mm cai no arco), afastadas 3 mm de qualquer outra peca na faca (canal 0 ou >= 3 mm), lasca < 3 mm removida.
+- (27/11) molderto_rsc.corpo_ondulado / abas_rsc = corpo colado e abas 0201 em ondulado (emenda 30-40 mm, cola recuada t + 1). Encontro das abas maiores: vao min(2; t) mm.
+- (27/11) fecho_tampa(..., ondulado=True): folga e = t/2 + 1, lingueta Tk = max(15; min(30; 0,2L + 6)), passagem da aba de po nt = 1,5t + 1. Cartao continua igual.
+- (27/11) Fundo automatico em ondulado (e na gable): aba grande recua t/2 + 0,5 do lado livre e 2t do lado da abinha (fenda de fundo reto que nasce no vinco); nunca entalhe de largura zero.
+- (27/11) Furo de alca: ponte >= 5 mm ate fenda/borda e >= 8 mm ate vinco (o gerador calcula a altura do furo). Fenda de trava fechada: 3 mm de altura com R1,5 (1,5 mm nao sai em faca de aco).
+- (27/11) Lingueta que deita por FORA de outra face com a caixa fechada: a sombra dela + 1 mm vira evitar_texto na face coberta.
+- (27/11) Teste 3D: box['fora_ok'] = pecas que saem do corpo convexo de proposito (alca acima da cumeeira); box['planos_extra3d'] para o plano das alcas.
+- (27/11) Faces triangulares (piramide): o para_cima do FUNDO aponta para a Frente (igual tampa encaixada); aba de cola comeca em min(0,22e; G(1/sen angulo_vertice - 0,9) + 2).
+- Discordancias anotadas para o teste fisico: profundidade da tampa encaixada em ondulado (L x L + t/2); tampa da concha 2t maior com degrau na dobradica.
+- Pacdora tem e nos ainda nao (27/11): 0712, 0216, piramide 3/6/8 faces e tronco, janela/fundo 1-2-3/alca reforcada na gable, cantos sem cola (gusset) na barca e na concha,
+  respiro, trava dupla, presets com nome comercial, seletor de onda E/B, medida interna/externa, previa 3D com arte.
+
+- (27/11, rodada 23h17) Caixa de faces CURVAS (travesseiro, cone): box['teste_curvo'] = funcao da propria estrutura (montagem virtual no cilindro/cone);
+  vinco curvo = vincos_extra com polilinha ('curvo': True); o PDF agora desenha polilinha de vinco (antes ligava so as pontas).
+- (27/11) Travesseiro: secao e LENTE -> sempre informar "produto cabe ate" (C - A/2 x largura util x A/2); C, L, A da caixa nao sao o tamanho do produto.
+- (27/11) area_logo SEMPRE declarada e conferida com area_logo.within(area_segura): em parede que afina, medir a largura no lado estreito; janela = +1 mm (acetato) + 3 mm.
+- (27/11) Janela so quando sobra faixa de logo >= 18 mm; senao recusar a variacao (o site deve avisar o motivo).
+- Fila (banca 27/11 23h17): aba de cola ate 2 mm do pe + alivio O1,5 no canto do fundo (E0039/E0040/E0041, biblioteca inclinada); ids PE/PD trocados nos nomes;
+  copo sem cola/com trava; fundo travado p/ copo grande; travesseiro com alca e com aba de trava; janela coracao/oval/circulo; R1 nas pontas das lentes; DXF; presets.
+- (27/11) Cone/peca enrolada: sobreposicao SEMPRE em faixa de largura constante ate a ponta (cunha some na ponta e a costura abre); ponta truncada (cartao nao enrola em raio < ~4 mm);
+  o teste curvo confere cola dentro do corte e a faixa no contorno (uniao de poligonos pode separar por arredondamento: unir com buffer 0,02).
+- Fila (cone): tronco de cone/luva de casquinha, cone sem cola, ponta arredondada, suporte de cones, coordenadas do apice no bloco arte, previa 3D enrolada.
+
+- (27/11, rodada 0h17) INVENTOR: X0003 Caixa Gemea Destacavel e X0004 Caixa Lacre-Facil (banca 5/5) -> aguardando teste do Paulo (kit de teste fisico da manha).
+- (27/11 0h17) molderto_ondulado em CARTAO (t < 1): faixa do topo da lateral rolada com chanfro min(1,5; wE - 0,3) (antes saia poligono invalido) e lingueta
+  t + 1,2 (sobra <= 0,7 mm por baixo, nao manca). Ondulado (t >= 1) continua igual. E0008/E0009/E0010 regeneram iguais.
+- (27/11 0h17) Panel.label_dy = desloca o nome do painel no PDF/SVG (nome nao pode cair em cima de fenda/corte).
+- (27/11 0h17) PICOTE: hoje e desenhado como cortes abertos (extra_cuts) por cima do vinco. Pendencia: camada/cor propria "picote" (regua picote-vinco unica na faca de aco).
+  Picote que dobra 180 em 350 g: 4/1,5 (3/1 trinca); pontes das pontas fixas 1,5 + entalhe em V de 1,5 mm para o rasgo comecar limpo.
+- (27/11 0h17) Lacre/flecha: medir a cabeca DEPOIS do arredondamento (R0,8 come ~0,9 mm por farpa): cabeca medida >= fenda + 4 e maior que o vao dos alivios;
+  fenda de flecha = corte simples (sem vao para calco) com alivios 45 graus; pescoco so atravessa as camadas (2t + 1,5).
+- (27/11 0h17) Lacre de violacao so vale se NENHUM outro lado abre: corpo sem cola de lingueta no fundo deixa girar a lateral -> colar orelha na lateral externa.
+  Area de cola SEMPRE 'proibido' na arte (sangria/verniz/laminacao impedem a cola de pegar).
+- (27/11 0h17) Investigador: X0004 tem patentes ATIVAS parecidas nos EUA (Inno-Pak US11760532 / US12264000) -> advogado + INPI antes de vender como exclusiva.
+- Ideias das invencoes 27/11: X0003 cinta/ponto de cola removivel entre divisorias, arte surpresa na divisoria, tampa B principal; X0004 R1 na raiz da flecha,
+  "SE ESTA LENDO ISTO, A CAIXA FOI ABERTA" na frente escondida, testar 2 x 4 pontos de cola, M que caiba em A3.
+
+- (27/11 1h17) E0044 flip-top e E0045 bandeja estanque de cantos em fole aprovadas.
+- (27/11 1h17) PONTE (nick): trecho sem corte E sem vinco no fim de um corte que encosta numa dobradica -> vincos_extra com 'ponte': True (JSON 'pontes'); rompe na 1a abertura.
+  Duas pecas coladas no mesmo plano que giram uma em relacao a outra (abas de cola de corpo x tampa) NAO dobram: o que as une cisalha -> ponte de 0,8 mm.
+- (27/11 1h17) Panel.reverso = True -> vinco reverso (friso no lado impresso; texto "VINCO REVERSO" na faca e 'reverso' no JSON). Dobradica de tampa que abre para tras e reversa.
+- (27/11 1h17) Panel.vinco_recuo = (inicio, fim) mm -> vinco desenhado mais curto que a divisa SEM virar corte (vertice de 5 vincos: parar 2 mm antes; canto estanque continua estanque).
+- (27/11 1h17) pc.so_cor_info[painel] = {'cor_de', 'regra_cor', 'poligono_sangria'} -> dados extras da face so-cor no JSON (visivel_so_cor). Orelha/aba visivel sempre com sangria e cor definida.
+- (27/11 1h17) Peca interna que entra num tubo ja colado (colarinho): descontar t do lado da aba de cola; cola so numa face e "descer afastado, apertar no fim" (nao raspa cola).
+- (27/11 1h17) Tampa articulada: topo da peca interna no maximo 2 mm acima da dobradica + chanfro nos cantos (senao a tampa raspa ao fechar). Recorte de polegar no CORPO, abaixo do corte.
+- (27/11 1h17) Recorte que encosta num corte interno (meia-lua sob o corte da tampa) = corte ABERTO em extra_cuts (o furo fecharia o contorno com furo); 'proibido' so na metade que vira furo.
+- (27/11 1h17) Orelha de canto (gusset): colar as 2 camadas entre si (verso x verso) alem de colar na parede, senao o canto vira mecanismo e as paredes abrem. Material de fibra virgem.
+- Pendencias novas de biblioteca: sangria entre faces visiveis vizinhas = 1 mm (ou face principal por cima) para TODAS; camada propria no SVG para vinco reverso; DXF.
+- Fila (investigador r 1h17): E0045 com flange/borda e com parede inclinada; E0044 com trava (nib) no colarinho; presets P/M/G de mercado e 3D animado para todo o catalogo.
+
+- (27/11 2h17) E0046 fecho flor, E0047 saia para cupcake (reta/ondulada/escalope) e E0048 display destacavel aprovadas.
+- (27/11 2h17) Biblioteca: Piece.translate agora move so_cor_info['visivel'] (antes o triangulo visivel das petalas saia deslocado no JSON).
+- (27/11 2h17) Fecho flor: sentido de fechar = o lado do lobo na faca (lobo a direita = ANTI-HORARIO visto de cima). Flecha do lobo <= 0,20 da corda (0,21 passa do canto da parede).
+  Alivio em gota R1 (circulo tangente ao vinco) no fundo do V entre petalas vizinhas. Ponta da petala NAO passa do centro (4 pontas cruzariam sem ordem).
+- (27/11 2h17) Peca enrolada com fendas cruzadas: cada ponta fica por fora numa metade da altura -> as 2 pontas = evitar_texto. Fibra ao longo da GERATRIZ (eixo de curvatura).
+  PENDENCIA: rever o texto de fibra do cone E0043 ("ao longo da boca").
+- (27/11 2h17) Fenda de encaixe em papel = CORTE SIMPLES (fenda de 0,6 mm nao sai em faca de aco nem plotter) + boca em V (1,2 mm na borda, 1 mm de fundo: cunha 62 graus) + alivio O2,5 (vazador).
+- (27/11 2h17) Borda decorativa (onda/escalope): deslocar a FASE para a crista cair na fenda (periodo inteiro mantem a emenda); escalope com vale R1,5. Nunca "voltar calado" quando uma regra nao acha solucao: assert/check.
+- (27/11 2h17) PICOTE de destacar (E0048): caminho continuo; ponte FIXA 1,5 nas pontas e nos lados de vao sem picote; traco FORCADO centrado em cada vertice (cruza o vinco do canto);
+  tracos iguais entre ancoras (sem traco curto); 4/1,5 sobre trecho de vinco e 3/1 no rasgo reto. Vinco PARA onde o picote comeca (acima = 'ponte' em vincos_extra, so picote).
+  Cola nunca sobre picote: reserva de 3 mm sem cola de cada lado. Meia-lua de polegar: diametro SEM picote (lingua presa a peca que sai).
+- (27/11 2h17) Face com 2 modos (fechada/display): 2 entradas de arte no mesmo painel com 'visivel' (display = principal). Conferir area_logo dentro da area_segura (virou checagem).
+- PENDENCIA DE BIBLIOTECA (banca corte 27/11): lasca de 21,8 graus / 0,45 mm no encontro Verso/Lateral esq./aba de po e cantos de 90 graus sem raio na base da Frente x aba de po
+  (peca de fundo encaixado: E0002, E0003, E0046, E0048...) -> corrigir em todas juntas e regenerar.
+- Ideias 27/11 2h17: fecho flor com fundo automatico, base retangular, selo na petala da Frente; saia com zigue-zague/coroa, n de ondas ajustavel, fecho colado, prancha de nesting (3-4/A4);
+  display com picote ziper, fundo automatico, testeira estendida, abertura em V, ondulado E/B; site: botao fechada/display e aviso de logo horizontal no tamanho P.
+
+- (27/11 3h17) E0049 porta-cartao dobrado (gift card) e E0050 caixa para garrafa com calco de gargalo aprovadas.
+- (27/11 3h17) Corte de encaixe que segura cartao (canto): pontas com gancho em arco R1 curvando para o CENTRO do painel (para fora encosta na borda); distancia >= 4 mm da borda vira checagem.
+  Gift card de PVC (0,76 mm): vinco duplo L = 1 (dobra simples fica entreaberta). Margem 6 mm em volta do cartao = 4 por A4.
+- (27/11 3h17) Furo que passa por cima de algo (gargalo): diametro >= maior peca que precisa passar (tampinha coroa 32 -> furo 33); alivios radiais so abrem 2(d/2 + sl) cos(180/n):
+  4 alivios quase nao somam -> 8 alivios; a checagem grava o valor REAL calculado (nao o limite). Calco alto: 2 pernas em tira (cruz de 4 pernas gasta 3x a folha).
+- (27/11 3h17) Garrafa: ombro auto 0,74 A (onde o vidro tem o diametro do furo); A >= 300 (vinho/espumante cheio 1,3-1,8 kg) -> triplex 400-450 g ou micro-ondulado.
+- (27/11 3h17) Biblioteca: para testar um modelo fora do cli chamar st.layout() antes de run_tests (sem layout as pecas se sobrepoem e o teste falha).
+- Pendencias de biblioteca novas (arte): sangria das bordas livres de peca so-cor (plataforma do calco); tipo "furo" com a cor entrando 3 mm no furo.
+- Ideias 27/11 3h17: porta-cartao com furo euro, meia-lua de dedo, bolso colado, luva, 3 paineis, aba de fecho, janela, face interior; garrafa com recorte de dedo, alca, 2 garrafas, hexagonal, tipo de tampa.
+- (27/11 4h17) E0051 caixa milk (gable top de caixa de leite) e E0052 forminha de doces 4 petalas aprovadas.
+- (27/11 4h17) Biblioteca: Piece.translate move tambem box['planos_extra3d'] (antes so funcionava com plano de n_x = n_y = 0); poligono_sangria limitado a corte + 3 mm (ponta de mitra). As 50 antigas regeneram OK.
+- (27/11 4h17) Angulos de dobra dificeis (oitao rebaixado): resolver numericamente pela geometria final (_solve_angle em E0051) DEPOIS de pc.orient_axes(); vinco_recuo tambem so depois do orient (o orient inverte o eixo).
+- (27/11 4h17) Costura colada: TODA quina que tem dobra de 180 graus acima do corpo (telhado/crista) precisa da aba de cola continuar ali (aba em trechos, entalhe no vinco); o teste por planos nao ve quina solta.
+- (27/11 4h17) Cola em face impressa (aba que dobra 180 graus): marcar a area que recebe cola como proibido (sem verniz) e avisar fita dupla face em laminado.
+- (27/11 4h17) Furo que atravessa camadas: mapear o furo 3D para cada camada pela transformada inversa (todas as camadas recebem o furo alinhado) e conferir o numero de furos.
+- (27/11 4h17) Peca de papel fino sem cola (forminha): lados cortados na linha do canto 3D; alivio em arco R0,75 no pe (vinco R0,5 x corte R1,0 para aco); area_logo = maior quadrado na area segura.
+- Ideias 27/11 4h17: milk com furo de pendurar, janela, crista colada, ml no seletor, ilhos O4, alca na crista, 2 pecas para G; forminha em folha com N (encaixe 45 graus), 5/6 petalas, redonda, ondulada, vinco picotado, opcao faca de aco R1,0.
+
+- (27/11 5h17) E0053 piramide de base poligonal (3/5/6/8 faces) aprovada (banca 4/4 na 2a volta). Fundo segura por atrito: carga ate ~100 g.
+- (27/11 5h17) Leque com muitas faces: a face que leva o fundo e a do MEIO do leque (raiz no plano z = 0, faces crescem para os 2 lados); fundo nas pontas do leque bate nas faces.
+- (27/11 5h17) Fundo articulado: dobradica na LARGURA TODA da face (quina a quina); recuo t/2 + 0,5 so nos lados livres -> sem degrau/entalhe em V na quina.
+- (27/11 5h17) Linguetas vizinhas: corda reta >= 3 mm entre elas (nunca agulha 1 + 1). Lingueta encurta ate 6 mm se bater no leque; se nem assim cabe -> aba de po na base da face vizinha (lado da quina inclinado 20-35 graus).
+- (27/11 5h17) n vincos no mesmo vertice: param 2,5 mm antes (vinco_recuo, definido depois de pc.orient_axes()).
+- (27/11 5h17) area_logo em face inclinada/girada: quadrado no referencial da propria face (eixo base -> vertice), nao alinhado a folha.
+- Pendencias E0053 (banca): alivio O1,5 / R1 na quina da Frente com aba de po (n = 6/8, entalhe de ~1,4 mm a 91 graus) e R1 na raiz das linguetas/aba de po (pendencia de biblioteca, igual tampas encaixadas);
+  pontos quase duplicados na area segura (limpeza de biblioteca); nota de canal de vinco p/ n = 3 (dobra ~120 graus); ombro de trava na lingueta.
+- Investigador (27/11 5h17): Pacdora tem piramide 4 faces, triangular, "cone-top" (corpo prismatico + topo piramide), auto-lock-cap e conicas; nao tem 5/6/8 nomeadas.
+  Fila: cone-top (n = 3 a 8), fundo automatico na piramide, n = 7, tronco de piramide, medida por lado/externa.
+
+- (27/11 6h17) FECHAMENTO: noite com 19 aprovadas (E0035-E0053), 53 no total, 1193 modelos. Kit: kit_teste/KIT_TESTE_FISICO_2026-11-27.pdf. Revisao geral: revisoes/REVISAO_GERAL_2026-11-27.md.
+- PRIORIDADE 1 DA PROXIMA NOITE (revisao geral 6h17), corrigir na biblioteca e regenerar TODAS antes de estrutura nova:
+  a) desconto da Lateral direita (L em vez de L+t) NAO pode passar para abas filhas (E0046 petala PLD curta, E0051 crista, E0036 aba de po); teste de montagem deve reprovar erro > 0,5 mm (E0051 passou com 0,587);
+  b) tampa de tampa encaixada = L: conferir regra L + t/2 no ondulado (lingueta 0,75 mm curta);
+  c) lasca 0,4 mm + microcortes soltos em 'internos' (E0038, E0048): corrigir como no E0044; contorno sempre fechado explicito;
+  d) area_logo nunca nula em face principal (E0037, E0039, E0045); ids PE/PD x nomes (E0039, E0045); recortar areas proibidas da sangria; E0043 face sem a faixa de cola; vincos de piramide param 1,5-2 mm antes do apice (E0053).
+- Fila do investigador (Pacdora, 27/11): bolo/cookie com janela, cupcake com berco 1-12, donut, loaf, confeitaria com alca, sanduiche triangular, pie box, oyster pail, tampa articulada interna,
+  calco avulso de frasco, blind box, pouch, caixa rigida (miolo+forro), tampa magnetica/livro; nomes por uso + presets BR.
+
+
+PRIORIDADE DO PAULO (27/11/2026, 08h49) - VALE A PARTIR DE AGORA
+- "Quero que você crie gancho: as que mais usam, já deixe logo de cara. Ex.: na aba caixas, já colocar caixas estilo burguer de primeiro e as que mais são procuradas."
+- Nas rodadas de estruturas: ANTES das formas raras, faça as caixas COMUNS MAIS PROCURADAS que ainda faltam (confira no CATALOGO.csv e nas páginas públicas do Pacdora / buscas do Brasil quais são as mais usadas por confeitaria, delivery, e-commerce e presentes). Sugestões de partida (pule as que já existem): caixa de bolo / torta com visor, caixa de doces 4/6/9/12 com visor e berço, caixa para cupcake com berço, caixa de macaron, caixa de bombom/trufa, marmita/delivery com tampa articulada, caixa de sushi, caixa de pastel/esfiha/salgados, porta-copos para delivery (2 e 4 copos), caixa de ovo de Páscoa com visor, caixa de pizza brotinho/fatia, sacola com alça vazada, caixa de vinho dupla, caixa de vela/sabonete artesanal, caixa de presente com tampa de laço.
+- Cada estrutura nova recebe no CATALOGO.csv uma nota de popularidade (coluna extra 'popularidade' 1-5, 5 = muito procurada) para o site ordenar a vitrine (mais procuradas primeiro).
+
+
+REGRAS DO NEGOCIO - PRECOS (atualizado 27/11, aprovados pelo Paulo 27/11 09h00; valem sobre os precos antigos acima)
+- Gratis: ver, ajustar, girar em 3D e baixar com marca d agua.
+- Assinatura mensal: R$ 49,90/mes.
+- Assinatura anual: R$ 397/ano (aprox. R$ 33/mes).
+- FUNDADORES: R$ 29,90/mes travado para sempre, so para os 100 primeiros assinantes (gancho do lancamento; ligado a lista de assinantes fundadores).
+- Sob medida: R$ 5,00 para assinante / R$ 19,90 avulso.
+- Modelo privado: R$ 79,90 (nao vai para o catalogo).
+- Pagamento online ainda nao existe: o link vai em site\config.js (PAGAMENTO_URL).
+
+- (28/11 09h17, modo fim de semana) PRIORIDADE 1 FEITA: 9 correcoes de biblioteca da revisao geral 27/11, todas as 53 regeneradas (revisoes/_correcoes_biblioteca_2026-11-28.md, banca 3/3 APROVO).
+  Regras novas: aba de po comeca 1,5 mm depois da quina quando ha painel vizinho; tampa encaixada em ondulado = L + min(t/2; 1); abinha do fundo automatico a >= 20 graus (tab (max(2; 0,18 ds), 0,45 ds));
+  teste reprova V de refugo < 20 graus, microcorte solto < 1 mm e area_logo principal nula/fora; area_logo automatica = retangulo deitado 1:1 a 3:1 centrado; Piece.swap_ids; art['poligono'] (face menor que o painel).
+  JSON corte ganhou 'contorno_fechado', 'trajetos_faca' e 'microcortes_soltos'; arte ganhou 'poligono_sangria_furos' e 'area_logo_auto'.
+- Fila de melhorias (banca 28/11): V do fundo automatico com 25 graus; logo em pe nas faces altas (garrafa); furo da tag E0024 na sangria; aba de po LD com recuo na ponta livre.
+
+- (28/11 10h17) E0054 saquinho SOS, E0055 porta-copos, E0056 caixa de bolo com visor APROVADAS (banca 4/4). 56 estruturas, 1261 modelos.
+  Licoes: serrilha com PASSO FIXO 6 mm e patamar >= 1 mm nas divisas (vinco nunca no vertice do V); faixa da boca dobrada (25 mm) = evitar_texto;
+  tampa articulada SEMPRE com a largura toda apoiada nas paredes (tampa entre as paredes afunda) -> batente com abas de po nas laterais, vincadas 1t abaixo do topo;
+  fenda radial de furo de copo termina em furo de alivio O2; folga de lingueta em ondulado 1 mm/lado (e = 1,5t + 1); alca na parede so se houver 25 mm livres para os dedos.
+  Coluna 10 do CATALOGO.csv (sem cabecalho nas linhas antigas) = popularidade 1-5.
+  E0027 (pedido da tarefa do site): "recorte" = meia-lua na LUVA; "dedo" = recorte de dedo na GAVETA. Gerador correto; o rotulo e que confunde -> no site mostrar "recorte da luva" e "recorte de dedo da gaveta".
+  Pendencia de biblioteca (arte): exportar poligono de sangria dos paineis so-cor (visivel_so_cor). Ideias: porta-copos 1 copo/diagonal/alca central; saquinho plano; fatia/loaf com visor; fenda do fundo da sacola em U.
+
+- (28/11 11h17) E0057 caixa ovo de Pascoa com visor e berco, E0058 marmita estanque com tampa articulada, E0059 caixa cupcake com berco APROVADAS (banca 4/4, 2 voltas). 59 estruturas, 1324 modelos.
+  Licoes: BERCO = GUIA, nao pedestal: o produto afunda no furo so a flecha D/2 - raiz((D/2)^2 - (d/2)^2); regra Hb <= afundamento + 2 e check "maior produto apoia a <= 2 mm do fundo" (altura util = A - 10).
+  Cupcake: furo 58 (forminha n.0 de base 50 desce ao fundo; min 54), Hb 15. Berco dentro de tubo colado: Wx/Wy = C/L - 1,5 - 2t (pernas + aba de cola / lingueta do fundo).
+  Alivio de canto de dobradica = 3/4 de circulo R1,5 (minimo de faca de aco), vincos terminam nele; Panel.cover = painel cheio. Raiz de lingueta com recuo < 1,5 mm: chanfro 45 (sem degrau) + vinco_recuo 1 mm.
+  Respiro em fenda 5 x 22 R2,5 (ponta toda redonda; R1,9 deixava reta de 0,2). Recorte de dedo <= Tk - 6 (lingueta cobre). Tampa encaixada com A >= 180 (~500 g): trava obrigatoria.
+  BIBLIOTECA: Piece.swap_ids agora troca tambem o VALOR so_cor_info[*]['cor_de'] (orelhas da E0045/E0058 copiavam a parede oposta). E0045 regenerada (so JSON muda).
+  Pendencias: furos do berco no visivel_so_cor (3D nao depender de extras); abas de po so-cor sob visor (E0056/E0059); micro-segmentos da E0056 na dobradica (chanfro 45); folha 48x66 na lista; para_cima unico do Fundo.
+  Ideias (investigador): marmita com abas laterais na tampa / trava sem etiqueta / janela; ovo com cabide/alca e fundo automatico; cupcake furo mini/jumbo, alca, 1 unidade tuck end.

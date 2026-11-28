@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-11-27",
+ "atualizado": "2026-11-28",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 11427,
-   "mtimeMs": 1795768399090
+   "tamanho": 13074,
+   "mtimeMs": 1795876678346
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -13,8 +13,8 @@
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 172863,
-   "mtimeMs": 1795768399792
+   "tamanho": 194820,
+   "mtimeMs": 1795876733145
   },
   "molderto/estruturas/E0001_sacola_papel_v1_original.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel_v1_original.py",
@@ -38,13 +38,13 @@
   },
   "molderto/estruturas/E0004_fundo_123.py": {
    "origem": "Molderto/estruturas/E0004_fundo_123.py",
-   "tamanho": 5815,
-   "mtimeMs": 1795656124589
+   "tamanho": 5972,
+   "mtimeMs": 1795869427665
   },
   "molderto/estruturas/E0005_fundo_automatico.py": {
    "origem": "Molderto/estruturas/E0005_fundo_automatico.py",
-   "tamanho": 6052,
-   "mtimeMs": 1795656124896
+   "tamanho": 6180,
+   "mtimeMs": 1795869427973
   },
   "molderto/estruturas/E0006_gaveta_luva.py": {
    "origem": "Molderto/estruturas/E0006_gaveta_luva.py",
@@ -123,8 +123,8 @@
   },
   "molderto/estruturas/E0021_caixa_doces_tampa_articulada.py": {
    "origem": "Molderto/estruturas/E0021_caixa_doces_tampa_articulada.py",
-   "tamanho": 5233,
-   "mtimeMs": 1795672058369
+   "tamanho": 6219,
+   "mtimeMs": 1795869428247
   },
   "molderto/estruturas/E0022_berco_doces.py": {
    "origem": "Molderto/estruturas/E0022_berco_doces.py",
@@ -163,8 +163,8 @@
   },
   "molderto/estruturas/E0029_cachepo_fundo_automatico.py": {
    "origem": "Molderto/estruturas/E0029_cachepo_fundo_automatico.py",
-   "tamanho": 7639,
-   "mtimeMs": 1795675342450
+   "tamanho": 7767,
+   "mtimeMs": 1795869428538
   },
   "molderto/estruturas/E0030_display_balcao.py": {
    "origem": "Molderto/estruturas/E0030_display_balcao.py",
@@ -193,8 +193,8 @@
   },
   "molderto/estruturas/E0035_papelao_fundo_automatico.py": {
    "origem": "Molderto/estruturas/E0035_papelao_fundo_automatico.py",
-   "tamanho": 7443,
-   "mtimeMs": 1795739387814
+   "tamanho": 7508,
+   "mtimeMs": 1795869428813
   },
   "molderto/estruturas/E0036_papelao_tampa_encaixada.py": {
    "origem": "Molderto/estruturas/E0036_papelao_tampa_encaixada.py",
@@ -203,18 +203,18 @@
   },
   "molderto/estruturas/E0037_caixa_piramide.py": {
    "origem": "Molderto/estruturas/E0037_caixa_piramide.py",
-   "tamanho": 10634,
-   "mtimeMs": 1795739388530
+   "tamanho": 10988,
+   "mtimeMs": 1795869429089
   },
   "molderto/estruturas/E0038_caixa_gable_alca.py": {
    "origem": "Molderto/estruturas/E0038_caixa_gable_alca.py",
-   "tamanho": 14851,
-   "mtimeMs": 1795739388895
+   "tamanho": 14979,
+   "mtimeMs": 1795869429380
   },
   "molderto/estruturas/E0039_bandeja_inclinada.py": {
    "origem": "Molderto/estruturas/E0039_bandeja_inclinada.py",
-   "tamanho": 3051,
-   "mtimeMs": 1795739389179
+   "tamanho": 3196,
+   "mtimeMs": 1795869429662
   },
   "molderto/estruturas/E0040_caixa_hamburguer.py": {
    "origem": "Molderto/estruturas/E0040_caixa_hamburguer.py",
@@ -233,8 +233,8 @@
   },
   "molderto/estruturas/E0043_cone.py": {
    "origem": "Molderto/estruturas/E0043_cone.py",
-   "tamanho": 11621,
-   "mtimeMs": 1795747580888
+   "tamanho": 11955,
+   "mtimeMs": 1795869429968
   },
   "molderto/estruturas/E0044_caixa_flip_top.py": {
    "origem": "Molderto/estruturas/E0044_caixa_flip_top.py",
@@ -243,13 +243,13 @@
   },
   "molderto/estruturas/E0045_bandeja_cantos_fole.py": {
    "origem": "Molderto/estruturas/E0045_bandeja_cantos_fole.py",
-   "tamanho": 8714,
-   "mtimeMs": 1795754945449
+   "tamanho": 8859,
+   "mtimeMs": 1795869430305
   },
   "molderto/estruturas/E0046_fecho_flor.py": {
    "origem": "Molderto/estruturas/E0046_fecho_flor.py",
-   "tamanho": 6509,
-   "mtimeMs": 1795758319207
+   "tamanho": 7298,
+   "mtimeMs": 1795869430619
   },
   "molderto/estruturas/E0047_saia_cupcake.py": {
    "origem": "Molderto/estruturas/E0047_saia_cupcake.py",
@@ -273,8 +273,8 @@
   },
   "molderto/estruturas/E0051_caixa_milk.py": {
    "origem": "Molderto/estruturas/E0051_caixa_milk.py",
-   "tamanho": 19683,
-   "mtimeMs": 1795765114659
+   "tamanho": 19811,
+   "mtimeMs": 1795869430916
   },
   "molderto/estruturas/E0052_forminha_petalas.py": {
    "origem": "Molderto/estruturas/E0052_forminha_petalas.py",
@@ -298,8 +298,8 @@
   },
   "molderto/estruturas/molderto_pecas.py": {
    "origem": "Molderto/estruturas/molderto_pecas.py",
-   "tamanho": 11376,
-   "mtimeMs": 1795739386948
+   "tamanho": 11865,
+   "mtimeMs": 1795869427321
   },
   "molderto/estruturas/molderto_prisma.py": {
    "origem": "Molderto/estruturas/molderto_prisma.py",
@@ -313,8 +313,8 @@
   },
   "molderto/estruturas/molderto.py": {
    "origem": "Molderto/estruturas/molderto.py",
-   "tamanho": 48875,
-   "mtimeMs": 1795765114409
+   "tamanho": 57682,
+   "mtimeMs": 1795876733608
   },
   "molderto/kit_teste/kit.py": {
    "origem": "Molderto/kit_teste/kit.py",
@@ -803,8 +803,8 @@
   },
   "molderto/site/VITRINE.md": {
    "origem": "Molderto/site/VITRINE.md",
-   "tamanho": 9004,
-   "mtimeMs": 1795792739422
+   "tamanho": 10170,
+   "mtimeMs": 1795810736725
   },
   "molderto/invencoes/X0001_caixa_vira_pedestal/IDEIA.txt": {
    "origem": "Molderto/invencoes/X0001_caixa_vira_pedestal/IDEIA.txt",
@@ -1150,6 +1150,96 @@
    "origem": "Teen Quadros Online/01 Mesversario/base/gera.py",
    "tamanho": 4901,
    "mtimeMs": 1795644799194
+  },
+  "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
+   "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
+   "tamanho": 3696,
+   "mtimeMs": 1795876732459
+  },
+  "molderto/LEIA-ME.txt": {
+   "origem": "Molderto/LEIA-ME.txt",
+   "tamanho": 35913,
+   "mtimeMs": 1795876732782
+  },
+  "molderto/estruturas/E0054_saquinho_papel.py": {
+   "origem": "Molderto/estruturas/E0054_saquinho_papel.py",
+   "tamanho": 10274,
+   "mtimeMs": 1795873007344
+  },
+  "molderto/estruturas/E0055_porta_copos.py": {
+   "origem": "Molderto/estruturas/E0055_porta_copos.py",
+   "tamanho": 7303,
+   "mtimeMs": 1795873007653
+  },
+  "molderto/estruturas/E0056_caixa_bolo.py": {
+   "origem": "Molderto/estruturas/E0056_caixa_bolo.py",
+   "tamanho": 9558,
+   "mtimeMs": 1795873007933
+  },
+  "molderto/estruturas/E0057_caixa_ovo_pascoa.py": {
+   "origem": "Molderto/estruturas/E0057_caixa_ovo_pascoa.py",
+   "tamanho": 9832,
+   "mtimeMs": 1795876683680
+  },
+  "molderto/estruturas/E0058_marmita_tampa_articulada.py": {
+   "origem": "Molderto/estruturas/E0058_marmita_tampa_articulada.py",
+   "tamanho": 7285,
+   "mtimeMs": 1795876689683
+  },
+  "molderto/estruturas/E0059_caixa_cupcake_berco.py": {
+   "origem": "Molderto/estruturas/E0059_caixa_cupcake_berco.py",
+   "tamanho": 6544,
+   "mtimeMs": 1795876726024
+  },
+  "molderto/revisoes/_correcoes_biblioteca_2026-11-28.md": {
+   "origem": "Molderto/revisoes/_correcoes_biblioteca_2026-11-28.md",
+   "tamanho": 2742,
+   "mtimeMs": 1795869948574
+  },
+  "molderto/revisoes/E0054_saquinho_papel_revisao.md": {
+   "origem": "Molderto/revisoes/E0054_saquinho_papel_revisao.md",
+   "tamanho": 1139,
+   "mtimeMs": 1795873008217
+  },
+  "molderto/revisoes/E0055_porta_copos_revisao.md": {
+   "origem": "Molderto/revisoes/E0055_porta_copos_revisao.md",
+   "tamanho": 1297,
+   "mtimeMs": 1795873008548
+  },
+  "molderto/revisoes/E0056_caixa_bolo_revisao.md": {
+   "origem": "Molderto/revisoes/E0056_caixa_bolo_revisao.md",
+   "tamanho": 1567,
+   "mtimeMs": 1795873008904
+  },
+  "molderto/revisoes/E0057_caixa_ovo_pascoa_revisao.md": {
+   "origem": "Molderto/revisoes/E0057_caixa_ovo_pascoa_revisao.md",
+   "tamanho": 1469,
+   "mtimeMs": 1795876689376
+  },
+  "molderto/revisoes/E0058_marmita_tampa_articulada_revisao.md": {
+   "origem": "Molderto/revisoes/E0058_marmita_tampa_articulada_revisao.md",
+   "tamanho": 1712,
+   "mtimeMs": 1795876725733
+  },
+  "molderto/revisoes/E0059_caixa_cupcake_berco_revisao.md": {
+   "origem": "Molderto/revisoes/E0059_caixa_cupcake_berco_revisao.md",
+   "tamanho": 1090,
+   "mtimeMs": 1795876732123
+  },
+  "molderto/site/TRABALHO_FIMDESEMANA.md": {
+   "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
+   "tamanho": 9174,
+   "mtimeMs": 1795878010693
+  },
+  "teen/bomdia/motor_bomdia.tgz": {
+   "origem": "Videos Teen Bom Dia/base/motor_bomdia.tgz",
+   "tamanho": 13044220,
+   "mtimeMs": 1795731272428
+  },
+  "teen/bomdia/HISTORICO.txt": {
+   "origem": "Videos Teen Bom Dia/HISTORICO.txt",
+   "tamanho": 423,
+   "mtimeMs": 1795782508687
   }
  }
 }

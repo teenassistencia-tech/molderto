@@ -53,7 +53,7 @@ def build(C, L, A, t=1.5, topo='abas'):
         pc.add(pid, 'Fundo (aba grande)', 'Bottom main flap', 'flap', fillet(p, {1: rr_, 2: rr_, 3: 2.0, 4: 1.0}), 'V' if pid == 'FV' else 'F', [(xa + rl, yh), (xb - rr, yh)], 90)
     for sid, xc, W, tgt in (('LE', xs[1], Wl, 'FV'), ('LD', xs[3], R(xs[4] - xs[3]), 'FF')):
         tri = [(0, 0), (W - gi, 0), (W - gi - ds, ds), (ds, ds)]
-        tab = [(0, 0), (ds, ds), (0.45 * ds, ds), (2.0 + t, 0.45 * ds)]
+        tab = [(0, 0), (ds, ds), (0.45 * ds, ds), (max(2.0 + t, 0.18 * ds), 0.45 * ds)]   # (28/11, banca corte) V de refugo >= 20 graus
         M = lambda pts: [(R(xc + u), R(-v)) for u, v in pts]
         pc.add('FT' + sid, 'Fundo (lateral)', 'Bottom side flap', 'flap', M(tri), sid, [(xc, 0.0), (R(xc + W - gi), 0.0)], 90)
         tp = M(tab)

@@ -35,6 +35,7 @@ def build(C, L, A, t=0.4, inclinacao='15'):
     b = pc.bounds()
     pc.cotas_h = [(-info['hs'], 0, '%.1f' % info['hs']), (0, Bx, '%.1f' % Bx), (Bx, Bx + info['hs'], '%.1f' % info['hs'])]
     pc.cotas_v = [(-info['hs'], 0, '%.1f' % info['hs']), (0, By, '%.1f' % By), (By, By + info['hs'], '%.1f' % info['hs'])]
+    pc.swap_ids('PE', 'PD')   # (28/11, revisao geral) peca vista por baixo: id passa a bater com o nome (PE = Parede esquerda da caixa montada)
     st.pieces.append(pc)
     return st
 

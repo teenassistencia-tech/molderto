@@ -142,6 +142,11 @@ def build(C, L, A, t=0.4):
     pc.checks.append(('fundo vinco a vinco ate a borda = L (folga t)', Dl, L, 0.01))
     pc.cotas_h = [(P[0][0], P[1][0], '%.1f' % Bc)]
     pc.cotas_v = [(min(p[1] for p in P), 0, 'aresta %.1f' % e)]
+    # (28/11, revisao geral 27/11 - vinco) os vincos do leque chegam no vertice: param 2 mm antes (cartao racha na ponta), como a E0053
+    pc.orient_axes()
+    for k_ in [k for k, *_ in faces_c][1:]:
+        ax_ = pc.panels[k_].axis
+        pc.panels[k_].vinco_recuo = (2.0, 0.0) if math.hypot(ax_[0][0] - O[0], ax_[0][1] - O[1]) < 0.01 else (0.0, 2.0)
     st.pieces.append(pc)
     return st
 

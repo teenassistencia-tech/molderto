@@ -26,6 +26,21 @@ def build(C, L, A, t=0.4, visor='nao', dedo='sim'):
     Bx, By, Hw, g = bandeja(pc, C, L, A, t, up_paredes=(0, 0, -1), nome_base=('Fundo (por baixo)', 'Base (underside)'))
     # tampa: presa no topo da parede de tras (PV), cobre a boca toda; (rodada 5, vinco/corte) Dl = L, como Dl = Wl - t do fecho_tampa
     yH = R(By + Hw)
+    # (28/11, revisao geral - corte) abas de cola da Parede verso param 1,5 mm abaixo da dobradica da tampa (antes: lasca de 12 graus x 0,4 mm
+    # entre a ponta da aba e a tampa, que e 0,4 mm mais larga que a parede)
+    from shapely.geometry import Polygon as _P, box as _bx
+    corte_ = _bx(-1e4, -1e4, 1e4, yH - 1.5)
+    for pid in ('CVE', 'CVD'):
+        p_ = pc.panels[pid]
+        g_ = _P(p_.pts).intersection(corte_)
+        p_.pts = [(R(x), R(y)) for x, y in g_.exterior.coords[:-1]]
+        (ax0, ay0), (ax1, ay1) = p_.axis
+        p_.axis = [(ax0, min(ay0, R(yH - 1.5))), (ax1, min(ay1, R(yH - 1.5)))]
+        for gl in pc.glue:
+            if gl['panel'] == pid:
+                gg = _P(gl['poly']).intersection(_bx(-1e4, -1e4, 1e4, yH - 1.5 - 2.0))
+                gl['poly'] = [(R(x), R(y)) for x, y in gg.exterior.coords[:-1]]
+    pc.no_art = [n for n in pc.no_art if n['motivo'] != 'cola'] + [{'poly': g['poly'], 'motivo': 'cola', 'tipo': 'proibido'} for g in pc.glue]
     Dl = R(L)
     lid = rect(0, yH, Bx, yH + Dl)
     pc.add('T', 'Tampa', 'Lid', 'face', lid, 'PV', [(R(t + 1.0), yH), (R(Bx - t - 1.0), yH)], 90)   # (rodada 5, corte) vinco para 1 mm antes do corte nas pontas (alivio)

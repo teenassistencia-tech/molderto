@@ -90,6 +90,7 @@ def build(C, L, A, t=0.4, recorte='nao'):
                   ('planificado = (C + t + 2 parede) x (L + t + 2 parede)', (pc.bounds()[2] - pc.bounds()[0]) * (pc.bounds()[3] - pc.bounds()[1]), (Bx + 2 * Hw) * (By + 2 * Hw), 0.1)]
     pc.cotas_h = [(-Hw, 0, '%g' % Hw), (0, Bx, '%g' % Bx), (Bx, Bx + Hw, '%g' % Hw)]
     pc.cotas_v = [(-Hw, 0, '%g' % Hw), (0, By, '%g' % By), (By, By + Hw, '%g' % Hw)]
+    pc.swap_ids('PE', 'PD')   # (28/11, revisao geral) peca vista por baixo: id passa a bater com o nome (PE = Parede esquerda da caixa montada)
     st.pieces.append(pc)
     return st
 

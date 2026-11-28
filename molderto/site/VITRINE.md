@@ -46,3 +46,18 @@ RODADA 2 TERMINOU. Próximo: verificação dos 3D pelo Fable (19h23); produção
 ## Rodada 4 (27/11, 12h18) – nada a fazer
 - Tarefa já concluída na rodada 3 (prévia publicada, Paulo avisado). Nenhuma instrução nova do Paulo no PROGRESSO.md.
 - A tarefa agendada continuava ATIVA (a desativação não pegou) e a nova tentativa de desativar foi BLOQUEADA. Próximas rodadas (até 18h17): só conferir se há instrução nova e encerrar; não republicar nem avisar de novo. O Paulo pode desativar "Molderto – vitrine 3D com arte" nas tarefas agendadas.
+
+## Rodada 5 (27/11, 13h17) – nada a fazer
+- Sem instrução nova do Paulo no PROGRESSO.md. Prévia segue em https://previa.molderto.pages.dev. Desativar a tarefa foi bloqueado de novo; sem novo aviso ao Paulo.
+
+## Rodada 6 (27/11, 14h18) – nada a fazer
+- Sem instrução nova do Paulo no PROGRESSO.md. Prévia segue em https://previa.molderto.pages.dev. Desativar a tarefa foi bloqueado de novo; sem novo aviso ao Paulo.
+
+## Rodada 7 (27/11, 15h18) – nada a fazer
+- Sem instrução nova do Paulo (PROGRESSO.md não mudou desde ~10h40). Prévia segue em https://previa.molderto.pages.dev. Desativar a tarefa foi bloqueado de novo; sem novo aviso ao Paulo.
+
+## Rodada 8 (27/11, 16h18) – nada a fazer
+- Sem instrução nova do Paulo (PROGRESSO.md não mudou desde ~10h40). Prévia segue em https://previa.molderto.pages.dev. Desativar a tarefa foi bloqueado de novo; sem novo aviso ao Paulo.
+
+## Rodada 9 (27/11, 17h18) – nada a fazer
+- Sem instrução nova do Paulo (PROGRESSO.md não mudou desde ~10h40). Prévia segue em https://previa.molderto.pages.dev. Desativar a tarefa foi bloqueado de novo; sem novo aviso ao Paulo. Última rodada prevista: 18h17.

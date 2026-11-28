@@ -46,10 +46,11 @@ def build(C, L, A, t=0.4, visor='nao', trava='sim'):
         um = R(0.55 * W)
         cm = R(ds - 2.0)
         assert 0.8 + cm < um - 2, 'aba lateral do fundo nao cabe (caixa estreita demais)'
-        can = [(0, 0), (0.8, 2.0), (0.8 + cm, ds), (um, ds), (W, 0)]
+        wf = R(W - 1.5)   # (28/11, revisao geral - corte) termina 1,5 mm antes da quina da Frente: sem lasca de 0,4 mm entre a aba e o chanfro do Fundo 3
+        can = [(0, 0), (0.8, 2.0), (0.8 + cm, ds), (um, ds), (wf, 0)]
         can = fillet(can, {len(can) - 2: 2.0})
         pts = [(R(x_r + su * u), R(ys - v)) for u, v in can]
-        pc.add('F2' + sid, 'Fundo 2', 'Bottom flap 2', 'flap', pts, sid, [(x_r, ys), (R(x_r + su * W), ys)], 90)
+        pc.add('F2' + sid, 'Fundo 2', 'Bottom flap 2', 'flap', pts, sid, [(x_r, ys), (R(x_r + su * wf), ys)], 90)
     # 3 - aba da Frente com lingua e orelhas (fica por fora)
     Rf = R(Wl - dR); xa, xb = xs[2], xs[3]; xm = (xa + xb) / 2
     p3 = [(xa, 0), (xb, 0), (xb - e, -H1), (xb - e, -Rf), (xm + we / 2, -Rf), (xm + we / 2, -(Rf + k - ch)), (xm + we / 2 - ch, -(Rf + k)),

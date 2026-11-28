@@ -14,11 +14,14 @@ SIZES = [(50, 50, 50), (70, 70, 90), (100, 100, 120)]
 SAG = 0.20          # (banca vinco 27/11) flecha do lobo / corda; tangente na ponta da parede ~ 91 graus: nao passa do canto da parede (0,21 ja passaria)
 
 
-def petala(W, x0, y0):
-    """Petala na faca plana: hinge (x0,y0)-(x0+W,y0); triangulo ate o centro (W/2, W/2) + lobo em arco do canto direito ate o centro."""
-    c = W / math.sqrt(2); h = SAG * c
-    A = np.array([W, 0.0]); B = np.array([W / 2, W / 2])
-    M = (A + B) / 2; nrm = np.array([1.0, 1.0]) / math.sqrt(2)
+def petala(W, x0, y0, apex=None):
+    """Petala na faca plana: hinge (x0,y0)-(x0+W,y0); triangulo ate o centro (W/2, W/2) + lobo em arco do canto direito ate o centro.
+    (28/11, revisao geral) apex = ponto do centro da flor em coordenadas locais quando a dobradica nao e a largura toda
+    (Lateral direita: dobradica L, mas o centro fica a (L+t)/2 do canto da Frente e a (C+t)/2 da parede)."""
+    A = np.array([W, 0.0]); B = np.array([W / 2, W / 2]) if apex is None else np.array(apex, float)
+    c = float(np.linalg.norm(B - A)); h = SAG * c
+    M = (A + B) / 2; dv = (B - A) / c; nrm = np.array([-dv[1], dv[0]])
+    if nrm @ (np.array([0.0, 0.0]) - M) > 0: nrm = -nrm     # flecha para fora do triangulo
     # circulo pela corda AB com flecha h para o lado nrm
     rr = (c * c / 4 + h * h) / (2 * h)
     cen = M + nrm * (h - rr)
@@ -57,7 +60,8 @@ def build(C, L, A, t=0.45, fundo='encaixado'):
     hl = 0
     for i, k in enumerate(('V', 'LE', 'F', 'LD')):
         W = R(xs[i + 1] - xs[i]) if i < 3 else R(xs[4] - xs[3])
-        pts, hl = petala(W, xs[i], Hh)
+        pts, hl = petala(W, xs[i], Hh, None if i < 3 else (Wl / 2, Wc / 2))
+        if i == 3: apex_ld = (R(xs[3] + Wl / 2), R(Hh + Wc / 2))
         # (banca corte 27/11) alivio em gota R1 no fundo do V entre petalas vizinhas (canto vivo sobre o cruzamento de vincos)
         from shapely.geometry import Polygon as _P, Point as _Pt
         gp_ = _P(pts)
@@ -67,7 +71,7 @@ def build(C, L, A, t=0.45, fundo='encaixado'):
         pts = [(R(x), R(y)) for x, y in gp_.exterior.coords[:-1]]
         pc.add('P' + k, 'Petala (' + nomes[k] + ')', 'Petal', 'flap', pts, k, [(xs[i], Hh), (R(xs[i] + W), Hh)], 90)
         # lobo: entra por baixo da petala seguinte -> escondido; triangulo visivel = so cor/padrao (a logo vai na Frente)
-        tri = [(xs[i], Hh), (R(xs[i] + W), Hh), (R(xs[i] + W / 2), R(Hh + W / 2))]
+        tri = [(xs[i], Hh), (R(xs[i] + W), Hh), (R(xs[i] + W / 2), R(Hh + W / 2)) if i < 3 else apex_ld]
         from shapely.geometry import Polygon as _P
         lobo = _P(pts).difference(_P(tri).buffer(0.01))
         if lobo.geom_type != 'Polygon': lobo = max(lobo.geoms, key=lambda q: q.area)
@@ -80,7 +84,9 @@ def build(C, L, A, t=0.45, fundo='encaixado'):
     pc.box = {'bbox': (0, Wc, 0, Hh, -Wl, 0), 'faces': ['x0', 'x1', 'y0', 'y1', 'z0', 'z1']}
     pc.checks += [('altura vinco a vinco = A + 3t', Hh, A + 3 * t, 0.01),
                   ('petala alcanca o centro (W/2)', R(Wc / 2), R((C + t) / 2), 0.01),
-                  ('lobo: flecha = 0,20 x corda', R(hl), R(SAG * (xs[4] - xs[3]) / math.sqrt(2)), 0.05)]
+                  ('petala da Lateral direita alcanca o centro: altura = (C+t)/2', R(apex_ld[1] - Hh), R((C + t) / 2), 0.01),
+                  ('petala da Lateral direita: ponta a (L+t)/2 do canto da Frente', R(apex_ld[0] - xs[3]), R((L + t) / 2), 0.01),
+                  ('lobo: flecha = 0,20 x corda', R(hl), R(SAG * math.hypot(xs[4] - apex_ld[0], apex_ld[1] - Hh)), 0.05)]
     hp = R(Wc / 2 + hl * math.sqrt(2) / 2)
     pc.cotas_h = [(-G, 0, '%g' % G), (0, xs[1], '%g' % Wc), (xs[1], xs[2], '%g' % Wl), (xs[2], xs[3], '%g' % Wc), (xs[3], xs[4], '%g' % (xs[4] - xs[3]))]
     pc.cotas_v = [(-f['Dl'] - f['Tk'], -f['Dl'], '%g' % f['Tk']), (-f['Dl'], 0, '%g' % f['Dl']), (0, Hh, '%g' % Hh)]

@@ -98,6 +98,23 @@ class Piece:
     def add(self, *a, **k):
         p = Panel(*a, **k); self.panels[p.id] = p; return p
 
+    def swap_ids(self, a, b):
+        """(28/11, revisao geral) troca os ids de 2 paineis (ex.: peca vista por baixo: id PE com nome 'Parede direita').
+        Atualiza pai, cola (panel/target), arte e so_cor; nomes e geometria ficam."""
+        m = {a: b, b: a}
+        f = lambda k: m.get(k, k)
+        new = {}
+        for p in self.panels.values():
+            p.id = f(p.id); p.parent = f(p.parent) if p.parent else p.parent
+            new[p.id] = p
+        self.panels = new
+        for g in self.glue: g['panel'] = f(g['panel']); g['target'] = f(g['target'])
+        for x in self.art: x['panel'] = f(x['panel'])
+        self.so_cor = [f(k) for k in self.so_cor]
+        if hasattr(self, 'so_cor_info'): self.so_cor_info = {f(k): v for k, v in self.so_cor_info.items()}
+        for v in getattr(self, 'so_cor_info', {}).values():   # (28/11 11h17, banca arte E0058) o VALOR cor_de tambem troca (antes a orelha copiava a cor da parede oposta)
+            if v.get('cor_de'): v['cor_de'] = f(v['cor_de'])
+
     def translate(self, dx, dy):
         mv = lambda pts: [(R(x + dx), R(y + dy)) for x, y in pts]
         for p in self.panels.values():
@@ -116,6 +133,7 @@ class Piece:
         for a in self.art:
             if a.get('visivel'): a['visivel'] = mv(a['visivel'])
             if a.get('area_logo'): a['area_logo'] = mv(a['area_logo'])   # (rodada 8)
+            if a.get('poligono'): a['poligono'] = mv(a['poligono'])
         self.cotas_h = [(a + dx, b + dx, t) for a, b, t in self.cotas_h]
         self.cotas_v = [(a + dy, b + dy, t) for a, b, t in self.cotas_v]
         if self.box:
@@ -258,6 +276,12 @@ def run_tests(st):
         bad = [k for k, g in polys.items() if (not g.is_valid) or (not g.is_simple) or g.area < 0.5]
         U = pc.union()
         r['1_contorno_fechado'] = (U.geom_type == 'Polygon' and U.is_valid and not bad and len(U.interiors) == 0)
+        vs = _v_refugo(U) if U.geom_type == 'Polygon' else []
+        r['1_sem_v_de_refugo_agudo'] = not vs     # (28/11, banca corte) V de refugo com abertura < 20 graus nao sai em faca de aco
+        if vs: fails.append('V de refugo < 20 graus: %s' % vs)
+        soltos = [s_ for s_ in pc.internal_cuts() if LineString(s_).length < 1.0 and U.geom_type == 'Polygon' and LineString(s_).distance(U.exterior) > 0.01]
+        r['1_sem_microcorte_solto'] = not soltos      # (28/11, revisao geral) corte interno < 1 mm que nao encosta no contorno
+        if soltos: fails.append('microcorte solto: %s' % soltos)
         if not r['1_contorno_fechado']:
             fails.append('contorno: tipo=%s validos=%s invalidos=%s furos=%d' % (U.geom_type, U.is_valid, bad, len(getattr(U, 'interiors', []))))
         # 2. sobreposicao na faca plana
@@ -397,6 +421,25 @@ def run_tests(st):
     return res
 
 
+def _v_refugo(U, lim=20.0, lmin=0.3):
+    """Vertices concavos do contorno cuja abertura (refugo entre 2 bordas) e menor que lim graus, com as 2 bordas >= lmin mm."""
+    P = U.simplify(0.005)
+    pts = list(P.exterior.coords)[:-1]
+    if P.exterior.is_ccw is False: pts = pts[::-1]
+    out = []
+    n = len(pts)
+    for i in range(n):
+        a, b, c = np.array(pts[i - 1]), np.array(pts[i]), np.array(pts[(i + 1) % n])
+        u, v = a - b, c - b
+        la, lc = np.linalg.norm(u), np.linalg.norm(v)
+        if la < lmin or lc < lmin: continue
+        cr = u[0] * v[1] - u[1] * v[0]
+        ang = math.degrees(math.atan2(abs(cr), u @ v))
+        if cr > 0 and ang < lim:      # ccw: vertice concavo quando a curva vira para a direita (refugo entra na peca)
+            out.append((R(b[0]), R(b[1]), R(ang)))
+    return out
+
+
 def _base_plano(n):
     n = np.array(n, float); n /= np.linalg.norm(n)
     ref = np.array([0, 1.0, 0]) if abs(n[1]) < 0.9 else np.array([1.0, 0, 0])
@@ -470,6 +513,36 @@ def _secao6_arte(pc, polys, U, r, fails):
 # =====================================================================
 #                              SAIDAS
 # =====================================================================
+def _area_logo_auto(safe, up):
+    """(28/11, banca arte) maior retangulo deitado (largura/altura 1 a 3, alinhado ao 'para cima') dentro da area segura,
+    CENTRADO (centroide da area segura; se cair fora, polo de inacessibilidade)."""
+    import shapely
+    from shapely import affinity
+    ang = math.degrees(math.atan2(up[1], up[0])) - 90.0          # gira a face para o 'para cima' virar +Y
+    S = affinity.rotate(safe, -ang, origin=(0, 0))
+    cands = []
+    ce = S.centroid
+    if S.buffer(-1.0).contains(ce): cands.append((ce.x, ce.y, 1.02))   # centroide tem preferencia (2%)
+    c = shapely.maximum_inscribed_circle(S, 0.05).coords[0]
+    cands.append((c[0], c[1], 1.0))
+    best = None
+    span = max(S.bounds[2] - S.bounds[0], S.bounds[3] - S.bounds[1])
+    for cx, cy, pref in cands:
+        for ratio in (1.0, 1.5, 2.0, 2.5, 3.0):
+            lo, hi = 0.0, span
+            for _ in range(32):
+                h = (lo + hi) / 2; w = h * ratio
+                if S.contains(sbox(cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2)): lo = h
+                else: hi = h
+            sc = lo * lo * ratio * pref
+            if lo > 0 and (best is None or sc > best[0]): best = (sc, lo * ratio, lo, cx, cy)
+    if not best or best[2] < 5: return None
+    _, w, h, cx, cy = best
+    w *= 0.999; h *= 0.999
+    q = affinity.rotate(sbox(cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), ang, origin=(0, 0))
+    return [(R(x), R(y)) for x, y in q.exterior.coords[:-1]]
+
+
 def _art_faces(pc):
     f3 = pc.fold3d()
     out = []
@@ -481,7 +554,7 @@ def _art_faces(pc):
         else:
             v = Rm.T @ np.array(a['up3d'], float)
         n = math.hypot(v[0], v[1]) or 1
-        pg = p.poly
+        pg = Polygon(a['poligono']) if a.get('poligono') else p.poly   # (28/11) face de arte menor que o painel (ex.: cone sem a sobreposicao colada)
         proib = unary_union([Polygon(n['poly']).buffer(0) for n in pc.no_art if n.get('tipo', 'proibido') == 'proibido'] or [Polygon()])
         evit = unary_union([Polygon(n['poly']).buffer(0) for n in pc.no_art if n.get('tipo') == 'evitar_texto'] or [Polygon()])
         safe = pg.buffer(-SEGURANCA, join_style=2)
@@ -494,18 +567,84 @@ def _art_faces(pc):
         if safe.geom_type != 'Polygon':
             safe = max(safe.geoms, key=lambda g: g.area)
         outras = unary_union([pc.panels[b['panel']].poly for b in pc.art if b['panel'] != p.id] or [Polygon()])
-        sang = pg.buffer(SANGRIA, join_style=2).difference(outras).difference(proib).union(pg).buffer(0)
+        sang = pg.buffer(SANGRIA, join_style=2).difference(outras).union(pg).buffer(0)
         sang = sang.intersection(pc.union().buffer(SANGRIA, join_style=2)).buffer(0)   # (27/11 4h17, banca arte) sangria nunca passa de corte + 3 mm (ponta de mitra do triangulo)
+        if not proib.is_empty:
+            sang = sang.difference(proib).buffer(0)   # (28/11, revisao geral) cola/fenda/furo/visor recortados da sangria (antes o union(pg) devolvia)
         if sang.geom_type != 'Polygon': sang = max(sang.geoms, key=lambda g: g.area)
-        out.append({'painel': p.id, 'nome_pt': p.pt, 'nome_en': p.en, 'poligono': p.pts,
+        alogo = a.get('area_logo')
+        if a.get('principal') and not alogo and not safe.is_empty:
+            alogo = _area_logo_auto(safe, (v[0] / n, v[1] / n))   # (28/11, revisao geral) face principal nunca sai com area_logo nula
+        out.append({'painel': p.id, 'nome_pt': p.pt, 'nome_en': p.en, 'poligono': a.get('poligono') or p.pts,
                     'poligono_sangria': [(R(x), R(y)) for x, y in sang.exterior.coords[:-1]],
+                    'poligono_sangria_furos': [[(R(x), R(y)) for x, y in h.coords[:-1]] for h in sang.interiors],
                     'vizinhas_por_vinco': [q.id for q in pc.panels.values() if q.id != p.id and any(b['panel'] == q.id for b in pc.art) and (q.parent == p.id or p.parent == q.id)],
                     'para_cima': [R(v[0] / n), R(v[1] / n)],
                     'area_segura': [(R(x), R(y)) for x, y in safe.exterior.coords[:-1]],
                     'area_segura_furos': [[(R(x), R(y)) for x, y in h.coords[:-1]] for h in safe.interiors],
-                    'principal_logo': bool(a.get('principal')), 'nota': a.get('nota', ''), 'area_logo': a.get('area_logo'),
+                    'principal_logo': bool(a.get('principal')), 'nota': a.get('nota', ''), 'area_logo': alogo,
+                    'area_logo_auto': bool(alogo) and not a.get('area_logo'),
                     'lado': a.get('lado', 'frente')})   # (rodada 6) 'verso' = lado sem impressao padrao (pede impressao frente e verso; no verso a imagem sai espelhada em X na faca)
     return out
+
+
+def _emenda_curtos(trajs, lmin=2.0):
+    """Emenda cada trajeto aberto mais curto que lmin a um vizinho que comeca/termina no mesmo ponto (escolhe o mais alinhado)."""
+    L = lambda t_: sum(math.dist(t_[i], t_[i + 1]) for i in range(len(t_) - 1))
+    trajs = [list(t_) for t_ in trajs]
+    mudou = True
+    while mudou:
+        mudou = False
+        for i, a in enumerate(trajs):
+            if a[0] == a[-1] or L(a) >= lmin: continue
+            best = None
+            for j, b in enumerate(trajs):
+                if j == i or b[0] == b[-1]: continue
+                for ea, eb in ((0, 0), (0, -1), (-1, 0), (-1, -1)):
+                    if math.dist(a[ea], b[eb]) < 1e-3:
+                        da = np.subtract(a[ea], a[1 if ea == 0 else -2]); db = np.subtract(b[1 if eb == 0 else -2], b[eb])
+                        cosv = float(da @ db / ((np.linalg.norm(da) * np.linalg.norm(db)) or 1))
+                        if best is None or cosv > best[0]: best = (cosv, j, ea, eb)
+            if not best:      # vizinho fechado (contorno): abre o anel no ponto comum e emenda
+                for j, b in enumerate(trajs):
+                    if j == i or b[0] != b[-1]: continue
+                    for ea in (0, -1):
+                        k = next((k for k, q in enumerate(b[:-1]) if math.dist(q, a[ea]) < 1e-3), None)
+                        if k is not None:
+                            aa = a if ea == -1 else a[::-1]
+                            trajs[j] = aa + b[k + 1:-1] + b[:k + 1]
+                            del trajs[i]; mudou = True; break
+                    if mudou: break
+                if mudou: break
+            if best:
+                _, j, ea, eb = best
+                b = trajs[j]
+                aa = a if ea == -1 else a[::-1]           # aa termina no ponto comum
+                bb = b if eb == 0 else b[::-1]            # bb comeca no ponto comum
+                trajs[j] = aa + bb[1:]
+                del trajs[i]; mudou = True; break
+    return trajs
+
+
+def _corte_json(pc, U):
+    """(28/11, revisao geral 27/11 - corte) alem de contorno/internos/extras, exporta:
+    'contorno_fechado' = contorno com o 1o ponto repetido no fim (polilinha FECHADA explicita para DXF/plotter);
+    'trajetos_faca' = todas as linhas de corte unidas em caminhos continuos (cada corte interno curto, ex. 0,4 mm entre aba de po
+    e Frente, sai emendado ao trecho de contorno em que encosta; nada de microcorte solto)."""
+    from shapely.ops import linemerge
+    from shapely.geometry import MultiLineString
+    cont = [(R(x), R(y)) for x, y in U.exterior.coords[:-1]]
+    internos = pc.internal_cuts()
+    linhas = [LineString(list(U.exterior.coords))] + [LineString(s_) for s_ in internos if len(s_) >= 2]
+    linhas += [LineString(list(e['pts']) + ([e['pts'][0]] if e.get('closed') else [])) for e in pc.extra_cuts if len(e['pts']) >= 2]
+    rede = unary_union(linhas)
+    m = linemerge(rede) if rede.geom_type != 'LineString' else rede
+    trajs = [[(R(x), R(y)) for x, y in g.coords] for g in getattr(m, 'geoms', [m])]
+    trajs = _emenda_curtos(trajs)   # (28/11, banca corte) trecho < 2 mm num no de 3+ linhas vira parte do vizinho (plotter: sem descida de 0,4 mm)
+    soltos = [s_ for s_ in internos if LineString(s_).length < 1.0 and LineString(s_).distance(U.exterior) > 0.01]
+    return {'contorno': cont, 'contorno_fechado': cont + [cont[0]], 'internos': internos, 'extras': pc.extra_cuts,
+            'trajetos_faca': trajs, 'microcortes_soltos': soltos,
+            'nota': 'trajetos_faca = rede de corte unida (contorno + internos + extras); use-a para DXF/plotter'}
 
 
 def to_json(st, tests, tamanho):
@@ -526,9 +665,7 @@ def to_json(st, tests, tamanho):
             'paineis': [{'id': p.id, 'nome_pt': p.pt, 'nome_en': p.en, 'papel': p.role, 'poligono': p.pts,
                          'pai': p.parent, 'dobra': ({'eixo': p.axis, 'angulo': p.angle} if p.axis else None)}
                         for p in pc.panels.values()],
-            'corte': {'contorno': [(R(x), R(y)) for x, y in U.exterior.coords[:-1]],
-                      'internos': pc.internal_cuts(),
-                      'extras': pc.extra_cuts},
+            'corte': _corte_json(pc, U),
             'pontes': [{'id': v['id'], 'segmento': v['pts'], 'nota': v.get('nota', '')} for v in pc.vincos_extra if v.get('ponte')],
             'vincos': [dict({'painel': pid, 'eixo': ax}, **({'reverso': True, 'nota': 'VINCO REVERSO: friso para o lado impresso (contra-faca invertida)'} if getattr(pc.panels.get(pid), 'reverso', False) else {})) for pid, ax in pc.creases()],
             'vincos_tracado': [{'painel': pid, 'segmento': ax} for pid, ax in pc.creases_drawn()],
@@ -818,6 +955,17 @@ def export_all(st, outdir, tamanho, dpi=150):
     os.makedirs(outdir, exist_ok=True)
     st.layout()
     tests = run_tests(st)
+    for pc in st.pieces:      # (28/11, revisao geral) face principal: area_logo existe e fica dentro da area segura
+        r = tests['pecas'][pc.id]
+        for f in _art_faces(pc):
+            if not f['principal_logo']: continue
+            ok = bool(f['area_logo'])
+            if ok:
+                sp = Polygon(f['area_segura'], f['area_segura_furos']).buffer(0.05)
+                ok = sp.contains(Polygon(f['area_logo']))
+            r['6_area_logo_principal'] = ok
+            if not ok:
+                r['falhas'].append('area_logo da face principal %s nula ou fora da area segura' % f['painel']); tests['ok'] = False
     base = os.path.join(outdir, '%s_%s_%s' % (st.code, st.slug, tamanho))
     export_pdf(st, base + '.pdf', tamanho)
     export_svg(st, base + '.svg', tamanho)

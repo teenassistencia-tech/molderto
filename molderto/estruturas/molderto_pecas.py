@@ -59,12 +59,15 @@ def _dust_canon(W, Dd, t, e, slit, shared=False, nt=None):
     (entre a aba e a tampa fica uma cunha em V de refugo, 2 facas que se encontram no canto)."""
     nt = R(t + 1.0) if nt is None else R(nt)   # recuo para a lingueta passar entre a aba e a parede (27/11: ondulado usa 1,5t + 1)
     hs2 = R(e + slit - 0.5) if slit > 0 else 0
-    cm = R(min(Dd - 2.0 - 1.0, 0.4 * W))
-    pts = [(0, 0), (0.8, 2.0)]; rad = {}
+    # (28/11, revisao geral 27/11 - corte) do lado da tampa com painel vizinho (shared): a aba comeca 1,5 mm depois da quina
+    # (como a E0044). Antes saia uma lasca de 21,8 graus x 0,4 mm entre a borda do painel da tampa e o chanfro da aba.
+    u0 = 1.5 if shared else 0.0
+    cm = R(min(Dd - 2.0 - 1.0, 0.4 * W - u0))
+    pts = [(u0, 0), (u0 + 0.8, 2.0)]; rad = {}
     if Dd - (2.0 + cm) < 3.0:
-        pts.append((0.8 + (Dd - 2.0), Dd))
+        pts.append((u0 + 0.8 + (Dd - 2.0), Dd))
     else:
-        pts.append((0.8 + cm, 2.0 + cm)); pts.append((0.8 + cm, Dd)); rad[len(pts) - 1] = 2.0
+        pts.append((u0 + 0.8 + cm, 2.0 + cm)); pts.append((u0 + 0.8 + cm, Dd)); rad[len(pts) - 1] = 2.0
     top_i = len(pts)
     if slit > 0:
         tp = (Dd - hs2 - nt) * math.tan(math.radians(8))
@@ -73,7 +76,7 @@ def _dust_canon(W, Dd, t, e, slit, shared=False, nt=None):
         tp = (Dd - 2.0) * math.tan(math.radians(8))
         pts += [(W - nt - tp, Dd), (W - nt, 2.0), (W, 0)]
     rad[top_i] = 3.0
-    return fillet(pts, rad)
+    return fillet(pts, rad), u0
 
 
 def fecho_tampa(pc, xs, Wc, Wl, C, L, t, lid_on, yL, dr, suf, trava=True, nome_tampa=('Tampa', 'Lid'), up=(0, 0, 1), art=True, ondulado=False):
@@ -82,7 +85,7 @@ def fecho_tampa(pc, xs, Wc, Wl, C, L, t, lid_on, yL, dr, suf, trava=True, nome_t
     yL = nivel do vinco da tampa; as abas de po vincam 1 espessura abaixo (a tampa assenta por cima delas)."""
     e = R(t / 2 + (1.0 if ondulado else FOLGA))
     xa, xb = (xs[0], xs[1]) if lid_on == 'V' else (xs[2], xs[3])
-    Dl = R(Wl - t)
+    Dl = R(Wl - t + min(t / 2, 1.0)) if ondulado else R(Wl - t)   # (28/11, revisao geral) ondulado: L + min(t/2; 1 mm) (encaixe firme; onda B nao estufa a Frente). Cartao: L, aprovado
     Tk = R(max(15, min(30, 0.2 * L + 6))) if ondulado else R(max(10, min(20, 0.35 * L + 5)))
     slit = R(min(6.0, max(3.0, 0.07 * C))) if trava else 0.0
     yD = yL - dr * t
@@ -100,9 +103,9 @@ def fecho_tampa(pc, xs, Wc, Wl, C, L, t, lid_on, yL, dr, suf, trava=True, nome_t
             x_ls, su, W, shared = (xs[1], 1, Wl, True) if lid_on == 'V' else (xs[2], -1, Wl, True)
         else:
             x_ls, su, W, shared = (xs[4], -1, R(xs[4] - xs[3]), False) if lid_on == 'V' else (xs[3], 1, R(xs[4] - xs[3]), True)
-        can = _dust_canon(W, Dd, t, e, slit, shared, nt=(1.5 * t + 1.0) if ondulado else None)
+        can, u0 = _dust_canon(W, Dd, t, e, slit, shared, nt=(1.5 * t + 1.0) if ondulado else None)
         pts = [(R(x_ls + su * u), R(yD + dr * v)) for u, v in can]
-        pc.add('AP' + suf + sid, 'Aba de po', 'Dust flap', 'dust', pts, sid, [(x_ls, yD), (R(x_ls + su * W), yD)], 90)
+        pc.add('AP' + suf + sid, 'Aba de po', 'Dust flap', 'dust', pts, sid, [(R(x_ls + su * u0), yD), (R(x_ls + su * W), yD)], 90)
         pc.no_art.append({'poly': pts, 'motivo': 'aba escondida (fica sob a tampa)', 'tipo': 'escondido_aceita_sangria'})
     if art:
         pc.art.append({'panel': 'T' + suf, 'up3d': up, 'nota': 'texto de pe para quem olha a caixa de frente'})

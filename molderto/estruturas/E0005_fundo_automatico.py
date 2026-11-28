@@ -41,7 +41,7 @@ def build(C, L, A, t=0.4, visor='nao', trava='sim'):
     # Caixa ACHATADA: a diagonal dobra 180 graus.
     for sid, xc, W, tgt in (('LE', xs[1], Wl, 'FV'), ('LD', xs[3], R(xs[4] - xs[3]), 'FF')):
         tri = [(0, 0), (W - 0.5, 0), (W - 0.5 - ds, ds), (ds, ds)]
-        tab = [(0, 0), (ds, ds), (0.45 * ds, ds), (2.0, 0.45 * ds)]
+        tab = [(0, 0), (ds, ds), (0.45 * ds, ds), (max(2.0, 0.18 * ds), 0.45 * ds)]   # (28/11, banca corte) borda da abinha a >= 20 graus da aba grande (antes V de refugo de 6-17 graus na quina)
         M = lambda pts: [(R(xc + u), R(-v)) for u, v in pts]
         pc.add('FT' + sid, 'Fundo (lateral)', 'Bottom side flap', 'flap', M(tri), sid, [(xc, 0.0), (R(xc + W - 0.5), 0.0)], 90)
         tp = M(tab)

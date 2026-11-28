@@ -1192,3 +1192,134 @@ MD-1190;E0053;n=8;Pirâmide octogonal de presente M;Octagonal pyramid gift box M
 MD-1191;E0053;n=8;Pirâmide octogonal de presente G;Octagonal pyramid gift box L;Formatos especiais;140;140;180;Cartão duplex/triplex 300-350 g
 MD-1192;E0053;n=8;Pirâmide octogonal para enfeite de Natal;Octagonal pyramid box for a Christmas ornament;Formatos especiais;120;120;100;Cartão duplex/triplex 300-350 g
 MD-1193;E0053;n=3;Pirâmide triangular alta para pirulito de chocolate;Tall triangular pyramid box for chocolate lollipop;Formatos especiais;90;90;150;Cartão duplex/triplex 300-350 g
+MD-1194;E0054;boca=reta; dedo=sim;Saquinho de papel para pão de queijo P;Paper bag for cheese bread S;Sacolas;100;60;190;Papel kraft branco 90 g (contato com alimento)
+MD-1195;E0054;boca=reta; dedo=sim;Saquinho de papel para pão de queijo M;Paper bag for cheese bread M;Sacolas;120;70;220;Papel kraft branco 90 g (contato com alimento)
+MD-1196;E0054;boca=reta; dedo=sim;Saquinho de papel para pão francês (6 pães);Paper bag for bread rolls (6);Sacolas;160;90;280;Papel kraft branco 90 g (contato com alimento)
+MD-1197;E0054;boca=reta; dedo=sim;Saquinho de papel para pão (12 pães);Paper bag for bread rolls (12);Sacolas;200;110;340;Papel kraft branco 90 g (contato com alimento)
+MD-1198;E0054;boca=serrilhada; dedo=nao;Saquinho serrilhado para pão francês;Pinked-edge paper bag for bread rolls;Sacolas;160;90;280;Papel kraft branco 90 g (contato com alimento)
+MD-1199;E0054;boca=serrilhada; dedo=nao;Saquinho serrilhado para pastel;Pinked-edge paper bag for pastel;Sacolas;130;60;220;Papel kraft branco 90 g (contato com alimento)
+MD-1200;E0054;boca=serrilhada; dedo=nao;Saquinho serrilhado para churros;Pinked-edge paper bag for churros;Sacolas;90;50;250;Papel kraft branco 90 g (contato com alimento)
+MD-1201;E0054;boca=reta; dedo=nao;Saquinho para pipoca;Popcorn paper bag;Sacolas;100;60;230;Papel kraft branco 90 g (contato com alimento)
+MD-1202;E0054;boca=reta; dedo=nao;Saquinho para pipoca de festa (mini);Mini party popcorn bag;Sacolas;80;45;160;Papel kraft branco 90 g (contato com alimento)
+MD-1203;E0054;boca=reta; dedo=nao;Saquinho para batata frita;French fries paper bag;Sacolas;100;50;180;Papel kraft branco 90 g (contato com alimento)
+MD-1204;E0054;boca=reta; dedo=nao;Saquinho para salgadinhos (cento);Paper bag for party snacks (100 pcs);Sacolas;200;110;300;Papel kraft branco 90 g (contato com alimento)
+MD-1205;E0054;visor=retangular; dedo=nao;Saquinho com visor para cookies (3 unidades);Window paper bag for cookies (3);Sacolas;100;50;190;Papel kraft branco 90 g (contato com alimento)
+MD-1206;E0054;visor=retangular; dedo=nao;Saquinho com visor para cookies (6 unidades);Window paper bag for cookies (6);Sacolas;120;60;230;Papel kraft branco 90 g (contato com alimento)
+MD-1207;E0054;visor=retangular; dedo=nao;Saquinho com visor para biscoitos caseiros;Window paper bag for homemade biscuits;Sacolas;120;70;250;Papel kraft branco 90 g (contato com alimento)
+MD-1208;E0054;visor=retangular; dedo=nao;Saquinho com visor para granola 250 g;Window paper bag for granola 250 g;Sacolas;110;60;230;Papel kraft branco 90 g (contato com alimento)
+MD-1209;E0054;visor=retangular; dedo=nao;Saquinho com visor para café em grãos 250 g;Window paper bag for coffee beans 250 g;Sacolas;100;60;220;Papel kraft 80-120 g
+MD-1210;E0054;visor=retangular; dedo=nao;Saquinho com visor para pão de mel;Window paper bag for honey bread;Sacolas;90;50;180;Papel kraft branco 90 g (contato com alimento)
+MD-1211;E0054;visor=retangular; boca=serrilhada; dedo=nao;Saquinho com visor e boca serrilhada para pão artesanal;Window pinked-edge bag for artisan bread;Sacolas;160;90;300;Papel kraft branco 90 g (contato com alimento)
+MD-1212;E0054;boca=reta; dedo=sim;Saquinho de lembrancinha P;Party favor paper bag S;Sacolas;80;45;150;Papel kraft ou colorido 90-120 g
+MD-1213;E0054;boca=reta; dedo=sim;Saquinho de lembrancinha M;Party favor paper bag M;Sacolas;100;60;190;Papel kraft ou colorido 90-120 g
+MD-1214;E0054;boca=serrilhada; dedo=nao;Saquinho para bijuteria;Paper bag for jewelry;Sacolas;80;45;140;Papel kraft ou offset 90-120 g
+MD-1215;E0054;boca=reta; dedo=sim;Saquinho para farmácia / remédios;Pharmacy paper bag;Sacolas;120;60;200;Papel kraft ou offset 80-90 g
+MD-1216;E0054;visor=retangular; dedo=nao;Saquinho com visor para balas e confeitos;Window paper bag for candies;Sacolas;80;45;160;Papel kraft branco 90 g (contato com alimento)
+MD-1217;E0054;boca=reta; dedo=sim;Saquinho para mudas e sementes;Paper bag for seeds and seedlings;Sacolas;100;60;200;Papel kraft 80-120 g
+MD-1218;E0055;copos=2;Porta-copos 2 copos de 300 ml;Cup carrier for 2 cups 300 ml;Alimentos;180;90;50;Micro-ondulado onda E (1,5 mm)
+MD-1219;E0055;copos=2;Porta-copos 2 copos de 400 ml;Cup carrier for 2 cups 400 ml;Alimentos;190;95;55;Micro-ondulado onda E (1,5 mm)
+MD-1220;E0055;copos=2;Porta-copos 2 copos de 500 ml;Cup carrier for 2 cups 500 ml;Alimentos;200;100;60;Micro-ondulado onda E (1,5 mm)
+MD-1221;E0055;copos=2;Porta-copos 2 copos de 700 ml (açaí/milk-shake);Cup carrier for 2 cups 700 ml (acai/milkshake);Alimentos;220;110;70;Micro-ondulado onda E (1,5 mm)
+MD-1222;E0055;copos=4;Porta-copos 4 copos de 300 ml;Cup carrier for 4 cups 300 ml;Alimentos;180;180;50;Micro-ondulado onda E (1,5 mm)
+MD-1223;E0055;copos=4;Porta-copos 4 copos de 400 ml;Cup carrier for 4 cups 400 ml;Alimentos;190;190;55;Micro-ondulado onda E (1,5 mm)
+MD-1224;E0055;copos=4;Porta-copos 4 copos de 500 ml;Cup carrier for 4 cups 500 ml;Alimentos;200;200;60;Micro-ondulado onda E (1,5 mm)
+MD-1225;E0055;copos=4;Porta-copos 4 copos de 700 ml (açaí/milk-shake);Cup carrier for 4 cups 700 ml (acai/milkshake);Alimentos;220;220;70;Micro-ondulado onda E (1,5 mm)
+MD-1226;E0055;copos=2; diametro=70;Porta-copos 2 copos de café 240 ml;Cup carrier for 2 coffee cups 240 ml;Alimentos;160;85;45;Micro-ondulado onda E (1,5 mm)
+MD-1227;E0055;copos=4; diametro=70;Porta-copos 4 copos de café 240 ml;Cup carrier for 4 coffee cups 240 ml;Alimentos;160;160;45;Micro-ondulado onda E (1,5 mm)
+MD-1228;E0055;copos=2; diametro=60;Porta-copos 2 copos de suco 200 ml;Cup carrier for 2 juice cups 200 ml;Alimentos;150;80;45;Micro-ondulado onda E (1,5 mm)
+MD-1229;E0055;copos=4; diametro=60;Porta-copos 4 copos de suco 200 ml;Cup carrier for 4 juice cups 200 ml;Alimentos;150;150;45;Micro-ondulado onda E (1,5 mm)
+MD-1230;E0055;copos=2; diametro=85;Porta-copos 2 copos de refrigerante 500 ml;Cup carrier for 2 soda cups 500 ml;Alimentos;210;105;60;Micro-ondulado onda E (1,5 mm)
+MD-1231;E0055;copos=4; diametro=85;Porta-copos 4 copos de refrigerante 500 ml;Cup carrier for 4 soda cups 500 ml;Alimentos;210;210;60;Micro-ondulado onda E (1,5 mm)
+MD-1232;E0055;copos=2; diametro=75;Porta-copos 2 copos de chopp/cerveja 400 ml;Cup carrier for 2 beer cups 400 ml;Alimentos;180;90;55;Micro-ondulado onda E (1,5 mm)
+MD-1233;E0055;copos=4; diametro=75;Porta-copos 4 copos de chopp/cerveja 400 ml;Cup carrier for 4 beer cups 400 ml;Alimentos;180;180;55;Micro-ondulado onda E (1,5 mm)
+MD-1234;E0055;copos=2; diametro=80;Porta-copos 2 copos de bubble tea 500 ml;Cup carrier for 2 bubble tea cups 500 ml;Alimentos;190;95;60;Micro-ondulado onda E (1,5 mm)
+MD-1235;E0055;copos=4; diametro=80;Porta-copos 4 copos de bubble tea 500 ml;Cup carrier for 4 bubble tea cups 500 ml;Alimentos;190;190;60;Micro-ondulado onda E (1,5 mm)
+MD-1236;E0055;copos=2; diametro=70;Porta-potes 2 potes de sorvete/açaí 300 ml;Carrier for 2 ice cream/acai cups 300 ml;Alimentos;170;85;40;Micro-ondulado onda E (1,5 mm)
+MD-1237;E0055;copos=4; diametro=70;Porta-potes 4 potes de sorvete/açaí 300 ml;Carrier for 4 ice cream/acai cups 300 ml;Alimentos;170;170;40;Micro-ondulado onda E (1,5 mm)
+MD-1238;E0056;visor=tampa;Caixa de bolo 15 cm com visor;Cake box 15 cm with window;Alimentos;180;180;100;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1239;E0056;visor=tampa;Caixa de bolo 18 cm com visor;Cake box 18 cm with window;Alimentos;210;210;110;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1240;E0056;visor=tampa;Caixa de bolo 20 cm com visor;Cake box 20 cm with window;Alimentos;230;230;120;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1241;E0056;visor=tampa;Caixa de bolo 25 cm com visor;Cake box 25 cm with window;Alimentos;280;280;120;Micro-ondulado onda E (1,5 mm)
+MD-1242;E0056;visor=tampa;Caixa de bolo 30 cm com visor;Cake box 30 cm with window;Alimentos;330;330;130;Micro-ondulado onda E (1,5 mm)
+MD-1243;E0056;visor=tampa_frente;Caixa de bolo 20 cm com visor na tampa e na frente;Cake box 20 cm with lid and front window;Alimentos;230;230;130;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1244;E0056;visor=tampa_frente;Caixa de bolo 25 cm com visor na tampa e na frente;Cake box 25 cm with lid and front window;Alimentos;280;280;140;Micro-ondulado onda E (1,5 mm)
+MD-1245;E0056;visor=tampa; formato=redondo;Caixa de bolo 20 cm com visor redondo;Cake box 20 cm with round window;Alimentos;230;230;120;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1246;E0056;visor=nao;Caixa de bolo 20 cm sem visor;Cake box 20 cm (no window);Alimentos;230;230;120;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1247;E0056;visor=nao;Caixa de bolo 25 cm sem visor;Cake box 25 cm (no window);Alimentos;280;280;120;Micro-ondulado onda E (1,5 mm)
+MD-1248;E0056;visor=tampa;Caixa de torta 25 cm com visor (baixa);Pie box 25 cm with window (low);Alimentos;270;270;70;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1249;E0056;visor=tampa;Caixa de torta 30 cm com visor (baixa);Pie box 30 cm with window (low);Alimentos;320;320;80;Micro-ondulado onda E (1,5 mm)
+MD-1250;E0056;visor=tampa;Caixa de cheesecake 20 cm com visor;Cheesecake box 20 cm with window;Alimentos;230;230;90;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1251;E0056;visor=tampa;Caixa de bolo de pote / 4 fatias com visor;Box for 4 cake slices / jars with window;Alimentos;200;200;90;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1252;E0056;visor=tampa;Caixa de bolo retangular 30x20 com visor;Rectangular cake box 30x20 with window;Alimentos;320;220;110;Micro-ondulado onda E (1,5 mm)
+MD-1253;E0056;visor=tampa;Caixa de bolo retangular 40x30 com visor;Rectangular cake box 40x30 with window;Alimentos;420;320;120;Micro-ondulado onda E (1,5 mm)
+MD-1254;E0056;visor=tampa;Caixa de bolo de aniversário 2 andares (alta);Tall birthday cake box (2 tiers);Alimentos;260;260;250;Micro-ondulado onda E (1,5 mm)
+MD-1255;E0056;visor=tampa_frente;Caixa de bolo alto / naked cake 15 cm;Tall cake / naked cake box 15 cm;Alimentos;190;190;200;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1256;E0056;visor=tampa;Caixa para 6 cupcakes com visor;Box for 6 cupcakes with window;Alimentos;230;150;90;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1257;E0056;visor=tampa;Caixa para 12 cupcakes com visor;Box for 12 cupcakes with window;Alimentos;300;230;90;Micro-ondulado onda E (1,5 mm)
+MD-1258;E0056;visor=tampa;Caixa para doces finos (30 un.) com visor;Box for 30 fine sweets with window;Alimentos;300;200;50;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1259;E0056;visor=tampa;Caixa de panetone/chocotone trufado com visor;Panettone box with window;Alimentos;200;200;130;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1260;E0056;visor=tampa; formato=redondo;Caixa de pavê / pudim com visor redondo;Trifle / pudding box with round window;Alimentos;250;250;110;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1261;E0056;visor=tampa;Caixa para rocambole com visor;Swiss roll box with window;Alimentos;320;140;100;Cartão triplex 400 g (bolo sobre disco/base)
+MD-1262;E0057;posicao=em_pe; visor=oval;Caixa para ovo de Páscoa 100 g com visor;Easter egg box 100 g with window;Alimentos;100;100;140;Cartão triplex 350 g (ovo embalado no celofane)
+MD-1263;E0057;posicao=em_pe; visor=oval;Caixa para ovo de Páscoa 150 g com visor;Easter egg box 150 g with window;Alimentos;110;110;160;Cartão triplex 350 g (ovo embalado no celofane)
+MD-1264;E0057;posicao=em_pe; visor=oval;Caixa para ovo de Páscoa 250 g com visor;Easter egg box 250 g with window;Alimentos;125;125;180;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1265;E0057;posicao=em_pe; visor=oval;Caixa para ovo de Páscoa 350 g com visor;Easter egg box 350 g with window;Alimentos;135;135;195;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1266;E0057;posicao=em_pe; visor=oval;Caixa para ovo de Páscoa 500 g com visor;Easter egg box 500 g with window;Alimentos;145;145;210;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1267;E0057;posicao=em_pe; visor=oval;Caixa para ovo de Páscoa 750 g com visor;Easter egg box 750 g with window;Alimentos;160;160;230;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1268;E0057;posicao=em_pe; visor=oval;Caixa para ovo de Páscoa 1000 g com visor;Easter egg box 1000 g with window;Alimentos;175;175;250;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1269;E0057;posicao=em_pe; visor=redondo;Caixa para ovo de Páscoa 150 g com visor redondo;Easter egg box 150 g with round window;Alimentos;110;110;160;Cartão triplex 350 g (ovo embalado no celofane)
+MD-1270;E0057;posicao=em_pe; visor=redondo;Caixa para ovo de Páscoa 250 g com visor redondo;Easter egg box 250 g with round window;Alimentos;125;125;180;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1271;E0057;posicao=em_pe; visor=redondo;Caixa para ovo de Páscoa 500 g com visor redondo;Easter egg box 500 g with round window;Alimentos;145;145;210;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1272;E0057;posicao=em_pe; visor=nao;Caixa para ovo de Páscoa 250 g sem visor (só arte);Easter egg box 250 g without window;Alimentos;125;125;180;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1273;E0057;posicao=em_pe; visor=nao;Caixa para ovo de Páscoa 500 g sem visor (só arte);Easter egg box 500 g without window;Alimentos;145;145;210;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1274;E0057;posicao=deitado; visor=oval;Caixa para ovo de Páscoa 250 g deitado com visor;Easter egg box 250 g lying with window;Alimentos;170;115;115;Cartão triplex 350 g (ovo embalado no celofane)
+MD-1275;E0057;posicao=deitado; visor=oval;Caixa para ovo de Páscoa 350 g deitado com visor;Easter egg box 350 g lying with window;Alimentos;185;125;125;Cartão triplex 350 g (ovo embalado no celofane)
+MD-1276;E0057;posicao=deitado; visor=oval;Caixa para ovo de Páscoa 500 g deitado com visor;Easter egg box 500 g lying with window;Alimentos;210;140;140;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1277;E0057;posicao=deitado; visor=oval;Caixa para ovo de Páscoa 1000 g deitado com visor;Easter egg box 1000 g lying with window;Alimentos;260;175;175;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1278;E0057;posicao=em_pe; visor=oval;Caixa para ovo de colher (meio ovo) com visor;Spoon egg (half egg) box with window;Alimentos;150;150;175;Cartão triplex 350 g (ovo embalado no celofane)
+MD-1279;E0057;posicao=em_pe; visor=oval;Caixa para ovo trufado 300 g com visor;Truffled egg 300 g box with window;Alimentos;130;130;185;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1280;E0057;posicao=em_pe; visor=oval;Caixa para ovo infantil com brinquedo;Kids egg with toy box;Alimentos;125;125;185;Cartão triplex 400 g com trava (ovo embalado no celofane)
+MD-1281;E0057;posicao=em_pe; visor=oval;Caixa para trio de mini ovos (empilhados) com visor;Mini eggs box with window;Alimentos;80;80;140;Cartão triplex 350 g (ovo embalado no celofane)
+MD-1282;E0057;posicao=em_pe; visor=oval;Caixa para ovo de cerâmica / decorativo com visor;Decorative egg box with window;Alimentos;100;100;140;Cartão triplex 350 g (ovo embalado no celofane)
+MD-1283;E0058;respiro=sim; dedo=sim;Marmita P (300 ml);Take-out box S (300 ml);Alimentos;140;110;45;Cartão fibra virgem 300 g com barreira PE
+MD-1284;E0058;respiro=sim; dedo=sim;Marmita M (500 ml);Take-out box M (500 ml);Alimentos;180;130;50;Cartão fibra virgem 300 g com barreira PE
+MD-1285;E0058;respiro=sim; dedo=sim;Marmita G (750 ml);Take-out box L (750 ml);Alimentos;200;150;55;Cartão fibra virgem 300 g com barreira PE
+MD-1286;E0058;respiro=sim; dedo=sim;Marmita GG (1 litro);Take-out box XL (1 liter);Alimentos;220;160;60;Cartão fibra virgem 300 g com barreira PE
+MD-1287;E0058;respiro=sim; dedo=sim;Marmita fit / executivo;Fit meal take-out box;Alimentos;190;140;50;Cartão fibra virgem 300 g com barreira PE
+MD-1288;E0058;respiro=sim; dedo=sim;Caixa delivery de sushi (10 a 16 peças);Sushi delivery box (10-16 pieces);Alimentos;200;130;45;Cartão fibra virgem 300 g com barreira PE
+MD-1289;E0058;respiro=sim; dedo=sim;Caixa de pastel (2 pastéis);Pastel box (2 pastries);Alimentos;220;140;45;Cartão fibra virgem 300 g com barreira PE
+MD-1290;E0058;respiro=sim; dedo=sim;Caixa de salgados fritos (25 un.);Fried snacks box (25 pcs);Alimentos;180;140;50;Cartão fibra virgem 300 g com barreira PE
+MD-1291;E0058;respiro=sim; dedo=sim;Caixa de esfiha (6 un.);Esfiha box (6 pcs);Alimentos;230;160;45;Cartão fibra virgem 300 g com barreira PE
+MD-1292;E0058;respiro=sim; dedo=sim;Caixa de frango a passarinho / porção;Fried chicken portion box;Alimentos;200;150;60;Cartão fibra virgem 300 g com barreira PE
+MD-1293;E0058;respiro=sim; dedo=sim;Caixa de yakisoba;Yakisoba take-out box;Alimentos;190;150;65;Cartão fibra virgem 300 g com barreira PE
+MD-1294;E0058;respiro=sim; dedo=sim;Caixa de salada;Salad take-out box;Alimentos;190;140;60;Cartão fibra virgem 300 g com barreira PE
+MD-1295;E0058;respiro=sim; dedo=sim;Caixa de açaí na tigela / bowl quadrado;Square bowl take-out box;Alimentos;160;150;65;Cartão fibra virgem 300 g com barreira PE
+MD-1296;E0058;respiro=sim; dedo=sim;Caixa de crepe / panqueca;Crepe / pancake box;Alimentos;230;130;40;Cartão fibra virgem 300 g com barreira PE
+MD-1297;E0058;respiro=sim; dedo=sim;Caixa de waffle;Waffle box;Alimentos;190;170;45;Cartão fibra virgem 300 g com barreira PE
+MD-1298;E0058;respiro=sim; dedo=sim;Caixa de churros (4 un.);Churros box (4 pcs);Alimentos;260;120;45;Cartão fibra virgem 300 g com barreira PE
+MD-1299;E0058;respiro=sim; dedo=sim;Caixa de tapioca;Tapioca box;Alimentos;220;130;40;Cartão fibra virgem 300 g com barreira PE
+MD-1300;E0058;respiro=nao; dedo=nao;Marmita para caldo / sopa (sem recorte);Soup take-out box (no finger cut);Alimentos;180;130;55;Cartão fibra virgem 300 g com barreira PE
+MD-1301;E0058;respiro=nao; dedo=nao;Caixa de bolo de pote / sobremesa;Dessert take-out box;Alimentos;150;120;50;Cartão fibra virgem 300 g com barreira PE
+MD-1302;E0058;respiro=nao; dedo=nao;Caixa de doces com calda;Syrup sweets take-out box;Alimentos;160;120;45;Cartão fibra virgem 300 g com barreira PE
+MD-1303;E0058;respiro=nao; dedo=nao;Caixa de frutas picadas;Cut fruit take-out box;Alimentos;170;130;55;Cartão fibra virgem 300 g com barreira PE
+MD-1304;E0059;visor=tampa; grade=1x1;Caixa para 1 cupcake com visor;Single cupcake box with window;Alimentos;80;80;90;Cartão triplex 350 g (contato com alimento)
+MD-1305;E0059;visor=tampa; grade=1x1;Caixa para 1 cupcake alto com visor;Single tall cupcake box with window;Alimentos;80;80;110;Cartão triplex 350 g (contato com alimento)
+MD-1306;E0059;visor=tampa; grade=2x1;Caixa para 2 cupcakes com visor;2 cupcakes box with window;Alimentos;150;80;90;Cartão triplex 350 g (contato com alimento)
+MD-1307;E0059;visor=tampa; grade=2x2;Caixa para 4 cupcakes com visor;4 cupcakes box with window;Alimentos;150;150;90;Cartão triplex 350 g (contato com alimento)
+MD-1308;E0059;visor=tampa; grade=3x2;Caixa para 6 cupcakes com visor;6 cupcakes box with window;Alimentos;225;150;90;Cartão triplex 350 g (contato com alimento)
+MD-1309;E0059;visor=tampa; grade=3x3;Caixa para 9 cupcakes com visor;9 cupcakes box with window;Alimentos;225;225;90;Cartão triplex 350 g (contato com alimento)
+MD-1310;E0059;visor=tampa; grade=4x3;Caixa para 12 cupcakes com visor;12 cupcakes box with window;Alimentos;300;225;90;Cartão triplex 350 g (contato com alimento)
+MD-1311;E0059;visor=tampa_frente; grade=2x2;Caixa para 4 cupcakes com visor na tampa e na frente;4 cupcakes box with lid and front window;Alimentos;150;150;100;Cartão triplex 350 g (contato com alimento)
+MD-1312;E0059;visor=tampa_frente; grade=3x2;Caixa para 6 cupcakes com visor na tampa e na frente;6 cupcakes box with lid and front window;Alimentos;225;150;100;Cartão triplex 350 g (contato com alimento)
+MD-1313;E0059;visor=tampa_frente; grade=4x3;Caixa para 12 cupcakes com visor na tampa e na frente;12 cupcakes box with lid and front window;Alimentos;300;225;100;Cartão triplex 350 g (contato com alimento)
+MD-1314;E0059;visor=nao; grade=2x1;Caixa para 2 cupcakes sem visor;2 cupcakes box without window;Alimentos;150;80;90;Cartão triplex 350 g (contato com alimento)
+MD-1315;E0059;visor=nao; grade=2x2;Caixa para 4 cupcakes sem visor;4 cupcakes box without window;Alimentos;150;150;90;Cartão triplex 350 g (contato com alimento)
+MD-1316;E0059;visor=nao; grade=3x2;Caixa para 6 cupcakes sem visor;6 cupcakes box without window;Alimentos;225;150;90;Cartão triplex 350 g (contato com alimento)
+MD-1317;E0059;visor=nao; grade=4x3;Caixa para 12 cupcakes sem visor;12 cupcakes box without window;Alimentos;300;225;90;Cartão triplex 350 g (contato com alimento)
+MD-1318;E0059;visor=tampa; grade=3x1;Caixa para 3 cupcakes em linha com visor;3 cupcakes in a row box with window;Alimentos;225;80;90;Cartão triplex 350 g (contato com alimento)
+MD-1319;E0059;visor=tampa; grade=2x2;Caixa para 4 muffins com visor;4 muffins box with window;Alimentos;150;150;100;Cartão triplex 350 g (contato com alimento)
+MD-1320;E0059;visor=tampa; grade=3x2;Caixa para 6 muffins com visor;6 muffins box with window;Alimentos;225;150;100;Cartão triplex 350 g (contato com alimento)
+MD-1321;E0059;visor=tampa; grade=2x2;Caixa para 4 mini bolos (bolo de caneca) com visor;4 mini cakes box with window;Alimentos;150;150;100;Cartão triplex 350 g (contato com alimento)
+MD-1322;E0059;visor=tampa; grade=3x2;Caixa para 6 cupcakes de festa com visor;6 party cupcakes box with window;Alimentos;225;150;95;Cartão triplex 350 g (contato com alimento)
+MD-1323;E0059;visor=tampa; grade=4x2;Caixa para 8 cupcakes com visor;8 cupcakes box with window;Alimentos;300;150;90;Cartão triplex 350 g (contato com alimento)
+MD-1324;E0059;visor=nao; grade=1x1;Caixa para 1 cupcake gigante (sem visor);Single jumbo cupcake box (no window);Alimentos;80;80;120;Cartão triplex 350 g (contato com alimento)
