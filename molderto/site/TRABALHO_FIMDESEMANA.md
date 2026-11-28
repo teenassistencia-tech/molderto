@@ -1,6 +1,11 @@
 # MOLDERTO – trabalho do fim de semana (28–30/11/2026)
 
-FONTE ATUAL (28/11 12h): `site\_fonte_site_v5.zip` (código, VERSAO 2026-11-28v5, 56 estruturas / 1261 modelos) + imagens = `mockups_v5_cards.zip` (→ mockups\) + `mockups_v5_g0.zip` + `mockups_v5_g1.zip` (→ mockups\g\) – CONJUNTO COMPLETO (1317 fotos refeitas com a biblioteca nova; não precisa mais dos v2/v3/v4). A PRÉVIA no ar ainda é a v2 (2026-11-27v1) – republicar quando acumular.
+FONTE ATUAL (28/11 18h10): `site\_fonte_site_v10.zip` (código, VERSAO 2026-11-28v10, 67 estruturas / 1533 modelos) + imagens = `mockups_v5_cards.zip` (→ mockups\) + `mockups_v5_g0.zip` + `mockups_v5_g1.zip` (→ mockups\g\) + deltas NESTA ORDEM: `mockups_v6_delta.zip`, `v7`, `v8`, `v9`, `mockups_v10_delta.zip` (E0065–67 + MD-1455…1533). PRÉVIA NO AR = v8 (2026-11-28v8) – v9/v10 AINDA NÃO PUBLICADAS.
+(antigo: v9 = `_fonte_site_v9.zip` + mockups_v5_* + deltas v6…v9)
+(antigo: v8 = `_fonte_site_v8.zip` + mockups_v5_* + deltas v6, v7, v8)
+(antigo: v7 = `_fonte_site_v7.zip` + mockups_v5_* + deltas v6, v7)
+(antigo: v6 = `_fonte_site_v6.zip` + mockups_v5_* + mockups_v6_delta.zip)
+(antigo: v5 = `_fonte_site_v5.zip` + mockups_v5_*)
 (antigo: v4 = `_fonte_site_v4.zip` + mockups_v2_* + mockups_v4_delta.zip)
 FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados_var.py, chk3.js, chk_orient.js, folha.py, compacta.py; chk3/chk_orient também dentro da v3 em tools/vitrine).
   chk_orient.js = confere, face por face, se o texto/logo fica de pé no mundo (lateral: para_cima·U > 0,7; topo: legível pela frente; fundo e peças reencaixadas ignoradas).
@@ -11,6 +16,7 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
 ## PARA A TAREFA DAS ESTRUTURAS
 - ~~E0027~~ (resolvido 28/11 10h): NÃO é erro – `recorte` = meia-lua no Topo da LUVA; `dedo` = furo de dedo na frente da GAVETA. Cada variação tira o seu. Nada a fazer.
 - E0013 `recorte=meia_lua`: as meias-luas ficam no painel "Verso (baixo)". Conferir se não deveriam ficar na frente/topo (onde o dedo puxa a gaveta/bandeja). Só observação.
+- E0057 (obs.): no tamanho padrão do site (140×140×200) as opções `posicao=deitado` (pede C ≥ 1,2 L) e `trava=nao` (pede A < 180) dão erro – regras reais, o site mostra o erro; talvez valha ter um tamanho padrão que aceite tudo ou deixar claro no rótulo. Só observação.
 - E0020: `fenda=nota` no tamanho do meio (C=80) dá erro "pede C >= 90" (regra real; o site já mostra o erro por campo).
 
 ## Rodada 1 – sáb 28/11 09h08–09h50
@@ -53,3 +59,67 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
 - ITENS 1–3 nas novas (faca + 4 ângulos, 15 combinações + 68 mockups): OK. Saquinho: visor furado, boca serrilhada, meia-lua de dedo; porta-copos: furos dos copos (2/4) furados; caixa de bolo: visor tampa / tampa+frente / redondo furados, de pé. Página do modelo (Playwright local) E0056/E0055/MD-1211/E0027/es MD-1243: gera, 3D com visor, sem erro de JS (só 404 das fotos, que não estavam no teste).
 - TODAS as 1317 fotos da vitrine refeitas (biblioteca nova; 0 falhas). Conferida folha das 20 estruturas com geometria alterada: OK.
 - PRÓXIMO: item 3 com olho fino (zoom nas 10 complexas: E0006, E0013, E0027, E0028, E0038, E0040, E0044, E0050, E0051, E0031) e itens 5/6 (vitrine e downloads). Republicar prévia na próxima rodada que juntar mais correções ou às 22h15.
+
+## Rodada 4 – sáb 28/11 12h15–12h45
+- Contêiner novo (refeito: fonte v5 + ferramentas + Pyodide 0.27.7).
+- ITEM 4 (estruturas novas) FEITO: E0057 caixa ovo de Páscoa (visor oval/redondo/sem, em pé/deitado, berço), E0058 marmita estanque tampa articulada (respiro, dedo), E0059 caixa cupcake com berço 1–12 (visor tampa/tampa+frente/sem) + 63 modelos (MD-1262…1324) → 59 estruturas / 1324 modelos. molderto.py do PC sincronizado (troca de cor_de no swap_ids).
+- PROBLEMAS ACHADOS E CORRIGIDOS (site; faca NÃO mexida):
+  (1) E0057/E0059: berço aparecia SOLTO fora da caixa no 3D/foto → ajuste `berco: esconder` (fica dentro).
+  (2) E0058 marmita aparecia DE LADO (tampa virada para a frente) → `up: 'n'` (deitada, tampa em cima, texto de pé). Conferido nos 4 ângulos.
+  (3) Página do modelo E0058/E0059 QUEBRAVA no navegador ("No module named E0045/E0056": os geradores importam a base) → worker.js DEPS. Reconferido: 3D ok em pc/cel, pt e es.
+- Rótulos novos pt/en/es: Posição do ovo, Em pé, Deitado, Oval. Nomes es das 3 estruturas e 63 modelos. artes.json: só os 66 novos (antigos mantidos). eref3d.json com E0057–59.
+- Teste Pyodide (Node): E0057–59 + MD-12xx/13xx: 147 ok; 2 “falhas” = regras reais do E0057 no tamanho do meio (ver seção das estruturas).
+- 66 fotos novas (600+1200) conferidas na folha: de pé, visor furado, marcas inventadas. Ordem da vitrine: TOP 10, depois E0054, E0056, E0058, E0059 (nota 5), E0055, E0057 (4)…
+- PRÓXIMO: republicar PRÉVIA (v6 + mockups v5 + delta v6) na próxima rodada; depois item 3 com olho fino (zoom nas 10 complexas) e itens 5/6. Repetir item 4 se a tarefa das estruturas aprovar E0060+.
+
+## Rodada 5 – sáb 28/11 13h15–13h30
+- Contêiner novo (fonte v6 + ferramentas + Pyodide 0.27.7 do GitHub).
+- ITEM 4 (estruturas novas) FEITO: E0060 caixa para 2 garrafas com divisória (topo encaixada/abas), E0061 caixa de bombom/trufa com berço (tampa e fundo; tampa auto/total; furo redondo/quadrado), E0062 saquinho de papel plano (boca reta/serrilhada, dedo, visor) + 65 modelos (MD-1325…1389) → 62 estruturas / 1389 modelos. molderto.py e E0059 do PC sincronizados (só furos do berço no JSON).
+- PROBLEMAS ACHADOS E CORRIGIDOS (site; faca NÃO mexida):
+  (1) E0060: divisória aparecia solta ao lado da caixa no 3D/foto → ajuste `divisoria: esconder`.
+  (2) E0061: tampa, fundo e berço apareciam como 3 peças soltas → tampa encaixada sobre o fundo (como E0007) + berço dentro.
+  (3) E0062: frente e verso no mesmo plano (arte desbotada/piscando, visor não aparecia) → `plano + ordem V` (verso atrás); visor agora furado.
+  (4) Página do modelo E0060/E0061 quebraria ("No module named": importam E0035 / E0007+E0022) → worker.js DEPS.
+- Rótulo novo pt/en/es: Altura da divisória. Nomes es das 3 estruturas e 65 modelos. artes.json: só os 68 novos. eref3d.json com E0060–62.
+- Teste Pyodide (Node): E006* 24/24, MD-13xx 90/90 OK. Página do modelo (Playwright local) E0060/61/62, MD-1340/1383/1352, es MD-1347, en MD-1331: gera e baixa SVG+PDF (3D da página não testado localmente: CDN do three bloqueado na nuvem; o motor é o mesmo da foto, conferido).
+- 68 fotos novas conferidas na folha: de pé, berço/divisória dentro, visor furado, marcas inventadas.
+- PRÓXIMO: REPUBLICAR PRÉVIA (v7 + mockups v5 + deltas v6 e v7) na próxima rodada; depois item 3 olho fino (zoom nas 10 complexas) e itens 5/6. Repetir item 4 se aparecer E0063+.
+
+## Rodada 6 – sáb 28/11 14h15–14h30
+- Contêiner novo (fonte v7 + mockups v5 + deltas v6/v7 + ferramentas).
+- ITEM 4 FEITO: E0063 caixa sanduíche triangular com visor (wedge; visor retangular/sem; fecho reta/reversa) + variações novas E0061 `visor=nao|retangular|redondo` e E0062 `aba=nao|fita` + 41 modelos (MD-1390…1430) → 63 estruturas / 1430 modelos. Geradores E0061/62/63 do PC copiados para py/ (molderto*.py iguais).
+- Rótulos novos pt/en/es: E0061 "Visor na tampa"; opção "Com fita adesiva" (aba). Nomes es de E0063 e dos 41 modelos. eref3d.json com E0063; artes.json só com os 42 novos.
+- PROBLEMA ACHADO E CORRIGIDO: E0063 – etiqueta das laterais (triângulo retângulo) saía para fora do triângulo (texto cortado). render.js: opção nova de ajuste `cabe: true` (centra no centroide e encolhe até caber), ligada SÓ na E0063 → conferido que as outras 62 fotos de estrutura ficam idênticas.
+- Itens 1–3 nas novas (faca + 4 ângulos de E0063 ×3, E0061 visor ×2, E0062 aba=fita; folha dos 42 mockups): de pé (sanduíche apoiado na base, costas na vertical, visor na face inclinada, furado), tampas laterais fechadas, berço dentro, aba de fita atrás, marcas inventadas. Geração (CPython via web.gerar) E0061/62/63: 86/86 OK. Pyodide/página do modelo não testados nesta rodada (sem Pyodide local) – E0063 só usa molderto_prisma, já carregado no worker.
+- OBS. p/ olho fino: E0032 (fatia de bolo) e E0053 (pirâmide poligonal) têm a etiqueta do topo/face triangular passando da borda na foto – dá para ligar `cabe: true` nelas e refazer as fotos dos modelos dessas estruturas.
+- PRÓXIMO: REPUBLICAR PRÉVIA (v8 + mockups v5 + deltas v6/v7/v8) – está atrasada; depois `cabe` em E0032/E0053, item 3 olho fino (zoom nas 10 complexas) e itens 5/6. Repetir item 4 se aparecer E0064+.
+
+## Rodada 7 – sáb 28/11 15h15–15h30
+- Contêiner novo. Montado o site v8 (fonte v8 + mockups v5 + deltas v6/v7/v8): 63 estruturas / 1430 modelos, todas as fotos presentes (1494 cards / 1493 grandes), teste local sem erro de JS.
+- PRÉVIA REPUBLICADA (Preview "previa", 7779 arquivos, zip 77 MB em 9 partes, SHA-256 a4f11936… conferido no navegador). Produção NÃO tocada (molderto.com segue "Em breve", conferido).
+  Obs. método: o Cloudflare mostrou um erro falso "maior que 25 MiB" (por disparar o evento 'input' além do 'change'), mas seguiu e subiu 7779/7779. Próxima vez: disparar só 'change'.
+- Conferido no Chrome: https://previa.molderto.pages.dev/modelo?id=MD-1400 → versão 2026-11-28v8, caixa sanduíche E0063 em 3D de pé com visor furado, botões PDF/SVG ativos.
+- NOVA na biblioteca: E0064 caixa trapézio (E0064_caixa_trapezio.py, 28/11 ~14h37; molderto_prisma.py mudou ~14h42).
+- PRÓXIMO: item 4 com E0064 (+ molderto_prisma.py novo; conferir se E0031–34/E0063 continuam iguais), depois `cabe` em E0032/E0053, item 3 olho fino, itens 5/6.
+
+## Rodada 8 – sáb 28/11 16h15–16h35
+- Contêiner novo (fonte v8 + ferramentas). ATENÇÃO p/ próximas: NÃO copiar folha.py do _conferencia_fds.zip por cima do tools/vitrine/folha.py (assinaturas diferentes; sobrescreveu uma foto, refeita).
+- ITEM 4 FEITO: E0064 caixa trapézio (deitada; topo 60/40/80 % de C, visor, trava) + E0065 caixa trapézio em pé (topo, visor, trava, fecho reta/reversa) + 54 modelos (MD-1431…1484) → 65 estruturas / 1484 modelos. molderto_prisma.py novo do PC (aba de cola com chanfro) copiado p/ py/ (E0031–34/E0063 mudam só a aba de cola).
+- Rótulo novo: E0064/E0065 "Largura do topo" com opções "60% do C (base)" etc. (pt/en/es; antes saía "80 – % de C" só na última). Nomes es das 2 estruturas e 54 modelos. eref3d.json com E0064/65 (+ E0031–34/E0063 recalculados). artes.json só com os 56 novos.
+- Itens 1–3 nas novas (faca + 4 ângulos, 11 combinações; chk_orient ok em todas; folha dos 54 modelos): trapézio deitado apoiado na base larga, em pé com fundo largo embaixo, topo muda com a variação, visor furado, texto de pé, marcas inventadas.
+- `cabe: true` LIGADO em E0032 (fatia) e E0053 (pirâmide poligonal): etiqueta da face triangular agora fica dentro (antes passava da borda). Fotos refeitas (46).
+- PROBLEMA ACHADO E CORRIGIDO (antigo, já estava no ar): E0032 fecho=reversa no tamanho do MEIO (125×100×80) dava erro na página ("MultiPolygon has no attribute exterior"): o snap de 1e-6 do web.py deixava uma fresta de 0,0001 mm entre a tampa de baixo e o corpo. web.py: union_all, se der MultiPolygon, tenta engordar/emagrecer 0,0002 mm e usa se virar 1 polígono. Biblioteca não mexida. Regressão: 194 facas (65 estruturas × 3 tamanhos) iguais à versão anterior.
+- Geração CPython (web.gerar): E0031–34/E0063/E0064/E0065 todos os modelos + variação×tamanho: 278 ok; 6 “erros” = regra real do visor em tamanho pequeno (E0031/33/34 tamanho P).
+- NÃO testado nesta rodada: Pyodide/página do modelo no navegador (E0065 usa numpy, já carregado no worker; sem DEPS novas).
+- PRÓXIMO: teste Pyodide (Node) de E0064/E0065 + página do modelo; REPUBLICAR PRÉVIA v9 (próxima rodada ou 22h15); depois item 3 olho fino (zoom nas 10 complexas), itens 5/6. Repetir item 4 se aparecer E0066+.
+
+## Rodada 9 – sáb 28/11 17h15–18h15
+- Contêiner novo (fonte v9 + ferramentas + Pyodide 0.27.7).
+- ITEM 4 FEITO: E0066 caixa yakisoba/comida chinesa (oyster pail; inclinação 8–15°) + E0067 caixa livro (fecho lingueta/ímã, visor) + E0065 ganhou `fundo=encaixado|123` (gerador novo do PC) + 49 modelos (MD-1485…1533) → 67 estruturas / 1533 modelos. Sem DEPS novas no worker.
+- Rótulos novos pt/en/es: "Lingueta na fenda", "Ímã", "Fundo 1-2-3"; opções de inclinação '10'/'20' agora mostram "10°"/"20°". Nomes es das 2 estruturas e 49 modelos. eref3d.json com E0065–67; artes.json só com os 51 novos.
+- PROBLEMA ACHADO E CORRIGIDO: E0067 aparecia EM PÉ como livro na estante (capa virada para a frente) → ajuste `up: 'n'` (deitada, capa em cima, logo legível pela frente, aba/ímã na frente). chk_orient ok nas 11 combinações novas.
+- PROBLEMA ACHADO E CORRIGIDO (já estava na v9, não publicada): E0063 MD-1402/1411/1412 davam erro FATAL no navegador (TopologyException no buffer em mitra do Pyodide, por causa da aba de cola com chanfro do molderto_prisma novo). web.py: para E0063 (SNAP_MODS), encaixa os vértices na grade 1e-6 antes do buffer em mitra. Regressão CPython: só E0063 mudou e só a ordem dos pontos da sangria (camadas corte/vinco idênticas); as outras 66 estruturas iguais (as 8 “diferentes” já variam de uma rodada para outra na própria v9).
+- Itens 1–3 nas novas (faca + 4 ângulos; folha dos 82 mockups): yakisoba de boca larga para cima, topo fechado; livro com visor furado na capa, meia-lua de dedo no ímã; trapézio fundo 1-2-3 de pé. Marcas inventadas.
+- Teste Pyodide (Node): E0064–67 + MD-14xx/15xx ok (depois da correção). Página do modelo (Playwright local): MD-1520, MD-1533, MD-1490, MD-1402, MD-1411, e=E0066, /en/model MD-1522, /es/modelo MD-1500 geram e baixam SVG+PDF.
+- PENDENTE: teste Pyodide do catálogo INTEIRO (rodava em segundo plano quando a rodada acabou) – refazer na próxima.
+- PRÓXIMO: REPUBLICAR PRÉVIA v10 (fonte v10 + mockups v5 + deltas v6…v10) na próxima rodada; teste Pyodide catálogo inteiro; depois item 3 olho fino (zoom nas 10 complexas), itens 5/6. Repetir item 4 se aparecer E0068+.

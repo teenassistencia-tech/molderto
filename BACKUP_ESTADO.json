@@ -1,30 +1,40 @@
 {
- "atualizado": "2026-11-28",
+ "atualizado": "2026-11-28 18:37",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 13074,
-   "mtimeMs": 1795876678346
+   "tamanho": 16436,
+   "mtimeMs": 1795901766724
+  },
+  "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
+   "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
+   "tamanho": 14193,
+   "mtimeMs": 1795901767543
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
    "tamanho": 1863,
    "mtimeMs": 1795751051172
   },
+  "molderto/LEIA-ME.txt": {
+   "origem": "Molderto/LEIA-ME.txt",
+   "tamanho": 43828,
+   "mtimeMs": 1795901767960
+  },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 194820,
-   "mtimeMs": 1795876733145
-  },
-  "molderto/estruturas/E0001_sacola_papel_v1_original.py": {
-   "origem": "Molderto/estruturas/E0001_sacola_papel_v1_original.py",
-   "tamanho": 5312,
-   "mtimeMs": 1795668798820
+   "tamanho": 243869,
+   "mtimeMs": 1795901767258
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
    "tamanho": 10463,
    "mtimeMs": 1795668798498
+  },
+  "molderto/estruturas/E0001_sacola_papel_v1_original.py": {
+   "origem": "Molderto/estruturas/E0001_sacola_papel_v1_original.py",
+   "tamanho": 5312,
+   "mtimeMs": 1795668798820
   },
   "molderto/estruturas/E0002_tampa_encaixada_reta.py": {
    "origem": "Molderto/estruturas/E0002_tampa_encaixada_reta.py",
@@ -286,6 +296,86 @@
    "tamanho": 17065,
    "mtimeMs": 1795768400175
   },
+  "molderto/estruturas/E0054_saquinho_papel.py": {
+   "origem": "Molderto/estruturas/E0054_saquinho_papel.py",
+   "tamanho": 10274,
+   "mtimeMs": 1795873007344
+  },
+  "molderto/estruturas/E0055_porta_copos.py": {
+   "origem": "Molderto/estruturas/E0055_porta_copos.py",
+   "tamanho": 7303,
+   "mtimeMs": 1795873007653
+  },
+  "molderto/estruturas/E0056_caixa_bolo.py": {
+   "origem": "Molderto/estruturas/E0056_caixa_bolo.py",
+   "tamanho": 9558,
+   "mtimeMs": 1795873007933
+  },
+  "molderto/estruturas/E0057_caixa_ovo_pascoa.py": {
+   "origem": "Molderto/estruturas/E0057_caixa_ovo_pascoa.py",
+   "tamanho": 9832,
+   "mtimeMs": 1795876683680
+  },
+  "molderto/estruturas/E0058_marmita_tampa_articulada.py": {
+   "origem": "Molderto/estruturas/E0058_marmita_tampa_articulada.py",
+   "tamanho": 7285,
+   "mtimeMs": 1795876689683
+  },
+  "molderto/estruturas/E0059_caixa_cupcake_berco.py": {
+   "origem": "Molderto/estruturas/E0059_caixa_cupcake_berco.py",
+   "tamanho": 6700,
+   "mtimeMs": 1795880346198
+  },
+  "molderto/estruturas/E0060_caixa_vinho_dupla.py": {
+   "origem": "Molderto/estruturas/E0060_caixa_vinho_dupla.py",
+   "tamanho": 4673,
+   "mtimeMs": 1795880346509
+  },
+  "molderto/estruturas/E0061_caixa_bombom_berco.py": {
+   "origem": "Molderto/estruturas/E0061_caixa_bombom_berco.py",
+   "tamanho": 5056,
+   "mtimeMs": 1795884090963
+  },
+  "molderto/estruturas/E0062_saquinho_plano.py": {
+   "origem": "Molderto/estruturas/E0062_saquinho_plano.py",
+   "tamanho": 13543,
+   "mtimeMs": 1795884091343
+  },
+  "molderto/estruturas/E0063_caixa_sanduiche_triangular.py": {
+   "origem": "Molderto/estruturas/E0063_caixa_sanduiche_triangular.py",
+   "tamanho": 10543,
+   "mtimeMs": 1795884091723
+  },
+  "molderto/estruturas/E0064_caixa_trapezio.py": {
+   "origem": "Molderto/estruturas/E0064_caixa_trapezio.py",
+   "tamanho": 8882,
+   "mtimeMs": 1795887065478
+  },
+  "molderto/estruturas/E0065_caixa_trapezio_em_pe.py": {
+   "origem": "Molderto/estruturas/E0065_caixa_trapezio_em_pe.py",
+   "tamanho": 22792,
+   "mtimeMs": 1795895101800
+  },
+  "molderto/estruturas/E0066_caixa_yakisoba.py": {
+   "origem": "Molderto/estruturas/E0066_caixa_yakisoba.py",
+   "tamanho": 13706,
+   "mtimeMs": 1795895102135
+  },
+  "molderto/estruturas/E0067_caixa_livro.py": {
+   "origem": "Molderto/estruturas/E0067_caixa_livro.py",
+   "tamanho": 13214,
+   "mtimeMs": 1795895102458
+  },
+  "molderto/estruturas/E0068_caixa_dispenser.py": {
+   "origem": "Molderto/estruturas/E0068_caixa_dispenser.py",
+   "tamanho": 14057,
+   "mtimeMs": 1795897936015
+  },
+  "molderto/estruturas/molderto.py": {
+   "origem": "Molderto/estruturas/molderto.py",
+   "tamanho": 57845,
+   "mtimeMs": 1795880347468
+  },
   "molderto/estruturas/molderto_inclinada.py": {
    "origem": "Molderto/estruturas/molderto_inclinada.py",
    "tamanho": 10063,
@@ -303,163 +393,78 @@
   },
   "molderto/estruturas/molderto_prisma.py": {
    "origem": "Molderto/estruturas/molderto_prisma.py",
-   "tamanho": 19947,
-   "mtimeMs": 1795682060950
+   "tamanho": 20129,
+   "mtimeMs": 1795887329395
   },
   "molderto/estruturas/molderto_rsc.py": {
    "origem": "Molderto/estruturas/molderto_rsc.py",
    "tamanho": 7788,
    "mtimeMs": 1795739387229
   },
-  "molderto/estruturas/molderto.py": {
-   "origem": "Molderto/estruturas/molderto.py",
-   "tamanho": 57682,
-   "mtimeMs": 1795876733608
+  "molderto/invencoes/X0001_caixa_vira_pedestal/IDEIA.txt": {
+   "origem": "Molderto/invencoes/X0001_caixa_vira_pedestal/IDEIA.txt",
+   "tamanho": 1722,
+   "mtimeMs": 1795665586093
+  },
+  "molderto/invencoes/X0001_caixa_vira_pedestal/X0001_caixa_vira_pedestal.py": {
+   "origem": "Molderto/invencoes/X0001_caixa_vira_pedestal/X0001_caixa_vira_pedestal.py",
+   "tamanho": 8338,
+   "mtimeMs": 1795665586432
+  },
+  "molderto/invencoes/X0001_caixa_vira_pedestal/revisao.md": {
+   "origem": "Molderto/invencoes/X0001_caixa_vira_pedestal/revisao.md",
+   "tamanho": 1460,
+   "mtimeMs": 1795665592572
+  },
+  "molderto/invencoes/X0002_caixa_porta_foto/IDEIA.txt": {
+   "origem": "Molderto/invencoes/X0002_caixa_porta_foto/IDEIA.txt",
+   "tamanho": 2024,
+   "mtimeMs": 1795665592894
+  },
+  "molderto/invencoes/X0002_caixa_porta_foto/X0002_caixa_porta_foto.py": {
+   "origem": "Molderto/invencoes/X0002_caixa_porta_foto/X0002_caixa_porta_foto.py",
+   "tamanho": 10761,
+   "mtimeMs": 1795665593186
+  },
+  "molderto/invencoes/X0002_caixa_porta_foto/revisao.md": {
+   "origem": "Molderto/invencoes/X0002_caixa_porta_foto/revisao.md",
+   "tamanho": 1869,
+   "mtimeMs": 1795665599736
+  },
+  "molderto/invencoes/X0003_caixa_gemea_destacavel/IDEIA.txt": {
+   "origem": "Molderto/invencoes/X0003_caixa_gemea_destacavel/IDEIA.txt",
+   "tamanho": 1979,
+   "mtimeMs": 1795751052543
+  },
+  "molderto/invencoes/X0003_caixa_gemea_destacavel/X0003_caixa_gemea_destacavel.py": {
+   "origem": "Molderto/invencoes/X0003_caixa_gemea_destacavel/X0003_caixa_gemea_destacavel.py",
+   "tamanho": 10027,
+   "mtimeMs": 1795751052859
+  },
+  "molderto/invencoes/X0003_caixa_gemea_destacavel/revisao.md": {
+   "origem": "Molderto/invencoes/X0003_caixa_gemea_destacavel/revisao.md",
+   "tamanho": 1680,
+   "mtimeMs": 1795751058293
+  },
+  "molderto/invencoes/X0004_caixa_lacre_facil/IDEIA.txt": {
+   "origem": "Molderto/invencoes/X0004_caixa_lacre_facil/IDEIA.txt",
+   "tamanho": 2367,
+   "mtimeMs": 1795751058757
+  },
+  "molderto/invencoes/X0004_caixa_lacre_facil/X0004_caixa_lacre_facil.py": {
+   "origem": "Molderto/invencoes/X0004_caixa_lacre_facil/X0004_caixa_lacre_facil.py",
+   "tamanho": 10253,
+   "mtimeMs": 1795751059062
+  },
+  "molderto/invencoes/X0004_caixa_lacre_facil/revisao.md": {
+   "origem": "Molderto/invencoes/X0004_caixa_lacre_facil/revisao.md",
+   "tamanho": 2219,
+   "mtimeMs": 1795751065503
   },
   "molderto/kit_teste/kit.py": {
    "origem": "Molderto/kit_teste/kit.py",
    "tamanho": 9311,
    "mtimeMs": 1795771584926
-  },
-  "molderto/revisoes/_brief_banca.md": {
-   "origem": "Molderto/revisoes/_brief_banca.md",
-   "tamanho": 2524,
-   "mtimeMs": 1795656159017
-  },
-  "molderto/revisoes/_estado_noite_2026-11-26.md": {
-   "origem": "Molderto/revisoes/_estado_noite_2026-11-26.md",
-   "tamanho": 11305,
-   "mtimeMs": 1795685460411
-  },
-  "molderto/revisoes/_estado_noite_2026-11-27.md": {
-   "origem": "Molderto/revisoes/_estado_noite_2026-11-27.md",
-   "tamanho": 8068,
-   "mtimeMs": 1795765115842
-  },
-  "molderto/revisoes/_inv27_volta2.md": {
-   "origem": "Molderto/revisoes/_inv27_volta2.md",
-   "tamanho": 3038,
-   "mtimeMs": 1795751066071
-  },
-  "molderto/revisoes/_lote_27a.md": {
-   "origem": "Molderto/revisoes/_lote_27a.md",
-   "tamanho": 4910,
-   "mtimeMs": 1795739389783
-  },
-  "molderto/revisoes/_lote_27b.md": {
-   "origem": "Molderto/revisoes/_lote_27b.md",
-   "tamanho": 2490,
-   "mtimeMs": 1795746977633
-  },
-  "molderto/revisoes/_lote_27c.md": {
-   "origem": "Molderto/revisoes/_lote_27c.md",
-   "tamanho": 1222,
-   "mtimeMs": 1795747589879
-  },
-  "molderto/revisoes/_lote_inv_27.md": {
-   "origem": "Molderto/revisoes/_lote_inv_27.md",
-   "tamanho": 3123,
-   "mtimeMs": 1795751066352
-  },
-  "molderto/revisoes/_lote_r0417.md": {
-   "origem": "Molderto/revisoes/_lote_r0417.md",
-   "tamanho": 2921,
-   "mtimeMs": 1795765116110
-  },
-  "molderto/revisoes/_lote_r2a.md": {
-   "origem": "Molderto/revisoes/_lote_r2a.md",
-   "tamanho": 2073,
-   "mtimeMs": 1795661133639
-  },
-  "molderto/revisoes/_lote_r3.md": {
-   "origem": "Molderto/revisoes/_lote_r3.md",
-   "tamanho": 3284,
-   "mtimeMs": 1795665602816
-  },
-  "molderto/revisoes/_lote_r4.md": {
-   "origem": "Molderto/revisoes/_lote_r4.md",
-   "tamanho": 4457,
-   "mtimeMs": 1795668921400
-  },
-  "molderto/revisoes/_lote_r5.md": {
-   "origem": "Molderto/revisoes/_lote_r5.md",
-   "tamanho": 4371,
-   "mtimeMs": 1795672011918
-  },
-  "molderto/revisoes/_lote_r6.md": {
-   "origem": "Molderto/revisoes/_lote_r6.md",
-   "tamanho": 3812,
-   "mtimeMs": 1795675395682
-  },
-  "molderto/revisoes/_lote_r7.md": {
-   "origem": "Molderto/revisoes/_lote_r7.md",
-   "tamanho": 3061,
-   "mtimeMs": 1795679102212
-  },
-  "molderto/revisoes/_lote_r8.md": {
-   "origem": "Molderto/revisoes/_lote_r8.md",
-   "tamanho": 2587,
-   "mtimeMs": 1795682064006
-  },
-  "molderto/revisoes/_r0317_rodada2_msg.txt": {
-   "origem": "Molderto/revisoes/_r0317_rodada2_msg.txt",
-   "tamanho": 2581,
-   "mtimeMs": 1795761092662
-  },
-  "molderto/revisoes/_r0417_rodada2_msg.txt": {
-   "origem": "Molderto/revisoes/_r0417_rodada2_msg.txt",
-   "tamanho": 3203,
-   "mtimeMs": 1795765116393
-  },
-  "molderto/revisoes/_r27a_rodada1.md": {
-   "origem": "Molderto/revisoes/_r27a_rodada1.md",
-   "tamanho": 5627,
-   "mtimeMs": 1795739390067
-  },
-  "molderto/revisoes/_r27b_rodada2_msg.txt": {
-   "origem": "Molderto/revisoes/_r27b_rodada2_msg.txt",
-   "tamanho": 2474,
-   "mtimeMs": 1795746977900
-  },
-  "molderto/revisoes/_r2a_rodada2.md": {
-   "origem": "Molderto/revisoes/_r2a_rodada2.md",
-   "tamanho": 4213,
-   "mtimeMs": 1795661134008
-  },
-  "molderto/revisoes/_r3_rodada2.md": {
-   "origem": "Molderto/revisoes/_r3_rodada2.md",
-   "tamanho": 4472,
-   "mtimeMs": 1795665603110
-  },
-  "molderto/revisoes/_r4_rodada2.md": {
-   "origem": "Molderto/revisoes/_r4_rodada2.md",
-   "tamanho": 6521,
-   "mtimeMs": 1795668921734
-  },
-  "molderto/revisoes/_r5_rodada2.md": {
-   "origem": "Molderto/revisoes/_r5_rodada2.md",
-   "tamanho": 6418,
-   "mtimeMs": 1795672012240
-  },
-  "molderto/revisoes/_r6_rodada2.md": {
-   "origem": "Molderto/revisoes/_r6_rodada2.md",
-   "tamanho": 3777,
-   "mtimeMs": 1795675396005
-  },
-  "molderto/revisoes/_r7_rodada1.md": {
-   "origem": "Molderto/revisoes/_r7_rodada1.md",
-   "tamanho": 2939,
-   "mtimeMs": 1795679102565
-  },
-  "molderto/revisoes/_r8_rodada2.md": {
-   "origem": "Molderto/revisoes/_r8_rodada2.md",
-   "tamanho": 2966,
-   "mtimeMs": 1795682064346
-  },
-  "molderto/revisoes/_revisao_geral_2026-11-26.md": {
-   "origem": "Molderto/revisoes/_revisao_geral_2026-11-26.md",
-   "tamanho": 3764,
-   "mtimeMs": 1795685460739
   },
   "molderto/revisoes/E0001_sacola_papel_revisao.md": {
    "origem": "Molderto/revisoes/E0001_sacola_papel_revisao.md",
@@ -726,145 +731,275 @@
    "tamanho": 2441,
    "mtimeMs": 1795768402978
   },
+  "molderto/revisoes/E0054_saquinho_papel_revisao.md": {
+   "origem": "Molderto/revisoes/E0054_saquinho_papel_revisao.md",
+   "tamanho": 1139,
+   "mtimeMs": 1795873008217
+  },
+  "molderto/revisoes/E0055_porta_copos_revisao.md": {
+   "origem": "Molderto/revisoes/E0055_porta_copos_revisao.md",
+   "tamanho": 1297,
+   "mtimeMs": 1795873008548
+  },
+  "molderto/revisoes/E0056_caixa_bolo_revisao.md": {
+   "origem": "Molderto/revisoes/E0056_caixa_bolo_revisao.md",
+   "tamanho": 1567,
+   "mtimeMs": 1795873008904
+  },
+  "molderto/revisoes/E0057_caixa_ovo_pascoa_revisao.md": {
+   "origem": "Molderto/revisoes/E0057_caixa_ovo_pascoa_revisao.md",
+   "tamanho": 1469,
+   "mtimeMs": 1795876689376
+  },
+  "molderto/revisoes/E0058_marmita_tampa_articulada_revisao.md": {
+   "origem": "Molderto/revisoes/E0058_marmita_tampa_articulada_revisao.md",
+   "tamanho": 1712,
+   "mtimeMs": 1795876725733
+  },
+  "molderto/revisoes/E0059_caixa_cupcake_berco_revisao.md": {
+   "origem": "Molderto/revisoes/E0059_caixa_cupcake_berco_revisao.md",
+   "tamanho": 1090,
+   "mtimeMs": 1795876732123
+  },
+  "molderto/revisoes/E0060_caixa_vinho_dupla_revisao.md": {
+   "origem": "Molderto/revisoes/E0060_caixa_vinho_dupla_revisao.md",
+   "tamanho": 1262,
+   "mtimeMs": 1795880410994
+  },
+  "molderto/revisoes/E0061_caixa_bombom_berco_revisao.md": {
+   "origem": "Molderto/revisoes/E0061_caixa_bombom_berco_revisao.md",
+   "tamanho": 2155,
+   "mtimeMs": 1795884092602
+  },
+  "molderto/revisoes/E0062_saquinho_plano_revisao.md": {
+   "origem": "Molderto/revisoes/E0062_saquinho_plano_revisao.md",
+   "tamanho": 3079,
+   "mtimeMs": 1795884092960
+  },
+  "molderto/revisoes/E0063_caixa_sanduiche_triangular_revisao.md": {
+   "origem": "Molderto/revisoes/E0063_caixa_sanduiche_triangular_revisao.md",
+   "tamanho": 2107,
+   "mtimeMs": 1795884093299
+  },
+  "molderto/revisoes/E0064_caixa_trapezio_revisao.md": {
+   "origem": "Molderto/revisoes/E0064_caixa_trapezio_revisao.md",
+   "tamanho": 3078,
+   "mtimeMs": 1795887065778
+  },
+  "molderto/revisoes/E0065_caixa_trapezio_em_pe_revisao.md": {
+   "origem": "Molderto/revisoes/E0065_caixa_trapezio_em_pe_revisao.md",
+   "tamanho": 3848,
+   "mtimeMs": 1795891348143
+  },
+  "molderto/revisoes/E0065_caixa_trapezio_em_pe_revisao_fundo123.md": {
+   "origem": "Molderto/revisoes/E0065_caixa_trapezio_em_pe_revisao_fundo123.md",
+   "tamanho": 766,
+   "mtimeMs": 1795895178186
+  },
+  "molderto/revisoes/E0066_caixa_yakisoba_revisao.md": {
+   "origem": "Molderto/revisoes/E0066_caixa_yakisoba_revisao.md",
+   "tamanho": 1561,
+   "mtimeMs": 1795895178482
+  },
+  "molderto/revisoes/E0067_caixa_livro_revisao.md": {
+   "origem": "Molderto/revisoes/E0067_caixa_livro_revisao.md",
+   "tamanho": 1500,
+   "mtimeMs": 1795895178781
+  },
+  "molderto/revisoes/E0068_caixa_dispenser_revisao.md": {
+   "origem": "Molderto/revisoes/E0068_caixa_dispenser_revisao.md",
+   "tamanho": 2854,
+   "mtimeMs": 1795897936674
+  },
   "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
    "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
    "tamanho": 2750,
    "mtimeMs": 1795771583689
+  },
+  "molderto/revisoes/_banca_2026-11-28_16h17_brief.md": {
+   "origem": "Molderto/revisoes/_banca_2026-11-28_16h17_brief.md",
+   "tamanho": 6286,
+   "mtimeMs": 1795895179195
+  },
+  "molderto/revisoes/_banca_2026-11-28_16h17_correcoes.md": {
+   "origem": "Molderto/revisoes/_banca_2026-11-28_16h17_correcoes.md",
+   "tamanho": 2506,
+   "mtimeMs": 1795895179494
+  },
+  "molderto/revisoes/_banca_2026-11-28_16h17_pareceres_v1.md": {
+   "origem": "Molderto/revisoes/_banca_2026-11-28_16h17_pareceres_v1.md",
+   "tamanho": 3430,
+   "mtimeMs": 1795895179814
+  },
+  "molderto/revisoes/_brief_banca.md": {
+   "origem": "Molderto/revisoes/_brief_banca.md",
+   "tamanho": 2524,
+   "mtimeMs": 1795656159017
+  },
+  "molderto/revisoes/_correcao_prisma_cola_2026-11-28.md": {
+   "origem": "Molderto/revisoes/_correcao_prisma_cola_2026-11-28.md",
+   "tamanho": 910,
+   "mtimeMs": 1795887329719
+  },
+  "molderto/revisoes/_correcoes_biblioteca_2026-11-28.md": {
+   "origem": "Molderto/revisoes/_correcoes_biblioteca_2026-11-28.md",
+   "tamanho": 2742,
+   "mtimeMs": 1795869948574
+  },
+  "molderto/revisoes/_estado_noite_2026-11-26.md": {
+   "origem": "Molderto/revisoes/_estado_noite_2026-11-26.md",
+   "tamanho": 11305,
+   "mtimeMs": 1795685460411
+  },
+  "molderto/revisoes/_estado_noite_2026-11-27.md": {
+   "origem": "Molderto/revisoes/_estado_noite_2026-11-27.md",
+   "tamanho": 8068,
+   "mtimeMs": 1795765115842
+  },
+  "molderto/revisoes/_inv27_volta2.md": {
+   "origem": "Molderto/revisoes/_inv27_volta2.md",
+   "tamanho": 3038,
+   "mtimeMs": 1795751066071
+  },
+  "molderto/revisoes/_lote_27a.md": {
+   "origem": "Molderto/revisoes/_lote_27a.md",
+   "tamanho": 4910,
+   "mtimeMs": 1795739389783
+  },
+  "molderto/revisoes/_lote_27b.md": {
+   "origem": "Molderto/revisoes/_lote_27b.md",
+   "tamanho": 2490,
+   "mtimeMs": 1795746977633
+  },
+  "molderto/revisoes/_lote_27c.md": {
+   "origem": "Molderto/revisoes/_lote_27c.md",
+   "tamanho": 1222,
+   "mtimeMs": 1795747589879
+  },
+  "molderto/revisoes/_lote_inv_27.md": {
+   "origem": "Molderto/revisoes/_lote_inv_27.md",
+   "tamanho": 3123,
+   "mtimeMs": 1795751066352
+  },
+  "molderto/revisoes/_lote_r0417.md": {
+   "origem": "Molderto/revisoes/_lote_r0417.md",
+   "tamanho": 2921,
+   "mtimeMs": 1795765116110
+  },
+  "molderto/revisoes/_lote_r2a.md": {
+   "origem": "Molderto/revisoes/_lote_r2a.md",
+   "tamanho": 2073,
+   "mtimeMs": 1795661133639
+  },
+  "molderto/revisoes/_lote_r3.md": {
+   "origem": "Molderto/revisoes/_lote_r3.md",
+   "tamanho": 3284,
+   "mtimeMs": 1795665602816
+  },
+  "molderto/revisoes/_lote_r4.md": {
+   "origem": "Molderto/revisoes/_lote_r4.md",
+   "tamanho": 4457,
+   "mtimeMs": 1795668921400
+  },
+  "molderto/revisoes/_lote_r5.md": {
+   "origem": "Molderto/revisoes/_lote_r5.md",
+   "tamanho": 4371,
+   "mtimeMs": 1795672011918
+  },
+  "molderto/revisoes/_lote_r6.md": {
+   "origem": "Molderto/revisoes/_lote_r6.md",
+   "tamanho": 3812,
+   "mtimeMs": 1795675395682
+  },
+  "molderto/revisoes/_lote_r7.md": {
+   "origem": "Molderto/revisoes/_lote_r7.md",
+   "tamanho": 3061,
+   "mtimeMs": 1795679102212
+  },
+  "molderto/revisoes/_lote_r8.md": {
+   "origem": "Molderto/revisoes/_lote_r8.md",
+   "tamanho": 2587,
+   "mtimeMs": 1795682064006
+  },
+  "molderto/revisoes/_r0317_rodada2_msg.txt": {
+   "origem": "Molderto/revisoes/_r0317_rodada2_msg.txt",
+   "tamanho": 2581,
+   "mtimeMs": 1795761092662
+  },
+  "molderto/revisoes/_r0417_rodada2_msg.txt": {
+   "origem": "Molderto/revisoes/_r0417_rodada2_msg.txt",
+   "tamanho": 3203,
+   "mtimeMs": 1795765116393
+  },
+  "molderto/revisoes/_r27a_rodada1.md": {
+   "origem": "Molderto/revisoes/_r27a_rodada1.md",
+   "tamanho": 5627,
+   "mtimeMs": 1795739390067
+  },
+  "molderto/revisoes/_r27b_rodada2_msg.txt": {
+   "origem": "Molderto/revisoes/_r27b_rodada2_msg.txt",
+   "tamanho": 2474,
+   "mtimeMs": 1795746977900
+  },
+  "molderto/revisoes/_r2a_rodada2.md": {
+   "origem": "Molderto/revisoes/_r2a_rodada2.md",
+   "tamanho": 4213,
+   "mtimeMs": 1795661134008
+  },
+  "molderto/revisoes/_r3_rodada2.md": {
+   "origem": "Molderto/revisoes/_r3_rodada2.md",
+   "tamanho": 4472,
+   "mtimeMs": 1795665603110
+  },
+  "molderto/revisoes/_r4_rodada2.md": {
+   "origem": "Molderto/revisoes/_r4_rodada2.md",
+   "tamanho": 6521,
+   "mtimeMs": 1795668921734
+  },
+  "molderto/revisoes/_r5_rodada2.md": {
+   "origem": "Molderto/revisoes/_r5_rodada2.md",
+   "tamanho": 6418,
+   "mtimeMs": 1795672012240
+  },
+  "molderto/revisoes/_r6_rodada2.md": {
+   "origem": "Molderto/revisoes/_r6_rodada2.md",
+   "tamanho": 3777,
+   "mtimeMs": 1795675396005
+  },
+  "molderto/revisoes/_r7_rodada1.md": {
+   "origem": "Molderto/revisoes/_r7_rodada1.md",
+   "tamanho": 2939,
+   "mtimeMs": 1795679102565
+  },
+  "molderto/revisoes/_r8_rodada2.md": {
+   "origem": "Molderto/revisoes/_r8_rodada2.md",
+   "tamanho": 2966,
+   "mtimeMs": 1795682064346
+  },
+  "molderto/revisoes/_revisao_geral_2026-11-26.md": {
+   "origem": "Molderto/revisoes/_revisao_geral_2026-11-26.md",
+   "tamanho": 3764,
+   "mtimeMs": 1795685460739
   },
   "molderto/site/404.html": {
    "origem": "Molderto/site/404.html",
    "tamanho": 2858,
    "mtimeMs": 1795739283174
   },
-  "molderto/site/assinar.html": {
-   "origem": "Molderto/site/assinar.html",
-   "tamanho": 4824,
-   "mtimeMs": 1795739281726
-  },
-  "molderto/site/catalogo.html": {
-   "origem": "Molderto/site/catalogo.html",
-   "tamanho": 4728,
-   "mtimeMs": 1795784270613
-  },
-  "molderto/site/catalogo.json": {
-   "origem": "Molderto/site/catalogo.json",
-   "tamanho": 490495,
-   "mtimeMs": 1795770381001
-  },
-  "molderto/site/config.js": {
-   "origem": "Molderto/site/config.js",
-   "tamanho": 638,
-   "mtimeMs": 1795784270019
-  },
-  "molderto/site/contato.html": {
-   "origem": "Molderto/site/contato.html",
-   "tamanho": 3246,
-   "mtimeMs": 1795739282309
-  },
-  "molderto/site/index.html": {
-   "origem": "Molderto/site/index.html",
-   "tamanho": 13193,
-   "mtimeMs": 1795784270316
-  },
-  "molderto/site/modelo.html": {
-   "origem": "Molderto/site/modelo.html",
-   "tamanho": 7116,
-   "mtimeMs": 1795784270960
-  },
-  "molderto/site/precos.html": {
-   "origem": "Molderto/site/precos.html",
-   "tamanho": 5995,
-   "mtimeMs": 1795770383300
-  },
-  "molderto/site/privacidade.html": {
-   "origem": "Molderto/site/privacidade.html",
-   "tamanho": 4525,
-   "mtimeMs": 1795739282907
-  },
   "molderto/site/PROGRESSO.md": {
    "origem": "Molderto/site/PROGRESSO.md",
    "tamanho": 29117,
    "mtimeMs": 1795786639714
   },
-  "molderto/site/robots.txt": {
-   "origem": "Molderto/site/robots.txt",
-   "tamanho": 65,
-   "mtimeMs": 1795738301941
-  },
-  "molderto/site/sob-medida.html": {
-   "origem": "Molderto/site/sob-medida.html",
-   "tamanho": 10943,
-   "mtimeMs": 1795739282038
-  },
-  "molderto/site/termos.html": {
-   "origem": "Molderto/site/termos.html",
-   "tamanho": 4801,
-   "mtimeMs": 1795739282595
+  "molderto/site/TRABALHO_FIMDESEMANA.md": {
+   "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
+   "tamanho": 20659,
+   "mtimeMs": 1795900323356
   },
   "molderto/site/VITRINE.md": {
    "origem": "Molderto/site/VITRINE.md",
    "tamanho": 10170,
    "mtimeMs": 1795810736725
-  },
-  "molderto/invencoes/X0001_caixa_vira_pedestal/IDEIA.txt": {
-   "origem": "Molderto/invencoes/X0001_caixa_vira_pedestal/IDEIA.txt",
-   "tamanho": 1722,
-   "mtimeMs": 1795665586093
-  },
-  "molderto/invencoes/X0001_caixa_vira_pedestal/revisao.md": {
-   "origem": "Molderto/invencoes/X0001_caixa_vira_pedestal/revisao.md",
-   "tamanho": 1460,
-   "mtimeMs": 1795665592572
-  },
-  "molderto/invencoes/X0001_caixa_vira_pedestal/X0001_caixa_vira_pedestal.py": {
-   "origem": "Molderto/invencoes/X0001_caixa_vira_pedestal/X0001_caixa_vira_pedestal.py",
-   "tamanho": 8338,
-   "mtimeMs": 1795665586432
-  },
-  "molderto/invencoes/X0002_caixa_porta_foto/IDEIA.txt": {
-   "origem": "Molderto/invencoes/X0002_caixa_porta_foto/IDEIA.txt",
-   "tamanho": 2024,
-   "mtimeMs": 1795665592894
-  },
-  "molderto/invencoes/X0002_caixa_porta_foto/revisao.md": {
-   "origem": "Molderto/invencoes/X0002_caixa_porta_foto/revisao.md",
-   "tamanho": 1869,
-   "mtimeMs": 1795665599736
-  },
-  "molderto/invencoes/X0002_caixa_porta_foto/X0002_caixa_porta_foto.py": {
-   "origem": "Molderto/invencoes/X0002_caixa_porta_foto/X0002_caixa_porta_foto.py",
-   "tamanho": 10761,
-   "mtimeMs": 1795665593186
-  },
-  "molderto/invencoes/X0003_caixa_gemea_destacavel/IDEIA.txt": {
-   "origem": "Molderto/invencoes/X0003_caixa_gemea_destacavel/IDEIA.txt",
-   "tamanho": 1979,
-   "mtimeMs": 1795751052543
-  },
-  "molderto/invencoes/X0003_caixa_gemea_destacavel/revisao.md": {
-   "origem": "Molderto/invencoes/X0003_caixa_gemea_destacavel/revisao.md",
-   "tamanho": 1680,
-   "mtimeMs": 1795751058293
-  },
-  "molderto/invencoes/X0003_caixa_gemea_destacavel/X0003_caixa_gemea_destacavel.py": {
-   "origem": "Molderto/invencoes/X0003_caixa_gemea_destacavel/X0003_caixa_gemea_destacavel.py",
-   "tamanho": 10027,
-   "mtimeMs": 1795751052859
-  },
-  "molderto/invencoes/X0004_caixa_lacre_facil/IDEIA.txt": {
-   "origem": "Molderto/invencoes/X0004_caixa_lacre_facil/IDEIA.txt",
-   "tamanho": 2367,
-   "mtimeMs": 1795751058757
-  },
-  "molderto/invencoes/X0004_caixa_lacre_facil/revisao.md": {
-   "origem": "Molderto/invencoes/X0004_caixa_lacre_facil/revisao.md",
-   "tamanho": 2219,
-   "mtimeMs": 1795751065503
-  },
-  "molderto/invencoes/X0004_caixa_lacre_facil/X0004_caixa_lacre_facil.py": {
-   "origem": "Molderto/invencoes/X0004_caixa_lacre_facil/X0004_caixa_lacre_facil.py",
-   "tamanho": 10253,
-   "mtimeMs": 1795751059062
   },
   "molderto/site/assets/ajuste3d.js": {
    "origem": "Molderto/site/assets/ajuste3d.js",
@@ -930,6 +1065,51 @@
    "origem": "Molderto/site/assets/worker.js",
    "tamanho": 2762,
    "mtimeMs": 1795782825108
+  },
+  "molderto/site/assinar.html": {
+   "origem": "Molderto/site/assinar.html",
+   "tamanho": 4824,
+   "mtimeMs": 1795739281726
+  },
+  "molderto/site/catalogo.html": {
+   "origem": "Molderto/site/catalogo.html",
+   "tamanho": 4728,
+   "mtimeMs": 1795784270613
+  },
+  "molderto/site/catalogo.json": {
+   "origem": "Molderto/site/catalogo.json",
+   "tamanho": 490495,
+   "mtimeMs": 1795770381001
+  },
+  "molderto/site/config.js": {
+   "origem": "Molderto/site/config.js",
+   "tamanho": 638,
+   "mtimeMs": 1795784270019
+  },
+  "molderto/site/contato.html": {
+   "origem": "Molderto/site/contato.html",
+   "tamanho": 3246,
+   "mtimeMs": 1795739282309
+  },
+  "molderto/site/index.html": {
+   "origem": "Molderto/site/index.html",
+   "tamanho": 13193,
+   "mtimeMs": 1795784270316
+  },
+  "molderto/site/modelo.html": {
+   "origem": "Molderto/site/modelo.html",
+   "tamanho": 7116,
+   "mtimeMs": 1795784270960
+  },
+  "molderto/site/precos.html": {
+   "origem": "Molderto/site/precos.html",
+   "tamanho": 5995,
+   "mtimeMs": 1795770383300
+  },
+  "molderto/site/privacidade.html": {
+   "origem": "Molderto/site/privacidade.html",
+   "tamanho": 4525,
+   "mtimeMs": 1795739282907
   },
   "molderto/site/py/E0041_copo_batata_pipoca.py": {
    "origem": "Molderto/site/py/E0041_copo_batata_pipoca.py",
@@ -1001,20 +1181,35 @@
    "tamanho": 8060,
    "mtimeMs": 1795739284059
   },
-  "molderto/site/py/molderto_ondulado.py": {
-   "origem": "Molderto/site/py/molderto_ondulado.py",
-   "tamanho": 14185,
-   "mtimeMs": 1795752530127
-  },
   "molderto/site/py/molderto.py": {
    "origem": "Molderto/site/py/molderto.py",
    "tamanho": 48875,
    "mtimeMs": 1795766813998
   },
+  "molderto/site/py/molderto_ondulado.py": {
+   "origem": "Molderto/site/py/molderto_ondulado.py",
+   "tamanho": 14185,
+   "mtimeMs": 1795752530127
+  },
   "molderto/site/py/web.py": {
    "origem": "Molderto/site/py/web.py",
    "tamanho": 9597,
    "mtimeMs": 1795782825407
+  },
+  "molderto/site/robots.txt": {
+   "origem": "Molderto/site/robots.txt",
+   "tamanho": 65,
+   "mtimeMs": 1795738301941
+  },
+  "molderto/site/sob-medida.html": {
+   "origem": "Molderto/site/sob-medida.html",
+   "tamanho": 10943,
+   "mtimeMs": 1795739282038
+  },
+  "molderto/site/termos.html": {
+   "origem": "Molderto/site/termos.html",
+   "tamanho": 4801,
+   "mtimeMs": 1795739282595
   },
   "molderto/site/tools/build_catalog.py": {
    "origem": "Molderto/site/tools/build_catalog.py",
@@ -1056,20 +1251,20 @@
    "tamanho": 1265,
    "mtimeMs": 1795784274220
   },
-  "molderto/site/tools/teste_pyodide_node.js": {
-   "origem": "Molderto/site/tools/teste_pyodide_node.js",
-   "tamanho": 2211,
-   "mtimeMs": 1795738305923
-  },
   "molderto/site/tools/teste.js": {
    "origem": "Molderto/site/tools/teste.js",
    "tamanho": 2025,
    "mtimeMs": 1795744343191
   },
-  "molderto/site/tools/vitrine_cards.py": {
-   "origem": "Molderto/site/tools/vitrine_cards.py",
-   "tamanho": 5934,
-   "mtimeMs": 1795782827269
+  "molderto/site/tools/teste_pyodide_node.js": {
+   "origem": "Molderto/site/tools/teste_pyodide_node.js",
+   "tamanho": 2211,
+   "mtimeMs": 1795738305923
+  },
+  "molderto/site/tools/vitrine/LEIA-ME.md": {
+   "origem": "Molderto/site/tools/vitrine/LEIA-ME.md",
+   "tamanho": 1699,
+   "mtimeMs": 1795784274499
   },
   "molderto/site/tools/vitrine/ajuste.js": {
    "origem": "Molderto/site/tools/vitrine/ajuste.js",
@@ -1100,11 +1295,6 @@
    "origem": "Molderto/site/tools/vitrine/fontes.py",
    "tamanho": 1322,
    "mtimeMs": 1795784277189
-  },
-  "molderto/site/tools/vitrine/LEIA-ME.md": {
-   "origem": "Molderto/site/tools/vitrine/LEIA-ME.md",
-   "tamanho": 1699,
-   "mtimeMs": 1795784274499
   },
   "molderto/site/tools/vitrine/lote.js": {
    "origem": "Molderto/site/tools/vitrine/lote.js",
@@ -1141,6 +1331,21 @@
    "tamanho": 2934,
    "mtimeMs": 1795782831195
   },
+  "molderto/site/tools/vitrine_cards.py": {
+   "origem": "Molderto/site/tools/vitrine_cards.py",
+   "tamanho": 5934,
+   "mtimeMs": 1795782827269
+  },
+  "teen/bomdia/HISTORICO.txt": {
+   "origem": "Videos Teen Bom Dia/HISTORICO.txt",
+   "tamanho": 423,
+   "mtimeMs": 1795782508687
+  },
+  "teen/bomdia/motor_bomdia.tgz": {
+   "origem": "Videos Teen Bom Dia/base/motor_bomdia.tgz",
+   "tamanho": 13044220,
+   "mtimeMs": 1795731272428
+  },
   "teen/quadros/01 Mesversario/ANUNCIO.txt": {
    "origem": "Teen Quadros Online/01 Mesversario/ANUNCIO.txt",
    "tamanho": 1901,
@@ -1150,96 +1355,6 @@
    "origem": "Teen Quadros Online/01 Mesversario/base/gera.py",
    "tamanho": 4901,
    "mtimeMs": 1795644799194
-  },
-  "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
-   "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 3696,
-   "mtimeMs": 1795876732459
-  },
-  "molderto/LEIA-ME.txt": {
-   "origem": "Molderto/LEIA-ME.txt",
-   "tamanho": 35913,
-   "mtimeMs": 1795876732782
-  },
-  "molderto/estruturas/E0054_saquinho_papel.py": {
-   "origem": "Molderto/estruturas/E0054_saquinho_papel.py",
-   "tamanho": 10274,
-   "mtimeMs": 1795873007344
-  },
-  "molderto/estruturas/E0055_porta_copos.py": {
-   "origem": "Molderto/estruturas/E0055_porta_copos.py",
-   "tamanho": 7303,
-   "mtimeMs": 1795873007653
-  },
-  "molderto/estruturas/E0056_caixa_bolo.py": {
-   "origem": "Molderto/estruturas/E0056_caixa_bolo.py",
-   "tamanho": 9558,
-   "mtimeMs": 1795873007933
-  },
-  "molderto/estruturas/E0057_caixa_ovo_pascoa.py": {
-   "origem": "Molderto/estruturas/E0057_caixa_ovo_pascoa.py",
-   "tamanho": 9832,
-   "mtimeMs": 1795876683680
-  },
-  "molderto/estruturas/E0058_marmita_tampa_articulada.py": {
-   "origem": "Molderto/estruturas/E0058_marmita_tampa_articulada.py",
-   "tamanho": 7285,
-   "mtimeMs": 1795876689683
-  },
-  "molderto/estruturas/E0059_caixa_cupcake_berco.py": {
-   "origem": "Molderto/estruturas/E0059_caixa_cupcake_berco.py",
-   "tamanho": 6544,
-   "mtimeMs": 1795876726024
-  },
-  "molderto/revisoes/_correcoes_biblioteca_2026-11-28.md": {
-   "origem": "Molderto/revisoes/_correcoes_biblioteca_2026-11-28.md",
-   "tamanho": 2742,
-   "mtimeMs": 1795869948574
-  },
-  "molderto/revisoes/E0054_saquinho_papel_revisao.md": {
-   "origem": "Molderto/revisoes/E0054_saquinho_papel_revisao.md",
-   "tamanho": 1139,
-   "mtimeMs": 1795873008217
-  },
-  "molderto/revisoes/E0055_porta_copos_revisao.md": {
-   "origem": "Molderto/revisoes/E0055_porta_copos_revisao.md",
-   "tamanho": 1297,
-   "mtimeMs": 1795873008548
-  },
-  "molderto/revisoes/E0056_caixa_bolo_revisao.md": {
-   "origem": "Molderto/revisoes/E0056_caixa_bolo_revisao.md",
-   "tamanho": 1567,
-   "mtimeMs": 1795873008904
-  },
-  "molderto/revisoes/E0057_caixa_ovo_pascoa_revisao.md": {
-   "origem": "Molderto/revisoes/E0057_caixa_ovo_pascoa_revisao.md",
-   "tamanho": 1469,
-   "mtimeMs": 1795876689376
-  },
-  "molderto/revisoes/E0058_marmita_tampa_articulada_revisao.md": {
-   "origem": "Molderto/revisoes/E0058_marmita_tampa_articulada_revisao.md",
-   "tamanho": 1712,
-   "mtimeMs": 1795876725733
-  },
-  "molderto/revisoes/E0059_caixa_cupcake_berco_revisao.md": {
-   "origem": "Molderto/revisoes/E0059_caixa_cupcake_berco_revisao.md",
-   "tamanho": 1090,
-   "mtimeMs": 1795876732123
-  },
-  "molderto/site/TRABALHO_FIMDESEMANA.md": {
-   "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
-   "tamanho": 9174,
-   "mtimeMs": 1795878010693
-  },
-  "teen/bomdia/motor_bomdia.tgz": {
-   "origem": "Videos Teen Bom Dia/base/motor_bomdia.tgz",
-   "tamanho": 13044220,
-   "mtimeMs": 1795731272428
-  },
-  "teen/bomdia/HISTORICO.txt": {
-   "origem": "Videos Teen Bom Dia/HISTORICO.txt",
-   "tamanho": 423,
-   "mtimeMs": 1795782508687
   }
  }
 }

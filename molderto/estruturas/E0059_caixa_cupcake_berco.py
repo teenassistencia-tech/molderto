@@ -68,6 +68,7 @@ def build(C, L, A, t=0.5, visor='tampa', grade='auto', d='auto', dedo='sim'):
             holes.append(hp)
     ponte = min(_P(rect(0, 0, Wx, Wy)).exterior.distance(_P(h)) for h in holes)
     pb.so_cor.append('P')
+    pb.so_cor_info = {'P': {'furos': [e['pts'] for e in pb.extra_cuts if e.get('closed')]}}   # (28/11 12h17, banca arte E0061) furos do berco no JSON (3D)
     pb.box = {'bbox': (0, Wx, 0, Wy, -Hl, 0), 'faces': ['z1', 'x0', 'x1', 'y0', 'y1']}
     pb.checks += [('berco = C - 1,5 - 2t', Wx, C - 1.5 - 2 * t, 0.01), ('berco = L - 1,5 - 2t', Wy, L - 1.5 - 2 * t, 0.01),
                   ('perna = altura do berco - t/2', Hl, Hb - t / 2, 0.01),

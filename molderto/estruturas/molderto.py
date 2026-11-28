@@ -130,6 +130,7 @@ class Piece:
         for inf in getattr(self, 'so_cor_info', {}).values():   # (27/11 1h17)
             if inf.get('poligono_sangria'): inf['poligono_sangria'] = mv(inf['poligono_sangria'])
             if inf.get('visivel'): inf['visivel'] = mv(inf['visivel'])   # (27/11 2h17, banca arte) triangulo visivel da petala tambem acompanha a faca
+            if inf.get('furos'): inf['furos'] = [mv(f) for f in inf['furos']]   # (28/11 12h17, banca arte E0061) furos de painel so-cor (berco) no JSON para o 3D
         for a in self.art:
             if a.get('visivel'): a['visivel'] = mv(a['visivel'])
             if a.get('area_logo'): a['area_logo'] = mv(a['area_logo'])   # (rodada 8)

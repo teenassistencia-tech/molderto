@@ -83,8 +83,9 @@ def prisma(pc, Pin, A, t, k0, hinge, tuck, fecho='reta', nomes=None, principal=N
     last = order[-1]; first = order[0]
     angk = 180 - math.degrees(math.acos(float(np.clip((P[k0 - 1] - P[k0]) @ (P[(k0 + 1) % N] - P[k0]) / (np.linalg.norm(P[k0 - 1] - P[k0]) * np.linalg.norm(P[(k0 + 1) % N] - P[k0])), -1, 1))))
     G = R(max(8, min(15, 0.45 * min(s[last], s[first]))))
-    yb = max(bot[first], bot[last]) + 1.0; yt = min(top[first], top[last]) - 1.0
-    ch = R(min(4.0, G * 0.3))
+    # (28/11 14h17, banca corte E0064) aba de cola 2 mm longe das pontas (vinco da aba de po vizinha) e chanfro de 35 graus (antes 1 mm / ~15 graus)
+    yb = max(bot[first], bot[last]) + 2.0; yt = min(top[first], top[last]) - 2.0
+    ch = R(min(G * math.tan(math.radians(35)), (yt - yb) / 4))
     gp = [(0, yb), (-G, yb + ch), (-G, yt - ch), (0, yt)]
     pc.add('COLA', 'Aba de cola', 'Glue flap', 'glue', gp, ids[first], [(0, yb), (0, yt)], R(angk))
     gc = cola_recuada(gp, [(0, yb), (0, yt)])

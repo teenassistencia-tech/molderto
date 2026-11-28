@@ -292,3 +292,49 @@ REGRAS DO NEGOCIO - PRECOS (atualizado 27/11, aprovados pelo Paulo 27/11 09h00; 
   BIBLIOTECA: Piece.swap_ids agora troca tambem o VALOR so_cor_info[*]['cor_de'] (orelhas da E0045/E0058 copiavam a parede oposta). E0045 regenerada (so JSON muda).
   Pendencias: furos do berco no visivel_so_cor (3D nao depender de extras); abas de po so-cor sob visor (E0056/E0059); micro-segmentos da E0056 na dobradica (chanfro 45); folha 48x66 na lista; para_cima unico do Fundo.
   Ideias (investigador): marmita com abas laterais na tampa / trava sem etiqueta / janela; ovo com cabide/alca e fundo automatico; cupcake furo mini/jumbo, alca, 1 unidade tuck end.
+
+- (28/11 12h17) E0060 caixa para 2 garrafas (vinho dupla) com divisoria, E0061 caixa de bombom/trufa com berco (tampa e fundo), E0062 saquinho de papel plano APROVADAS (banca 4/4, 2 voltas). 62 estruturas, 1389 modelos (MD-1325 a MD-1389).
+  Licoes: divisoria em U = as 2 abas no MESMO compartimento -> folga L - 2t (D = min((C-t-2)/2; L-2t-1)); divisoria de ondulado com 2 mm de folga; material/texto conforme t (onda B >= 2,5).
+  Berco-guia de bombom: furo 30,5 = forminha n. 4 (n. 5 pede d >= 34 e passo >= 42); "doce mais alto = A - 3" no JSON (params.altura_max_doce).
+  BIBLIOTECA: so_cor_info[painel]['furos'] (furos de painel so-cor, ex.: berco) vai para arte.visivel_so_cor e Piece.translate move. E0059 ganhou o campo (so o JSON muda).
+  Saco plano: quinas do fundo fechadas = aba do fundo na largura TODA + vinco lateral ate o pe (chanfro de 1 mm no Verso) + aba de cola descendo ate 0,5 mm sob a aba do fundo (o teste 3D nao ve furo < tolerancia 0,62: conferir quinas a olho).
+  Cola no VERSO de aba que fica para fora: a aba e so cor (nao proibida); proibido so o pouso. Serrilha da peca dobrada 180: o Verso e o ESPELHO da Frente (dentes alinhados).
+  EXCECAO registrada (banca corte): "serrilha de boca" com fundo de dente em V de 90 graus vivo (borda livre sem carga, 3 mm, papel 60-120 g, lamina zigue-zague/plotter); nenhum V a menos de 2 mm de vinco/cola; patamar >= 1 mm.
+  Fila (investigador): E0060 com alca de carregar; E0061 com janela na tampa; E0062 com aba de fechar com fita adesiva. Depois: visor oval, luva+gaveta de bombom, tampa livro, divisoria em X.
+- (28/11 13h17) E0063 caixa sanduiche triangular com visor (wedge) APROVADA + variacoes E0061 visor=retangular|redondo (janela no topo da tampa) e E0062 aba=fita (aba de fechar com fita adesiva). Banca 4/4, 2 voltas. 63 estruturas, 1430 modelos (MD-1390 a MD-1430).
+  Licoes: prisma DEITADO = up3d proprio por face (para cima = -Z do referencial da montagem) + parametros.posicao_uso/para_cima_3d no JSON (o site tem que deitar a caixa no 3D);
+  tampa com canto de 90 graus na EMENDA (parede da tampa vizinha da parede da lingueta): a lingueta recua 1,5 mm do canto com arco concavo R1 (folga parede + aba de cola), raiz do outro lado R1, ponta aguda de tampa cortada 1 mm; chanfro de 0,4 nao serve (faca de aco nao faz);
+  texto de montagem SEMPRE conforme o fecho (reversa troca a parede da tampa e da lingueta de um lado);
+  aba de fechar com fita: lado livre continua a borda do painel (sem degrau), ombro 45 no lado do vinco; cola da aba SEM 'recebe' (o pouso da aba inteira aceita cor) – pouso da fita = evitar_texto "sem verniz UV/laminacao"; chave nova em glue precisa entrar no Piece.translate (fita_pouso saiu sem translacao).
+  Pendencias de biblioteca: sangria em mitra nas pontas agudas (_art_faces: join round/mitre_limit); seta "para cima" do PNG sobre furo/nome; hachurar evitar_texto no PNG.
+  Fila (investigador): E0063 com trava mortise + picote de abrir (prioridade), abertura pelas costas, display com apoio; flip-top livro/escada (chocolate); caixa coracao; caixa trapezio; saquinho com aba de encaixe sem fita.
+
+- (28/11 14h17) E0064 caixa trapezio (prisma trapezio deitado, laterais = tampas) APROVADA (banca 4/4, 2 voltas). 64 estruturas, 1454 modelos (MD-1431 a MD-1454).
+  Licoes: corpo de 4 paineis so ACHATA se 2 paineis vizinhos somarem o mesmo que os outros 2 (trapezio/triangulo nao achatam): montagem "colar com a caixa armada" + aviso;
+  vinco de achatar nunca no painel que leva tampa articulada (cortaria a tampa). Trava de friccao em prisma = vinco da lingueta encurtado min(6; max(3; 0,07 Lk)) por ponta.
+  Aba de cola do prisma: 2 mm das pontas + chanfro 35 graus (FEITO 14h17 em molderto_prisma; E0031-E0034 e E0063 regeneradas, banca 3/3).
+  Fecho reverso em prisma com quinas agudas na parede da lingueta: lingueta curta (regra r7) e V de refugo 20 graus -> nao oferecer quando nao agrega.
+  Degrau 1t no encontro de vincos (tampa x aba de po) = padrao confirmado; ficha tecnica: "o faqueiro pode unir as reguas ali".
+  Fila (investigador): E0064 com alca; caixa trapezio EM PE (tuck no topo estreito, formato mais comum no Pacdora); gift box tampa e fundo trapezio.
+- (28/11 15h17) E0065 caixa trapezio EM PE (Frente/Costas trapezio, laterais inclinadas, corpo em LEQUE, tampas encaixadas nas Costas) APROVADA (banca 4/4, 2 voltas). 65 estruturas, 1478 modelos (MD-1455 a MD-1478).
+  Licoes: corpo em leque = cada painel num referencial girado (transformacao rigida 2D); tampas geradas na tira reta (fecho_tampa) e levadas para o painel do leque; abas de po do topo dobram 90-phi e do fundo 90+phi.
+  ARREDONDAMENTO em painel girado (4 casas) tira vertice de cima da borda do vizinho e a uniao vira MultiPolygon: _costura insere os vertices do vizinho nas 2 bordas (pular vertice a < 2e-3 de outro, senao autointersecao).
+  Lingueta que entra numa parede que ESTREITA (fundo do trapezio): lados afinam 1,5 + Tk.tan(phi). Visor na parede da lingueta: margem >= Tk + 8 (acetato 6 + 2) em cima e embaixo.
+  Abas de po da Lateral direita (ponta livre, lado da emenda): alivio de 1,5 mm (_dust_canon shared=True) - pendencia de biblioteca: avaliar o mesmo em fecho_tampa para todas.
+  Texto de fibra em faca girada: referir ao eixo de um painel fixo ("eixo vertical das COSTAS"). Fio de vinco 2 pt, canal ~1,3 mm, pre-quebrar o corpo. Corpo nao achata: colagem manual com a caixa armada.
+  Fila (investigador/vinco): E0065 fecho reverso (tampas em paineis opostos), alca ladder no topo, fundo automatico (diferencial; > 300 g). Biblioteca: "folha minima" sai com orientacao trocada em relacao ao planificado.
+- (28/11 15h17, mesma rodada) E0065 variacao fecho=reversa (fundo preso na Frente, lingueta do fundo por dentro das Costas) APROVADA (banca 4/4, sem divergencia). +6 modelos MD-1479 a MD-1484. TOTAL 65 estruturas, 1484 modelos.
+  Licao: lingueta junto da EMENDA recua e + t do lado da emenda; para o teste de cobertura usar Panel.cover = tampa sem o recuo extra (a faixa e ocupada pela aba de cola). Fila E0065: alca ladder no topo, fundo automatico.
+
+- (28/11 16h17) E0066 yakisoba (oyster pail) e E0067 caixa livro aprovadas; E0065 ganhou fundo=123.
+- (28/11 16h17) Cola em cartão com barreira (PE/PLA): face com face de barreira -> hot-melt ou selagem a quente (PVA nao pega). Fole que dobra para o lado contrario = VINCO REVERSO.
+- (28/11 16h17) Lingueta que entra em fenda: vinco parcial na raiz (para 1 mm antes dos R2) + orelhas 0,5 mm mais largas que a fenda por lado (trava, nao so atrito).
+- (28/11 16h17) Furo de alca de arame so em regiao de 2+ camadas (fole/reforco), ponte >= 10 mm; parede de 1 camada -> nao oferecer a variacao.
+- (28/11 16h17) Ima entre aba e frente: somar a espessura do ima (2 mm) no afastamento; meia-lua de dedo na aba. Lingueta horizontal dentro da caixa: <= 10 mm e perto do topo (aviso de folga).
+- (28/11 16h17) Degrau < 1 mm na ponta de dobradica: alivio R1 (furo de canto) + vinco 1 mm mais curto, nunca corte sobre o vinco.
+- (28/11 16h17) Fundo automatico so em corpo que ACHATA; corpo em leque -> fundo 1-2-3 (vinco das abas laterais em z = 2t, boca 2*ov + 1).
+
+- (28/11 18h17) E0069 caixa maleta com alca (topo reto) APROVADA + variacao fundo=123 (banca 4/4). 69 estruturas, 1589 modelos (MD-1560 a MD-1589).
+  Licoes: trava de alca por lingueta em fenda = ponte FIXA (6 mm) entre fenda e topo da alca (nao acompanhar o tamanho da lingueta) e lingueta entrando >= 8 mm (Tt = 6 + 1,5 + 2t + 1 + 8);
+  alca que dobra para o lado impresso (-90) = VINCO REVERSO + "pre-dobrar"; lingueta que aparece montada = visivel_so_cor com cor_de; visor: area_logo explicita = faixa inteira abaixo da janela (a automatica cai num canto);
+  fundo 1-2-3 em caixa com C >> L: aba lateral (Fundo 2) limitada a 0,55 L - 1,5 (quase triangular, R1 no bico; so fecha os cantos); carga do 1-2-3 <= 0,5 kg para C >= 200.

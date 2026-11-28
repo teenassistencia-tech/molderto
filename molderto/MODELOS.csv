@@ -1323,3 +1323,268 @@ MD-1321;E0059;visor=tampa; grade=2x2;Caixa para 4 mini bolos (bolo de caneca) co
 MD-1322;E0059;visor=tampa; grade=3x2;Caixa para 6 cupcakes de festa com visor;6 party cupcakes box with window;Alimentos;225;150;95;Cartão triplex 350 g (contato com alimento)
 MD-1323;E0059;visor=tampa; grade=4x2;Caixa para 8 cupcakes com visor;8 cupcakes box with window;Alimentos;300;150;90;Cartão triplex 350 g (contato com alimento)
 MD-1324;E0059;visor=nao; grade=1x1;Caixa para 1 cupcake gigante (sem visor);Single jumbo cupcake box (no window);Alimentos;80;80;120;Cartão triplex 350 g (contato com alimento)
+MD-1325;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 cervejas long neck 355 ml;Box for 2 long neck beers 355 ml;Formatos especiais;130;68;240;Papelão micro-ondulado onda E (1,5 mm)
+MD-1326;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 vinhos (garrafa bordalesa 750 ml);Box for 2 wine bottles (Bordeaux 750 ml);Formatos especiais;158;80;320;Papelão micro-ondulado onda E (1,5 mm)
+MD-1327;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 vinhos (garrafa borgonha 750 ml);Box for 2 wine bottles (Burgundy 750 ml);Formatos especiais;170;88;310;Papelão micro-ondulado onda E (1,5 mm)
+MD-1328;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 espumantes 750 ml;Box for 2 sparkling wines 750 ml;Formatos especiais;190;98;320;Papelão micro-ondulado onda E (1,5 mm)
+MD-1329;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 cervejas 600 ml;Box for 2 beers 600 ml;Formatos especiais;160;82;295;Papelão micro-ondulado onda E (1,5 mm)
+MD-1330;E0060;"topo=abas; divisoria=auto";Caixa para 2 cervejas long neck 355 ml (abas de topo, fecha com fita);Box for 2 long neck beers 355 ml (top flaps, tape closure);Formatos especiais;130;68;240;Papelão micro-ondulado onda E (1,5 mm)
+MD-1331;E0060;"topo=abas; divisoria=auto";Caixa para 2 vinhos (garrafa bordalesa 750 ml) (abas de topo, fecha com fita);Box for 2 wine bottles (Bordeaux 750 ml) (top flaps, tape closure);Formatos especiais;158;80;320;Papelão micro-ondulado onda E (1,5 mm)
+MD-1332;E0060;"topo=abas; divisoria=auto";Caixa para 2 vinhos (garrafa borgonha 750 ml) (abas de topo, fecha com fita);Box for 2 wine bottles (Burgundy 750 ml) (top flaps, tape closure);Formatos especiais;170;88;310;Papelão micro-ondulado onda E (1,5 mm)
+MD-1333;E0060;"topo=abas; divisoria=auto";Caixa para 2 espumantes 750 ml (abas de topo, fecha com fita);Box for 2 sparkling wines 750 ml (top flaps, tape closure);Formatos especiais;190;98;320;Papelão micro-ondulado onda E (1,5 mm)
+MD-1334;E0060;"topo=abas; divisoria=auto";Caixa para 2 cervejas 600 ml (abas de topo, fecha com fita);Box for 2 beers 600 ml (top flaps, tape closure);Formatos especiais;160;82;295;Papelão micro-ondulado onda E (1,5 mm)
+MD-1335;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 cervejas artesanais 500 ml;Box for 2 craft beers 500 ml;Formatos especiais;145;76;260;Papelão micro-ondulado onda E (1,5 mm)
+MD-1336;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 cachaças 700 ml;Box for 2 cachaça bottles 700 ml;Formatos especiais;170;88;300;Papelão micro-ondulado onda E (1,5 mm)
+MD-1337;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 azeites 500 ml;Box for 2 olive oil bottles 500 ml;Formatos especiais;125;64;265;Papelão micro-ondulado onda E (1,5 mm)
+MD-1338;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 licores 500 ml;Box for 2 liqueur bottles 500 ml;Formatos especiais;145;76;240;Papelão micro-ondulado onda E (1,5 mm)
+MD-1339;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 kombuchas / sucos 300 ml;Box for 2 kombucha / juice bottles 300 ml;Formatos especiais;125;64;205;Papelão micro-ondulado onda E (1,5 mm)
+MD-1340;E0060;"topo=encaixada; divisoria=auto";Caixa kit presente 2 vinhos (Natal);Christmas gift box for 2 wines;Formatos especiais;165;85;325;Papelão micro-ondulado onda E (1,5 mm)
+MD-1341;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 garrafas de gin 750 ml;Box for 2 gin bottles 750 ml;Formatos especiais;190;98;300;Papelão micro-ondulado onda E (1,5 mm)
+MD-1342;E0060;"topo=abas; divisoria=auto";Caixa para 2 garrafas de molho / geleia;Box for 2 sauce / jam bottles;Formatos especiais;125;64;190;Papelão micro-ondulado onda E (1,5 mm)
+MD-1343;E0060;"topo=encaixada; divisoria=180";Caixa para 2 vinhos (divisória baixa);Box for 2 wines (low divider);Formatos especiais;158;80;320;Papelão micro-ondulado onda E (1,5 mm)
+MD-1344;E0060;"topo=encaixada; divisoria=auto";Caixa para 2 cervejas long neck 330 ml (lembrança);Box for 2 long neck beers 330 ml (gift);Formatos especiais;128;66;235;Papelão micro-ondulado onda E (1,5 mm)
+MD-1345;E0061;"tampa=auto; furo=redondo";Caixa para 4 bombons com berço;Box for 4 chocolates with insert;Alimentos;80;80;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1346;E0061;"tampa=auto; furo=redondo";Caixa para 6 bombons com berço;Box for 6 chocolates with insert;Alimentos;115;80;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1347;E0061;"tampa=auto; furo=redondo";Caixa para 9 bombons com berço;Box for 9 chocolates with insert;Alimentos;115;115;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1348;E0061;"tampa=auto; furo=redondo";Caixa para 12 bombons com berço;Box for 12 chocolates with insert;Alimentos;150;115;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1349;E0061;"tampa=auto; furo=redondo";Caixa para 16 bombons com berço;Box for 16 chocolates with insert;Alimentos;150;150;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1350;E0061;"tampa=auto; furo=redondo";Caixa para 20 bombons com berço;Box for 20 chocolates with insert;Alimentos;185;150;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1351;E0061;"tampa=auto; furo=redondo";Caixa para 24 bombons com berço;Box for 24 chocolates with insert;Alimentos;222;150;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1352;E0061;"tampa=total; furo=redondo";Caixa para 4 trufas (tampa inteira);Box for 4 truffles (full lid);Alimentos;80;80;40;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1353;E0061;"tampa=total; furo=redondo";Caixa para 9 trufas (tampa inteira);Box for 9 truffles (full lid);Alimentos;115;115;40;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1354;E0061;"tampa=total; furo=redondo";Caixa para 12 trufas (tampa inteira);Box for 12 truffles (full lid);Alimentos;150;115;40;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1355;E0061;"tampa=auto; furo=quadrado";Caixa para 4 bombons quadrados / pão de mel;Box for 4 square chocolates / honey cakes;Alimentos;80;80;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1356;E0061;"tampa=auto; furo=quadrado";Caixa para 6 bombons quadrados / pão de mel;Box for 6 square chocolates / honey cakes;Alimentos;115;80;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1357;E0061;"tampa=auto; furo=quadrado";Caixa para 9 bombons quadrados / pão de mel;Box for 9 square chocolates / honey cakes;Alimentos;115;115;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1358;E0061;"tampa=auto; furo=quadrado";Caixa para 12 bombons quadrados / pão de mel;Box for 12 square chocolates / honey cakes;Alimentos;150;115;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1359;E0061;"tampa=auto; furo=redondo";Caixa para 6 brigadeiros gourmet com berço;Box for 6 gourmet brigadeiros with insert;Alimentos;115;80;38;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1360;E0061;"tampa=auto; furo=redondo";Caixa para 9 brigadeiros gourmet com berço;Box for 9 gourmet brigadeiros with insert;Alimentos;115;115;38;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1361;E0061;"tampa=auto; furo=redondo";Caixa para 12 brigadeiros gourmet com berço;Box for 12 gourmet brigadeiros with insert;Alimentos;150;115;38;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1362;E0061;"tampa=auto; furo=redondo";Caixa para 16 brigadeiros gourmet com berço;Box for 16 gourmet brigadeiros with insert;Alimentos;150;150;38;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1363;E0061;"tampa=total; furo=redondo";Caixa de Páscoa para 9 bombons (tampa inteira);Easter box for 9 chocolates (full lid);Alimentos;115;115;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1364;E0061;"tampa=total; furo=quadrado";Caixa de Natal para 12 bombons (tampa inteira);Christmas box for 12 chocolates (full lid);Alimentos;150;115;35;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1365;E0061;"tampa=auto; furo=redondo";Caixa para 2 bombons (lembrancinha);Box for 2 chocolates (party favor);Alimentos;80;80;32;Cartão duplex 300 a 350 g (berço: próprio para alimento)
+MD-1366;E0062;padrão;Saquinho plano para pão de queijo P;Flat bag for cheese bread S;Sacolas;100;0;160;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1367;E0062;padrão;Saquinho plano para pão de queijo M;Flat bag for cheese bread M;Sacolas;120;0;200;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1368;E0062;padrão;Saquinho plano para pão de queijo G;Flat bag for cheese bread L;Sacolas;160;0;260;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1369;E0062;padrão;Saquinho plano para cookies;Flat bag for cookies;Sacolas;120;0;160;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1370;E0062;padrão;Saquinho plano para churros;Flat bag for churros;Sacolas;80;0;240;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1371;E0062;padrão;Saquinho plano para pipoca;Flat bag for popcorn;Sacolas;110;0;220;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1372;E0062;padrão;Saquinho plano para croissant / folhado;Flat bag for croissant / pastry;Sacolas;160;0;220;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1373;E0062;padrão;Saquinho plano para hambúrguer / sanduíche;Flat bag for burger / sandwich;Sacolas;150;0;170;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1374;E0062;padrão;Saquinho plano para pão francês (2 unidades);Flat bag for French bread (2 units);Sacolas;130;0;280;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1375;E0062;dedo=nao;Saquinho plano para sementes / temperos;Flat bag for seeds / spices;Sacolas;70;0;110;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1376;E0062;dedo=nao;Saquinho plano para bijuteria;Flat bag for jewelry;Sacolas;70;0;100;Papel offset 90 a 120 g
+MD-1377;E0062;padrão;Saquinho plano para lembrancinha;Flat bag for party favor;Sacolas;90;0;140;Papel offset 90 a 120 g
+MD-1378;E0062;dedo=nao;Saquinho plano para talheres (delivery);Flat bag for cutlery (delivery);Sacolas;70;0;230;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1379;E0062;boca=serrilhada;Saquinho plano boca serrilhada para pão de queijo;Zigzag top flat bag for cheese bread;Sacolas;120;0;200;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1380;E0062;boca=serrilhada;Saquinho plano boca serrilhada para doces;Zigzag top flat bag for sweets;Sacolas;100;0;150;Papel offset 90 a 120 g
+MD-1381;E0062;boca=serrilhada;Saquinho plano boca serrilhada para lembrancinha;Zigzag top flat bag for party favor;Sacolas;90;0;140;Papel offset 90 a 120 g
+MD-1382;E0062;"boca=serrilhada; dedo=nao";Saquinho plano boca serrilhada para presente pequeno;Zigzag top flat bag for small gift;Sacolas;110;0;160;Papel offset 90 a 120 g
+MD-1383;E0062;"visor=retangular; dedo=nao";Saquinho plano com visor para cookies;Flat bag with window for cookies;Sacolas;120;0;200;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1384;E0062;"visor=retangular; dedo=nao";Saquinho plano com visor para biscoitos;Flat bag with window for biscuits;Sacolas;110;0;220;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1385;E0062;"visor=retangular; dedo=nao";Saquinho plano com visor para pão de mel;Flat bag with window for honey cake;Sacolas;100;0;160;Papel offset 90 a 120 g
+MD-1386;E0062;"visor=retangular; dedo=nao";Saquinho plano com visor para granola;Flat bag with window for granola;Sacolas;130;0;240;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1387;E0062;"boca=serrilhada; visor=retangular; dedo=nao";Saquinho plano serrilhado com visor para doces;Zigzag top flat bag with window for sweets;Sacolas;120;0;200;Papel offset 90 a 120 g
+MD-1388;E0062;padrão;Saquinho plano para pastel;Flat bag for pastel;Sacolas;150;0;200;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1389;E0062;padrão;Saquinho plano para esfiha / salgado;Flat bag for esfiha / savory snack;Sacolas;130;0;180;Papel kraft 80 g (alimento: kraft branco/antigordura)
+MD-1390;E0063;padrão;Caixa sanduíche triangular P (infantil / mini);Triangular sandwich box S (kids / mini);Alimentos;100;55;100;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1391;E0063;padrão;Caixa sanduíche triangular M (pão de forma);Triangular sandwich box M (sliced bread);Alimentos;125;70;125;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1392;E0063;padrão;Caixa sanduíche triangular G (pão grande);Triangular sandwich box L (large bread);Alimentos;145;80;145;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1393;E0063;padrão;Caixa sanduíche natural com visor;Healthy sandwich wedge with window;Alimentos;125;65;125;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1394;E0063;padrão;Caixa sanduíche triplo com visor;Triple sandwich wedge with window;Alimentos;125;95;125;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1395;E0063;padrão;Caixa wrap / sanduíche baixo com visor;Wrap / low sandwich wedge with window;Alimentos;140;70;100;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1396;E0063;padrão;Caixa sanduíche de metro (fatia) com visor;Sub sandwich slice wedge with window;Alimentos;110;80;90;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1397;E0063;padrão;Caixa fatia de torta salgada com visor;Savory pie slice wedge with window;Alimentos;120;60;80;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1398;E0063;padrão;Caixa fatia de quiche com visor;Quiche slice wedge with window;Alimentos;110;55;70;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1399;E0063;padrão;Caixa fatia de bolo deitada com visor;Cake slice wedge with window (lying);Alimentos;120;70;100;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1400;E0063;padrão;Caixa sanduíche para café da manhã / coffee break;Breakfast / coffee break sandwich wedge;Alimentos;125;70;125;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1401;E0063;padrão;Caixa misto quente com visor;Ham and cheese toastie wedge with window;Alimentos;120;60;120;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1402;E0063;padrão;Caixa sanduíche para cantina escolar;School canteen sandwich wedge;Alimentos;110;60;110;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1403;E0063;padrão;Caixa sanduíche para festa / kit lanche;Party / snack kit sandwich wedge;Alimentos;100;55;100;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1404;E0063;padrão;Caixa wedge para doces finos (fatia de cheesecake);Wedge box for cheesecake slice;Alimentos;110;60;75;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1405;E0063;padrão;Caixa sanduíche grande para delivery;Large delivery sandwich wedge;Alimentos;150;90;150;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1406;E0063;visor=nao;Caixa sanduíche triangular kraft sem visor P;Kraft triangular sandwich box no window S;Alimentos;100;55;100;Cartão kraft 300 g próprio para alimentos
+MD-1407;E0063;visor=nao;Caixa sanduíche triangular kraft sem visor M;Kraft triangular sandwich box no window M;Alimentos;125;70;125;Cartão kraft 300 g próprio para alimentos
+MD-1408;E0063;visor=nao;Caixa sanduíche triangular kraft sem visor G;Kraft triangular sandwich box no window L;Alimentos;145;80;145;Cartão kraft 300 g próprio para alimentos
+MD-1409;E0063;visor=nao;Caixa wedge de queijo / frios sem visor;Cheese / cold cuts wedge box no window;Alimentos;110;60;90;Cartão kraft 300 g próprio para alimentos
+MD-1410;E0063;visor=nao;Caixa triangular para presente pequeno;Small triangular gift box;Formatos especiais;100;50;100;Cartão duplex/triplex 300 a 350 g
+MD-1411;E0063;fecho=reversa;Caixa sanduíche triangular fecho reverso;Triangular sandwich box reverse tuck;Alimentos;125;70;125;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1412;E0063;fecho=reversa;Caixa sanduíche triangular fecho reverso P;Triangular sandwich box reverse tuck S;Alimentos;100;55;100;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1413;E0063;fecho=reversa;Caixa sanduíche triangular fecho reverso G;Triangular sandwich box reverse tuck L;Alimentos;145;80;145;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1414;E0061;"tampa=auto; furo=redondo; visor=retangular";Caixa para 4 bombons com berço e visor;Box for 4 chocolates with insert and window;Alimentos;80;80;35;Cartão duplex/triplex 300 a 350 g + acetato PET 0,2 mm (berço: cartão próprio para alimento ou forminhas)
+MD-1415;E0061;"tampa=auto; furo=redondo; visor=retangular";Caixa para 6 bombons com berço e visor;Box for 6 chocolates with insert and window;Alimentos;115;80;35;Cartão duplex/triplex 300 a 350 g + acetato PET 0,2 mm (berço: cartão próprio para alimento ou forminhas)
+MD-1416;E0061;"tampa=auto; furo=redondo; visor=retangular";Caixa para 9 bombons com berço e visor;Box for 9 chocolates with insert and window;Alimentos;115;115;35;Cartão duplex/triplex 300 a 350 g + acetato PET 0,2 mm (berço: cartão próprio para alimento ou forminhas)
+MD-1417;E0061;"tampa=auto; furo=redondo; visor=retangular";Caixa para 12 bombons com berço e visor;Box for 12 chocolates with insert and window;Alimentos;150;115;35;Cartão duplex/triplex 350 g + acetato PET 0,2 mm (berço: cartão próprio para alimento ou forminhas)
+MD-1418;E0061;"tampa=auto; furo=redondo; visor=retangular";Caixa para 16 brigadeiros gourmet com berço e visor;Box for 16 gourmet brigadeiros with insert and window;Alimentos;150;150;38;Cartão duplex/triplex 350 g + acetato PET 0,2 mm (berço: cartão próprio para alimento ou forminhas)
+MD-1419;E0061;"tampa=auto; furo=redondo; visor=redondo";Caixa para 4 trufas com berço e visor redondo;Box for 4 truffles with insert and round window;Alimentos;80;80;35;Cartão duplex/triplex 300 a 350 g + acetato PET 0,2 mm (berço: cartão próprio para alimento ou forminhas)
+MD-1420;E0061;"tampa=auto; furo=redondo; visor=redondo";Caixa para 9 trufas com berço e visor redondo;Box for 9 truffles with insert and round window;Alimentos;115;115;35;Cartão duplex/triplex 300 a 350 g + acetato PET 0,2 mm (berço: cartão próprio para alimento ou forminhas)
+MD-1421;E0061;"tampa=auto; furo=redondo; visor=redondo";Caixa de Páscoa para 12 bombons com visor redondo;Easter box for 12 chocolates with round window;Alimentos;150;115;35;Cartão duplex/triplex 350 g + acetato PET 0,2 mm (berço: cartão próprio para alimento ou forminhas)
+MD-1422;E0062;"aba=fita; dedo=nao";Saquinho plano com aba adesiva para cookies;Flat bag with adhesive flap for cookies;Sacolas;120;0;200;Papel kraft 80 g (alimento: kraft branco/antigordura) + fita adesiva com liner
+MD-1423;E0062;"aba=fita; dedo=nao";Saquinho plano com aba adesiva para pão de mel;Flat bag with adhesive flap for honey cake;Sacolas;100;0;160;Papel kraft 80 g (alimento: kraft branco/antigordura) + fita adesiva com liner
+MD-1424;E0062;"aba=fita; dedo=nao";Saquinho plano com aba adesiva para bijuteria;Flat bag with adhesive flap for jewelry;Sacolas;90;0;120;Papel offset 90 a 120 g + fita adesiva com liner
+MD-1425;E0062;"aba=fita; dedo=nao";Saquinho plano com aba adesiva para sementes / chá;Flat bag with adhesive flap for seeds / tea;Sacolas;80;0;130;Papel kraft 80 g (alimento: kraft branco/antigordura) + fita adesiva com liner
+MD-1426;E0062;"aba=fita; dedo=nao";Saquinho plano com aba adesiva para talheres (lacre delivery);Flat bag with adhesive flap for cutlery (delivery seal);Sacolas;70;0;230;Papel kraft 80 g (alimento: kraft branco/antigordura) + fita adesiva com liner
+MD-1427;E0062;"aba=fita; dedo=nao";Saquinho plano com aba adesiva para lembrancinha;Flat bag with adhesive flap for party favor;Sacolas;90;0;140;Papel offset 90 a 120 g + fita adesiva com liner
+MD-1428;E0062;"aba=fita; dedo=nao";Envelope de papel com aba adesiva para acessórios de celular;Paper envelope bag with adhesive flap for phone accessories;Sacolas;110;0;180;Papel offset 90 a 120 g + fita adesiva com liner
+MD-1429;E0062;"aba=fita; visor=retangular; dedo=nao";Saquinho plano com aba adesiva e visor para biscoitos;Flat bag with adhesive flap and window for biscuits;Sacolas;120;0;220;Papel kraft 80 g (alimento: kraft branco/antigordura) + fita adesiva com liner
+MD-1430;E0062;"aba=fita; visor=retangular; dedo=nao";Saquinho plano com aba adesiva e visor para granola;Flat bag with adhesive flap and window for granola;Sacolas;140;0;250;Papel kraft 80 g (alimento: kraft branco/antigordura) + fita adesiva com liner
+MD-1431;E0064;padrão;Caixa trapézio lembrancinha P;Trapezoid favor box S;Formatos especiais;80;60;50;Cartão duplex/triplex 300 a 350 g
+MD-1432;E0064;padrão;Caixa trapézio lembrancinha M;Trapezoid favor box M;Formatos especiais;100;80;60;Cartão duplex/triplex 300 a 350 g
+MD-1433;E0064;padrão;Caixa trapézio presente M;Trapezoid gift box M;Formatos especiais;120;90;70;Cartão duplex/triplex 300 a 350 g
+MD-1434;E0064;padrão;Caixa trapézio presente G;Trapezoid gift box L;Formatos especiais;160;110;90;Cartão duplex/triplex 300 a 350 g
+MD-1435;E0064;padrão;Caixa trapézio kit presente GG;Trapezoid gift kit box XL;Formatos especiais;200;140;110;Cartão duplex/triplex 300 a 350 g
+MD-1436;E0064;padrão;Caixa trapézio para 4 brigadeiros;Trapezoid box for 4 truffles;Formatos especiais;90;90;45;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura)
+MD-1437;E0064;padrão;Caixa trapézio para 6 brigadeiros;Trapezoid box for 6 truffles;Formatos especiais;130;90;45;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura)
+MD-1438;E0064;visor=retangular;Caixa trapézio com visor para 6 doces;Trapezoid window box for 6 sweets;Formatos especiais;130;90;55;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1439;E0064;visor=retangular;Caixa trapézio com visor para 12 doces;Trapezoid window box for 12 sweets;Formatos especiais;170;130;55;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1440;E0064;visor=retangular;Caixa trapézio com visor para cookies;Trapezoid window box for cookies;Formatos especiais;140;100;80;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1441;E0064;visor=retangular;Caixa trapézio com visor para salgados;Trapezoid window box for savory snacks;Formatos especiais;160;90;90;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1442;E0064;visor=retangular;Caixa trapézio com visor para bolo caseiro;Trapezoid window box for homemade cake;Formatos especiais;180;120;100;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1443;E0064;topo=40;Caixa trapézio alta para docinhos (topo estreito);Tall trapezoid treat box (narrow top);Formatos especiais;120;80;90;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura)
+MD-1444;E0064;"topo=40; visor=retangular";Caixa trapézio alta com visor para pipoca gourmet;Tall trapezoid window box for gourmet popcorn;Formatos especiais;150;100;110;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1445;E0064;topo=40;Caixa trapézio para sabonete artesanal;Trapezoid box for handmade soap;Formatos especiais;100;70;70;Cartão duplex/triplex 300 a 350 g
+MD-1446;E0064;topo=40;Caixa trapézio para vela aromática;Trapezoid box for scented candle;Formatos especiais;110;60;80;Cartão duplex/triplex 300 a 350 g
+MD-1447;E0064;topo=80;Caixa trapézio baixa para cosméticos;Low trapezoid cosmetics box;Formatos especiais;90;50;60;Cartão duplex/triplex 300 a 350 g
+MD-1448;E0064;topo=80;Caixa trapézio para bijuteria;Trapezoid jewelry box;Formatos especiais;140;60;60;Cartão duplex/triplex 300 a 350 g
+MD-1449;E0064;"topo=80; visor=retangular";Caixa trapézio com visor para macarons;Trapezoid window box for macarons;Formatos especiais;200;100;70;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura) + acetato PET 0,2 mm
+MD-1450;E0064;topo=80;Caixa trapézio para kit café da manhã;Trapezoid breakfast kit box;Formatos especiais;160;120;70;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura)
+MD-1451;E0064;trava=nao;Caixa trapézio festa infantil (sem trava, abre fácil);Kids party trapezoid box (no lock, easy open);Formatos especiais;100;100;70;Cartão duplex/triplex 300 a 350 g
+MD-1452;E0064;padrão;Caixa trapézio para caneca;Trapezoid mug box;Formatos especiais;120;90;80;Cartão duplex/triplex 300 a 350 g
+MD-1453;E0064;padrão;Caixa trapézio para panetone mini;Trapezoid mini panettone box;Formatos especiais;150;80;100;Cartão duplex 300 a 350 g próprio para alimentos (barreira a gordura)
+MD-1454;E0064;padrão;Caixa trapézio para cesta de Natal pequena;Small Christmas hamper trapezoid box;Formatos especiais;220;160;120;Cartão duplex/triplex 300 a 350 g
+MD-1455;E0065;padrão;Caixa trapézio em pé lembrancinha P;Upright trapezoid favor box S;Formatos especiais;60;40;80;Cartão duplex/triplex 300 a 350 g
+MD-1456;E0065;padrão;Caixa trapézio em pé lembrancinha M;Upright trapezoid favor box M;Formatos especiais;70;45;100;Cartão duplex/triplex 300 a 350 g
+MD-1457;E0065;padrão;Caixa trapézio em pé para perfume 50 ml;Upright trapezoid box for 50 ml perfume;Formatos especiais;60;40;120;Cartão duplex/triplex 300 a 350 g
+MD-1458;E0065;padrão;Caixa trapézio em pé para perfume 100 ml;Upright trapezoid box for 100 ml perfume;Formatos especiais;75;50;140;Cartão duplex/triplex 300 a 350 g
+MD-1459;E0065;padrão;Caixa trapézio em pé para cosmético (sérum);Upright trapezoid cosmetic box (serum);Formatos especiais;50;35;110;Cartão duplex/triplex 300 a 350 g
+MD-1460;E0065;padrão;Caixa trapézio em pé para vela aromática;Upright trapezoid candle box;Formatos especiais;90;70;110;Cartão duplex/triplex 300 a 350 g
+MD-1461;E0065;padrão;Caixa trapézio em pé para chá (sachês);Upright trapezoid tea box;Formatos especiais;80;60;120;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1462;E0065;padrão;Caixa trapézio em pé para 4 brigadeiros;Upright trapezoid box for 4 truffles;Formatos especiais;60;40;90;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1463;E0065;padrão;Caixa trapézio em pé para doces (presente);Upright trapezoid sweets gift box;Formatos especiais;90;50;120;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1464;E0065;padrão;Caixa trapézio em pé para café 250 g;Upright trapezoid 250 g coffee box;Formatos especiais;90;60;160;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1465;E0065;padrão;Caixa trapézio em pé presente G;Upright trapezoid gift box L;Formatos especiais;120;60;160;Cartão duplex/triplex 300 a 350 g
+MD-1466;E0065;padrão;Caixa trapézio em pé para caneca;Upright trapezoid mug box;Formatos especiais;110;90;120;Cartão duplex/triplex 300 a 350 g
+MD-1467;E0065;topo=40;Caixa trapézio em pé pirâmide para bombons;Upright tapered box for chocolates (narrow top);Formatos especiais;90;50;140;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1468;E0065;topo=40;Caixa trapézio em pé lembrancinha de festa (topo estreito);Upright tapered party favor box (narrow top);Formatos especiais;80;45;130;Cartão duplex/triplex 300 a 350 g
+MD-1469;E0065;topo=40;Caixa trapézio em pé para perfume (topo estreito);Upright tapered perfume box (narrow top);Formatos especiais;80;50;150;Cartão duplex/triplex 300 a 350 g
+MD-1470;E0065;topo=80;Caixa trapézio em pé suave para cosmético;Upright slight-taper cosmetic box;Formatos especiais;70;40;120;Cartão duplex/triplex 300 a 350 g
+MD-1471;E0065;topo=80;Caixa trapézio em pé suave para cookies;Upright slight-taper cookie box;Formatos especiais;100;60;140;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1472;E0065;topo=80;Caixa trapézio em pé suave para kit presente;Upright slight-taper gift kit box;Formatos especiais;140;80;180;Cartão duplex/triplex 300 a 350 g
+MD-1473;E0065;visor=retangular;Caixa trapézio em pé com visor para doces;Upright trapezoid box with window for sweets;Formatos especiais;90;50;120;Cartão duplex 300 a 350 g próprio para alimentos + acetato PET 0,2 mm
+MD-1474;E0065;visor=retangular;Caixa trapézio em pé com visor para cookies;Upright trapezoid box with window for cookies;Formatos especiais;100;60;150;Cartão duplex 300 a 350 g próprio para alimentos + acetato PET 0,2 mm
+MD-1475;E0065;visor=retangular;Caixa trapézio em pé com visor para sabonete artesanal;Upright trapezoid box with window for handmade soap;Formatos especiais;90;50;110;Cartão duplex/triplex 300 a 350 g + acetato PET 0,2 mm
+MD-1476;E0065;visor=retangular;Caixa trapézio em pé com visor para brinquedo;Upright trapezoid box with window for toy;Formatos especiais;120;60;160;Cartão duplex/triplex 300 a 350 g + acetato PET 0,2 mm
+MD-1477;E0065;visor=retangular;Caixa trapézio em pé com visor para pirulitos;Upright trapezoid box with window for lollipops;Formatos especiais;80;45;140;Cartão duplex 300 a 350 g próprio para alimentos + acetato PET 0,2 mm
+MD-1478;E0065;trava=nao;Caixa trapézio em pé fácil de abrir (sem trava);Upright trapezoid box easy open (no lock);Formatos especiais;90;50;120;Cartão duplex/triplex 300 a 350 g
+MD-1479;E0065;fecho=reversa;Caixa trapézio em pé tampas opostas para perfume;Upright trapezoid reverse tuck perfume box;Formatos especiais;70;45;130;Cartão duplex/triplex 300 a 350 g
+MD-1480;E0065;fecho=reversa;Caixa trapézio em pé tampas opostas para cosmético;Upright trapezoid reverse tuck cosmetic box;Formatos especiais;60;40;110;Cartão duplex/triplex 300 a 350 g
+MD-1481;E0065;fecho=reversa;Caixa trapézio em pé tampas opostas para doces;Upright trapezoid reverse tuck sweets box;Formatos especiais;90;50;120;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1482;E0065;fecho=reversa;Caixa trapézio em pé tampas opostas presente G;Upright trapezoid reverse tuck gift box L;Formatos especiais;120;60;160;Cartão duplex/triplex 300 a 350 g
+MD-1483;E0065;"topo=40; fecho=reversa";Caixa trapézio em pé afunilada tampas opostas para bombons;Upright tapered reverse tuck chocolate box;Formatos especiais;90;50;140;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1484;E0065;"visor=retangular; fecho=reversa";Caixa trapézio em pé com visor e tampas opostas para cookies;Upright trapezoid reverse tuck window box for cookies;Formatos especiais;100;60;150;Cartão duplex 300 a 350 g próprio para alimentos + acetato PET 0,2 mm
+MD-1485;E0066;padrão;Caixa yakisoba 8 oz (porção individual);Chinese takeout box 8 oz;Alimentos;70;55;65;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1486;E0066;padrão;Caixa yakisoba P;Chinese takeout box S;Alimentos;75;60;75;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1487;E0066;padrão;Caixa yakisoba 16 oz (padrão delivery);Chinese takeout box 16 oz;Alimentos;90;70;95;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1488;E0066;padrão;Caixa yakisoba 26 oz;Chinese takeout box 26 oz;Alimentos;100;80;105;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1489;E0066;padrão;Caixa yakisoba 32 oz (família);Chinese takeout box 32 oz;Alimentos;105;85;115;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1490;E0066;padrão;Caixa comida chinesa para arroz;Chinese takeout box for rice;Alimentos;90;70;95;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1491;E0066;padrão;Caixa para macarrão delivery;Noodle takeout box;Alimentos;100;80;105;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1492;E0066;padrão;Caixa para frango xadrez;Takeout box for kung pao chicken;Alimentos;90;70;95;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1493;E0066;padrão;Caixa para guioza / rolinho primavera;Takeout box for dumplings / spring rolls;Alimentos;90;70;80;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1494;E0066;padrão;Caixa para pipoca gourmet estilo yakisoba;Takeout-style gourmet popcorn box;Alimentos;75;60;75;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1495;E0066;padrão;Caixa yakisoba para festa (lembrancinha);Mini takeout favor box;Alimentos;60;50;60;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1496;E0066;padrão;Caixa para doces de festa estilo comida chinesa;Takeout-style party candy box;Alimentos;70;55;65;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1497;E0066;padrão;Caixa para salada de frutas;Takeout box for fruit salad;Alimentos;90;70;95;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1498;E0066;padrão;Caixa para batata frita com molho;Takeout box for fries with sauce;Alimentos;90;70;80;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1499;E0066;padrão;Caixa para açaí no copo (sem tampa);Takeout box for açaí;Alimentos;100;80;105;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1500;E0066;inclinacao=15;Caixa yakisoba bem aberta 16 oz;Wide flared takeout box 16 oz;Alimentos;90;70;95;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1501;E0066;inclinacao=15;Caixa yakisoba bem aberta 32 oz;Wide flared takeout box 32 oz;Alimentos;105;85;115;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1502;E0066;inclinacao=8;Caixa yakisoba mais reta 16 oz;Straighter takeout box 16 oz;Alimentos;90;70;95;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1503;E0066;inclinacao=8;Caixa yakisoba mais reta 26 oz;Straighter takeout box 26 oz;Alimentos;100;80;105;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1504;E0066;inclinacao=12;Caixa para sobremesa delivery (pudim, mousse);Takeout box for desserts;Alimentos;75;60;75;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1505;E0066;inclinacao=12;Caixa para petiscos de bar;Takeout box for bar snacks;Alimentos;100;80;90;Cartão de fibra virgem 300 a 350 g próprio para alimentos com barreira PE/PLA
+MD-1506;E0067;padrão;Caixa livro para 4 bombons;Book-style box for 4 chocolates;Formatos especiais;100;100;30;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1507;E0067;padrão;Caixa livro para 6 bombons;Book-style box for 6 chocolates;Formatos especiais;140;100;30;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1508;E0067;padrão;Caixa livro para 9 bombons;Book-style box for 9 chocolates;Formatos especiais;140;140;30;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1509;E0067;padrão;Caixa livro para barra de chocolate;Book-style box for chocolate bar;Formatos especiais;170;85;25;Cartão triplex 350 g (obrigatório C > 150)
+MD-1510;E0067;padrão;Caixa livro para brigadeiros (12);Book-style box for 12 brigadeiros;Formatos especiais;150;110;35;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1511;E0067;padrão;Caixa livro para cosméticos (kit);Book-style cosmetics kit box;Formatos especiais;160;110;40;Cartão triplex 350 g (obrigatório C > 150)
+MD-1512;E0067;padrão;Caixa livro para perfume e creme;Book-style box for perfume and lotion;Formatos especiais;180;120;50;Cartão triplex 350 g (obrigatório C > 150)
+MD-1513;E0067;padrão;Caixa livro para bijuteria;Book-style jewelry box;Formatos especiais;100;70;30;Cartão duplex/triplex 300 a 350 g
+MD-1514;E0067;padrão;Caixa livro para relógio;Book-style watch box;Formatos especiais;110;90;60;Cartão duplex/triplex 300 a 350 g
+MD-1515;E0067;padrão;Caixa livro para cartão-presente;Book-style gift card box;Formatos especiais;110;80;20;Cartão duplex/triplex 300 a 350 g
+MD-1516;E0067;padrão;Caixa livro para pendrive / acessório eletrônico;Book-style box for USB / electronics accessory;Formatos especiais;100;70;25;Cartão duplex/triplex 300 a 350 g
+MD-1517;E0067;padrão;Caixa livro kit festa / padrinhos;Book-style box for wedding favors;Formatos especiais;160;110;40;Cartão triplex 350 g (obrigatório C > 150)
+MD-1518;E0067;fecho=ima;Caixa livro de ímã para bombons;Magnetic book-style chocolate box;Formatos especiais;140;100;30;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1519;E0067;fecho=ima;Caixa livro de ímã para cosméticos;Magnetic book-style cosmetics box;Formatos especiais;160;110;40;Cartão triplex 350 g (obrigatório C > 150)
+MD-1520;E0067;fecho=ima;Caixa livro de ímã para joias;Magnetic book-style jewelry box;Formatos especiais;100;70;30;Cartão duplex/triplex 300 a 350 g
+MD-1521;E0067;fecho=ima;Caixa livro de ímã para kit presente;Magnetic book-style gift kit box;Formatos especiais;220;160;60;Cartão triplex 350 g (obrigatório C > 150)
+MD-1522;E0067;visor=retangular;Caixa livro com visor para bombons;Book-style window box for chocolates;Formatos especiais;140;100;30;Cartão duplex 300 a 350 g próprio para alimentos + acetato PET 0,2 mm
+MD-1523;E0067;visor=retangular;Caixa livro com visor para macarons;Book-style window box for macarons;Formatos especiais;160;110;40;Cartão triplex 350 g (obrigatório C > 150) + acetato PET 0,2 mm
+MD-1524;E0067;visor=retangular;Caixa livro com visor para sabonete artesanal;Book-style window box for handmade soap;Formatos especiais;100;70;30;Cartão duplex/triplex 300 a 350 g + acetato PET 0,2 mm
+MD-1525;E0067;visor=retangular;Caixa livro com visor para cookies;Book-style window box for cookies;Formatos especiais;150;110;40;Cartão duplex 300 a 350 g próprio para alimentos + acetato PET 0,2 mm
+MD-1526;E0067;"fecho=ima; visor=retangular";Caixa livro de ímã com visor para chocolates finos;Magnetic book-style window box for fine chocolates;Formatos especiais;160;110;40;Cartão triplex 350 g (obrigatório C > 150) + acetato PET 0,2 mm
+MD-1527;E0067;"fecho=ima; visor=retangular";Caixa livro de ímã com visor para kit beleza;Magnetic book-style window beauty kit box;Formatos especiais;220;160;60;Cartão triplex 350 g (obrigatório C > 150) + acetato PET 0,2 mm
+MD-1528;E0065;fundo=123;Caixa trapézio em pé fundo 1-2-3 lembrancinha;Upright trapezoid snap lock favor box;Formatos especiais;70;40;90;Cartão duplex/triplex 300 a 350 g
+MD-1529;E0065;fundo=123;Caixa trapézio em pé fundo 1-2-3 para perfume;Upright trapezoid snap lock perfume box;Formatos especiais;90;50;120;Cartão duplex/triplex 300 a 350 g
+MD-1530;E0065;fundo=123;Caixa trapézio em pé fundo 1-2-3 presente G;Upright trapezoid snap lock gift box L;Formatos especiais;120;60;160;Cartão duplex/triplex 300 a 350 g
+MD-1531;E0065;fundo=123;Caixa trapézio em pé fundo 1-2-3 para vela;Upright trapezoid snap lock candle box;Formatos especiais;90;90;110;Cartão duplex/triplex 300 a 350 g
+MD-1532;E0065;"topo=40; fundo=123";Caixa trapézio em pé fundo 1-2-3 afunilada para bombons;Upright tapered snap lock chocolate box;Formatos especiais;90;50;140;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1533;E0065;"visor=retangular; fundo=123";Caixa trapézio em pé fundo 1-2-3 com visor para cookies;Upright trapezoid snap lock window box for cookies;Formatos especiais;100;60;150;Cartão duplex 300 a 350 g próprio para alimentos
+MD-1534;E0068;padrão;Caixa de lenço de papel;Tissue box;Tampa encaixada;230;115;85;Cartão duplex 300 a 350 g
+MD-1535;E0068;padrão;Caixa de lenço de papel compacta;Compact tissue box;Tampa encaixada;200;100;70;Cartão duplex 300 g
+MD-1536;E0068;padrão;Caixa de lenço de papel grande;Large tissue box;Tampa encaixada;260;130;100;Cartão duplex/triplex 350 g
+MD-1537;E0068;padrão;Caixa de lenço de bolso (pacote mini);Mini tissue box;Tampa encaixada;160;80;60;Cartão duplex 300 g
+MD-1538;E0068;padrão;Caixa de guardanapos dispenser;Napkin dispenser box;Tampa encaixada;240;120;90;Cartão duplex 300 a 350 g
+MD-1539;E0068;padrão;Caixa de lenços umedecidos dispenser;Wet wipes dispenser box;Tampa encaixada;200;110;80;Cartão duplex 350 g
+MD-1540;E0068;padrão;Caixa de lenço facial premium;Premium facial tissue box;Tampa encaixada;240;120;95;Cartão triplex 350 g
+MD-1541;E0068;padrão;Caixa de discos de algodão dispenser;Cotton pad dispenser box;Tampa encaixada;160;90;70;Cartão duplex 300 g
+MD-1542;E0068;abertura=retangular;Caixa de luvas descartáveis;Disposable gloves box;Tampa encaixada;240;125;65;Cartão duplex 300 a 350 g
+MD-1543;E0068;abertura=retangular;Caixa de luvas descartáveis grande;Large disposable gloves box;Tampa encaixada;250;130;80;Cartão duplex 350 g
+MD-1544;E0068;abertura=retangular;Caixa de máscaras descartáveis;Disposable face mask box;Tampa encaixada;190;100;90;Cartão duplex 300 g
+MD-1545;E0068;abertura=retangular;Caixa de toucas descartáveis;Disposable cap box;Tampa encaixada;220;120;80;Cartão duplex 300 g
+MD-1546;E0068;abertura=retangular;Caixa de lâminas de cera / depilação;Wax strips dispenser box;Tampa encaixada;200;110;60;Cartão duplex 300 g
+MD-1547;E0068;abertura=retangular;Caixa dispenser de papel toalha interfolhado;Interfold paper towel dispenser box;Tampa encaixada;230;110;100;Cartão duplex 350 g
+MD-1548;E0068;"abertura=retangular; fecho=encaixado";Caixa dispenser de sachês (açúcar, adoçante);Sachet dispenser box (sugar, sweetener);Tampa encaixada;150;80;70;Cartão duplex 300 g próprio para alimentos
+MD-1549;E0068;"abertura=retangular; fecho=encaixado";Caixa dispenser de canudos embalados;Wrapped straw dispenser box;Tampa encaixada;220;90;80;Cartão duplex 300 g próprio para alimentos
+MD-1550;E0068;"abertura=retangular; fecho=encaixado";Caixa dispenser de palitos embalados;Wrapped toothpick dispenser box;Tampa encaixada;150;70;50;Cartão duplex 300 g próprio para alimentos
+MD-1551;E0068;fecho=encaixado;Caixa de lenço recarregável (tampa encaixada);Refillable tissue box (tuck end);Tampa encaixada;230;115;85;Cartão duplex 350 g
+MD-1552;E0068;"abertura=retangular; local=frente";Caixa dispenser de sachês de chá;Tea bag dispenser box;Tampa encaixada;160;80;75;Cartão duplex 300 g próprio para alimentos
+MD-1553;E0068;"abertura=retangular; local=frente";Caixa dispenser de envelopes de tempero;Seasoning packet dispenser box;Tampa encaixada;180;90;80;Cartão duplex 300 g próprio para alimentos
+MD-1554;E0068;"abertura=retangular; local=frente";Caixa dispenser de lenços umedecidos individuais;Individual wet wipe dispenser box;Tampa encaixada;200;100;80;Cartão duplex 300 g
+MD-1555;E0068;"abertura=retangular; local=frente";Caixa dispenser de balas e pirulitos (balcão);Candy and lollipop counter dispenser box;Tampa encaixada;220;110;90;Cartão duplex 300 g próprio para alimentos
+MD-1556;E0068;"abertura=retangular; fecho=encaixado; local=frente";Caixa dispenser de preservativos / sachês de farmácia;Pharmacy sachet dispenser box;Tampa encaixada;160;90;70;Cartão duplex 300 g
+MD-1557;E0068;"abertura=retangular; fecho=encaixado; local=frente";Caixa dispenser de cartões de visita e brindes;Business card and giveaway dispenser box;Tampa encaixada;150;70;60;Cartão duplex 300 g
+MD-1558;E0068;padrão;Caixa de lenço cúbica (boutique);Cube tissue box (boutique);Tampa encaixada;115;115;125;Cartão duplex/triplex 350 g
+MD-1559;E0068;padrão;Caixa de lenço cúbica pequena;Small cube tissue box;Tampa encaixada;110;110;110;Cartão duplex/triplex 350 g
+MD-1560;E0069;fundo=encaixado;Caixa maleta P (lembrancinha);Briefcase box S (party favor);Formatos especiais;90;45;70;Cartão duplex 300 g
+MD-1561;E0069;fundo=encaixado;Caixa maleta M;Briefcase box M;Formatos especiais;150;60;110;Cartão triplex 350 g
+MD-1562;E0069;fundo=automatico;Caixa maleta G;Briefcase box L;Formatos especiais;220;80;160;Cartão triplex 350 g
+MD-1563;E0069;fundo=encaixado;Caixa maleta kit festa infantil;Kids party kit briefcase box;Formatos especiais;160;60;120;Cartão duplex 300 g
+MD-1564;E0069;fundo=encaixado;Caixa maleta para lembrancinha de aniversário;Birthday favor briefcase box;Formatos especiais;120;50;90;Cartão duplex 300 g
+MD-1565;E0069;fundo=automatico;Caixa maleta kit pintura / colorir;Coloring kit briefcase box;Formatos especiais;220;50;160;Cartão triplex 350 g
+MD-1566;E0069;fundo=encaixado;Caixa maleta para 4 brigadeiros;Briefcase box for 4 truffles;Formatos especiais;90;90;40;Cartão duplex 300 g para alimentos
+MD-1567;E0069;fundo=encaixado;Caixa maleta para 6 doces;Briefcase box for 6 sweets;Formatos especiais;130;90;40;Cartão duplex 300 g para alimentos
+MD-1568;E0069;fundo=encaixado;Caixa maleta para 12 doces;Briefcase box for 12 sweets;Formatos especiais;180;130;45;Cartão triplex 350 g para alimentos
+MD-1569;E0069;fundo=encaixado;Caixa maleta para 2 cupcakes;Briefcase box for 2 cupcakes;Formatos especiais;160;80;90;Cartão duplex 300 g para alimentos
+MD-1570;E0069;fundo=encaixado;Caixa maleta para 3 cupcakes;Briefcase box for 3 cupcakes;Formatos especiais;230;80;90;Cartão triplex 350 g para alimentos
+MD-1571;E0069;fundo=automatico;Caixa maleta kit café da manhã;Breakfast kit briefcase box;Formatos especiais;250;140;120;Cartão triplex 350 g para alimentos
+MD-1572;E0069;fundo=automatico;Caixa maleta para cookies;Cookie briefcase box;Formatos especiais;160;70;120;Cartão duplex 300 g para alimentos
+MD-1573;E0069;fundo=encaixado;Caixa maleta para pão de mel;Honey cake briefcase box;Formatos especiais;140;70;60;Cartão duplex 300 g para alimentos
+MD-1574;E0069;fundo=automatico;Caixa maleta kit Páscoa;Easter kit briefcase box;Formatos especiais;200;90;150;Cartão triplex 350 g
+MD-1575;E0069;fundo=automatico;Caixa maleta kit Natal;Christmas kit briefcase box;Formatos especiais;220;90;160;Cartão triplex 350 g
+MD-1576;E0069;fundo=encaixado;Caixa maleta para brinquedo pequeno;Small toy briefcase box;Formatos especiais;140;50;100;Cartão duplex 300 g
+MD-1577;E0069;fundo=automatico;Caixa maleta kit cosméticos;Cosmetics kit briefcase box;Formatos especiais;200;70;140;Cartão triplex 350 g
+MD-1578;E0069;fundo=automatico;Caixa maleta kit maternidade;Maternity kit briefcase box;Formatos especiais;240;100;170;Cartão triplex 350 g
+MD-1579;E0069;fundo=encaixado; visor=retangular;Caixa maleta com visor P;Briefcase box with window S;Formatos especiais;120;50;100;Cartão duplex 300 g + acetato
+MD-1580;E0069;fundo=automatico; visor=retangular;Caixa maleta com visor M;Briefcase box with window M;Formatos especiais;180;70;140;Cartão triplex 350 g + acetato
+MD-1581;E0069;fundo=automatico; visor=retangular;Caixa maleta com visor para boneca / brinquedo;Doll / toy briefcase box with window;Formatos especiais;200;70;230;Cartão triplex 350 g + acetato
+MD-1582;E0069;fundo=encaixado; visor=retangular;Caixa maleta com visor para doces;Sweets briefcase box with window;Formatos especiais;140;70;90;Cartão duplex 300 g para alimentos + acetato
+MD-1583;E0069;fundo=automatico; visor=retangular;Caixa maleta com visor kit festa;Party kit briefcase box with window;Formatos especiais;200;80;150;Cartão triplex 350 g + acetato
+MD-1584;E0069;fundo=123;Caixa maleta fundo 1-2-3 P (sem cola no fundo);Briefcase box snap-lock bottom S;Formatos especiais;100;45;80;Cartão duplex 300 g
+MD-1585;E0069;fundo=123;Caixa maleta fundo 1-2-3 M;Briefcase box snap-lock bottom M;Formatos especiais;150;60;110;Cartão triplex 350 g
+MD-1586;E0069;fundo=123;Caixa maleta fundo 1-2-3 para lembrancinha;Snap-lock bottom party favor briefcase box;Formatos especiais;120;50;90;Cartão duplex 300 g
+MD-1587;E0069;fundo=123;Caixa maleta fundo 1-2-3 para doces;Snap-lock bottom sweets briefcase box;Formatos especiais;140;70;60;Cartão duplex 300 g para alimentos
+MD-1588;E0069;fundo=123; visor=retangular;Caixa maleta fundo 1-2-3 com visor;Snap-lock bottom briefcase box with window;Formatos especiais;140;60;110;Cartão triplex 350 g + acetato
+MD-1589;E0069;fundo=123; visor=retangular;Caixa maleta fundo 1-2-3 com visor para brinquedo;Snap-lock bottom toy briefcase box with window;Formatos especiais;180;60;140;Cartão triplex 350 g + acetato
