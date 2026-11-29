@@ -41,3 +41,18 @@ Saia eliminada: tampa sem vincos e encurtada dz; aba de baixo encurtada dz; fita
 
 ACORDO: APROVADO (4/4). 8 modelos MD-1681 a MD-1688.
 Ideias: número das alturas impresso junto dos vincos; fita rasga-fácil; 2ª fita de devolução; passo 12,7; teste 3D por altura.
+
+## Correção estrutural +1 mm de folga – banca 29/11/2026 09h17 (2 voltas) – APROVADA 4/4
+**Mudança**
+- Base vinco a vinco: C + t + 1 e L + t + 1 (antes: C + t e L + t), ou seja, 0,5 mm de folga por lado.
+- Ficha com canal = régua + 1,5 t: onda E ~3 mm; cartão 0,6 ~1,6 mm.
+
+**Pareceres**
+- VINCO: APROVO. Conferiu que Wt1, Wt2, as paredes de ponta (Lb − 2t), a fita e as alturas 2/3 acompanham. Recomendou declarar que as abas de ponta apertam ~t/2 o livro na altura (He = A + t/2); a frase foi incluída na ficha, sem mexer na geometria.
+- CORTE: APROVO. Comparou painel a painel: tudo cresce exatamente 1 mm, sem lasca nem canal novo.
+- ARTE: APROVO. As áreas seguras crescem +1 mm e os para_cima ficaram idênticos.
+- INVESTIGADOR: IGUAL/MELHOR. O Pacdora não tem book wrap.
+
+**Testes**
+- Os 34 modelos (MD-1655 a MD-1688) passam no teste automático.
+- Exemplos regenerados.

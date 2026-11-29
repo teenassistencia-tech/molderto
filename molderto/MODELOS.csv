@@ -1829,3 +1829,93 @@ MD-1827;E0077;alca=auto;Cestinha de coelhinho (Páscoa infantil);Bunny Easter ba
 MD-1828;E0077;alca=auto;Cestinha de macarons;Macaron basket;Caixa surpresa;130;70;45;Cartão triplex 350 g
 MD-1829;E0077;alca=auto;Cestinha grande para kit café da manhã;Large breakfast kit basket;Caixa surpresa;200;150;100;Cartão triplex 400 g
 MD-1830;E0077;alca=auto;Cestinha para cupcake;Cupcake basket;Caixa surpresa;90;90;70;Cartão triplex 300 g
+MD-1831;E0078;pontas=abertas;Display de mesa para cardápio A6;Table tent menu A6;Display de balcão;105;70;145;Cartão triplex 300 g
+MD-1832;E0078;pontas=abertas;Display de mesa para cardápio A5;Table tent menu A5;Display de balcão;148;95;205;Cartão triplex 300 g
+MD-1833;E0078;pontas=abertas;Display de mesa QR code / Pix;QR code / Pix table tent;Display de balcão;90;50;100;Cartão triplex 300 g
+MD-1834;E0078;pontas=abertas;Display de promoção para balcão;Counter promotion table tent;Display de balcão;150;70;150;Cartão triplex 300 g
+MD-1835;E0078;pontas=abertas;Plaquinha de mesa reservada;Reserved table sign;Display de balcão;120;50;70;Cartão triplex 300 g
+MD-1836;E0078;pontas=abertas;Plaquinha de nome do convidado (casamento);Wedding place card tent;Display de balcão;90;40;55;Cartão triplex 300 g
+MD-1837;E0078;pontas=abertas;Número de mesa para festa;Party table number tent;Display de balcão;100;60;120;Cartão triplex 300 g
+MD-1838;E0078;pontas=abertas;Cardápio de bebidas de mesa;Drinks menu table tent;Display de balcão;100;60;130;Cartão triplex 300 g
+MD-1839;E0078;pontas=abertas;Plaquinha de senha do Wi-Fi;Wi-Fi password table tent;Display de balcão;80;40;80;Cartão triplex 300 g
+MD-1840;E0078;pontas=abertas;Display de mesa grande para feira e evento;Large event table tent;Display de balcão;210;100;200;Cartão triplex 350 g
+MD-1841;E0078;pontas=abertas;Plaquinha de preço para balcão;Counter price tent;Display de balcão;70;35;50;Cartão triplex 300 g
+MD-1842;E0078;pontas=abertas;Display de avaliação Google / Instagram;Review / Instagram table tent;Display de balcão;100;50;100;Cartão triplex 300 g
+MD-1843;E0078;pontas=abertas;Display de mesa 4x6 pol (10x15 cm);Table tent 4x6 in;Display de balcão;102;70;150;Cartão triplex 300 g
+MD-1844;E0078;pontas=abertas;Display de mesa 5x7 pol (13x18 cm);Table tent 5x7 in;Display de balcão;127;80;175;Cartão triplex 300 g
+MD-1845;E0078;pontas=abertas;Display de mesa carta (8,5x11 pol);Table tent letter size;Display de balcão;216;125;270;Cartão triplex 350 g
+MD-1846;E0078;pontas=fechadas;Prisma de mesa fechado para promoção;Closed-end promotion table tent;Display de balcão;150;70;150;Cartão triplex 300 g
+MD-1847;E0078;pontas=fechadas;Display fechado QR code / Pix;Closed-end QR code table tent;Display de balcão;100;50;100;Cartão triplex 300 g
+MD-1848;E0078;pontas=fechadas;Display fechado para cardápio A6;Closed-end A6 menu table tent;Display de balcão;105;70;145;Cartão triplex 300 g
+MD-1849;E0078;pontas=fechadas;Display fechado de lançamento para loja;Closed-end store launch display;Display de balcão;200;100;180;Cartão triplex 350 g
+MD-1850;E0078;pontas=fechadas;Plaquinha fechada de mesa reservada;Closed-end reserved table sign;Display de balcão;120;50;70;Cartão triplex 300 g
+MD-1851;E0078;pontas=fechadas;Número de mesa fechado para festa;Closed-end party table number;Display de balcão;100;60;120;Cartão triplex 300 g
+MD-1852;E0078;pontas=fechadas;Display fechado de produto e preço;Closed-end product price tent;Display de balcão;80;40;60;Cartão triplex 300 g
+MD-1853;E0079;formato=oval, haste=cartao;Topo de bolo de aniversário oval;Oval birthday cake topper;Formatos especiais;150;70;100;Cartão couché 300 g
+MD-1854;E0079;formato=oval, haste=cartao;Topo de bolo redondo;Round cake topper;Formatos especiais;120;70;120;Cartão couché 300 g
+MD-1855;E0079;formato=retangular, haste=cartao;Topo de bolo Parabéns retangular;Rectangular Happy Birthday cake topper;Formatos especiais;160;70;80;Cartão couché 300 g
+MD-1856;E0079;formato=arco, haste=cartao;Topo de bolo arco para chá de bebê;Arch baby shower cake topper;Formatos especiais;140;70;120;Cartão couché 300 g
+MD-1857;E0079;formato=arco, haste=cartao;Topo de bolo arco para casamento;Arch wedding cake topper;Formatos especiais;160;80;140;Cartão couché 300 g
+MD-1858;E0079;formato=oval, haste=cartao;Topo de bolo grande (bolo de 30 cm);Large cake topper (30 cm cake);Formatos especiais;200;80;130;Cartão couché 300 g
+MD-1859;E0079;formato=oval, haste=cartao;Topo de bolo pequeno (bolo de 15 cm);Small cake topper (15 cm cake);Formatos especiais;100;60;70;Cartão couché 300 g
+MD-1860;E0079;formato=retangular, haste=cartao;Topo de bolo Dia das Mães;Mother's Day cake topper;Formatos especiais;140;70;90;Cartão couché 300 g
+MD-1861;E0079;formato=oval, haste=cartao;Topo de bolo de idade (número);Age number cake topper;Formatos especiais;100;60;100;Cartão couché 300 g
+MD-1862;E0079;formato=arco, haste=cartao;Topo de bolo de Natal em arco;Arch Christmas cake topper;Formatos especiais;120;60;110;Cartão couché 300 g
+MD-1863;E0079;formato=oval, haste=cartao;Topo de bolo de mesversário;Monthly birthday cake topper;Formatos especiais;120;60;90;Cartão couché 300 g
+MD-1864;E0079;formato=retangular, haste=cartao;Topo de bolo de formatura;Graduation cake topper;Formatos especiais;180;80;90;Cartão couché 300 g
+MD-1865;E0079;formato=oval, haste=palito;Topper de cupcake redondo (palito);Round cupcake topper (stick);Formatos especiais;50;0;50;Cartão couché 300 g
+MD-1866;E0079;formato=oval, haste=palito;Topper de docinho / brigadeiro (palito);Candy topper (stick);Formatos especiais;50;0;40;Cartão couché 300 g
+MD-1867;E0079;formato=arco, haste=palito;Topper de cupcake em arco (palito);Arch cupcake topper (stick);Formatos especiais;50;0;60;Cartão couché 300 g
+MD-1868;E0079;formato=retangular, haste=palito;Plaquinha de sobremesa (palito);Dessert sign pick (stick);Formatos especiais;70;0;40;Cartão couché 300 g
+MD-1869;E0079;formato=oval, haste=palito;Topo de bolo oval com palito;Oval cake topper (stick);Formatos especiais;120;0;80;Cartão couché 300 g
+MD-1870;E0079;formato=arco, haste=palito;Topo de torta em arco com palito;Arch pie topper (stick);Formatos especiais;100;0;90;Cartão couché 300 g
+MD-1871;E0079;formato=retangular, haste=palito;Bandeirinha de sanduíche / lanche (palito);Sandwich flag pick (stick);Formatos especiais;60;0;35;Cartão couché 300 g
+MD-1872;E0079;formato=oval, haste=palito;Topper para pote de festa (palito);Party jar topper (stick);Formatos especiais;60;0;60;Cartão couché 300 g
+MD-1873;E0079;formato=retangular, haste=palito;Topo de bolo grande retangular com palito;Large rectangular cake topper (stick);Formatos especiais;180;0;90;Cartão couché 300 g
+MD-1874;E0079;formato=retangular, haste=palito;Plaquinha de identificação de doces (buffet);Buffet food label pick (stick);Formatos especiais;80;0;50;Cartão couché 300 g
+MD-1875;E0079;formato=oval, haste=cartao, face=dupla;Topo de bolo dupla face oval (frente e verso);Double-sided oval cake topper;Formatos especiais;150;70;100;Cartão couché 250 a 300 g
+MD-1876;E0079;formato=oval, haste=cartao, face=dupla;Topo de bolo dupla face pequeno (bolo de 15 cm);Small double-sided cake topper (15 cm cake);Formatos especiais;100;60;70;Cartão couché 250 a 300 g
+MD-1877;E0079;formato=oval, haste=cartao, face=dupla;Topo de bolo dupla face grande (bolo de 30 cm);Large double-sided cake topper (30 cm cake);Formatos especiais;200;80;130;Cartão couché 250 a 300 g
+MD-1878;E0079;formato=arco, haste=cartao, face=dupla;Topo de bolo dupla face em arco para casamento;Double-sided arch wedding cake topper;Formatos especiais;160;80;140;Cartão couché 250 a 300 g
+MD-1879;E0079;formato=retangular, haste=cartao, face=dupla;Topo de bolo dupla face Parabéns retangular;Double-sided rectangular Happy Birthday cake topper;Formatos especiais;160;70;80;Cartão couché 250 a 300 g
+MD-1880;E0079;formato=oval, haste=palito, face=dupla;Topper de cupcake dupla face (palito no meio);Double-sided cupcake topper (stick inside);Formatos especiais;50;0;50;Cartão couché 250 a 300 g
+MD-1881;E0079;formato=arco, haste=palito, face=dupla;Topper de docinho dupla face em arco (palito no meio);Double-sided arch candy topper (stick inside);Formatos especiais;50;0;60;Cartão couché 250 a 300 g
+MD-1882;E0079;formato=retangular, haste=palito, face=dupla;Bandeirinha de lanche dupla face (palito no meio);Double-sided sandwich flag pick (stick inside);Formatos especiais;60;0;35;Cartão couché 250 a 300 g
+MD-1883;E0079;formato=oval, haste=palito, face=dupla;Topo de bolo oval dupla face com palito;Double-sided oval cake topper (stick inside);Formatos especiais;120;0;80;Cartão couché 250 a 300 g
+MD-1884;E0079;formato=retangular, haste=palito, face=dupla;Plaquinha de buffet dupla face (palito no meio);Double-sided buffet label pick (stick inside);Formatos especiais;80;0;50;Cartão couché 250 a 300 g
+MD-1885;E0078;pontas=abertas, fecho=trava;Display de mesa sem cola para cardápio A6;Glue-free table tent menu A6;Display de balcão;105;70;145;Cartão triplex 300 g
+MD-1886;E0078;pontas=abertas, fecho=trava;Display de mesa sem cola QR code / Pix;Glue-free QR code / Pix table tent;Display de balcão;90;50;100;Cartão triplex 300 g
+MD-1887;E0078;pontas=abertas, fecho=trava;Display de promoção sem cola (monta e desmonta);Glue-free counter promotion tent (reusable);Display de balcão;150;70;150;Cartão triplex 300 g
+MD-1888;E0078;pontas=abertas, fecho=trava;Plaquinha de mesa reservada sem cola;Glue-free reserved table sign;Display de balcão;120;50;70;Cartão triplex 300 g
+MD-1889;E0078;pontas=abertas, fecho=trava;Número de mesa sem cola para festa;Glue-free party table number;Display de balcão;100;60;120;Cartão triplex 300 g
+MD-1890;E0078;pontas=abertas, fecho=trava;Plaquinha de senha do Wi-Fi sem cola;Glue-free Wi-Fi password tent;Display de balcão;80;40;80;Cartão triplex 300 g
+MD-1891;E0078;pontas=abertas, fecho=trava;Display de mesa sem cola para feira e evento;Glue-free large event table tent;Display de balcão;210;100;200;Cartão triplex 350 g
+MD-1892;E0078;pontas=abertas, fecho=trava;Display de avaliação Google / Instagram sem cola;Glue-free review / Instagram tent;Display de balcão;100;50;100;Cartão triplex 300 g
+MD-1893;E0078;pontas=fechadas, fecho=trava;Prisma de mesa fechado sem cola para promoção;Glue-free closed-end promotion tent;Display de balcão;150;70;150;Cartão triplex 300 g
+MD-1894;E0078;pontas=fechadas, fecho=trava;Display fechado sem cola para cardápio A6;Glue-free closed-end A6 menu tent;Display de balcão;105;70;145;Cartão triplex 300 g
+MD-1895;E0078;pontas=fechadas, fecho=trava;Número de mesa fechado sem cola;Glue-free closed-end table number;Display de balcão;100;60;120;Cartão triplex 300 g
+MD-1896;E0078;pontas=fechadas, fecho=trava;Display fechado sem cola de lançamento para loja;Glue-free closed-end store launch display;Display de balcão;200;100;180;Cartão triplex 350 g
+MD-1897;E0077;alca=auto, fecho=trava;Cestinha de lembrancinha com alça travada (sem cola na alça);Favor basket with handle lock;Caixa surpresa;70;70;50;Cartão triplex 300 g
+MD-1898;E0077;alca=auto, fecho=trava;Cestinha para 4 brigadeiros com alça travada;Basket for 4 brigadeiros with handle lock;Caixa surpresa;75;75;40;Cartão triplex 300 g
+MD-1899;E0077;alca=auto, fecho=trava;Cestinha para 9 docinhos com alça travada;Basket for 9 sweets with handle lock;Caixa surpresa;110;110;40;Cartão triplex 300 g
+MD-1900;E0077;alca=auto, fecho=trava;Cestinha de Páscoa com alça travada;Easter basket with handle lock;Caixa surpresa;100;80;60;Cartão triplex 300 g
+MD-1901;E0077;alca=auto, fecho=trava;Cestinha de bombons com alça travada;Chocolate basket with handle lock;Caixa surpresa;120;90;50;Cartão triplex 350 g
+MD-1902;E0077;alca=auto, fecho=trava;Cestinha de chá de bebê com alça travada;Baby shower basket with handle lock;Caixa surpresa;80;60;50;Cartão triplex 300 g
+MD-1903;E0077;alca=auto, fecho=trava;Cestinha de casamento com alça travada;Wedding favor basket with handle lock;Caixa surpresa;90;70;45;Cartão triplex 300 g
+MD-1904;E0077;alca=auto, fecho=trava;Cestinha de Natal com alça travada;Christmas basket with handle lock;Caixa surpresa;150;100;70;Cartão triplex 350 g
+MD-1905;E0077;alca=auto, fecho=trava;Cestinha de Halloween com alça travada;Halloween basket with handle lock;Caixa surpresa;100;100;70;Cartão triplex 300 g
+MD-1906;E0077;alca=auto, fecho=trava;Cestinha de festa junina com alça travada;June festival basket with handle lock;Caixa surpresa;90;90;50;Cartão triplex 300 g
+MD-1907;E0077;alca=auto, fecho=trava;Cestinha de Dia das Mães com alça travada;Mother's Day basket with handle lock;Caixa surpresa;150;110;70;Cartão triplex 350 g
+MD-1908;E0077;alca=auto, fecho=trava;Cestinha de cupcake com alça travada;Cupcake basket with handle lock;Caixa surpresa;90;90;70;Cartão triplex 300 g
+MD-1909;E0008;dedo=nao, fecho=fita;Caixa correio e-commerce PP com fita de abrir;E-commerce mailer box XS with tear strip;Caixas de envio;150;100;50;Papelão microondulado onda E (1,5 mm)
+MD-1910;E0008;dedo=nao, fecho=fita;Caixa correio e-commerce P com fita de abrir;E-commerce mailer box S with tear strip;Caixas de envio;200;150;60;Papelão microondulado onda E (1,5 mm)
+MD-1911;E0008;dedo=nao, fecho=fita;Caixa correio e-commerce M com fita de abrir;E-commerce mailer box M with tear strip;Caixas de envio;250;180;80;Papelão microondulado onda E (1,5 mm)
+MD-1912;E0008;dedo=nao, fecho=fita;Caixa correio e-commerce G com fita de abrir;E-commerce mailer box L with tear strip;Caixas de envio;300;220;100;Papelão microondulado onda E (1,5 mm)
+MD-1913;E0008;dedo=nao, fecho=fita;Caixa correio e-commerce GG com fita de abrir;E-commerce mailer box XL with tear strip;Caixas de envio;400;300;120;Papelão microondulado onda E (1,5 mm)
+MD-1914;E0008;dedo=nao, fecho=fita;Caixa de envio para camiseta com fita de abrir;Tear strip mailer box for T-shirt;Caixas de envio;300;220;50;Papelão microondulado onda E (1,5 mm)
+MD-1915;E0008;dedo=nao, fecho=fita;Caixa de envio para tênis com fita de abrir;Tear strip mailer box for sneakers;Caixas de envio;330;220;120;Papelão microondulado onda E (1,5 mm)
+MD-1916;E0008;dedo=nao, fecho=fita;Caixa de envio para livro com fita de abrir;Tear strip mailer box for book;Caixas de envio;240;170;50;Papelão microondulado onda E (1,5 mm)
+MD-1917;E0008;dedo=nao, fecho=fita;Caixa de envio para cosméticos com fita de abrir;Tear strip mailer box for cosmetics;Caixas de envio;200;140;70;Papelão microondulado onda E (1,5 mm)
+MD-1918;E0008;dedo=nao, fecho=fita;Caixa de envio para acessórios de celular com fita de abrir;Tear strip mailer box for phone accessories;Caixas de envio;180;110;50;Papelão microondulado onda E (1,5 mm)
+MD-1919;E0008;dedo=nao, fecho=fita;Caixa de envio para assinatura (clube) com fita de abrir;Tear strip subscription mailer box;Caixas de envio;280;200;90;Papelão microondulado onda E (1,5 mm)
+MD-1920;E0008;dedo=nao, fecho=fita;Caixa de envio para kit de presente com fita de abrir;Tear strip gift kit mailer box;Caixas de envio;260;200;100;Papelão microondulado onda E (1,5 mm)

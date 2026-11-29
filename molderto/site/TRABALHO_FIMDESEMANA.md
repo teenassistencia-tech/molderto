@@ -1,6 +1,8 @@
 # MOLDERTO – trabalho do fim de semana (28–30/11/2026)
 
-FONTE ATUAL (28/11 21h45): `site\_fonte_site_v14.zip` (código, VERSAO 2026-11-28v14, 70 estruturas / 1629 modelos) + imagens = `mockups_v5_cards.zip` + `mockups_v5_g0.zip` + `mockups_v5_g1.zip` + deltas NESTA ORDEM: v6, v7, v8, v9, v10, v11, v13, `mockups_v14_delta.zip` (E0070 + E0007 + MD-1590…1629). ATENÇÃO: os zips de mockups já têm a pasta `mockups/` dentro → descompactar na RAIZ do site. PRÉVIA NO AR = v14 (publicada 28/11 22h19).
+FONTE ATUAL (29/11 12h35): `site\_fonte_site_v16.zip` (VERSAO 2026-11-29v16, 79 estruturas / 1920 modelos) + imagens = as mesmas da v15 + `mockups_v16_delta.zip` por último (E0008/E0077/E0078 + MD-1885…1920). PRÉVIA NO AR = v15 (v16 ainda NÃO publicada).
+(antigo: v15 = `_fonte_site_v15.zip` + imagens da v14 + `mockups_v15_delta.zip` – publicada 29/11 11h25)
+(antigo: v14 = `site\_fonte_site_v14.zip` (código, VERSAO 2026-11-28v14, 70 estruturas / 1629 modelos) + imagens = `mockups_v5_cards.zip` + `mockups_v5_g0.zip` + `mockups_v5_g1.zip` + deltas NESTA ORDEM: v6, v7, v8, v9, v10, v11, v13, `mockups_v14_delta.zip` (E0070 + E0007 + MD-1590…1629). ATENÇÃO: os zips de mockups já têm a pasta `mockups/` dentro → descompactar na RAIZ do site. PRÉVIA NO AR = v14 (publicada 28/11 22h19).)
 (antigo: v13 = `_fonte_site_v13.zip` + mockups_v5_* + deltas v6…v11, v13)
 (antigo: v12 = `_fonte_site_v12.zip` + mockups_v5_* + deltas v6…v11)
 (antigo: v11 = `_fonte_site_v11.zip` + mockups_v5_* + deltas v6…v11 – publicada 18h30)
@@ -24,7 +26,11 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
 - CATALOGO.csv linha E0069: a coluna `norma` tem um ';' SEM aspas ("…fenda; fundo ECMA A20…") → a linha fica com campos deslocados (status vira 'fundo=…'). O build_catalog do site agora tolera isso, mas vale pôr aspas na norma.
 - E0070 (obs.): n=3 (triangular) no tamanho G do site (180×180×70) dá erro "máximo C 150 (n=3)" – regra real; o site mostra o erro. Talvez um tamanho G menor para a triangular.
 - E0070 n=3 (obs.): o contorno do fundo/topo triangular tem vértices quase colineares (pontas de ~0,4 mm em (72,5→73,0) e (0,23;83,9)→(0;84,3)); no Pyodide o buffer negativo dava VAZIO (erro fatal na página). O site contorna (web.py), mas vale limpar esses vértices na biblioteca.
+- E0079 (obs.): `haste=palito` exige L = 0; no tamanho padrão do site (L 70) dá erro – o site agora zera o L sozinho ao escolher palito. Nos modelos com palito o palito de madeira não aparece no 3D (não faz parte da faca).
+- CATALOGO.csv E0075/E0076: variações separadas por ESPAÇO ("fecho=fita lingueta", "frente=40 30 50 60") em vez de '|' – o build_catalog do site agora aceita, mas o padrão é '|'.
 - E0020: `fenda=nota` no tamanho do meio (C=80) dá erro "pede C >= 90" (regra real; o site já mostra o erro por campo).
+
+- E0008 (obs.): `fecho=fita` força `dedo=nao` dentro do gerador sem avisar; no site o campo "Furo de dedo" continua aparecendo com "sim" e é ignorado. Talvez o gerador devesse dar erro claro, ou o CATALOGO dizer "dedo (só com lingueta)". Só observação.
 
 ## Rodada 1 – sáb 28/11 09h08–09h50
 - Pasta Molderto conectada (pedi acesso, concedido). CATALOGO.csv do PC = 53 estruturas, igual ao catalogo.json da fonte v2 → item 4 (estruturas novas): nada a incluir por ora.
@@ -172,3 +178,36 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
 - NOVA na biblioteca: E0071 caixa coração (E0071_caixa_coracao.py, ~21h25) + molderto.py MUDOU junto (~21h25) → sincronizar e rodar regressão das 70 estruturas.
 - Nada corrigido nesta rodada (rodada só de publicação).
 - PRÓXIMO (dom 10h15): item 4 com E0071 + molderto.py novo (regressão CPython + Pyodide catálogo inteiro); depois item 3 olho fino (zoom nas 10 complexas), itens 5/6/7. Repetir item 4 se aparecer E0072+.
+
+## Rodada 14 – dom 29/11 10h15–10h50
+- Contêiner novo (fonte v14 + ferramentas + Pyodide 0.27.7).
+- ITEM 4 FEITO: 9 estruturas novas E0071 coração, E0072 envelope de livro (book wrap), E0073 caixa redonda (tampa/fundo, pescoço), E0074 luva de copo, E0075 envelope rígido, E0076 bandeja shelf-ready, E0077 cestinha com alça, E0078 display de mesa triangular, E0079 topo de bolo + variações novas E0011 `alca=vazada` e E0032 `visor` + 255 modelos (MD-1630…1884) → 79 estruturas / 1884 modelos. molderto.py novo do PC sincronizado.
+- Regressão CPython (todas as facas antigas, 1755 combinações): 0 diferenças com a biblioteca nova. Pyodide (Node): E007x 62/63 (1 = regra real palito L=0), MD-1630…1884 255/255, E0011 7/7, E0032 8/8.
+- PROBLEMAS ACHADOS E CORRIGIDOS (site; faca NÃO mexida):
+  (1) E0071 coração e E0073 redonda: tampa e fundo SOLTOS e DE LADO → tampa sobre o fundo (E0071 com `massa`), pescoço da E0073 dentro.
+  (2) E0074 luva de copo aparecia como faixa PLANA → enrolada em tronco de cone (apice no web.py/mockup_dados + `curvo: cone`), boca larga em cima.
+  (3) E0079 dupla face: frente e verso no mesmo plano (arte desbotada) → `plano + ordem V`.
+  (4) E0072 envelope de livro aparecia em pé → deitado (`up: n`).
+  (5) build_catalog: opções separadas por espaço (E0075/E0076), campo livre em mm (E0072 passo, E0077 alça), ';' dentro do rótulo da medida (E0070/E0073/E0079), default None (passo), nota com data ("alca vazada 29/11:") limpa; mockup_dados/dados_var aceitam tamanho com t (E0072).
+  (6) Página: E0079 ao escolher "Palito de madeira" zera o L (pedido do gerador); rótulos novos pt/en/es (Alturas, Distância entre as alturas, Pescoço, Pontas, Haste, Faces impressas, Colado, Duas fendas encaixadas, Abertas/Fechadas, Arco, Hastes de cartão, Palito de madeira, 30–60% da altura, Altura da frente, Altura da alça…).
+- Itens 1–3 nas novas: faca + 4 ângulos de 30 combinações + folha dos 264 mockups: visores furados (E0032), alça vazada furada (E0011), alças da cestinha, tampas montadas, de pé, marcas inventadas. Página local (Playwright pc/cel) MD-1880, 1713, 1739, 1768, 1786, 1810, 1846, 1755, 1749, E0072: 3D ok, sem erro de JS (só fontes/fotos antigas no teste).
+- Nomes es: 9 estruturas + 255 modelos. artes.json só com os 264 novos; eref3d.json com E0071–79.
+- Obs. p/ Fable: E0076 shelf-ready aparece mais kraft (interior) que arte; topos com palito aparecem sem o palito.
+- Gravados no PC: `_fonte_site_v15.zip` + `mockups_v15_delta.zip`.
+- PRÓXIMO: REPUBLICAR PRÉVIA v15 (fonte v15 + mockups v5 cards/g0/g1 + deltas v6…v11, v13, v14, v15) na próxima rodada; conferir no Chrome MD-1713 (redonda) e MD-1739 (luva). Depois item 3 olho fino, itens 5/6/7. Repetir item 4 se aparecer E0080+.
+
+## Rodada 15 – dom 29/11 11h15–11h30
+- Contêiner novo. Montado o site v15 (fonte v15 + mockups v5 cards/g0/g1 + deltas v6…v11, v13, v14, v15): 79 estruturas / 1884 modelos; todos com foto de card e grande (conferido pelo catalogo.json).
+- PRÉVIA REPUBLICADA v15 (Preview "previa", 10161 arquivos, zip 100 MB em 15 partes de 7 MB, SHA-256 8e7b070d…ecf43f8 conferido no navegador; só 'change'; o aviso falso de 25 MiB apareceu e subiu 10161/10161).
+- Conferido no Chrome: previa.molderto.pages.dev/modelo?id=MD-1713 → v15, caixa redonda montada com tampa por cima, texto de pé, PDF/SVG ativos (obs. p/ Fable: o redondo aparece facetado, em gomos); MD-1739 → luva de copo enrolada em cone, boca larga em cima, arte de pé. Produção segue "Em breve" (conferido). Aba fechada.
+- Biblioteca: sem estrutura nova (última = E0079). Nada corrigido nesta rodada (só publicação).
+- PRÓXIMO: item 3 olho fino (zoom nas 10 complexas: E0006, E0013, E0027, E0028, E0038, E0040, E0044, E0050, E0051, E0031), depois itens 5/6/7. Repetir item 4 se aparecer E0080+.
+
+## Rodada 16 – dom 29/11 12h15–12h40
+- Contêiner novo (fonte v15 + ferramentas + Pyodide 0.27.7). Sem estrutura nova (última = E0079), MAS a biblioteca mudou depois da v15: molderto.py (recuo_vinco, fora_ok, furos_painel) e variações novas E0008 `fecho=lingueta|fita` (e-commerce: fita autoadesiva + fita de abrir), E0077 `fecho=cola|trava` (alça sem cola), E0078 `fecho=cola|trava` + 36 modelos (MD-1885…1920).
+- ITEM 4 FEITO: py/ sincronizado (molderto.py, E0008, E0077, E0078); catálogo 79 estruturas / 1920 modelos; worker.js DEPS E0008 → E0048 (picote); rótulos pt/en/es: E0008 "Lingueta encaixada" / "Fita adesiva + fita de abrir (e-commerce)", E0077/E0078 "Trava sem cola", E0077 "Fecho da alça"; nomes es dos 36 modelos; artes.json só com os 36 novos; build_pages + build_i18n; VERSAO 2026-11-29v16.
+- Regressão CPython (2070 combinações, biblioteca velha × nova): 0 diferenças (as 16 que apareceram eram colisão das 2 rodadas em paralelo; refeitas uma de cada vez = iguais). Obs. ferramenta: compara_python.py passa o t como variação nos tamanhos com 4 números (E0056 G, E0072) – erro do teste, não do site.
+- Pyodide (Node): E0008 7/7, E0077 6/6, E0078 7/7, MD-188x/189x/19xx 41/41 ok. Página local (Playwright): MD-1911, MD-1900, MD-1893, E0008, es MD-1897 geram e baixam SVG+PDF (3D da página não carregou no teste: CDN do three bloqueado na nuvem, como antes). Faca E0008 fita 1:1: fita de abrir em picote vermelho, área da fita adesiva verde, ok.
+- Itens 1–3 nas novas (folha dos 39 mockups + 4 grandes): cestinhas com alça travada (fenda/lingueta visíveis no topo da alça), displays de mesa abertos/fechados de pé, caixas e-commerce montadas e fechadas, texto de pé, marcas inventadas. A fita de abrir é picote (não tira papel) → não aparece como furo (correto).
+- Nada a corrigir além da inclusão. Gravados no PC: `_fonte_site_v16.zip` + `mockups_v16_delta.zip`.
+- PRÓXIMO: REPUBLICAR PRÉVIA v16 (fonte v16 + mockups v5 cards/g0/g1 + deltas v6…v11, v13, v14, v15, v16) na próxima rodada; conferir no Chrome MD-1911 (fita) e MD-1900 (alça trava). Depois item 3 olho fino (zoom nas 10 complexas), itens 5/6/7. Repetir item 4 se a biblioteca mudar de novo.

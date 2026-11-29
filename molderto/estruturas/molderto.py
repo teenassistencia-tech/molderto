@@ -163,7 +163,7 @@ class Piece:
 
     def creases_drawn(self):
         """Vincos como desenhados na faca: interrompidos 0,5 mm antes de fendas/furos/recortes (cortes fechados)."""
-        holes = unary_union([Polygon(c['pts']).buffer(0.5) for c in self.extra_cuts if c.get('closed') and len(c['pts']) > 2] or [Polygon()])
+        holes = unary_union([Polygon(c['pts']).buffer(c.get('recuo_vinco', 0.5)) for c in self.extra_cuts if c.get('closed') and len(c['pts']) > 2] or [Polygon()])   # (29/11 10h17, banca vinco E0078) fenda SOBRE o vinco: recuo_vinco 1,5 mm (ponta da fenda nao vira trinca)
         out = []
         pontes = {v['id'] for v in self.vincos_extra if v.get('ponte')}   # (27/11 1h17) ponte (nick): trecho sem corte e SEM vinco
         for pid, ax in self.creases():
@@ -329,7 +329,7 @@ def run_tests(st):
         lo = np.array([x0, y0, z0]); hi = np.array([x1, y1, z1])
         onface = {}; maxdev = 0; out_of_box = []
         for pid, (T, P) in f3.items():
-            if (P < lo - tol).any() or (P > hi + tol).any():
+            if pid not in pc.box.get('fora_ok', ()) and ((P < lo - tol).any() or (P > hi + tol).any()):   # (29/11 11h17, E0008 fita) fora_ok tambem no teste por caixa (lingua de puxar alem da borda)
                 out_of_box.append(pid)
             best = None
             for fn, (ax, val) in planes.items():
@@ -587,7 +587,20 @@ def _art_faces(pc):
                     'principal_logo': bool(a.get('principal')), 'nota': a.get('nota', ''), 'area_logo': alogo,
                     'area_logo_auto': bool(alogo) and not a.get('area_logo'),
                     'lado': a.get('lado', 'frente'),
-                    'visivel': a.get('visivel'), 'paineis': a.get('paineis')})   # (29/11 1h17, E0073) face de arte que cobre varios paineis sem vinco (faixa da parede redonda)   # (28/11 21h17, banca arte E0071) faixa visivel estruturada (ex.: parede do fundo sob a tampa) para o 3D/editor   # (rodada 6) 'verso' = lado sem impressao padrao (pede impressao frente e verso; no verso a imagem sai espelhada em X na faca)
+                    'visivel': a.get('visivel'), 'paineis': a.get('paineis'),
+                    'furos_painel': _furos_painel(pc, pg)})   # (29/11 10h17, banca arte E0078) corte fechado que atravessa o vinco (fenda no vinco) recortado por painel, para o 3D furar cada face   # (29/11 1h17, E0073) face de arte que cobre varios paineis sem vinco (faixa da parede redonda)   # (28/11 21h17, banca arte E0071) faixa visivel estruturada (ex.: parede do fundo sob a tampa) para o 3D/editor   # (rodada 6) 'verso' = lado sem impressao padrao (pede impressao frente e verso; no verso a imagem sai espelhada em X na faca)
+    return out
+
+
+def _furos_painel(pc, pg):
+    """(29/11 10h17) cortes fechados (fenda, furo, visor) que tocam este painel, recortados pelo poligono do painel."""
+    out = []
+    for c in pc.extra_cuts:
+        if not c.get('closed') or len(c['pts']) < 3: continue
+        g = Polygon(c['pts']).buffer(0).intersection(pg)
+        for gg in getattr(g, 'geoms', [g]):
+            if gg.geom_type == 'Polygon' and gg.area > 0.01:
+                out.append({'nome': c.get('nome', ''), 'poligono': [(R(x), R(y)) for x, y in gg.exterior.coords[:-1]]})
     return out
 
 

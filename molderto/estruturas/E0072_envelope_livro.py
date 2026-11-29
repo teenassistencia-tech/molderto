@@ -3,7 +3,7 @@
 Base C x L (o livro deitado), 4 paredes que levantam em volta do livro (altura A = espessura do livro), abas de ponta que deitam
 sobre o livro e 2 abas de topo de largura inteira que se sobrepoem (a de baixo sai da Frente, a de cima sai das Costas e fecha
 com fita autoadesiva no verso). Micro-ondulado onda E (t 1,5) ou cartao/kraft 400 g (t 0,6).
-C x L x A = medidas INTERNAS (livro + folga ja incluida pelo usuario).
+C x L x A = medidas INTERNAS (livro + folga do usuario); a base soma mais 1 mm em C e em L (folga de vinco do ondulado, 29/11 09h17).
 Uso: python E0072_envelope_livro.py C L A [t]"""
 from molderto import Structure, Piece, R, rect, cli, fillet
 from molderto_pecas import cola_recuada
@@ -40,7 +40,7 @@ def build(C, L, A, t=1.5, abas='sim', alturas='1', passo=None):
     k_max = na - 1; dz = R(k_max * p)
     assert A - dz >= 10, 'altura minima (A - (alturas-1) x passo) tem que ser >= 10 mm'
     assert not (A > 50 and t < 2.5), 'livro com A > 50 mm pede onda B (t >= 3): use t = 3'
-    Cb = R(C + t); Lb = R(L + t)                 # vinco a vinco = interna + t
+    Cb = R(C + t + 1.0); Lb = R(L + t + 1.0)     # vinco a vinco = livro + t + 1 mm de folga (0,5 por lado; 29/11 09h17)
     He = R(A + t / 2)                            # paredes de ponta: abas de ponta deitam sobre o livro
     Hf = R(A + 1.5 * t)                          # Frente: aba de topo de baixo passa por cima das abas de ponta
     Hb = R(A + 2.5 * t)                          # Costas: aba de topo de cima passa por cima da de baixo
@@ -131,8 +131,8 @@ def build(C, L, A, t=1.5, abas='sim', alturas='1', passo=None):
     pc.box = {'bbox': (0, Cb, 0, Lb, -Hb, 0), 'faces': ['x0', 'x1', 'y0', 'y1', 'z0', 'z1'],
               'planos_extra': {'z_abas_ponta': (2, -He), 'z_aba_baixo': (2, -Hf)}}
     UP = (0, 0, -1)
-    st.params['ficha_faca'] = ('pontes (nicks) 0,4 mm, 2 por lado nas abas; vinco 2 pt com canal 1,2 mm (onda E) / 0,8 mm (cartao 0,6); '
-                               'alturas > 1: pre-dobrar os vincos de altura das pontas (cruzam a onda), regua 2 pt canal 1,2 mm; fita autoadesiva aplicada depois do corte/vinco; nesting: colunas alternadas deslocadas ~L + Hb (paredes/abas de ponta no vao ao lado da tampa da vizinha) ~ 85 por cento de aproveitamento')
+    st.params['ficha_faca'] = ('pontes (nicks) 0,4 mm, 2 por lado nas abas; vinco 2 pt com canal = regua + 1,5 t (onda E 1,5: ~3 mm; cartao 0,6: ~1,6 mm); base com +1 mm de folga em C e L; altura justa: as abas de ponta apertam o livro ~t/2 na altura (A ja inclui a folga do usuario); '
+                               'alturas > 1: pre-dobrar os vincos de altura das pontas (cruzam a onda), regua 2 pt, mesmo canal; fita autoadesiva aplicada depois do corte/vinco; nesting: colunas alternadas deslocadas ~L + Hb (paredes/abas de ponta no vao ao lado da tampa da vizinha) ~ 85 por cento de aproveitamento')
     pc.art.append({'panel': 'T2', 'up3d': (0, 1, 0), 'principal': True, 'nota': 'tampa (topo): logo lida de frente, para cima = para as Costas'})
     pc.art.append({'panel': 'B', 'up3d': (0, 1, 0), 'principal': False, 'nota': 'face de BAIXO (externa); boa para etiqueta de envio/remetente. Vista com a caixa virada pelo eixo C: topo do texto = Costas'})
     for k, nota in (('F', 'Frente (borda da tampa fica aqui)'), ('V', 'Costas (dobradica da tampa)'), ('PD', 'lateral direita'), ('PE', 'lateral esquerda')):
@@ -143,8 +143,8 @@ def build(C, L, A, t=1.5, abas='sim', alturas='1', passo=None):
     lx0, lx1 = R(0.2 * Cb), R(0.8 * Cb)
     ly0, ly1 = R(Lb + Hb + 0.25 * Wt2), R(Lb + Hb + 0.70 * Wt2)
     pc.art[0]['area_logo'] = [(lx0, ly0), (lx1, ly0), (lx1, ly1), (lx0, ly1)]
-    pc.checks += [('base vinco a vinco = C + t', Cb, C + t, 0.01),
-                  ('aba de baixo cabe na posicao mais baixa', Wt1 + dz, Lb - t - 1.0, 0.01), ('base vinco a vinco = L + t', Lb, L + t, 0.01),
+    pc.checks += [('base vinco a vinco = C + t + 1 (folga)', Cb, C + t + 1.0, 0.01),
+                  ('aba de baixo cabe na posicao mais baixa', Wt1 + dz, Lb - t - 1.0, 0.01), ('base vinco a vinco = L + t + 1 (folga)', Lb, L + t + 1.0, 0.01),
                   ('Costas = Frente + t (tampa por cima da aba de baixo)', Hb - Hf, t, 0.01),
                   ('abas de ponta nao se encontram (folga >= 10 mm) na posicao mais baixa', C - 2 * (De + dz) >= 10, True, 0)]
     for k in range(na):   # (banca 23h17, vinco) conferencia de cada posicao de altura (o 3D monta so a cheia)

@@ -293,3 +293,98 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 2. Tipos que faltam: mailer com fita de abrir (E0008/ondulado); berço/calço recortado para produto; porta-latas/garrafas 4 ou 6 com alça.
 3. Rodada da BIBLIOTECA: tipo 'furo' (sangria sobre recortes) + convenção da face de baixo + fichas com canal = régua + 1,5t; E0072 +1 mm de folga; textos E0058/E0069/E0073 (ver 07h17 do item 4 anterior).
 4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar horário + pausar).
+
+## Rodada 29/11 08h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas).
+- Contêiner novo (shapely/reportlab/pymupdf reinstalados).
+- APROVADAS (banca 4/4, 2 voltas):
+  - E0078 Display de mesa triangular (table tent) – Display de balcão, pop 4 – pontas=abertas|fechadas – 22 modelos MD-1831 a MD-1852.
+  - E0079 Topo de bolo (placa com 2 hastes de cartão ou palito) – Formatos especiais, pop 4 – formato=oval|retangular|arco, haste=cartao|palito – 22 modelos MD-1853 a MD-1874.
+  TOTAL: 79 aprovadas, 1874 modelos.
+- ATENÇÃO SITE:
+  - E0078: display DEITADO na faca (base em z=0, prisma para −z): para cima do 3D = (0,0,−1) (aresta de cima). Frente para_cima na faca (0,−1), Verso (0,+1). Rótulo "Pontas" pontas=abertas|fechadas (Abertas / Fechadas). Limites: A entre 0,6 L e 2,2 L (erro explicado); pontas fechadas = triângulos PD (x=0) e PE (x=C) + abinhas ACD/ACE coladas por dentro da Frente. Montagem por planos3d.
+  - E0079: peça PLANA de pé (up (0,1,0)), sem dobra; rótulos "Formato" formato=oval|retangular|arco (Oval/redondo, Retangular, Arco) e "Haste" haste=cartao|palito (2 hastes de cartão / Palito de madeira). haste=palito exige L = 0; haste=cartao exige L 40–120 e C >= 70. Face de arte = placa (campo 'poligono'), hastes = sem_arte proibido. Tamanho padrão do site com palito precisa L=0 (ex.: 120x0x80).
+- Ideias (investigador/banca): E0078 tri-panel sem cola (prioridade), A-frame sem base, pirâmide 3 faces, zona sem_verniz na aresta; E0079 dupla face com vinco no topo (prioridade), haste única, kit mini-toppers por folha, face de Verso opcional; encaixe cabeça-pé (aproveitamento) nas duas.
+- Prévia: previas\previa_2026-11-29_0817_E0078-E0079.png.
+
+## Próxima rodada (09h17) – começar por aqui
+1. Fila do investigador: E0078 tri-panel sem cola (variação fecho=cola|trava) ; E0079 dupla face (variação) ; E0076 canto travado sem cola (FEFCO 0422/0426); E0075 fita de rasgar; E0077 alça sem cola (lingueta/fenda).
+2. Tipos que faltam: mailer com fita de abrir (E0008/ondulado); porta-latas/garrafas 4 ou 6 com alça.
+3. Rodada da BIBLIOTECA: tipo 'furo' (sangria sobre recortes) + convenção da face de baixo + fichas com canal = régua + 1,5t; E0072 +1 mm de folga; textos E0058/E0069/E0073.
+4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar horário + pausar).
+
+## Rodada 29/11 09h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo, só observações antigas. A aspa da E0069 já estava corrigida.
+- APROVADAS (banca 4/4, 2 voltas):
+  - VARIAÇÃO E0079 face=simples|dupla: 2 placas espelhadas com vinco no topo, dobradas 180° e coladas costas com costas. 10 modelos, MD-1875 a MD-1884.
+  - CORREÇÃO ESTRUTURAL E0072: +1 mm de folga em C e L na base, ficha com canal = régua + 1,5 t, e frase "altura justa: aperta ~t/2". Os 34 modelos passam; exemplos regenerados (7 tamanhos).
+  - TOTAL: 79 aprovadas, 1884 modelos.
+- ATENÇÃO SITE:
+  - E0079: rótulo "Face" face=simples|dupla (Simples / Dupla face, frente e verso).
+    - Dupla: painel V (tipo 'verso') preso em F pelo vinco do topo, dobra 180°.
+    - Arte V: para_cima no plano (0,-1), up3d (0,1,0); fica atrás da F (normal −Z).
+    - Cola no verso de V, na placa e nas hastes.
+    - Oval/arco: o topo vira uma corda (vinco de ~0,39 C), com arco R 1 no encontro; o contorno da placa muda ~3 mm nas pontas do vinco.
+    - vinco_recuo 0,8 mm.
+  - E0072: a geometria mudou (+1 mm em Cb/Lb). Sincronizar o gerador e refazer os mockups/3D dos 34 modelos MD-1655 a MD-1688.
+- Lições:
+  - (1) Duas peças espelhadas unidas por vinco num contorno curvo formam V agudo na ponta do vinco: arredondar R 1 pelo fechamento morfológico da união (buffer +R/−R) e levar o vinco até o ápice.
+  - (2) Dobra 180° com impressão por fora: fibra PARALELA ao vinco. Se a fibra precisar ir no outro sentido (haste), avisar do risco de trinca.
+  - (3) Camadas duplas que trabalham (hastes) também precisam de cola, não só a placa.
+- Prévia: previas\previa_2026-11-29_0917_E0079dupla-E0072folga.png.
+
+## Próxima rodada (10h17) – começar por aqui
+1. Fila do investigador:
+   - E0078 tri-panel sem cola (fecho=cola|trava). Pesquisar antes o mecanismo de mercado de tent card autotravante.
+   - E0076 canto travado sem cola (FEFCO 0422/0426).
+   - E0077 alça sem cola (lingueta/fenda).
+   - E0075 fita de rasgar: avaliar. As paredes laterais coladas na Frente impedem abrir só rasgando as Costas; precisa outro desenho.
+2. Tipos que faltam: porta-latas/long neck 4 ou 6 com alça (basket carrier; reservar a rodada); mailer com fita de abrir (E0008/ondulado).
+3. Rodada da BIBLIOTECA:
+   - tipo 'furo' (sangria sobre recortes);
+   - convenção da face de baixo;
+   - fichas com canal = régua + 1,5 t;
+   - vinco desenhado POR CIMA da linha de sangria/arte no PDF/PNG (hoje fica cinza);
+   - textos da E0058, E0069 e E0073.
+4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar o horário + pausar).
+
+## Rodada 29/11 10h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas; aspas da E0069 já estavam certas).
+- APROVADAS (banca 4/4, 2 voltas) – 2 VARIAÇÕES SEM COLA da fila do investigador:
+  - E0078 fecho=cola|trava: aba deita sobre toda a base e LINGUETA com orelhas (1,5/lado, ombro reto a 1,0 mm do vinco, raízes R1,5, pé da orelha R0,3) passa pela FENDA no vinco Base/Verso (2,6 mm assimétrica: 0,8 base / 1,8 Verso; vinco para 1,5 mm antes). Pontas fechadas + trava: abinhas encaixadas sem cola. 12 modelos MD-1885 a MD-1896.
+  - E0077 fecho=cola|trava: ponta de baixo da alça (AE) com lingueta (pescoço max(10;0,45wa), orelha 2,0, ombro reto 1,6 mm) que sobe pela fenda 2,0 mm da ponta de cima (AD); alça >= 22 mm. Corpo continua com 4 cantos colados. 12 modelos MD-1897 a MD-1908.
+  - TOTAL: 79 aprovadas, 1908 modelos.
+- BIBLIOTECA (molderto.py, só acréscimos, compatível): extra_cuts[].recuo_vinco (padrão 0,5) e faces[].furos_painel (corte fechado recortado por painel – fenda que atravessa o vinco vira furo em CADA face). Regressão E0005/E0076/E0077/E0078 OK.
+- ATENÇÃO SITE:
+  - E0078: rótulo "Fecho" fecho=cola|trava (Colado / Trava sem cola). Painel novo LT (lingueta, 'macio', ângulo 0, sai atrás da base: bbox fora_ok). Fenda = extra_cut fechado sobre o vinco B/V. A lingueta fica à vista atrás pelo lado SEM impressão (sem_arte 'proibido' com motivo) – mostrar cor do cartão.
+  - E0077: rótulo "Fecho da alça" fecho=cola|trava (Colada / Trava sem cola). Painéis novos NK (pescoço, −90°) e HD (cabeça, +90°, face de arte por cima da AD), ambos 'macio' (sem vinco). Fenda na AD (furo). Sem cola na alça.
+  - JSON: campo novo faces[].furos_painel (usar para furar faces quando a fenda atravessa vinco).
+- Ideias (banca): cesta 100% sem cola (cantos travados); gable com trava de fundo; trava borboleta; table tent A-frame sem base; pirâmide de 3 faces; porta-menu com cantoneiras; nesting 180° (aproveitamento); tipo 'visivel_sem_impressao'.
+- Prévia: previas\previa_2026-11-29_1017_E0078trava-E0077trava.png.
+
+## Próxima rodada (11h17) – começar por aqui
+1. Fila do investigador: E0076 canto travado sem cola (FEFCO 0422/0426); cesta E0077 100% sem cola (cantos travados) – pode ser a mesma solução de canto; gable com trava de fundo (ver E0038).
+2. Tipos que faltam: porta-latas/long neck 4 ou 6 com alça (basket carrier; reservar a rodada); mailer com fita de abrir (E0008/ondulado); table tent A-frame / pirâmide 3 faces.
+3. Rodada da BIBLIOTECA: tipo 'furo' (sangria sobre recortes); convenção da face de baixo; fichas canal = régua + 1,5 t; vinco por cima da linha de sangria no PDF/PNG; textos E0058/E0069/E0073; título longo cortado na legenda do PNG (quebrar linha).
+4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar horário + pausar).
+
+## Rodada 29/11 11h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": corrigido no CATALOGO.csv o separador das variações de E0075 (fecho=fita|lingueta) e E0076 (frente=40|30|50|60). E0069 já estava com aspas.
+- APROVADA (banca 4/4, 2 voltas) – tipo que faltava "mailer com fita de abrir":
+  - VARIAÇÃO E0008 fecho=lingueta|fita: caixa correio e-commerce com fita autoadesiva 14 mm (liner) no lado impresso da lingueta (gruda na frente interna) + FITA DE ABRIR (2 linhas de picote 3/1,5, 12 mm de largura) atravessando a tampa a 15 mm do vinco da frente; língua de puxar 18 mm (corte inteiro, nick 1 mm) + 4 mm além da borda R3 (painel LP); abas laterais da tampa terminam 6 mm antes da fita; com fita, dedo=nao. L >= 90. 12 modelos MD-1909 a MD-1920.
+  - TOTAL: 79 aprovadas, 1920 modelos.
+- BIBLIOTECA (molderto.py, compatível): box['fora_ok'] agora vale também no teste por caixa (bbox), não só no teste por planos. Regressão E0008/9/12/75/76/77/78 OK.
+- ATENÇÃO SITE:
+  - E0008: rótulo "Fecho" fecho=lingueta|fita (Lingueta / Fita adesiva + fita de abrir). Com fita o gerador força dedo=nao.
+  - Painel novo LP (língua de puxar, 'macio', ângulo 0, sai 4 mm além da borda da tampa: fora_ok). Face de arte da tampa T usa 'poligono' (T + LP) e 'paineis' [T, LP].
+  - parametros.seta_puxe = {painel T, poligono, direcao_rasgo (-1,0), para_cima (0,-1), texto PUXE <= 4 mm, area_segura 1,5}: desenhar a seta e o PUXE no editor/3D. Faixa da fita: sem_arte evitar_texto subtipo 'fita_abrir'; faixa da frente da tampa: evitar_texto subtipo 'visivel_so_cor'. Picotes são cortes abertos (não furam o 3D); vale desenhar a faixa da fita no overlay.
+  - Espelho da fita adesiva na frente interna = sem_arte proibido (sem verniz/chapado).
+- Ideias (banca/investigador): 2ª fita adesiva para devolução (fecho=fita_devolucao, com 2ª fita de abrir), fita de abrir na frente em vez da tampa, fio de rasgo (tear thread).
+- Lição: língua de puxar rente à borda não se pega; prolongar 4 mm no refugo com R3 + nick para não enganchar; tear strip atravessando a onda rasga reto; picote de tear strip em onda E: 3/1,5 (4/1,5 enfraquece a tampa).
+- Prévia: previas\previa_2026-11-29_1117_E0008fita.png.
+
+## Próxima rodada (12h17) – começar por aqui
+1. Fila do investigador: E0076 canto travado sem cola (FEFCO 0422/0426) – laterais em rampa não rolam: travar pelas paredes frente/verso roladas (caixa_parede_dupla só rola E/D/F; precisa rolar o verso); cesta E0077 100% sem cola; gable com trava de fundo (E0038); E0008 fecho=fita_devolucao.
+2. Tipos que faltam: porta-latas/long neck 4 ou 6 com alça (basket carrier; reservar a rodada); table tent A-frame.
+3. Rodada da BIBLIOTECA: tipo 'furo' (sangria sobre recortes); convenção da face de baixo; fichas canal = régua + 1,5 t; vinco por cima da linha de sangria no PDF/PNG; textos E0058/E0069/E0073; título longo cortado na legenda do PNG (quebrar linha); E0070 n=3 vértices quase colineares (limpar).
+4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar horário + pausar).
