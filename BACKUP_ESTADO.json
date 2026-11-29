@@ -1,30 +1,31 @@
 {
- "atualizado": "2026-11-29 00:49",
+ "atualizado": "2026-11-29 03:49",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 17441,
-   "mtimeMs": 1795919308835
+   "tamanho": 18169,
+   "mtimeMs": 1795933763954
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 23257,
-   "mtimeMs": 1795923029601
+   "tamanho": 30164,
+   "mtimeMs": 1795933764842
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
-   "tamanho": 1863,
-   "mtimeMs": 1795751051172
+   "tamanho": 2888,
+   "mtimeMs": 1795924133670
   },
   "molderto/LEIA-ME.txt": {
    "origem": "Molderto/LEIA-ME.txt",
-   "tamanho": 46145,
-   "mtimeMs": 1795915821564
+   "tamanho": 47808,
+   "mtimeMs": 1795927379397,
+   "nota": "2 linhas que citavam outra conta foram trocadas por \"o outro Zoho\" (anonimato)"
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 257150,
-   "mtimeMs": 1795919309398
+   "tamanho": 265426,
+   "mtimeMs": 1795933764354
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -373,8 +374,8 @@
   },
   "molderto/estruturas/molderto.py": {
    "origem": "Molderto/estruturas/molderto.py",
-   "tamanho": 58502,
-   "mtimeMs": 1795912754068
+   "tamanho": 58826,
+   "mtimeMs": 1795927379999
   },
   "molderto/estruturas/molderto_inclinada.py": {
    "origem": "Molderto/estruturas/molderto_inclinada.py",
@@ -1400,6 +1401,56 @@
    "origem": "Molderto/revisoes/E0072_envelope_livro_revisao.md",
    "tamanho": 4918,
    "mtimeMs": 1795919310218
+  },
+  "molderto/estruturas/E0073_caixa_redonda.py": {
+   "origem": "Molderto/estruturas/E0073_caixa_redonda.py",
+   "tamanho": 45339,
+   "mtimeMs": 1795930357264
+  },
+  "molderto/estruturas/E0074_luva_copo.py": {
+   "origem": "Molderto/estruturas/E0074_luva_copo.py",
+   "tamanho": 16453,
+   "mtimeMs": 1795933765147
+  },
+  "molderto/revisoes/E0073_caixa_redonda_revisao.md": {
+   "origem": "Molderto/revisoes/E0073_caixa_redonda_revisao.md",
+   "tamanho": 5083,
+   "mtimeMs": 1795930357913
+  },
+  "molderto/revisoes/E0074_luva_copo_revisao.md": {
+   "origem": "Molderto/revisoes/E0074_luva_copo_revisao.md",
+   "tamanho": 2605,
+   "mtimeMs": 1795933765446
+  },
+  "molderto/invencoes/X0005_caixa_vitrine_inclinada/IDEIA.txt": {
+   "origem": "Molderto/invencoes/X0005_caixa_vitrine_inclinada/IDEIA.txt",
+   "tamanho": 2202,
+   "mtimeMs": 1795924121877
+  },
+  "molderto/invencoes/X0005_caixa_vitrine_inclinada/revisao.md": {
+   "origem": "Molderto/invencoes/X0005_caixa_vitrine_inclinada/revisao.md",
+   "tamanho": 1520,
+   "mtimeMs": 1795924126535
+  },
+  "molderto/invencoes/X0005_caixa_vitrine_inclinada/X0005_caixa_vitrine_inclinada.py": {
+   "origem": "Molderto/invencoes/X0005_caixa_vitrine_inclinada/X0005_caixa_vitrine_inclinada.py",
+   "tamanho": 7303,
+   "mtimeMs": 1795924122159
+  },
+  "molderto/invencoes/X0006_caixa_tampa_painel/IDEIA.txt": {
+   "origem": "Molderto/invencoes/X0006_caixa_tampa_painel/IDEIA.txt",
+   "tamanho": 2280,
+   "mtimeMs": 1795924126841
+  },
+  "molderto/invencoes/X0006_caixa_tampa_painel/revisao.md": {
+   "origem": "Molderto/invencoes/X0006_caixa_tampa_painel/revisao.md",
+   "tamanho": 1696,
+   "mtimeMs": 1795924132743
+  },
+  "molderto/invencoes/X0006_caixa_tampa_painel/X0006_caixa_tampa_painel.py": {
+   "origem": "Molderto/invencoes/X0006_caixa_tampa_painel/X0006_caixa_tampa_painel.py",
+   "tamanho": 13864,
+   "mtimeMs": 1795924127195
   }
  }
 }

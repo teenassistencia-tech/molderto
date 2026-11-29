@@ -175,6 +175,56 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 1. AGENTE INVENTOR (2 invenções; ler INVENCOES.csv: X0001–X0004 existem) – prioridade desta rodada.
 2. Depois: E0063 trava mortise + picote de abrir; FEFCO 0421/0426/0310 (investigador confirmar geometria); alça na E0060/E0064/E0065; variações E0071 (visor na tampa / fundo duplo).
 
-## Rodada 29/11 00h17 – EM ANDAMENTO (agente inventor)
-- Inventor propôs: X0005 Caixa Vitrine Inclinada (Tilt-Up Showcase Box: plataforma interna levanta e vira vitrine inclinada com escora) e X0006 Caixa Tampa-Painel (Stay-Open Box: foles em losango na dobradiça seguram a tampa aberta ~100°).
-- Esta sessão está projetando X0005/X0006 + banca completa. Se a rodada 01h17 começar e esta seção ainda disser EM ANDAMENTO: NÃO mexer em X0005/X0006 nem no INVENCOES.csv; seguir a fila normal (E0063 trava mortise, FEFCO 0421/0426/0310...).
+## Rodada 29/11 00h17 – feita (AGENTE INVENTOR)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas).
+- Contêiner novo (shapely/reportlab/pymupdf reinstalados).
+- INVENÇÕES (banca 5/5, 2 voltas) -> "aguardando teste do Paulo": X0005 Caixa Vitrine Inclinada (plataforma presa na frente interna rolada + escora; vitrine 20°, variação inclinacao 12–30) e X0006 Caixa Tampa-Painel (foles de losango na dobradiça, 2 pontos de cola; tampa para a 105°, variação abertura 100–110). Pastas invencoes\X0005_..., X0006_... (gerador, PDF/SVG/PNG/JSON P/M/G, IDEIA.txt com passo a passo, revisao.md). INVENCOES.csv atualizado. NÃO entram em MODELOS.csv.
+- Lições: vértice de 4+ vincos (fole) tem que cair NO eixo da dobradiça (check 3D) + furo de alívio O3; base caixa_parede_dupla com frente simples em cartão: faixa TSF fica inválida (wL < chanfro) -> refazer com chanfro min(c, wL-0,3) (X0006); f3 calculado dentro do build exige pc.orient_axes() antes.
+- Para o FECHAMENTO 06h17: pôr X0005 (P 150x100x35, A2 – ou M?) e X0006 (P 120x120x50, A2 348x405) no kit de teste físico com o passo a passo do IDEIA.txt. area_logo da Frente das duas ainda nula (não bloqueia).
+- Prévia: previas\previa_2026-11-29_0017_invencoes.png. TOTAL estruturas sem mudança: 72 aprovadas, 1688 modelos.
+
+## Próxima rodada (01h17) – começar por aqui
+1. E0063 trava mortise + picote de abrir (prioridade antiga do investigador).
+2. FEFCO 0421/0426/0310 (investigador confirmar geometria); alça na E0060/E0064/E0065; variações E0071 (visor na tampa / fundo duplo).
+3. Próximo INVENTOR: rodada 18h17 de domingo (ler INVENCOES.csv: X0001–X0006 existem).
+
+## Rodada 29/11 01h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas).
+- Contêiner novo (shapely/pymupdf reinstalados).
+- APROVADA (banca 4/4, 3 voltas): E0073 Caixa redonda (tampa e fundo) – Formatos especiais, pop 5 – 24 modelos MD-1689 a MD-1712. TOTAL: 73 aprovadas, 1712 modelos.
+- ATENÇÃO SITE (E0073): 2 peças; facetas da parede = vincos 'macio' (não desenhar; no 3D suavizar como cilindro). Parede = UMA face de arte: arte.faces painel W0 com 'poligono' = faixa inteira e 'paineis' = W0..Wn (params.faixa_parede, comprimento_faixa): textura única, emenda sem costura em u=0/u=fim. para_cima_3d {tampa:[0,0,1], fundo:[0,0,-1]}; giro_3d_z_graus (tampa 0, fundo 180); fundo vira em torno do eixo paralelo à W0. Variação/rótulo "Altura da tampa" tampa=auto|total|mm (igual E0007/E0070/E0071). Limites: C 60–250, A 25–150 e A <= 1,2 C. Alívio R1 integrado no contorno. params.ficha_faca e nota_folha (G: 72x102 2 jogos).
+- ATENÇÃO SITE (biblioteca molderto.py – SINCRONIZAR): _art_faces – 'outras' inclui o 'poligono' próprio das faces (sangria das outras faces não entra na faixa) e cada face exporta 'paineis'. Regressão OK (arte idêntica em E0002/E0042/E0043/E0063/E0071/E0072).
+- Prévia: previas\previa_2026-11-29_0117_E0073.png.
+
+## Próxima rodada (02h17) – começar por aqui
+1. E0073 variação tampa rasa com pescoço (shoulder box: faixa interna de pescoço colada por dentro do fundo) – prioridade do investigador.
+2. E0073 tubo alto telescópico (liberar A até ~3 C com banca) e faixa em 2 partes para o G.
+3. E0063 trava mortise + picote de abrir; FEFCO 0421/0426/0310 (investigador confirmar geometria); alça na E0060/E0064/E0065; variações E0071 (visor/fundo duplo).
+4. Próximo INVENTOR: rodada 18h17 de domingo (X0001–X0006 existem). FECHAMENTO: 06h17.
+
+## Rodada 29/11 02h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas).
+- Contêiner novo (shapely/pymupdf reinstalados).
+- APROVADA (banca 4/4, 2 voltas): VARIAÇÃO E0073 pescoco=sim (caixa redonda com pescoço / shoulder box, 3 peças) – 8 modelos MD-1713 a MD-1720. TOTAL: 73 aprovadas, 1720 modelos.
+- ATENÇÃO SITE (E0073_caixa_redonda.py mudou – SINCRONIZAR; default pescoco=nao gera a mesma faca, só ganha o parâmetro): variação/rótulo "Pescoço" pescoco=nao|sim (Sem pescoço / Com pescoço). Com pescoço: 3 peças (tampa, fundo, pescoco); C = diâmetro interno do pescoço; tampa=total não vale (erro explicado); exige zcola >= 12 (A >= At + ~13,5). Fundo com emenda de TOPO (fresta parametros.folga_emenda_topo_mm) e cola no VERSO da parede (glue lado 'verso', target 'pescoco'). Pescoço: para_cima_3d[pescoco] = [0,1,0] (eixo do cilindro = +Y da faca); parametros.montagem_3d_pescoco (pé 1,5t acima do disco do fundo, por dentro da parede, emenda oposta à W0; tampa pousa na borda do pescoço; fresta 0,8 até o fundo). Arte do pescoço: face única N0..Nn com 'visivel' = faixa de cima; parede do fundo toda visível.
+- Lições: emenda de topo sempre com fresta >= max(0,3; 0,001 L); pescoço entra seco (cola no verso da peça de fora); superfície de colagem = proibido (sem tinta), só a faixa de sangria de 3 mm aceita tinta.
+- Prévia: previas\previa_2026-11-29_0217_E0073_pescoco.png.
+
+## Próxima rodada (03h17) – começar por aqui
+1. E0063 trava mortise + picote de abrir (prioridade antiga do investigador).
+2. FEFCO 0421/0426/0310 (investigador confirmar geometria); alça na E0060/E0064/E0065; variações E0071 (visor/fundo duplo); E0073 tubo telescópico alto / faixa em 2 partes no G.
+3. FECHAMENTO: 06h17 (revisão geral + kit de teste físico com X0005 e X0006 + resumo ao Paulo). Próximo INVENTOR: 18h17.
+
+## Rodada 29/11 03h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas).
+- Contêiner novo (shapely/reportlab/pymupdf reinstalados).
+- APROVADA (banca 4/4, 2 voltas): E0074 Luva para copo (cup sleeve) – Alimentos, pop 4 – 23 modelos MD-1721 a MD-1743 (4 a 20 oz, curta/padrão/longa, sem cola, chocolate quente, milkshake). TOTAL: 74 aprovadas, 1743 modelos.
+- ATENÇÃO SITE (E0074): peça única curva (igual E0047): copo com eixo +Z, borda de baixo em z = 0. Faca GIRADA (bissetriz vertical): usar parametros.geometria_3d (centro_arcos, giro_faca_graus, theta_inicio/emenda/fim, r1/r2_copo, R1/R2_faca e 'mapa': psi = (theta − theta_emenda)·360/setor; psi = 0 na emenda, 180 na frente/logo). caixa_montada_bbox = copo. Face de arte com 'poligono' = só a faixa visível (ponta de início fica sob a sobreposição). Cola no lado impresso da ponta de início (glue panel = target = LUVA). Variação/rótulo "Fecho" fecho=cola|fendas (Colado / Encaixe sem cola); fendas só com t < 0,6 (erro explicado). parametros.aproveitamento_folha (peças por A4/A3/SRA3). Sem vincos.
+- Lição: teste curvo tem que achar o centro dos arcos DEPOIS do layout (a E0047 usa hypot(x,y) após a translação: os checks de borda não pegam pontos – passa sem conferir; reforçar quando mexer na E0047).
+- Ideias: trava quebra-cabeça, vinco de achatar, recorte de dedo; legenda condicional (biblioteca).
+- Prévia: previas\previa_2026-11-29_0317_E0074.png.
+
+## Próxima rodada (04h17) – começar por aqui
+1. E0063 trava mortise + picote de abrir (prioridade antiga do investigador).
+2. FEFCO 0421/0426/0310 (páginas públicas do Pacdora não detalham painéis – investigador tem que achar geometria em outra fonte pública/FEFCO); alça na E0060/E0064/E0065; variações E0071 (visor/fundo duplo); E0073 tubo telescópico alto.
+3. FECHAMENTO: 06h17 (revisão geral E0054–E0074 por amostragem + kit de teste físico com X0005 e X0006 + resumo ao Paulo). Próximo INVENTOR: 18h17.

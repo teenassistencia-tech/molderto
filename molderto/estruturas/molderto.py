@@ -568,7 +568,7 @@ def _art_faces(pc):
             safe = safe.intersection(Polygon(a['visivel']).buffer(-SEGURANCA, join_style=2))
         if safe.geom_type != 'Polygon':
             safe = max(safe.geoms, key=lambda g: g.area)
-        outras = unary_union([pc.panels[b['panel']].poly for b in pc.art if b['panel'] != p.id] or [Polygon()])
+        outras = unary_union([pc.panels[b['panel']].poly for b in pc.art if b['panel'] != p.id] + [Polygon(b['poligono']).buffer(0) for b in pc.art if b['panel'] != p.id and b.get('poligono')] or [Polygon()])   # (29/11 1h17, E0073) face de arte com poligono proprio (faixa) tambem barra a sangria das outras
         sang = pg.buffer(SANGRIA, join_style=2).difference(outras).union(pg).buffer(0)
         sang = sang.intersection(pc.union().buffer(SANGRIA, join_style=2)).buffer(0)   # (27/11 4h17, banca arte) sangria nunca passa de corte + 3 mm (ponta de mitra do triangulo)
         if not proib.is_empty:
@@ -587,7 +587,7 @@ def _art_faces(pc):
                     'principal_logo': bool(a.get('principal')), 'nota': a.get('nota', ''), 'area_logo': alogo,
                     'area_logo_auto': bool(alogo) and not a.get('area_logo'),
                     'lado': a.get('lado', 'frente'),
-                    'visivel': a.get('visivel')})   # (28/11 21h17, banca arte E0071) faixa visivel estruturada (ex.: parede do fundo sob a tampa) para o 3D/editor   # (rodada 6) 'verso' = lado sem impressao padrao (pede impressao frente e verso; no verso a imagem sai espelhada em X na faca)
+                    'visivel': a.get('visivel'), 'paineis': a.get('paineis')})   # (29/11 1h17, E0073) face de arte que cobre varios paineis sem vinco (faixa da parede redonda)   # (28/11 21h17, banca arte E0071) faixa visivel estruturada (ex.: parede do fundo sob a tampa) para o 3D/editor   # (rodada 6) 'verso' = lado sem impressao padrao (pede impressao frente e verso; no verso a imagem sai espelhada em X na faca)
     return out
 
 

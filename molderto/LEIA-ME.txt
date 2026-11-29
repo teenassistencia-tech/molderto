@@ -11,9 +11,9 @@ CONTAS E DOMINIOS (sem senhas aqui, nunca)
   Conta Zoho cadastrada com teenassistencia@gmail.com (organizacao "Molderto"). Envia e recebe como contato@.
   Webmail: mail.zoho.com | Admin: mailadmin.zoho.com
   DNS na Cloudflare: MX mx/mx2/mx3.zoho.com, SPF zohomail.com, DKIM seletor zmail (verificado).
-  (O Zoho da SOS Abrigos e OUTRA conta - nunca misturar.)
+  (O outro Zoho e OUTRA conta - nunca misturar.)
   NAVEGADORES: Zoho do MOLDERTO = navegador do app do Claude (painel lateral).
-               Zoho da SOS = Chrome. Assim os dois ficam logados ao mesmo tempo.
+               o outro Zoho = Chrome. Assim os dois ficam logados ao mesmo tempo.
 
 BANCA (4 agentes que revisam cada faca e cada layout do site)
 - Vinco, Corte, Arte e o INVESTIGADOR DO PACDORA (pedido do Paulo, 25/11).
@@ -353,3 +353,12 @@ REGRAS DO NEGOCIO - PRECOS (atualizado 27/11, aprovados pelo Paulo 27/11 09h00; 
   Tampa sobreposta que fecha com fita: borda livre recua 3 mm da quina (nao engancha no transporte) + 2 faixas de fita; Panel.cover ate a quina para o teste 3D.
   Envoltorio sem abas de ponta nao segura as paredes de ponta: nao oferecer. A > 50 em onda E: exigir onda B (t 3). Pontes da faca nas abas, nunca nas quinas chanfradas.
   Norma de book wrap: "familia FEFCO 04" (fontes publicas nao cravam o numero).
+- (29/11 0h17) INVENTOR: X0005 Caixa Vitrine Inclinada e X0006 Caixa Tampa-Painel (banca 5/5) -> aguardando teste do Paulo. Licoes: fole/vertice de 4+ vincos SEMPRE no eixo da dobradica (check 3D) + furo de alivio O3 e vincos terminando 1,5 mm antes; caixa_parede_dupla sem frente rolada em cartao: TSF invalida (refazer chanfro); calcular fold3d dentro do build so depois de pc.orient_axes(); cola numa parede rolada: cortar a area no vinco do topo.
+
+- (29/11 1h17) E0073 caixa redonda (tampa e fundo) APROVADA (banca 4/4, 3 voltas). 73 estruturas, 1712 modelos (MD-1689 a MD-1712).
+  Licoes: parede redonda = faixa facetada 'macio' (tecnica E0071) presa por vinco numa faceta mais larga (W0 = clamp(0,15C;14;20)); folga da tampa medida NA EMENDA (parede dupla: t da aba + 0,05 cola) contra o raio liso
+  (perimetro/2pi) e, com tampa > 0,5 A, contra o vertice mais afastado do pe poligonal (>= 0,3 mm); dentes junto da dobradica parciais (encostados no fim da faceta, h >= 4, >= 3 mm do disco) + filete de cola;
+  alivio R1 nas pontas de vinco SEMPRE integrado ao contorno (difference nos paineis + eixo encurtado na mesma reta); furo O2 cruzando o contorno gera confete (reprovado);
+  parede que da a volta = UMA face de arte (painel W0 com 'poligono' = faixa inteira e 'paineis'), evitar_texto 3 mm de cada lado da emenda; para_cima do disco aponta para a emenda (fica atras da logo).
+  BIBLIOTECA molderto.py (SITE: sincronizar): _art_faces -> sangria das outras faces respeita o 'poligono' proprio; faces exportam 'paineis'. Regressao: arte identica em E0002/E0042/E0043/E0063/E0071/E0072.
+  Fila (investigador): tampa rasa com pescoco (shoulder), tubo alto telescopico (A > 1,2 C), faixa em 2 partes (G/folha), visor na tampa.
