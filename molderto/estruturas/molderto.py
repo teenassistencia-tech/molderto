@@ -168,6 +168,7 @@ class Piece:
         pontes = {v['id'] for v in self.vincos_extra if v.get('ponte')}   # (27/11 1h17) ponte (nick): trecho sem corte e SEM vinco
         for pid, ax in self.creases():
             if pid in pontes: continue
+            if getattr(self.panels.get(pid), 'macio', False): continue   # (28/11 21h17, E0071) curva suave: dobra so no 3D, NAO vincar (parede curva facetada)
             rc = getattr(self.panels.get(pid), 'vinco_recuo', None) if pid in self.panels else None
             if rc:   # (27/11 1h17) vinco desenhado mais curto que a divisa (ex.: parar 2 mm antes de um vertice de 5 vincos); a divisa NAO vira corte
                 L_ = LineString(ax); a_, b_ = rc
@@ -585,7 +586,8 @@ def _art_faces(pc):
                     'area_segura_furos': [[(R(x), R(y)) for x, y in h.coords[:-1]] for h in safe.interiors],
                     'principal_logo': bool(a.get('principal')), 'nota': a.get('nota', ''), 'area_logo': alogo,
                     'area_logo_auto': bool(alogo) and not a.get('area_logo'),
-                    'lado': a.get('lado', 'frente')})   # (rodada 6) 'verso' = lado sem impressao padrao (pede impressao frente e verso; no verso a imagem sai espelhada em X na faca)
+                    'lado': a.get('lado', 'frente'),
+                    'visivel': a.get('visivel')})   # (28/11 21h17, banca arte E0071) faixa visivel estruturada (ex.: parede do fundo sob a tampa) para o 3D/editor   # (rodada 6) 'verso' = lado sem impressao padrao (pede impressao frente e verso; no verso a imagem sai espelhada em X na faca)
     return out
 
 
@@ -668,7 +670,7 @@ def to_json(st, tests, tamanho):
                         for p in pc.panels.values()],
             'corte': _corte_json(pc, U),
             'pontes': [{'id': v['id'], 'segmento': v['pts'], 'nota': v.get('nota', '')} for v in pc.vincos_extra if v.get('ponte')],
-            'vincos': [dict({'painel': pid, 'eixo': ax}, **({'reverso': True, 'nota': 'VINCO REVERSO: friso para o lado impresso (contra-faca invertida)'} if getattr(pc.panels.get(pid), 'reverso', False) else {})) for pid, ax in pc.creases()],
+            'vincos': [dict({'painel': pid, 'eixo': ax}, **({'reverso': True, 'nota': 'VINCO REVERSO: friso para o lado impresso (contra-faca invertida)'} if getattr(pc.panels.get(pid), 'reverso', False) else {}), **({'macio': True, 'nota': 'CURVA SUAVE: nao e vinco (nao desenhado na faca); so a faceta do 3D'} if getattr(pc.panels.get(pid), 'macio', False) else {})) for pid, ax in pc.creases()],
             'vincos_tracado': [{'painel': pid, 'segmento': ax} for pid, ax in pc.creases_drawn()],
             'cola': pc.glue,
             'caixa_montada_bbox': pc.box['bbox'],
@@ -818,6 +820,7 @@ def export_pdf(st, path, tamanho):
     layer('Textos')
     for pc in st.pieces:
         for p in pc.panels.values():
+            if getattr(p, 'sem_nome', False): continue   # (28/11 21h17) facetas de parede curva / dentes: sem nome na faca
             pg = p.poly; b = pg.bounds; w, h = b[2] - b[0], b[3] - b[1]
             q = pg.representative_point() if not pg.contains(pg.centroid) else pg.centroid
             if getattr(p, 'label_dy', 0): q = Point(q.x, q.y + p.label_dy)   # (27/11 0h17) nome do painel deslocado (nao cair em cima de fenda)
@@ -940,6 +943,7 @@ def export_svg(st, path, tamanho):
     o.append('<g id="textos" inkscape:groupmode="layer" inkscape:label="Textos" fill="%s" font-family="Helvetica,Arial,sans-serif" text-anchor="middle">' % TXT_RGB)
     for pc in st.pieces:
         for p in pc.panels.values():
+            if getattr(p, 'sem_nome', False): continue
             pg = p.poly; q = pg.centroid if pg.contains(pg.centroid) else pg.representative_point()
             if getattr(p, 'label_dy', 0): q = Point(q.x, q.y + p.label_dy)
             b = pg.bounds; w = b[2] - b[0]; h = b[3] - b[1]

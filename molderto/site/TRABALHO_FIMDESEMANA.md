@@ -1,6 +1,10 @@
 # MOLDERTO – trabalho do fim de semana (28–30/11/2026)
 
-FONTE ATUAL (28/11 18h10): `site\_fonte_site_v10.zip` (código, VERSAO 2026-11-28v10, 67 estruturas / 1533 modelos) + imagens = `mockups_v5_cards.zip` (→ mockups\) + `mockups_v5_g0.zip` + `mockups_v5_g1.zip` (→ mockups\g\) + deltas NESTA ORDEM: `mockups_v6_delta.zip`, `v7`, `v8`, `v9`, `mockups_v10_delta.zip` (E0065–67 + MD-1455…1533). PRÉVIA NO AR = v8 (2026-11-28v8) – v9/v10 AINDA NÃO PUBLICADAS.
+FONTE ATUAL (28/11 21h45): `site\_fonte_site_v14.zip` (código, VERSAO 2026-11-28v14, 70 estruturas / 1629 modelos) + imagens = `mockups_v5_cards.zip` + `mockups_v5_g0.zip` + `mockups_v5_g1.zip` + deltas NESTA ORDEM: v6, v7, v8, v9, v10, v11, v13, `mockups_v14_delta.zip` (E0070 + E0007 + MD-1590…1629). ATENÇÃO: os zips de mockups já têm a pasta `mockups/` dentro → descompactar na RAIZ do site. PRÉVIA NO AR = v14 (publicada 28/11 22h19).
+(antigo: v13 = `_fonte_site_v13.zip` + mockups_v5_* + deltas v6…v11, v13)
+(antigo: v12 = `_fonte_site_v12.zip` + mockups_v5_* + deltas v6…v11)
+(antigo: v11 = `_fonte_site_v11.zip` + mockups_v5_* + deltas v6…v11 – publicada 18h30)
+(antigo: v10 = `_fonte_site_v10.zip` + mockups_v5_* + deltas v6…v10)
 (antigo: v9 = `_fonte_site_v9.zip` + mockups_v5_* + deltas v6…v9)
 (antigo: v8 = `_fonte_site_v8.zip` + mockups_v5_* + deltas v6, v7, v8)
 (antigo: v7 = `_fonte_site_v7.zip` + mockups_v5_* + deltas v6, v7)
@@ -17,6 +21,9 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
 - ~~E0027~~ (resolvido 28/11 10h): NÃO é erro – `recorte` = meia-lua no Topo da LUVA; `dedo` = furo de dedo na frente da GAVETA. Cada variação tira o seu. Nada a fazer.
 - E0013 `recorte=meia_lua`: as meias-luas ficam no painel "Verso (baixo)". Conferir se não deveriam ficar na frente/topo (onde o dedo puxa a gaveta/bandeja). Só observação.
 - E0057 (obs.): no tamanho padrão do site (140×140×200) as opções `posicao=deitado` (pede C ≥ 1,2 L) e `trava=nao` (pede A < 180) dão erro – regras reais, o site mostra o erro; talvez valha ter um tamanho padrão que aceite tudo ou deixar claro no rótulo. Só observação.
+- CATALOGO.csv linha E0069: a coluna `norma` tem um ';' SEM aspas ("…fenda; fundo ECMA A20…") → a linha fica com campos deslocados (status vira 'fundo=…'). O build_catalog do site agora tolera isso, mas vale pôr aspas na norma.
+- E0070 (obs.): n=3 (triangular) no tamanho G do site (180×180×70) dá erro "máximo C 150 (n=3)" – regra real; o site mostra o erro. Talvez um tamanho G menor para a triangular.
+- E0070 n=3 (obs.): o contorno do fundo/topo triangular tem vértices quase colineares (pontas de ~0,4 mm em (72,5→73,0) e (0,23;83,9)→(0;84,3)); no Pyodide o buffer negativo dava VAZIO (erro fatal na página). O site contorna (web.py), mas vale limpar esses vértices na biblioteca.
 - E0020: `fenda=nota` no tamanho do meio (C=80) dá erro "pede C >= 90" (regra real; o site já mostra o erro por campo).
 
 ## Rodada 1 – sáb 28/11 09h08–09h50
@@ -123,3 +130,45 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
 - Teste Pyodide (Node): E0064–67 + MD-14xx/15xx ok (depois da correção). Página do modelo (Playwright local): MD-1520, MD-1533, MD-1490, MD-1402, MD-1411, e=E0066, /en/model MD-1522, /es/modelo MD-1500 geram e baixam SVG+PDF.
 - PENDENTE: teste Pyodide do catálogo INTEIRO (rodava em segundo plano quando a rodada acabou) – refazer na próxima.
 - PRÓXIMO: REPUBLICAR PRÉVIA v10 (fonte v10 + mockups v5 + deltas v6…v10) na próxima rodada; teste Pyodide catálogo inteiro; depois item 3 olho fino (zoom nas 10 complexas), itens 5/6. Repetir item 4 se aparecer E0068+.
+
+## Rodada 10 – sáb 28/11 18h16–19h05
+- Contêiner novo (fonte v10 + mockups v5 + deltas v6…v10 + Pyodide 0.27.7).
+- ITEM 4 FEITO: E0068 caixa dispenser (lenço/luvas/sachês; abertura oval/retangular; fecho colado/encaixado; abertura no topo ou na lateral da frente) + 26 modelos (MD-1534…1559) → 68 estruturas / 1559 modelos. DEPS no worker: E0068 → E0017. Rótulos novos pt/en/es: "Abertura destacável", "Local da abertura", "Abas coladas"; opções só da E0068 (ROT_OP_EST em modelo.js): "No topo", "Na lateral da frente", "Oval (lenço)", "Retangular (luvas, sachês)". Nomes es da estrutura e 26 modelos. eref3d.json e artes.json (só os 27 novos).
+- PROBLEMAS ACHADOS E CORRIGIDOS (site; faca NÃO mexida):
+  (1) E0068: a abertura é picote (corte ABERTO) → não aparecia nada no 3D/foto e o nome da marca saía por cima dela. Agora cortes abertos vão no JSON como `riscos` (web.py + mockup_dados.py) e o ajuste `riscos: true` (só E0068) desenha o picote + meia-lua e clareia a peça destacável; logo/texto fogem dela (como do visor). Conferido nos 4 ângulos das 4 variações e na folha dos 27; na prévia o 3D da página muda topo ↔ frente.
+  (2) Teste Pyodide do catálogo INTEIRO (pendente da rodada 9): 2005 ok; 3 = regras reais (E0057 ×2, E0020); 2 FATAIS: E0037 pirâmide MD-0822 e MD-0829 (TopologyException) – causados pelo “fecha fresta” do union_all da rodada 8 (estavam assim na v9/v10 e foram para a prévia v11). web.py: E0037 não tenta fechar fresta (SEM_FRESTA_MODS). Reconferido Pyodide: MD-082x 10/10, E0037, E0032 (caso da rodada 8), E0063, MD-140x, MD-155x ok; CPython E0032 reversa 125×100×80 ok. → fonte v12 (NÃO publicada; até lá MD-0822/0829 dão erro na prévia).
+- PRÉVIA REPUBLICADA v11 (Preview "previa", 8459 arquivos, zip 84,8 MB em 13 partes, SHA-256 944f041d… conferido; só 'change'; o aviso falso de 25 MiB apareceu de novo e subiu tudo). Conferido no Chrome: previa.molderto.pages.dev/modelo?id=MD-1534 → v11, 3D ao vivo, trocar "Local da abertura" para frente muda o 3D. Produção segue "Em breve" (conferido).
+- PRÓXIMO: REPUBLICAR v12 às 22h15 (ou junto com a próxima correção); item 3 olho fino (zoom nas 10 complexas: E0006, E0013, E0027, E0028, E0038, E0040, E0044, E0050, E0051, E0031), itens 5/6. Repetir item 4 se aparecer E0069+.
+
+## Rodada 11 – sáb 28/11 19h15–19h30
+- Contêiner novo (fonte v12 + mockups v5 + deltas v6…v11 + Pyodide 0.27.7).
+- ITEM 4 FEITO: E0069 caixa maleta com alça (fundo encaixado/automático/1-2-3; visor retangular) + 30 modelos (MD-1560…1589) → 69 estruturas / 1589 modelos. Biblioteca molderto*.py igual à do site; sem DEPS no worker. Rótulos já existiam. Nomes es da estrutura e dos 30 modelos. eref3d.json e artes.json (só os 31 novos).
+- PROBLEMAS ACHADOS E CORRIGIDOS (site; faca NÃO mexida):
+  (1) E0069 não entrava no catálogo: ';' sem aspas na norma do CATALOGO.csv (ver seção das estruturas) → build_catalog.py tolera (junta os campos extras na norma).
+  (2) E0069: meia-tampa de trás (TEV) com nome DE PONTA-CABEÇA visto pela frente → ajuste `rotArte: { TEV: 180 }`. chk_orient ok; 4 ângulos ok.
+- Itens 1–3 em E0069: alça com furo vazada, visor furado (vê-se o interior), caixa fecha (fundo fechado visto de baixo), de pé. Folha dos 31 ok, marcas inventadas.
+- Testes: CPython 30 modelos + 18 (3 tamanhos × fundo × visor) ok; Pyodide (Node) E0069 8/8, MD-15xx 90/90; página local MD-1580 / estrutura E0069 / es MD-1588: 3D ok pc e cel, sem erro de JS (só fontes bloqueadas no teste).
+- Fonte nova v13 + mockups_v13_delta.zip gravadas no PC.
+- PRÓXIMO: REPUBLICAR PRÉVIA v13 às 22h15 (leva a correção E0037 + E0069); repetir item 4 se aparecer E0070+; item 3 olho fino (zoom nas 10 complexas), itens 5/6.
+
+## Rodada 12 – sáb 28/11 21h15–21h50
+- (Não houve registro de rodada às 20h15.) Contêiner novo (fonte v13 + ferramentas + Pyodide 0.27.7).
+- ITEM 4 FEITO: E0070 caixa tampa e fundo poligonal (n=6/8/3; tampa auto/total) + E0007 com variação nova `visor=nao|retangular|redondo` (gerador do PC sincronizado) + 40 modelos (MD-1590…1629) → 70 estruturas / 1629 modelos. Sem DEPS novas (E0070 só importa molderto/molderto_pecas). catalogo.json ordenado (vitrine_cards.ordena_catalogo) antes dos builds.
+- Rótulos (modelo.js + i18n.js pt/en/es): E0070 "Número de lados" com opções Triangular / Sextavada / Oitavada (ROT_OP_EST passa a valer também para a chave n); E0007 "Visor na tampa". Nomes es da estrutura e dos 40 modelos. eref3d.json com E0070; artes.json só com os 41 novos.
+- PROBLEMAS ACHADOS E CORRIGIDOS (site; faca NÃO mexida):
+  (1) E0070: tampa e fundo apareciam como 2 peças SOLTAS e DE LADO (polígono em pé como moeda) → ajuste igual E0007 (tampa sobre o fundo).
+  (2) E0070 n=3: a tampa ficava girada 180° em relação ao fundo (triângulos desencontrados). render.js: opção nova `massa: true` no montar (escolhe a rotação que casa também o centro de massa, não só a caixa envolvente) – ligada só na E0070; as outras estruturas não mudam.
+  (3) E0070 n=3: ERRO FATAL na página (Pyodide: "getX called on empty Point" – área segura do triângulo vazia no GEOS antigo). web.py: buffer negativo que der vazio tenta de novo no contorno simplificado (0,05 mm). Pyodide: E0070 8/8, MD-159x…162x 40/40 ok.
+- Itens 1–3 nas novas: folha dos 42 mockups – sextavadas/oitavadas/triangulares montadas, de pé, tampa por cima, texto de pé; E0007 com visor retangular/redondo FURADO na tampa (vê-se o interior). Página local (Playwright, pc e cel): MD-1614, MD-1622, estrutura E0070 → 3D ok, rótulos certos, sem erro de JS (só 404 das fotos antigas, não copiadas no teste).
+- CPython: E0070/E0007/E0061 todos os modelos + tamanhos × variações: 119 ok; 2 = regra real (n=3 no tamanho G).
+- Obs. p/ Fable: na triangular, a etiqueta do topo chega perto das bordas (MD-1622/1628); se incomodar, ligar `cabe: true` na E0070.
+- Teste Pyodide do catálogo INTEIRO (por causa da mudança no web.py) rodando quando a rodada fechou – resultado na próxima linha se terminou a tempo.
+- PRÓXIMO (22h15): REPUBLICAR PRÉVIA v14 (fonte v14 + mockups v5 + deltas v6…v11, v13, v14); conferir no Chrome MD-1622 (triangular) e MD-1614 (visor). Depois item 3 olho fino, itens 5/6. Repetir item 4 se aparecer E0071+.
+
+## Rodada 13 – sáb 28/11 22h15–22h20
+- Contêiner novo. Montado o site v14 (fonte v14 + mockups v5 cards/g0/g1 + deltas v6…v11, v13, v14): 70 estruturas / 1629 modelos, 1700 fotos de card + 1699 grandes.
+- PRÉVIA REPUBLICADA v14 (Preview "previa", 8901 arquivos, zip 88,8 MB em 13 partes, SHA-256 320fae9d…8f84a886 conferido no navegador; só 'change'). Leva as correções E0037 (MD-0822/0829), E0069, E0070, E0007 com visor.
+- Conferido no Chrome: previa.molderto.pages.dev/modelo?id=MD-1622 → v14, triangular montada com tampa por cima, texto de pé, PDF/SVG ativos; MD-1614 → visor retangular furado na tampa. Produção segue "Em breve" (conferido). Aba fechada.
+- NOVA na biblioteca: E0071 caixa coração (E0071_caixa_coracao.py, ~21h25) + molderto.py MUDOU junto (~21h25) → sincronizar e rodar regressão das 70 estruturas.
+- Nada corrigido nesta rodada (rodada só de publicação).
+- PRÓXIMO (dom 10h15): item 4 com E0071 + molderto.py novo (regressão CPython + Pyodide catálogo inteiro); depois item 3 olho fino (zoom nas 10 complexas), itens 5/6/7. Repetir item 4 se aparecer E0072+.

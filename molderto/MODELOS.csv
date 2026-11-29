@@ -1588,3 +1588,102 @@ MD-1586;E0069;fundo=123;Caixa maleta fundo 1-2-3 para lembrancinha;Snap-lock bot
 MD-1587;E0069;fundo=123;Caixa maleta fundo 1-2-3 para doces;Snap-lock bottom sweets briefcase box;Formatos especiais;140;70;60;Cartão duplex 300 g para alimentos
 MD-1588;E0069;fundo=123; visor=retangular;Caixa maleta fundo 1-2-3 com visor;Snap-lock bottom briefcase box with window;Formatos especiais;140;60;110;Cartão triplex 350 g + acetato
 MD-1589;E0069;fundo=123; visor=retangular;Caixa maleta fundo 1-2-3 com visor para brinquedo;Snap-lock bottom toy briefcase box with window;Formatos especiais;180;60;140;Cartão triplex 350 g + acetato
+MD-1590;E0070;n=6;Caixa sextavada para 1 bombom;Hexagonal box for 1 chocolate;Formatos especiais;60;60;30;Cartão duplex 300 g para alimentos
+MD-1591;E0070;n=6;Caixa sextavada para 4 brigadeiros;Hexagonal box for 4 truffles;Formatos especiais;80;80;35;Cartão duplex 300 g para alimentos
+MD-1592;E0070;n=6;Caixa sextavada para 7 doces;Hexagonal box for 7 sweets;Formatos especiais;110;110;35;Cartão duplex 300 g para alimentos
+MD-1593;E0070;n=6;Caixa sextavada para macarons;Hexagonal macaron box;Formatos especiais;100;100;50;Cartão duplex 300 g para alimentos
+MD-1594;E0070;n=6;Caixa sextavada para vela aromática;Hexagonal scented candle box;Formatos especiais;90;90;100;Cartão triplex 350 g
+MD-1595;E0070;n=6;Caixa sextavada para sabonete artesanal;Hexagonal handmade soap box;Formatos especiais;80;80;40;Cartão duplex 300 g
+MD-1596;E0070;n=6;Caixa sextavada de presente P;Hexagonal gift box S;Formatos especiais;100;100;60;Cartão triplex 350 g
+MD-1597;E0070;n=6;Caixa sextavada de presente M;Hexagonal gift box M;Formatos especiais;150;150;80;Cartão triplex 350 g
+MD-1598;E0070;n=6;Caixa sextavada de presente G;Hexagonal gift box L;Formatos especiais;200;200;100;Cartão triplex 350 g
+MD-1599;E0070;n=6;Caixa sextavada para mini bolo;Hexagonal mini cake box;Formatos especiais;130;130;90;Cartão duplex 350 g para alimentos
+MD-1600;E0070;n=6;Caixa sextavada para caneca;Hexagonal mug box;Formatos especiais;110;110;110;Cartão triplex 350 g
+MD-1601;E0070;n=6;Caixa sextavada para lembrancinha de festa;Hexagonal party favor box;Formatos especiais;70;70;50;Cartão duplex 300 g
+MD-1602;E0070;n=6; tampa=total;Caixa sextavada tampa total para joia;Hexagonal full-lid jewelry box;Formatos especiais;70;70;30;Cartão triplex 350 g
+MD-1603;E0070;n=6; tampa=total;Caixa sextavada tampa total para perfume;Hexagonal full-lid perfume box;Formatos especiais;80;80;120;Cartão triplex 350 g
+MD-1604;E0070;n=6; tampa=total;Caixa sextavada tampa total para chá;Hexagonal full-lid tea box;Formatos especiais;90;90;90;Cartão duplex 300 g para alimentos
+MD-1605;E0070;n=8;Caixa oitavada para 4 bombons;Octagonal box for 4 chocolates;Formatos especiais;90;90;35;Cartão duplex 300 g para alimentos
+MD-1606;E0070;n=8;Caixa oitavada para 9 brigadeiros;Octagonal box for 9 truffles;Formatos especiais;130;130;35;Cartão duplex 300 g para alimentos
+MD-1607;E0070;n=8;Caixa oitavada para panetone pequeno;Octagonal small panettone box;Formatos especiais;120;120;110;Cartão duplex 350 g para alimentos
+MD-1608;E0070;n=8;Caixa oitavada para chocotone;Octagonal chocotone box;Formatos especiais;150;150;130;Cartão duplex 350 g para alimentos
+MD-1609;E0070;n=8;Caixa oitavada de presente P;Octagonal gift box S;Formatos especiais;100;100;60;Cartão triplex 350 g
+MD-1610;E0070;n=8;Caixa oitavada de presente M;Octagonal gift box M;Formatos especiais;160;160;80;Cartão triplex 350 g
+MD-1611;E0070;n=8;Caixa oitavada para vela;Octagonal candle box;Formatos especiais;100;100;110;Cartão triplex 350 g
+MD-1612;E0070;n=8; tampa=total;Caixa oitavada tampa total para queijo;Octagonal full-lid cheese box;Formatos especiais;140;140;70;Cartão duplex 350 g para alimentos
+MD-1613;E0070;n=8; tampa=total;Caixa oitavada tampa total para kit presente;Octagonal full-lid gift kit box;Formatos especiais;200;200;90;Cartão triplex 350 g
+MD-1614;E0007;visor=retangular;Caixa tampa e fundo com visor para 4 brigadeiros;Lid and base box with window for 4 truffles;Tampa encaixada;100;100;40;Cartão duplex 300 g para alimentos + acetato
+MD-1615;E0007;visor=retangular;Caixa tampa e fundo com visor para 6 doces;Lid and base box with window for 6 sweets;Tampa encaixada;150;100;40;Cartão duplex 350 g para alimentos + acetato
+MD-1616;E0007;visor=retangular;Caixa tampa e fundo com visor para camiseta;Lid and base box with window for T-shirt;Tampa encaixada;280;220;60;Cartão triplex 400 g + acetato
+MD-1617;E0007;visor=retangular;Caixa tampa e fundo com visor para biscoitos;Lid and base box with window for cookies;Tampa encaixada;180;120;50;Cartão duplex 350 g para alimentos + acetato
+MD-1618;E0007;visor=retangular;Caixa tampa e fundo com visor para kit presente;Lid and base box with window for gift kit;Tampa encaixada;220;160;70;Cartão triplex 350 g + acetato
+MD-1619;E0007;visor=redondo;Caixa tampa e fundo com visor redondo para 1 doce;Lid and base box with round window for 1 sweet;Tampa encaixada;70;70;40;Cartão duplex 300 g para alimentos + acetato
+MD-1620;E0007;visor=redondo;Caixa tampa e fundo com visor redondo para mini bolo;Lid and base box with round window for mini cake;Tampa encaixada;120;120;80;Cartão duplex 350 g para alimentos + acetato
+MD-1621;E0007;visor=redondo;Caixa tampa e fundo com visor redondo para sabonete;Lid and base box with round window for soap;Tampa encaixada;100;80;40;Cartão duplex 300 g + acetato
+MD-1622;E0070;n=3;Caixa triangular para 3 bombons;Triangular box for 3 chocolates;Formatos especiais;60;60;30;Cartão duplex 300 g para alimentos
+MD-1623;E0070;n=3;Caixa triangular para fatia de queijo;Triangular cheese wedge box;Formatos especiais;80;80;40;Cartão duplex 300 g para alimentos
+MD-1624;E0070;n=3;Caixa triangular de presente P;Triangular gift box S;Formatos especiais;70;70;50;Cartão triplex 350 g
+MD-1625;E0070;n=3;Caixa triangular de presente M;Triangular gift box M;Formatos especiais;100;100;70;Cartão triplex 350 g
+MD-1626;E0070;n=3;Caixa triangular para vela;Triangular candle box;Formatos especiais;70;70;90;Cartão triplex 350 g
+MD-1627;E0070;n=3;Caixa triangular para lembrancinha;Triangular party favor box;Formatos especiais;50;50;40;Cartão duplex 300 g
+MD-1628;E0070;n=3; tampa=total;Caixa triangular tampa total para chocolate;Triangular full-lid chocolate box;Formatos especiais;80;80;30;Cartão duplex 300 g para alimentos
+MD-1629;E0070;n=3; tampa=total;Caixa triangular tampa total para perfume;Triangular full-lid perfume box;Formatos especiais;60;60;110;Cartão triplex 350 g
+MD-1630;E0071;tampa=auto;Caixa coração para 1 bombom;Heart box for 1 chocolate;Formatos especiais;80;74;30;Cartão duplex 300 g para alimentos
+MD-1631;E0071;tampa=auto;Caixa coração para 4 brigadeiros;Heart box for 4 truffles;Formatos especiais;100;92;35;Cartão duplex 300 g para alimentos
+MD-1632;E0071;tampa=auto;Caixa coração para 6 bombons;Heart box for 6 chocolates;Formatos especiais;120;110;35;Cartão duplex 300 g para alimentos
+MD-1633;E0071;tampa=auto;Caixa coração para 9 doces finos;Heart box for 9 fine sweets;Formatos especiais;140;128;35;Cartão duplex 300 g para alimentos
+MD-1634;E0071;tampa=auto;Caixa coração para 12 bombons;Heart box for 12 chocolates;Formatos especiais;160;147;35;Cartão duplex 300 g para alimentos
+MD-1635;E0071;tampa=auto;Caixa coração para 16 trufas;Heart box for 16 truffles;Formatos especiais;180;165;40;Cartão duplex 300 g para alimentos
+MD-1636;E0071;tampa=auto;Caixa coração para 20 bombons;Heart box for 20 chocolates;Formatos especiais;200;184;40;Cartão triplex 350 g
+MD-1637;E0071;tampa=auto;Caixa coração Dia dos Namorados;Valentine heart box;Formatos especiais;150;138;60;Cartão duplex 300 g para alimentos
+MD-1638;E0071;tampa=auto;Caixa coração Dia das Mães;Mother's Day heart box;Formatos especiais;160;147;70;Cartão triplex 350 g
+MD-1639;E0071;tampa=auto;Caixa coração para cookies;Heart box for cookies;Formatos especiais;150;138;45;Cartão duplex 300 g para alimentos
+MD-1640;E0071;tampa=auto;Caixa coração para brownie;Heart box for brownies;Formatos especiais;130;120;40;Cartão duplex 300 g para alimentos
+MD-1641;E0071;tampa=auto;Caixa coração para mini bolo;Heart box for mini cake;Formatos especiais;150;140;80;Cartão triplex 350 g
+MD-1642;E0071;tampa=auto;Caixa coração para bolo (1 kg);Heart box for cake (1 kg);Formatos especiais;240;220;100;Cartão triplex 350 g
+MD-1643;E0071;tampa=auto;Caixa coração lembrancinha de casamento;Wedding favor heart box;Formatos especiais;80;74;40;Cartão duplex 250 g
+MD-1644;E0071;tampa=auto;Caixa coração lembrancinha de batizado;Baptism favor heart box;Formatos especiais;90;83;40;Cartão duplex 250 g
+MD-1645;E0071;tampa=auto;Caixa coração para sabonete artesanal;Heart box for handmade soap;Formatos especiais;100;92;40;Cartão duplex 250 g
+MD-1646;E0071;tampa=auto;Caixa coração para vela aromática;Heart box for scented candle;Formatos especiais;110;100;80;Cartão triplex 350 g
+MD-1647;E0071;tampa=auto;Caixa coração para joias / bijuteria;Heart box for jewelry;Formatos especiais;90;83;35;Cartão duplex 250 g
+MD-1648;E0071;tampa=auto;Caixa coração para pelúcia pequena;Heart box for small plush toy;Formatos especiais;200;184;100;Cartão triplex 350 g
+MD-1649;E0071;tampa=auto;Caixa coração para cesta de café da manhã;Breakfast basket heart box;Formatos especiais;250;230;110;Cartão triplex 350 g
+MD-1650;E0071;tampa=total;Caixa coração tampa total para chocolate;Full-lid heart box for chocolate;Formatos especiais;120;110;30;Cartão duplex 300 g para alimentos
+MD-1651;E0071;tampa=total;Caixa coração tampa total para presente;Full-lid heart gift box;Formatos especiais;160;147;50;Cartão triplex 350 g
+MD-1652;E0071;tampa=total;Caixa coração tampa total para perfume;Full-lid heart box for perfume;Formatos especiais;100;92;60;Cartão triplex 350 g
+MD-1653;E0071;tampa=total;Caixa coração tampa total para doces;Full-lid heart box for sweets;Formatos especiais;140;128;40;Cartão duplex 300 g para alimentos
+MD-1654;E0071;tampa=30;Caixa coração tampa alta para bombons;Tall-lid heart box for chocolates;Formatos especiais;150;138;50;Cartão duplex 300 g para alimentos
+MD-1655;E0072;padrão;Envelope para livro de bolso 11x18;Book wrap for pocket book 11x18;Caixas de envio;183;113;20;Micro-ondulado onda E 1,5 mm kraft
+MD-1656;E0072;padrão;Envelope para livro de bolso grosso;Book wrap for thick pocket book;Caixas de envio;183;113;35;Micro-ondulado onda E 1,5 mm kraft
+MD-1657;E0072;padrão;Envelope para livro 12x18;Book wrap for 12x18 book;Caixas de envio;183;123;20;Micro-ondulado onda E 1,5 mm kraft
+MD-1658;E0072;padrão;Envelope para livro 14x21 fino;Book wrap for thin 14x21 book;Caixas de envio;213;143;15;Micro-ondulado onda E 1,5 mm kraft
+MD-1659;E0072;padrão;Envelope para livro 14x21;Book wrap for 14x21 book;Caixas de envio;213;143;25;Micro-ondulado onda E 1,5 mm kraft
+MD-1660;E0072;padrão;Envelope para livro 14x21 grosso;Book wrap for thick 14x21 book;Caixas de envio;213;143;40;Micro-ondulado onda E 1,5 mm kraft
+MD-1661;E0072;padrão;Envelope para livro A5;Book wrap for A5 book;Caixas de envio;213;151;20;Micro-ondulado onda E 1,5 mm kraft
+MD-1662;E0072;padrão;Envelope para livro 16x23;Book wrap for 16x23 book;Caixas de envio;233;163;25;Micro-ondulado onda E 1,5 mm kraft
+MD-1663;E0072;padrão;Envelope para livro 16x23 grosso;Book wrap for thick 16x23 book;Caixas de envio;233;163;45;Micro-ondulado onda E 1,5 mm kraft
+MD-1664;E0072;padrão;Envelope para livro 17x24;Book wrap for 17x24 book;Caixas de envio;243;173;30;Micro-ondulado onda E 1,5 mm kraft
+MD-1665;E0072;padrão;Envelope para livro 15,5x23;Book wrap for 15.5x23 book;Caixas de envio;233;158;25;Micro-ondulado onda E 1,5 mm kraft
+MD-1666;E0072;padrão;Envelope para livro 21x28;Book wrap for 21x28 book;Caixas de envio;283;213;25;Micro-ondulado onda E 1,5 mm kraft
+MD-1667;E0072;padrão;Envelope para livro A4;Book wrap for A4 book;Caixas de envio;300;213;20;Micro-ondulado onda E 1,5 mm kraft
+MD-1668;E0072;padrão;Envelope para livro A4 grosso;Book wrap for thick A4 book;Caixas de envio;300;213;45;Micro-ondulado onda E 1,5 mm kraft
+MD-1669;E0072;padrão;Envelope para livro infantil 20x20;Book wrap for 20x20 children's book;Caixas de envio;203;203;15;Micro-ondulado onda E 1,5 mm kraft
+MD-1670;E0072;padrão;Envelope para livro infantil 23x23;Book wrap for 23x23 children's book;Caixas de envio;233;233;15;Micro-ondulado onda E 1,5 mm kraft
+MD-1671;E0072;padrão;Envelope para livro infantil 21x28 capa dura;Book wrap for 21x28 hardcover children's book;Caixas de envio;285;215;15;Micro-ondulado onda E 1,5 mm kraft
+MD-1672;E0072;padrão;Envelope para HQ / mangá;Book wrap for comic / manga;Caixas de envio;183;133;20;Micro-ondulado onda E 1,5 mm kraft
+MD-1673;E0072;padrão;Envelope para 2 mangás;Book wrap for 2 manga volumes;Caixas de envio;183;133;35;Micro-ondulado onda E 1,5 mm kraft
+MD-1674;E0072;padrão;Envelope para caderno universitário;Book wrap for college notebook;Caixas de envio;283;203;20;Micro-ondulado onda E 1,5 mm kraft
+MD-1675;E0072;padrão;Envelope para agenda / planner;Book wrap for planner;Caixas de envio;223;163;30;Micro-ondulado onda E 1,5 mm kraft
+MD-1676;E0072;padrão;Envelope para bíblia;Book wrap for bible;Caixas de envio;243;163;45;Micro-ondulado onda E 1,5 mm kraft
+MD-1677;E0072;padrão;Envelope para álbum de figurinhas;Book wrap for sticker album;Caixas de envio;283;213;15;Micro-ondulado onda E 1,5 mm kraft
+MD-1678;E0072;padrão;Envelope para quadro / calendário A4;Book wrap for A4 frame / calendar;Caixas de envio;305;215;20;Micro-ondulado onda E 1,5 mm kraft
+MD-1679;E0072;padrão;Envelope para disco de vinil (LP);Book wrap for vinyl record (LP);Caixas de envio;320;318;10;Micro-ondulado onda E 1,5 mm kraft
+MD-1680;E0072;padrão;Envelope para DVD / Blu-ray (2 caixas);Book wrap for 2 DVD / Blu-ray cases;Caixas de envio;195;138;30;Micro-ondulado onda E 1,5 mm kraft
+MD-1681;E0072;alturas=2;Envelope regulável para livro de bolso (2 alturas);Adjustable book wrap for pocket book (2 depths);Caixas de envio;183;113;30;Micro-ondulado onda E 1,5 mm kraft
+MD-1682;E0072;alturas=3;Envelope regulável para livro 14x21 (3 alturas);Adjustable book wrap for 14x21 book (3 depths);Caixas de envio;213;143;40;Micro-ondulado onda E 1,5 mm kraft
+MD-1683;E0072;alturas=2;Envelope regulável para livro A5 (2 alturas);Adjustable book wrap for A5 book (2 depths);Caixas de envio;213;151;30;Micro-ondulado onda E 1,5 mm kraft
+MD-1684;E0072;alturas=3;Envelope regulável para livro 16x23 (3 alturas);Adjustable book wrap for 16x23 book (3 depths);Caixas de envio;233;163;45;Micro-ondulado onda E 1,5 mm kraft
+MD-1685;E0072;alturas=3;Envelope regulável para livro 17x24 (3 alturas);Adjustable book wrap for 17x24 book (3 depths);Caixas de envio;243;173;40;Micro-ondulado onda E 1,5 mm kraft
+MD-1686;E0072;alturas=3;Envelope regulável para livro A4 (3 alturas);Adjustable book wrap for A4 book (3 depths);Caixas de envio;300;213;45;Micro-ondulado onda E 1,5 mm kraft
+MD-1687;E0072;alturas=2;Envelope regulável para HQ / mangá (1 ou 2 volumes);Adjustable book wrap for comic / manga (1 or 2 volumes);Caixas de envio;183;133;35;Micro-ondulado onda E 1,5 mm kraft
+MD-1688;E0072;alturas=3;Envelope regulável para livraria / sebo (multiuso);Adjustable book wrap for bookstores (multi-purpose);Caixas de envio;243;173;50;Micro-ondulado onda E 1,5 mm kraft

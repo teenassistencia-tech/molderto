@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-11-28 18:37",
+ "atualizado": "2026-11-29 00:49",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 16436,
-   "mtimeMs": 1795901766724
+   "tamanho": 17441,
+   "mtimeMs": 1795919308835
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 14193,
-   "mtimeMs": 1795901767543
+   "tamanho": 23257,
+   "mtimeMs": 1795923029601
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -18,13 +18,13 @@
   },
   "molderto/LEIA-ME.txt": {
    "origem": "Molderto/LEIA-ME.txt",
-   "tamanho": 43828,
-   "mtimeMs": 1795901767960
+   "tamanho": 46145,
+   "mtimeMs": 1795915821564
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 243869,
-   "mtimeMs": 1795901767258
+   "tamanho": 257150,
+   "mtimeMs": 1795919309398
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -63,8 +63,8 @@
   },
   "molderto/estruturas/E0007_tampa_e_fundo.py": {
    "origem": "Molderto/estruturas/E0007_tampa_e_fundo.py",
-   "tamanho": 3500,
-   "mtimeMs": 1795685448442
+   "tamanho": 5461,
+   "mtimeMs": 1795905148904
   },
   "molderto/estruturas/E0008_caixa_correio.py": {
    "origem": "Molderto/estruturas/E0008_caixa_correio.py",
@@ -373,8 +373,8 @@
   },
   "molderto/estruturas/molderto.py": {
    "origem": "Molderto/estruturas/molderto.py",
-   "tamanho": 57845,
-   "mtimeMs": 1795880347468
+   "tamanho": 58502,
+   "mtimeMs": 1795912754068
   },
   "molderto/estruturas/molderto_inclinada.py": {
    "origem": "Molderto/estruturas/molderto_inclinada.py",
@@ -993,8 +993,8 @@
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
-   "tamanho": 20659,
-   "mtimeMs": 1795900323356
+   "tamanho": 29172,
+   "mtimeMs": 1795915219848
   },
   "molderto/site/VITRINE.md": {
    "origem": "Molderto/site/VITRINE.md",
@@ -1355,6 +1355,51 @@
    "origem": "Teen Quadros Online/01 Mesversario/base/gera.py",
    "tamanho": 4901,
    "mtimeMs": 1795644799194
+  },
+  "molderto/estruturas/E0069_caixa_maleta_alca.py": {
+   "origem": "Molderto/estruturas/E0069_caixa_maleta_alca.py",
+   "tamanho": 19231,
+   "mtimeMs": 1795901768442
+  },
+  "molderto/estruturas/E0070_tampa_fundo_poligonal.py": {
+   "origem": "Molderto/estruturas/E0070_tampa_fundo_poligonal.py",
+   "tamanho": 12959,
+   "mtimeMs": 1795905584603
+  },
+  "molderto/estruturas/E0071_caixa_coracao.py": {
+   "origem": "Molderto/estruturas/E0071_caixa_coracao.py",
+   "tamanho": 24535,
+   "mtimeMs": 1795912753765
+  },
+  "molderto/estruturas/E0072_envelope_livro.py": {
+   "origem": "Molderto/estruturas/E0072_envelope_livro.py",
+   "tamanho": 15545,
+   "mtimeMs": 1795919309931
+  },
+  "molderto/revisoes/E0007_tampa_e_fundo_visor_revisao.md": {
+   "origem": "Molderto/revisoes/E0007_tampa_e_fundo_visor_revisao.md",
+   "tamanho": 1412,
+   "mtimeMs": 1795905149789
+  },
+  "molderto/revisoes/E0069_caixa_maleta_alca_revisao.md": {
+   "origem": "Molderto/revisoes/E0069_caixa_maleta_alca_revisao.md",
+   "tamanho": 3530,
+   "mtimeMs": 1795901768726
+  },
+  "molderto/revisoes/E0070_tampa_fundo_poligonal_revisao.md": {
+   "origem": "Molderto/revisoes/E0070_tampa_fundo_poligonal_revisao.md",
+   "tamanho": 2923,
+   "mtimeMs": 1795905584915
+  },
+  "molderto/revisoes/E0071_caixa_coracao_revisao.md": {
+   "origem": "Molderto/revisoes/E0071_caixa_coracao_revisao.md",
+   "tamanho": 2873,
+   "mtimeMs": 1795912761606
+  },
+  "molderto/revisoes/E0072_envelope_livro_revisao.md": {
+   "origem": "Molderto/revisoes/E0072_envelope_livro_revisao.md",
+   "tamanho": 4918,
+   "mtimeMs": 1795919310218
   }
  }
 }

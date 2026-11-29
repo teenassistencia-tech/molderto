@@ -338,3 +338,18 @@ REGRAS DO NEGOCIO - PRECOS (atualizado 27/11, aprovados pelo Paulo 27/11 09h00; 
   Licoes: trava de alca por lingueta em fenda = ponte FIXA (6 mm) entre fenda e topo da alca (nao acompanhar o tamanho da lingueta) e lingueta entrando >= 8 mm (Tt = 6 + 1,5 + 2t + 1 + 8);
   alca que dobra para o lado impresso (-90) = VINCO REVERSO + "pre-dobrar"; lingueta que aparece montada = visivel_so_cor com cor_de; visor: area_logo explicita = faixa inteira abaixo da janela (a automatica cai num canto);
   fundo 1-2-3 em caixa com C >> L: aba lateral (Fundo 2) limitada a 0,55 L - 1,5 (quase triangular, R1 no bico; so fecha os cantos); carga do 1-2-3 <= 0,5 kg para C >= 200.
+- (28/11 19h17) Bandeja POLIGONAL de cantos colados (E0070): a aba de cola na ponta da parede k so fica a t por dentro da vizinha se a dobra dela recuar d = t/sen(360/n) na parede k (parede vizinha inteira). Sem recuo o canto estufa e come a folga da tampa.
+  Base com os pontos de recuo como vertices (contorno exato; sem isso o union sai MultiPolygon por arredondamento). Aba no V entre paredes com canal de 3 mm paralelo a vizinha.
+- (28/11 21h17) E0071 caixa coracao (tampa e fundo) APROVADA (banca 4/4). 71 estruturas, 1654 modelos (MD-1630 a MD-1654).
+  Licoes: parede CURVA = faixa facetada (cordas <= 10 mm) com Panel.macio (dobra so no 3D; NAO desenhar vinco) - vinco real so em quina de verdade; quina concava = VINCO REVERSO;
+  dente colado SOBRE a base: pe e vinco do dente sobem t (rampa de 1 mm onde encontra o pe da parede presa na base; degrau de 0,4 sobre vinco nao sai em faca de aco);
+  chanfro dos dentes = max(ext/2 + 6; 12) graus por lado, 15 na quina concava (V de refugo >= 24 graus); aba de emenda: raiz em t + rampa 45 ate t+1,1 + borda 12 (topo nasce na borda);
+  vertices do arco no raio circunscrito (interno nunca menor que C/L); fibra paralela a altura da parede; faca girada/encaixada (layout proprio do Structure) -> exportar giro_3d_z_graus e o eixo de virar o fundo (contorno so simetrico em 1 eixo).
+  BIBLIOTECA: Panel.macio, Panel.sem_nome, arte.faces[*].visivel exportado.
+
+- (28/11 22h17) E0072 envelope de papelao para livro (book wrap) APROVADO (banca 4/4). 72 estruturas, 1680 modelos (MD-1655 a MD-1680).
+  Licoes: ondulado - canal da onda PARALELO aos vincos mais carregados/longos (parede baixa cruzando a onda racha / tabua de lavar); vincos curtos que cruzam a onda: pre-dobrar.
+  Quina de base com parede estreitada t: chanfro 45 graus (0,0)->(-t,t) no lugar do degrau (canto concavo vivo rasga) + vinco da parede recuado t+1 (cartao t+0,5).
+  Tampa sobreposta que fecha com fita: borda livre recua 3 mm da quina (nao engancha no transporte) + 2 faixas de fita; Panel.cover ate a quina para o teste 3D.
+  Envoltorio sem abas de ponta nao segura as paredes de ponta: nao oferecer. A > 50 em onda E: exigir onda B (t 3). Pontes da faca nas abas, nunca nas quinas chanfradas.
+  Norma de book wrap: "familia FEFCO 04" (fontes publicas nao cravam o numero).

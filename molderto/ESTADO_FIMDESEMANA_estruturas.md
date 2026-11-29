@@ -119,3 +119,62 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 1. E0070 Caixa coração (doces/Dia dos Namorados; base coração + faixa lateral) – pop 4. Exige vinco "macio" não desenhado (avaliar biblioteca; avisar site).
 2. E0063 trava mortise + picote de abrir (prioridade antiga do investigador).
 3. FEFCO 0426 / 0421 / 0409 / 0300 (investigador confirmar nomes) e alça na E0060/E0064/E0065.
+
+## Rodada 28/11 19h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (E0013/E0020/E0057 só observação).
+- Contêiner novo (shapely/reportlab/pymupdf reinstalados; estruturas copiadas do PC).
+- APROVADA (banca 4/4, 2 voltas): E0070 Caixa tampa e fundo poligonal sextavada/oitavada (24 modelos MD-1590 a MD-1613) + VARIAÇÃO E0007 visor=retangular|redondo no topo da tampa (8 modelos MD-1614 a MD-1621). TOTAL: 70 aprovadas, 1621 modelos.
+- ATENÇÃO SITE: E0070 é nova (2 peças: tampa e fundo; categoria Formatos especiais; usa planos3d). Variações/rótulos: "Número de lados" n=6|8 (Sextavada / Oitavada), "Altura da tampa" tampa=auto|total|mm (igual E0007). L = C. Fundo fica DE PÉ com a abertura para -z (igual E0007, para_cima das paredes (0,0,-1)); tampa veste por cima. Aba de cola a t por dentro da parede vizinha (recuo d na faca). Paredes do fundo: arte só na faixa visível junto da base. Aviso sugerido pela arte: em 80x80x40 n=8 a faixa visível do fundo é estreita (~13 mm).
+- ATENÇÃO SITE: E0007_tampa_e_fundo.py mudou (variação nova "Visor na tampa" visor=nao|retangular|redondo: Sem visor / Retangular / Redondo) – sincronizar o gerador. E0061 e E0028 (importam a E0007) retestadas OK; o default visor=nao não muda nada.
+- VARIAÇÃO E0070 n=3 (triangular) aprovada na mesma rodada (banca 4/4, 2 voltas; investigador: Pacdora não tem triangular telescópica): 8 modelos MD-1622 a MD-1629. n=3: C = círculo interno (lado = 1,732 C), C <= 150, folga total 1,5 mm. Rótulo "Número de lados": Triangular / Sextavada / Oitavada. Nome da estrutura agora "(triangular / sextavada / oitavada)". TOTAL: 70 aprovadas, 1629 modelos.
+- Ideias: E0070 n=4, triangular de 1 peça com tampa encaixada (Pacdora 114070), nesting em pares girados (n=3), area_logo deslocada para a frente no triângulo, tampa em cone, visor na tampa; biblioteca: exportar 'visivel', sangria 3 mm dentro do furo do visor, arco verdadeiro/DXF; regra de 350 g pela % de janela (sem acordo: vinco contra, corte a favor).
+
+## Próxima rodada (20h17) – começar por aqui
+1. E0071 Caixa coração (doces/Dia dos Namorados; base coração + faixa lateral) – pop 4. Exige vinco "macio" não desenhado (avaliar biblioteca; avisar site).
+2. E0063 trava mortise + picote de abrir (prioridade antiga do investigador).
+3. FEFCO 0426 / 0421 / 0409 / 0300 (investigador confirmar nomes) e alça na E0060/E0064/E0065; caixa triangular 1 peça tampa encaixada.
+
+## Rodada 28/11 20h17 – não rodou (nada gravado no PC entre 19h39 e 21h17)
+
+## Rodada 28/11 21h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": CATALOGO.csv linha E0069 – norma posta entre aspas (o ';' deslocava os campos). Resto só observação.
+- Contêiner novo (shapely/pymupdf reinstalados; estruturas copiadas do PC).
+- APROVADA (banca 4/4; vinco e arte na 2a volta, corte na 3a): E0071 Caixa coração (tampa e fundo) – 25 modelos MD-1630 a MD-1654. TOTAL: 71 aprovadas, 1654 modelos.
+- ATENÇÃO SITE (E0071): 2 peças; base coração + faixa facetada (cordas <= 10 mm). Divisas das curvas = JSON vincos 'macio': true (NÃO desenhar como vinco na faca; no 3D são só facetas). Vinco reverso na reentrância. Faca GIRADA para aproveitar folha e o fundo gerado girado 180 graus e ENCAIXADO sob os dentes da tampa (layout próprio): aplicar parametros.giro_3d_z_graus[peça] no 3D (reentrância -> +Y); para_cima_3d {tampa:[0,0,1], fundo:[0,0,-1]}; o fundo vira em torno do eixo de simetria (ponta -> reentrância), ver parametros.nota_3d. Facetas curvas = visivel_so_cor (cor_de W0); arte com logo: topo da tampa (principal) + paredes retas W0 e W1. Variação/rótulo: "Altura da tampa" tampa=auto|total|mm (igual E0007/E0070). Limites: C 80–250, A 25–120, L entre 0,8 C e 1,1 C. parametros.folha_minima_conjunta (M = SRA3).
+- ATENÇÃO SITE (biblioteca molderto.py – SINCRONIZAR): Panel.macio (creases_drawn pula; JSON vincos 'macio'), Panel.sem_nome (PDF/SVG sem nome do painel), arte.faces[*].visivel exportado (faixa visível estruturada; null nas faces inteiras). Regressão OK (E0002, E0042, E0043, E0047, E0063, E0070).
+- Ideias: fundo duplo (esconde dentes), faixa separada p/ G, tampa articulada, visor na tampa, ajuste de formato do coração, berço de bombons, cotas do fundo sobrepostas no PDF.
+
+## Próxima rodada (22h17) – começar por aqui
+1. E0063 trava mortise + picote de abrir (prioridade antiga do investigador).
+2. FEFCO 0426 / 0421 / 0409 / 0300 (investigador confirmar nomes) e alça na E0060/E0064/E0065; caixa triangular 1 peça tampa encaixada.
+3. Variações E0071 (visor na tampa / fundo duplo) se sobrar.
+4. ATENÇÃO: rodada 00h17 de domingo 29/11 = AGENTE INVENTOR (2 invenções; ler INVENCOES.csv: X0001–X0004 existem).
+
+## Rodada 28/11 22h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada que mude faca. E0070 n=3 (vértices quase colineares): analisado – são o recuo d = t/sen(120) da dobra da aba (BB), necessários para o contorno exato da base; NÃO removidos (o site já contorna no web.py). E0013/E0020/E0057/E0070 G só observação.
+- Contêiner novo (shapely/reportlab/pymupdf reinstalados; estruturas copiadas do PC).
+- APROVADA (banca 4/4, 2 voltas): E0072 Envelope de papelão para livro (book wrap) – Caixas de envio, pop 4 – 26 modelos MD-1655 a MD-1680 (onda E, A <= 50). TOTAL: 72 aprovadas, 1680 modelos.
+- ATENÇÃO SITE (E0072): peça única, sem variações (abas=nao removida pela banca). DEITADO, abertura para -Z: parametros.para_cima_3d = [0,0,-1] (igual E0007 fundo). Tampa T2 (presa nas Costas) = face principal, para_cima para as Costas; aba de baixo T1 e abas de ponta AD/AE escondidas. T2 tem Panel.cover até a Frente (só teste). 2 faixas de fita autoadesiva no VERSO da tampa (glue lado 'verso', alvo T1) – a face impressa não recebe cola. Default t = 1,5 (onda E); A > 50 com t < 2,5 dá erro explicado (pede t = 3) – os modelos ficam todos com A <= 50. parametros.ficha_faca (nicks, canal de vinco, nesting).
+- Ideias (investigador): E0072 com vincos múltiplos de altura (prioridade; tampa desce na Frente), fita de rasgo, fecho de encaixe, proteção de canto. Biblioteca: desenhar area_logo no PNG (arte).
+
+## Próxima rodada (23h17) – começar por aqui
+1. E0063 trava mortise + picote de abrir (prioridade antiga do investigador).
+2. FEFCO 0421 / 0426 / 0310 (Pacdora tem páginas /tools/fefco-XXXX; investigador confirmar geometria) e alça na E0060/E0064/E0065.
+3. E0072 variação vincos múltiplos de altura; variações E0071 (visor na tampa / fundo duplo).
+4. ATENÇÃO: rodada 00h17 de domingo 29/11 = AGENTE INVENTOR (2 invenções; ler INVENCOES.csv: X0001–X0004 existem).
+
+## Rodada 28/11 23h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas).
+- Contêiner novo (shapely/reportlab/pymupdf reinstalados).
+- APROVADA (banca 4/4, 2 voltas): VARIAÇÃO E0072 alturas=2|3 (vincos múltiplos de altura, passo 10 mm; onda B sobe para 6t) – 8 modelos MD-1681 a MD-1688. TOTAL: 72 aprovadas, 1688 modelos.
+- Redesenho pedido pelo vinco: a tampa NÃO tem saia nem vincos; tampa e aba de baixo encurtadas dz = (alturas−1)·passo; checks por posição de altura (aba não bate, tampa não passa da Frente, fitas pousam na aba de baixo, abas de ponta com folga).
+- ATENÇÃO SITE (E0072): variações/rótulos "Alturas reguláveis" alturas=1|2|3 (Fixa / 2 alturas / 3 alturas) e passo (mm, padrão 10; com t >= 1,67 o padrão vira 6t). JSON parametros.alturas_mm; vincos extras hF/hV/hD/hE (vincos_extra, desenhados); paredes com arte 'visivel' = faixa até o vinco mais baixo; faixa das Costas acima do vinco mais baixo = evitar_texto; faixa de dz+3 mm da aba de baixo T1 à vista na altura cheia = visivel_so_cor (cor_de T2, 'visivel'). Avisos sugeridos pela arte: "na altura mínima a logo da tampa desloca até dz para a Frente"; "o 3D mostra a altura cheia" (ideal: seletor de altura no 3D).
+- Ideias: número de cada altura impresso junto dos vincos (marca de arte), fita rasga-fácil (serrilha fora da faixa da fita), 2ª fita de devolução (fora da faixa de fecho), passo 12,7; teste 3D em cada altura (biblioteca).
+
+## Próxima rodada (00h17 dom 29/11) – começar por aqui
+1. AGENTE INVENTOR (2 invenções; ler INVENCOES.csv: X0001–X0004 existem) – prioridade desta rodada.
+2. Depois: E0063 trava mortise + picote de abrir; FEFCO 0421/0426/0310 (investigador confirmar geometria); alça na E0060/E0064/E0065; variações E0071 (visor na tampa / fundo duplo).
+
+## Rodada 29/11 00h17 – EM ANDAMENTO (agente inventor)
+- Inventor propôs: X0005 Caixa Vitrine Inclinada (Tilt-Up Showcase Box: plataforma interna levanta e vira vitrine inclinada com escora) e X0006 Caixa Tampa-Painel (Stay-Open Box: foles em losango na dobradiça seguram a tampa aberta ~100°).
+- Esta sessão está projetando X0005/X0006 + banca completa. Se a rodada 01h17 começar e esta seção ainda disser EM ANDAMENTO: NÃO mexer em X0005/X0006 nem no INVENCOES.csv; seguir a fila normal (E0063 trava mortise, FEFCO 0421/0426/0310...).
