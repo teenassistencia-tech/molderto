@@ -1919,3 +1919,122 @@ MD-1917;E0008;dedo=nao, fecho=fita;Caixa de envio para cosméticos com fita de a
 MD-1918;E0008;dedo=nao, fecho=fita;Caixa de envio para acessórios de celular com fita de abrir;Tear strip mailer box for phone accessories;Caixas de envio;180;110;50;Papelão microondulado onda E (1,5 mm)
 MD-1919;E0008;dedo=nao, fecho=fita;Caixa de envio para assinatura (clube) com fita de abrir;Tear strip subscription mailer box;Caixas de envio;280;200;90;Papelão microondulado onda E (1,5 mm)
 MD-1920;E0008;dedo=nao, fecho=fita;Caixa de envio para kit de presente com fita de abrir;Tear strip gift kit mailer box;Caixas de envio;260;200;100;Papelão microondulado onda E (1,5 mm)
+MD-1921;E0080;n=6;Porta 6 long necks 355 ml;6-pack long neck carrier (355 ml);Alimentos;192;128;90;Papelão microondulado onda E (1,5 mm)
+MD-1922;E0080;n=4;Porta 4 long necks 355 ml;4-pack long neck carrier (355 ml);Alimentos;128;128;90;Papelão microondulado onda E (1,5 mm)
+MD-1923;E0080;n=6;Porta 6 latas 350 ml;6-pack can carrier (350 ml);Alimentos;208;139;70;Papelão microondulado onda E (1,5 mm)
+MD-1924;E0080;n=4;Porta 4 latas 350 ml;4-pack can carrier (350 ml);Alimentos;139;139;70;Papelão microondulado onda E (1,5 mm)
+MD-1925;E0080;n=6;Porta 6 latões 473 ml;6-pack tall can carrier (473 ml);Alimentos;208;139;85;Papelão microondulado onda E (1,5 mm)
+MD-1926;E0080;n=4;Porta 4 latões 473 ml;4-pack tall can carrier (473 ml);Alimentos;139;139;85;Papelão microondulado onda E (1,5 mm)
+MD-1927;E0080;n=4;Porta 4 cervejas artesanais 500 ml;4-pack craft beer carrier (500 ml);Alimentos;139;139;100;Papelão microondulado onda E (1,5 mm)
+MD-1928;E0080;n=4;Porta 4 garrafas 600 ml;4-pack 600 ml bottle carrier;Alimentos;159;159;115;Papelão microondulado onda E (1,5 mm)
+MD-1929;E0080;n=6;Porta 6 garrafinhas de suco 300 ml;6-pack juice bottle carrier (300 ml);Alimentos;192;128;80;Papelão microondulado onda E (1,5 mm)
+MD-1930;E0080;n=4;Porta 4 garrafinhas de suco 300 ml;4-pack juice bottle carrier (300 ml);Alimentos;128;128;80;Papelão microondulado onda E (1,5 mm)
+MD-1931;E0080;n=6;Porta 6 kombuchas 275 ml;6-pack kombucha carrier (275 ml);Alimentos;196;131;85;Papelão microondulado onda E (1,5 mm)
+MD-1932;E0080;n=4;Porta 4 kombuchas 275 ml;4-pack kombucha carrier (275 ml);Alimentos;131;131;85;Papelão microondulado onda E (1,5 mm)
+MD-1933;E0080;n=6;Porta 6 refrigerantes de vidro 290 ml;6-pack glass soda bottle carrier (290 ml);Alimentos;181;121;75;Papelão microondulado onda E (1,5 mm)
+MD-1934;E0080;n=6;Kit 6 potes de geleia artesanal;6-jar artisan jam carrier;Alimentos;223;149;60;Papelão microondulado onda E (1,5 mm)
+MD-1935;E0080;n=4;Kit 4 potes de geleia artesanal;4-jar artisan jam carrier;Alimentos;149;149;60;Papelão microondulado onda E (1,5 mm)
+MD-1936;E0080;n=4;Kit 4 velas aromáticas em copo;4-candle jar carrier;Formatos especiais;169;169;65;Papelão microondulado onda E (1,5 mm)
+MD-1937;E0080;n=6;Kit 6 molhos/pimentas artesanais 150 ml;6-pack hot sauce bottle carrier (150 ml);Alimentos;181;119;60;Papelão microondulado onda E (1,5 mm)
+MD-1938;E0080;n=4;Kit 4 vinhos/sucos de uva 375 ml;4-pack half bottle carrier (375 ml);Alimentos;145;145;95;Papelão microondulado onda E (1,5 mm)
+MD-1939;E0080;n=6;Porta 6 cafés gelados / chás em garrafa;6-pack iced coffee / tea bottle carrier;Alimentos;205;137;90;Papelão microondulado onda E (1,5 mm)
+MD-1940;E0080;n=4;Kit 4 latinhas 269 ml (cartão);4-pack slim can carrier 269 ml (board);Alimentos;118;118;55;Cartão duplex 400 g (0,6 mm)
+MD-1941;E0080;n=4;Kit 4 garrafinhas de iogurte/leite (cartão);4-pack yogurt drink bottle carrier (board);Alimentos;118;118;60;Cartão duplex 400 g (0,6 mm)
+MD-1942;E0080;n=6;Kit presente cervejeiro 6 long necks;Beer gift kit carrier (6 long necks);Alimentos;192;128;90;Papelão microondulado onda E (1,5 mm)
+MD-1943;E0038;fundo=123;Caixa com alça P fundo 1-2-3 (lembrancinha, sem cola);Gable box S, snap lock bottom (party favor, glueless);Formatos especiais;80;50;80;Cartão duplex 300 g
+MD-1944;E0038;fundo=123;Caixa com alça M fundo 1-2-3 (sem cola);Gable box M, snap lock bottom (glueless);Formatos especiais;120;70;110;Cartão triplex 350 g
+MD-1945;E0038;fundo=123;Caixa com alça G fundo 1-2-3 (produto leve);Gable box L, snap lock bottom (light products);Formatos especiais;180;90;150;Cartão triplex 350 g
+MD-1946;E0038;fundo=123;Caixa com alça para 1 cupcake (fundo 1-2-3);Snap lock gable box for 1 cupcake;Formatos especiais;80;80;90;Cartão duplex 300 g para alimentos
+MD-1947;E0038;fundo=123;Caixa com alça para 4 brigadeiros (fundo 1-2-3);Snap lock gable box for 4 truffles;Formatos especiais;100;60;70;Cartão duplex 300 g para alimentos
+MD-1948;E0038;fundo=123;Caixa com alça para 2 bem-casados (fundo 1-2-3);Snap lock gable box for 2 wedding cakes;Formatos especiais;110;60;60;Cartão duplex 300 g para alimentos
+MD-1949;E0038;fundo=123;Caixa com alça lembrancinha de maternidade (fundo 1-2-3);Snap lock gable box, baby shower favor;Formatos especiais;70;45;70;Cartão duplex 300 g
+MD-1950;E0038;fundo=123;Caixa com alça para sabonete artesanal (fundo 1-2-3);Snap lock gable box for handmade soap;Formatos especiais;100;60;90;Cartão triplex 350 g
+MD-1951;E0038;fundo=123;Caixa com alça para vela aromática (fundo 1-2-3);Snap lock gable box for scented candle;Formatos especiais;90;90;100;Cartão triplex 350 g
+MD-1952;E0038;fundo=123;Caixa com alça festa junina (pipoca/paçoca, fundo 1-2-3);Snap lock gable box, June festival treats;Formatos especiais;100;70;100;Cartão duplex 300 g para alimentos
+MD-1953;E0038;fundo=123;Caixa com alça para bijuterias (fundo 1-2-3);Snap lock gable box for jewelry;Formatos especiais;80;50;60;Cartão triplex 350 g
+MD-1954;E0038;fundo=123;Caixa com alça para cookies (fundo 1-2-3);Snap lock gable box for cookies;Formatos especiais;150;80;80;Cartão triplex 350 g
+MD-1955;E0038;fundo=encaixado, visor=retangular;Caixa com alça com visor M;Gable box with window M;Formatos especiais;120;70;110;Cartão triplex 350 g
+MD-1956;E0038;fundo=automatico, visor=retangular;Caixa com alça com visor G;Gable box with window L;Formatos especiais;180;90;150;Cartão triplex 350 g
+MD-1957;E0038;fundo=encaixado, visor=redondo;Caixa com alça com visor redondo P (lembrancinha);Gable box with round window S (party favor);Formatos especiais;80;50;80;Cartão duplex 300 g
+MD-1958;E0038;fundo=encaixado, visor=retangular;Caixa com alça com visor para 1 cupcake;Gable box with window for 1 cupcake;Formatos especiais;80;80;90;Cartão duplex 300 g para alimentos
+MD-1959;E0038;fundo=automatico, visor=retangular;Caixa com alça com visor para 2 cupcakes;Gable box with window for 2 cupcakes;Formatos especiais;160;80;90;Cartão duplex 300 g para alimentos
+MD-1960;E0038;fundo=automatico, visor=retangular;Caixa com alça com visor para cookies;Gable box with window for cookies;Formatos especiais;120;70;120;Cartão duplex 300 g para alimentos
+MD-1961;E0038;fundo=encaixado, visor=redondo;Caixa com alça com visor redondo para brigadeiros;Gable box with round window for brigadeiros;Formatos especiais;90;60;80;Cartão duplex 300 g para alimentos
+MD-1962;E0038;fundo=123, visor=retangular;Caixa com alça com visor para sabonete artesanal (fundo 1-2-3);Snap lock gable box with window for handmade soap;Formatos especiais;90;60;90;Cartão triplex 350 g
+MD-1963;E0038;fundo=automatico, visor=retangular;Caixa com alça com visor de Páscoa;Easter gable box with window;Formatos especiais;140;90;130;Cartão duplex 300 g para alimentos
+MD-1964;E0038;fundo=automatico, visor=retangular;Caixa com alça com visor de Natal;Christmas gable box with window;Formatos especiais;150;90;160;Cartão triplex 350 g
+MD-1965;E0038;fundo=encaixado, visor=redondo;Caixa com alça com visor redondo para pão de mel;Gable box with round window for honey cakes;Formatos especiais;80;60;80;Cartão duplex 300 g para alimentos
+MD-1966;E0038;fundo=automatico, visor=retangular;Caixa com alça com visor para brinquedo;Gable box with window for toys;Formatos especiais;150;80;150;Cartão triplex 350 g
+MD-1967;E0038;fundo=123, visor=redondo;Caixa com alça com visor redondo para vela aromática (fundo 1-2-3);Snap lock gable box with round window for scented candle;Formatos especiais;90;90;100;Cartão triplex 350 g
+MD-1968;E0038;fundo=automatico, visor=retangular;Caixa com alça com visor para frutas secas e castanhas;Gable box with window for nuts and dried fruit;Formatos especiais;120;70;130;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-1969;E0081;portas=24;Calendário do advento 24 portas para bombons;24-door advent calendar for bonbons;Formatos especiais;240;180;30;Cartão triplex 350 g
+MD-1970;E0081;portas=24;Calendário do advento 24 portas para chocolates (G);24-door advent calendar for chocolates (L);Formatos especiais;300;220;35;Cartão triplex 400 g
+MD-1971;E0081;portas=24;Calendário do advento 24 portas para trufas;24-door advent calendar for truffles;Formatos especiais;300;230;40;Cartão triplex 400 g
+MD-1972;E0081;portas=24;Calendário do advento 24 portas para biscoitos;24-door advent calendar for cookies;Formatos especiais;360;270;40;Cartão triplex 400 g
+MD-1973;E0081;portas=24;Calendário do advento 24 portas para cosméticos mini;24-door advent calendar for mini cosmetics;Formatos especiais;360;270;60;Cartão triplex 400 g
+MD-1974;E0081;portas=24;Calendário do advento 24 portas para chás em sachê;24-door advent calendar for tea bags;Formatos especiais;380;280;30;Cartão triplex 400 g
+MD-1975;E0081;portas=24;Calendário do advento 24 portas para brinquedos pequenos;24-door advent calendar for small toys;Formatos especiais;380;290;50;Cartão triplex 400 g
+MD-1976;E0081;portas=24;Calendário do advento 24 portas para bijuterias;24-door advent calendar for jewelry;Formatos especiais;260;200;30;Cartão triplex 400 g
+MD-1977;E0081;portas=24;Calendário do advento 24 portas retrato (em pé);24-door advent calendar portrait;Formatos especiais;190;260;30;Cartão triplex 350 g
+MD-1978;E0081;portas=24, cabecalho=nao;Calendário do advento 24 portas sem cabeçalho;24-door advent calendar without header;Formatos especiais;240;160;30;Cartão triplex 350 g
+MD-1979;E0081;portas=25;Calendário do advento 25 portas (até o Natal) para bombons;25-door advent calendar (to Christmas) for bonbons;Formatos especiais;230;260;30;Cartão triplex 350 g
+MD-1980;E0081;portas=25;Calendário do advento 25 portas para chocolates;25-door advent calendar for chocolates;Formatos especiais;270;300;35;Cartão triplex 400 g
+MD-1981;E0081;portas=25, cabecalho=nao;Calendário do advento 25 portas quadrado sem cabeçalho;25-door square advent calendar without header;Formatos especiais;250;250;35;Cartão triplex 350 g
+MD-1982;E0081;portas=12;Calendário 12 dias de Natal para doces;12 days of Christmas calendar for sweets;Formatos especiais;200;190;35;Cartão triplex 350 g
+MD-1983;E0081;portas=12;Calendário 12 dias para cosméticos;12-day calendar for cosmetics;Formatos especiais;260;240;60;Cartão triplex 400 g
+MD-1984;E0081;portas=12;Calendário 12 dias para cervejas mini/miniaturas;12-day calendar for miniatures;Formatos especiais;280;260;80;Cartão triplex 400 g
+MD-1985;E0081;portas=12;Calendário contagem regressiva 12 dias para aniversário;12-day birthday countdown box;Formatos especiais;200;190;30;Cartão triplex 350 g
+MD-1986;E0081;portas=12, cabecalho=nao;Calendário 12 portas sem cabeçalho para brigadeiros;12-door calendar for brigadeiros without header;Formatos especiais;180;140;30;Cartão triplex 350 g
+MD-1987;E0081;portas=6;Caixa 6 portas surpresa para doces;6-door surprise box for sweets;Formatos especiais;180;160;35;Cartão triplex 350 g
+MD-1988;E0081;portas=6;Caixa 6 portas contagem regressiva (festa, casamento);6-door countdown box (party, wedding);Formatos especiais;210;180;40;Cartão triplex 350 g
+MD-1989;E0081;portas=6, cabecalho=nao;Caixa 6 portas surpresa sem cabeçalho para cosméticos;6-door surprise box for cosmetics without header;Formatos especiais;200;140;50;Cartão triplex 350 g
+MD-1990;E0081;portas=6;Caixa 6 portas para macarons;6-door box for macarons;Formatos especiais;170;150;30;Cartão triplex 350 g
+MD-1991;E0082;padrão;Caixa para pôster enrolado A2 (tubo 60 mm);Box for rolled A2 poster (60 mm tube);Papelão ondulado;450;65;65;Papelão ondulado onda B 3 mm kraft
+MD-1992;E0082;padrão;Caixa para pôster enrolado A1;Box for rolled A1 poster;Papelão ondulado;620;75;75;Papelão ondulado onda B 3 mm kraft
+MD-1993;E0082;padrão;Caixa para pôster enrolado A0;Box for rolled A0 poster;Papelão ondulado;880;90;90;Papelão ondulado onda B 3 mm kraft
+MD-1994;E0082;padrão;Caixa para quadro panorâmico fino 20x60;Box for thin panoramic frame 20x60;Papelão ondulado;610;210;30;Micro-ondulado onda E 1,5 mm kraft
+MD-1995;E0082;padrão;Caixa para régua ou esquadro 30 cm;Box for 30 cm ruler or set square;Papelão ondulado;330;50;20;Micro-ondulado onda E 1,5 mm kraft
+MD-1996;E0082;padrão;Caixa para nível de bolha 60 cm;Box for 60 cm spirit level;Papelão ondulado;620;70;40;Micro-ondulado onda E 1,5 mm kraft
+MD-1997;E0082;padrão;Caixa para ferramenta longa (chave, alicate grande);Box for long tool;Papelão ondulado;360;110;50;Micro-ondulado onda E 1,5 mm kraft
+MD-1998;E0082;padrão;Caixa para facas de cozinha / faqueiro;Box for kitchen knives;Papelão ondulado;380;120;40;Micro-ondulado onda E 1,5 mm kraft
+MD-1999;E0082;padrão;Caixa para guarda-chuva compacto;Box for compact umbrella;Papelão ondulado;320;70;70;Papelão ondulado onda B 3 mm kraft
+MD-2000;E0082;padrão;Caixa para guarda-chuva longo;Box for long umbrella;Papelão ondulado;950;110;110;Papelão ondulado onda B 3 mm kraft
+MD-2001;E0082;padrão;Caixa para tripé de câmera;Box for camera tripod;Papelão ondulado;650;110;110;Papelão ondulado onda B 3 mm kraft
+MD-2002;E0082;padrão;Caixa para luminária de LED (barra);Box for LED bar light;Papelão ondulado;620;80;50;Micro-ondulado onda E 1,5 mm kraft
+MD-2003;E0082;padrão;Caixa para lâmpada tubular 60 cm;Box for 60 cm tube lamp;Papelão ondulado;630;60;60;Micro-ondulado onda E 1,5 mm kraft
+MD-2004;E0082;padrão;Caixa para perfil de alumínio 1 m;Box for 1 m aluminium profile;Papelão ondulado;1010;60;40;Papelão ondulado onda B 3 mm kraft
+MD-2005;E0082;padrão;Caixa para cortina rolô / persiana;Box for roller blind;Papelão ondulado;1250;90;90;Papelão ondulado onda C ou BC kraft
+MD-2006;E0082;padrão;Caixa para varal de chão dobrável;Box for folding clothes rack;Papelão ondulado;1100;200;80;Papelão ondulado onda B 3 mm kraft
+MD-2007;E0082;padrão;Caixa para tapete de ioga enrolado;Box for rolled yoga mat;Papelão ondulado;650;150;150;Papelão ondulado onda B 3 mm kraft
+MD-2008;E0082;padrão;Caixa para vara de pesca desmontada;Box for disassembled fishing rod;Papelão ondulado;800;90;60;Micro-ondulado onda E 1,5 mm kraft
+MD-2009;E0082;padrão;Caixa para teclado de computador;Box for computer keyboard;Papelão ondulado;460;160;40;Micro-ondulado onda E 1,5 mm kraft
+MD-2010;E0082;padrão;Caixa para incenso / varetas aromáticas;Box for incense sticks;Papelão ondulado;300;60;30;Micro-ondulado onda E 1,5 mm kraft
+MD-2011;E0082;padrão;Caixa para kit de pincéis de pintura;Box for paintbrush kit;Papelão ondulado;340;100;30;Micro-ondulado onda E 1,5 mm kraft
+MD-2012;E0082;padrão;Caixa para espeto de churrasco (kit);Box for barbecue skewer kit;Papelão ondulado;650;120;40;Micro-ondulado onda E 1,5 mm kraft
+MD-2013;E0082;fecho=cola;Caixa tubo colada para pôster A1 (carrega pela ponta);Pre-glued tube box for A1 poster (end loading);Papelão ondulado;620;75;75;Papelão ondulado onda B 3 mm kraft
+MD-2014;E0082;fecho=cola;Caixa tubo colada para garrafa térmica longa;Pre-glued tube box for tall thermos;Papelão ondulado;360;90;90;Papelão ondulado onda B 3 mm kraft
+MD-2015;E0082;fecho=cola;Caixa tubo colada para perfume roll-on / caneta premium;Pre-glued tube box for premium pen;Papelão ondulado;180;40;30;Micro-ondulado onda E 1,5 mm kraft
+MD-2016;E0083;furo=euro;Cabeçalho para saquinho de biscoitos;Header card for cookie bag;Sacolas;100;0;45;Cartão supremo 300 g
+MD-2017;E0083;furo=euro;Cabeçalho para saquinho de balas;Header card for candy bag;Sacolas;80;0;40;Cartão supremo 300 g
+MD-2018;E0083;furo=euro;Cabeçalho para saquinho de pão de mel;Header card for honey cake bag;Sacolas;120;0;45;Cartão kraft 300 g
+MD-2019;E0083;furo=euro;Cabeçalho para saquinho de bijuteria (brinco);Header card for earring bag;Sacolas;70;0;40;Cartão couchê fosco 300 g
+MD-2020;E0083;furo=euro;Cabeçalho para saquinho de meias;Header card for socks bag;Sacolas;100;0;55;Cartão supremo 300 g
+MD-2021;E0083;furo=euro;Cabeçalho para saquinho de sementes;Header card for seed bag;Sacolas;90;0;40;Cartão kraft 250 g
+MD-2022;E0083;furo=euro;Cabeçalho para acessório de celular (película, cabo);Header card for phone accessory bag;Sacolas;100;0;50;Cartão couchê fosco 300 g
+MD-2023;E0083;furo=euro;Cabeçalho para saquinho de chá / café moído;Header card for tea or ground coffee bag;Sacolas;120;0;50;Cartão kraft 300 g
+MD-2024;E0083;furo=euro;Cabeçalho para saquinho de petiscos pet;Header card for pet treats bag;Sacolas;150;0;55;Cartão supremo 350 g
+MD-2025;E0083;furo=euro;Cabeçalho para saquinho de castanhas / granola;Header card for nuts / granola bag;Sacolas;140;0;50;Cartão kraft 300 g
+MD-2026;E0083;furo=euro;Cabeçalho para saquinho de lembrancinha de festa;Header card for party favor bag;Sacolas;100;0;45;Cartão couchê fosco 300 g
+MD-2027;E0083;furo=euro;Cabeçalho para saquinho de botões / aviamentos;Header card for buttons / notions bag;Sacolas;80;0;40;Cartão supremo 250 g
+MD-2028;E0083;furo=redondo;Cabeçalho pequeno para saquinho de brinco (furo redondo);Small earring bag header card (round hole);Sacolas;55;0;35;Cartão couchê fosco 300 g
+MD-2029;E0083;furo=redondo;Cabeçalho para saquinho de balas (furo redondo);Candy bag header card (round hole);Sacolas;80;0;35;Cartão supremo 300 g
+MD-2030;E0083;furo=redondo;Cabeçalho para saquinho de chocolate (furo redondo);Chocolate bag header card (round hole);Sacolas;100;0;40;Cartão supremo 300 g
+MD-2031;E0083;furo=redondo;Cabeçalho para saquinho de cookies artesanais (furo redondo);Handmade cookies bag header card (round hole);Sacolas;120;0;45;Cartão kraft 300 g
+MD-2032;E0083;furo=nao;Cabeçalho sem furo para saquinho de presente;Gift bag header card (no hole);Sacolas;100;0;40;Cartão couchê fosco 300 g
+MD-2033;E0083;furo=nao;Cabeçalho sem furo para saquinho de bem-casado / doces;Sweets bag header card (no hole);Sacolas;80;0;30;Cartão perolado 250 g
+MD-2034;E0083;furo=euro;Cabeçalho com fole para saquinho com zíper;Gusseted header card for zipper bag;Sacolas;120;5;50;Cartão supremo 350 g
+MD-2035;E0083;furo=euro;Cabeçalho com fole para pacote de café 250 g;Gusseted header card for 250 g coffee pack;Sacolas;110;15;50;Cartão kraft 350 g
+MD-2036;E0083;furo=euro;Cabeçalho com fole para saquinho de brinquedo;Gusseted header card for toy bag;Sacolas;160;15;55;Cartão supremo 350 g
+MD-2037;E0083;furo=euro;Cabeçalho com fole para kit de parafusos / ferragens;Gusseted header card for hardware kit bag;Sacolas;120;10;50;Cartão duplex 350 g
+MD-2038;E0083;furo=euro;Cabeçalho com fole para saquinho de granola 500 g;Gusseted header card for 500 g granola bag;Sacolas;160;25;60;Cartão kraft 350 g
+MD-2039;E0083;furo=euro, cantos=retos;Cabeçalho de cantos retos para saquinho (corte comum);Square corner bag header card (common-line cut);Sacolas;100;0;45;Cartão supremo 300 g

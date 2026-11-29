@@ -18,8 +18,10 @@ def build(C, L, A, t=1.5, dedo='sim', fecho='lingueta'):
     assert L >= 2 * A * 0.45, 'caixa muito alta para a largura (as orelhas nao cabem): use L >= 0,9 A'
     assert fecho in ('lingueta', 'fita'), 'fecho = lingueta ou fita'
     fita = fecho == 'fita'
+    aviso_dedo = False
     if fita:
         assert L >= 90, 'fecho=fita pede L >= 90 mm (fita de abrir + abas laterais da tampa)'
+        aviso_dedo = (dedo != 'nao')
         dedo = 'nao'      # a fita de abrir substitui o recorte de dedo (lingueta colada, nao se puxa pela frente)
     nm_pt = 'Caixa correio e-commerce (fita adesiva + fita de abrir)' if fita else 'Caixa correio (mailer, tampa com lingueta)'
     nm_en = 'E-commerce mailer box (peel-and-seal + tear strip)' if fita else 'Mailer box (roll end tuck front)'
@@ -40,6 +42,8 @@ def build(C, L, A, t=1.5, dedo='sim', fecho='lingueta'):
                   (By + Hv, By + Hv + i['Ty'], '%g' % i['Ty']), (By + Hv + i['Ty'] + i['wL'], By + Hv + i['Ty'] + i['wL'] + i['Hf'], '%g' % i['Hf'])]
     pc.checks.append(('tampa cobre o fundo (Ty = By + t/2)', i['Ty'], By + 0.5 * t, 0.01))
     if fita: _fita(pc, i, t, st)
+    if aviso_dedo:   # (29/11 15h17, pedido do site) nao ignorar em silencio: avisar que o furo de dedo foi desligado
+        st.params['avisos'] = ['Furo de dedo desligado: com fecho = fita a lingueta fica colada e a caixa abre pela fita de abrir (dedo so com fecho = lingueta).']
     st.pieces.append(pc)
     return st
 

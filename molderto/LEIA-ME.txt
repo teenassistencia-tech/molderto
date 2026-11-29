@@ -11,9 +11,9 @@ CONTAS E DOMINIOS (sem senhas aqui, nunca)
   Conta Zoho cadastrada com teenassistencia@gmail.com (organizacao "Molderto"). Envia e recebe como contato@.
   Webmail: mail.zoho.com | Admin: mailadmin.zoho.com
   DNS na Cloudflare: MX mx/mx2/mx3.zoho.com, SPF zohomail.com, DKIM seletor zmail (verificado).
-  (O outro Zoho e OUTRA conta - nunca misturar.)
+  (O Zoho da SOS Abrigos e OUTRA conta - nunca misturar.)
   NAVEGADORES: Zoho do MOLDERTO = navegador do app do Claude (painel lateral).
-               o outro Zoho = Chrome. Assim os dois ficam logados ao mesmo tempo.
+               Zoho da SOS = Chrome. Assim os dois ficam logados ao mesmo tempo.
 
 BANCA (4 agentes que revisam cada faca e cada layout do site)
 - Vinco, Corte, Arte e o INVESTIGADOR DO PACDORA (pedido do Paulo, 25/11).
@@ -367,3 +367,9 @@ REGRAS DO NEGOCIO - PRECOS (atualizado 27/11, aprovados pelo Paulo 27/11 09h00; 
   o ombro nao prende em nada -> deixar o vinco inteiro desse lado. Nunca encurtar um vinco que termina num arco concavo tangente (raiz R1): o corte vira chifre < t; com ombro, canto convexo R0,5-1 e corte reto unico.
 - (29/11 04h17) Visor em parede que recebe lingueta(s): margem Tk + 6 do lado de cada lingueta; se a faixa fora da janela < 20 mm a logo principal vai para a tampa (visor_prisma ja faz). E0032 ganhou visor na Lateral direita.
 - (29/11 05h17) Dobra de 180 graus (aba que volta por dentro da parede): furo espelho = espelho pelo vinco DESLOCADO +t (a dobra gasta ~t), sem folga na borda de carga e folga max(1,5; t/2) nos outros lados; aba que encosta por dentro da parede tira 2t da medida interna (compensar no vinco a vinco); JSON com dobra.angulo = 180.
+
+- (29/11 16h17) E0082 caixa envoltorio 5 paineis (five panel folder, FEFCO 04 tipo 0409/0410) APROVADA (banca 4/4). 82 estruturas, 2015 modelos (MD-1991 a MD-2015).
+  Licoes: painel com dobra nas 2 pontas (Frente entre Fundo e Tampa) = interno + 2t + 1 (igual ao Fundo); painel com 1 dobra e borda livre sob a Tampa = Frente - t; parede de ponta t/2 abaixo da face interna da Tampa;
+  o teste 3D (espessura zero) mostra esse desconto como "erro = t": conferir alturas a mao. Faixa so-cor visivel (lateral coberta por aba) precisa de 'visivel' + barra_sangria (senao a sangria da vizinha pinta a faixa).
+  Fundo reto nas fendas de aba de po (R1 so como opcao da faca de aco: raio no ponto vinco/fenda cria corte no prolongamento do vinco). Cover retangular nas abas de cabeceira p/ o teste 3D (chanfros t+1 nas quinas).
+- (29/11 17h17) E0083 cabecalho (header card): dobra de 180 graus em cartao >= 0,35 mm = vinco duplo 2t (painel estreito so cor); furo de 2 folhas espelhado no eixo da dobra (meio da lombada/topo); faixa de grampo 12 mm evitar_texto; check de medida sempre com o valor REAL (nunca min(x, limite)).

@@ -1,6 +1,10 @@
 # MOLDERTO – trabalho do fim de semana (28–30/11/2026)
 
-FONTE ATUAL (29/11 12h35): `site\_fonte_site_v16.zip` (VERSAO 2026-11-29v16, 79 estruturas / 1920 modelos) + imagens = as mesmas da v15 + `mockups_v16_delta.zip` por último (E0008/E0077/E0078 + MD-1885…1920). PRÉVIA NO AR = v15 (v16 ainda NÃO publicada).
+FONTE ATUAL (29/11 17h35): `site\_fonte_site_v20.zip` + `site\_fonte_site_v20_en_es.zip` (descompactar OS DOIS) – VERSAO 2026-11-29v20, 82 estruturas / 2015 modelos + imagens = as mesmas da v19 + `mockups_v20_delta.zip` por último (E0082 + MD-1991…2015). PRÉVIA NO AR = v20 (publicada 29/11 18h35).
+(antigo, 29/11 16h30): `site\_fonte_site_v19.zip` + `site\_fonte_site_v19_en_es.zip` (descompactar OS DOIS) – VERSAO 2026-11-29v19, 81 estruturas / 1990 modelos + imagens = as mesmas da v18 + `mockups_v19_delta.zip` por último (E0081 + MD-1969…1990). PRÉVIA NO AR = v17 (v18/v19 NÃO publicadas).
+(antigo, 29/11 15h40): `site\_fonte_site_v18.zip` + `site\_fonte_site_v18_en_es.zip` (descompactar OS DOIS) – VERSAO 2026-11-29v18, 80 estruturas / 1968 modelos + imagens = as mesmas da v17 + `mockups_v18_delta.zip` por último (E0038 + MD-1943…1968). PRÉVIA NO AR = v17 (v18 NÃO publicada).
+(antigo, 29/11 13h30): `site\_fonte_site_v17.zip` + `site\_fonte_site_v17_en_es.zip` (descompactar OS DOIS na raiz; pastas en/ e es/ foram para o 2º zip porque o arquivo único passava de 25 MB) – VERSAO 2026-11-29v17, 80 estruturas / 1942 modelos + imagens = as mesmas da v16 + `mockups_v17_delta.zip` por último (E0080 + MD-1921…1942). PRÉVIA NO AR = v17 (publicada 29/11 14h35).
+(antigo: v16 = `_fonte_site_v16.zip` + imagens da v15 + `mockups_v16_delta.zip`)
 (antigo: v15 = `_fonte_site_v15.zip` + imagens da v14 + `mockups_v15_delta.zip` – publicada 29/11 11h25)
 (antigo: v14 = `site\_fonte_site_v14.zip` (código, VERSAO 2026-11-28v14, 70 estruturas / 1629 modelos) + imagens = `mockups_v5_cards.zip` + `mockups_v5_g0.zip` + `mockups_v5_g1.zip` + deltas NESTA ORDEM: v6, v7, v8, v9, v10, v11, v13, `mockups_v14_delta.zip` (E0070 + E0007 + MD-1590…1629). ATENÇÃO: os zips de mockups já têm a pasta `mockups/` dentro → descompactar na RAIZ do site. PRÉVIA NO AR = v14 (publicada 28/11 22h19).)
 (antigo: v13 = `_fonte_site_v13.zip` + mockups_v5_* + deltas v6…v11, v13)
@@ -30,6 +34,8 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
 - CATALOGO.csv E0075/E0076: variações separadas por ESPAÇO ("fecho=fita lingueta", "frente=40 30 50 60") em vez de '|' – o build_catalog do site agora aceita, mas o padrão é '|'.
 - E0020: `fenda=nota` no tamanho do meio (C=80) dá erro "pede C >= 90" (regra real; o site já mostra o erro por campo).
 
+- E0081 (obs.): `portas=25` no tamanho P do site (220×170×30) dá erro "compartimento menor que 30 mm" (regra real; o site mostra o erro). Talvez um P maior para 25 portas.
+- E0082 (obs.): o 3º tamanho padrão (1000×150×100) traz t=3 dentro do SIZES; o site só usa o tamanho do meio, ok. Modelos com A > 60 ou C > 800 PRECISAM de onda B (t ≥ 3): o MODELOS.csv não tem coluna de espessura – o site agora tira o t do texto do material ("onda B"→3, "onda C"→4, "onda E"→1,5) só para a E0082. Se houver outras estruturas com essa regra, vale uma coluna `t` no MODELOS.csv.
 - E0008 (obs.): `fecho=fita` força `dedo=nao` dentro do gerador sem avisar; no site o campo "Furo de dedo" continua aparecendo com "sim" e é ignorado. Talvez o gerador devesse dar erro claro, ou o CATALOGO dizer "dedo (só com lingueta)". Só observação.
 
 ## Rodada 1 – sáb 28/11 09h08–09h50
@@ -211,3 +217,65 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
 - Itens 1–3 nas novas (folha dos 39 mockups + 4 grandes): cestinhas com alça travada (fenda/lingueta visíveis no topo da alça), displays de mesa abertos/fechados de pé, caixas e-commerce montadas e fechadas, texto de pé, marcas inventadas. A fita de abrir é picote (não tira papel) → não aparece como furo (correto).
 - Nada a corrigir além da inclusão. Gravados no PC: `_fonte_site_v16.zip` + `mockups_v16_delta.zip`.
 - PRÓXIMO: REPUBLICAR PRÉVIA v16 (fonte v16 + mockups v5 cards/g0/g1 + deltas v6…v11, v13, v14, v15, v16) na próxima rodada; conferir no Chrome MD-1911 (fita) e MD-1900 (alça trava). Depois item 3 olho fino (zoom nas 10 complexas), itens 5/6/7. Repetir item 4 se a biblioteca mudar de novo.
+
+## Rodada 17 – dom 29/11 13h16–13h35
+- Contêiner novo (fonte v16 + ferramentas + Pyodide 0.27.7).
+- ITEM 4 FEITO: E0080 porta-garrafas com alça central (basket carrier; KIT DE 4 PEÇAS: bandeja + alça de parede dupla + 1–2 divisórias; n=auto|4|6, alca=auto|mm) + 22 modelos (MD-1921…1942) → 80 estruturas / 1942 modelos. molderto.py novo do PC (peca_alvo, posicao_pecas, vinco_largo, sangria_entra) e E0080 copiados p/ py/.
+- PROBLEMA EVITADO/CORRIGIDO: estrutura de várias peças apareceria como 4 peças soltas. web.py: função nova `_pos_pecas` (lê o `posicao_pecas` do JSON e leva alça e divisórias para dentro da bandeja; lâmina de trás t atrás da da frente) – usada no 3D da página (_vit) E na foto (mockup_dados importa do web). ajuste E0080 `up: [0,0,-1]`. Conferido nos 4 ângulos de n=auto/4/6: bandeja de pé, alça no meio com furo de mão FURADO (vê-se através), divisórias formando as células (vista de cima), texto de pé dos 2 lados da alça. Pyodide: posições corretas no v3d.
+- arte.js: tema 'cerveja' agora pega lata/latão/latinha; 'bebida' pega kombucha/refrigerante/iogurte (antes os porta-latas saíam com marcas de hambúrguer). Só afeta artes novas (artes.json mantém as antigas).
+- Rótulos pt/en/es: "Unidades (garrafas/latas)", "4 unidades", "6 unidades", "A (altura da parede)", nota da alça. Nomes es da estrutura e dos 22 modelos. eref3d.json com E0080; artes.json só com os 23 novos.
+- Testes: regressão CPython 2070 combinações biblioteca velha × nova = 0 diferenças (38 “diferentes” eram colisão das 2 rodadas em paralelo; refeitas em sequência = iguais). Pyodide (Node): E0080 7/7, MD-192x/193x/194x 23/23. Página local (Playwright, com three local): MD-1921, MD-1940, E0080, es MD-1923, en MD-1928 geram, 3D montado na página, baixam SVG+PDF, sem erro de JS (só 404 de fotos ausentes no teste).
+- Folha dos 23 mockups: todos montados, de pé, marcas inventadas, temas de bebida/cerveja/doce/café coerentes.
+- Obs. p/ Fable: na E0080 o texto de uma das paredes laterais sai pequeno/na vertical (faixa estreita); o select "Altura da alça" corta o texto da nota em 1280 px (igual E0077).
+- Gravados no PC: `_fonte_site_v17.zip`, `_fonte_site_v17_en_es.zip`, `mockups_v17_delta.zip`.
+- PRÓXIMO (14h15): REPUBLICAR PRÉVIA v17 (fonte v17 + v17_en_es + mockups v5 cards/g0/g1 + deltas v6…v11, v13, v14, v15, v16, v17); conferir no Chrome MD-1921 (porta-garrafas montado) e MD-1911 (fita). Depois item 3 olho fino (zoom nas 10 complexas), itens 5/6/7. Repetir item 4 se a biblioteca mudar (fila do investigador: E0081 basket carrier peça única).
+
+## Rodada 18 – dom 29/11 14h15–14h40
+- Contêiner novo. Montado o site v17 (fonte v17 + v17_en_es + mockups v5 cards/g0/g1 + deltas v6…v11, v13–v17): 80 estruturas / 1942 modelos, todos com foto.
+- PRÉVIA REPUBLICADA v17 (Preview "previa", 10458 arquivos, zip 103,5 MB em 15 partes de 7 MB, SHA-256 7ba973ea…769db2df conferido no navegador; só 'change'; aviso falso de 25 MiB de novo, subiu 10458/10458).
+- Conferido no Chrome: previa…/modelo?id=MD-1921 → v17, porta-garrafas montado com alça e furo de mão, de pé; MD-1911 → caixa e-commerce fechada, opção "Fita adesiva + fita de abrir". Produção segue "Em breve" (conferido). Aba fechada.
+- BIBLIOTECA MUDOU depois da v17: E0038_caixa_gable_alca.py (13h26) ganhou variação `fundo=123` (1-2-3 / snap lock, sem cola; C ≤ 200, L ≤ 1,6 C; Hh +1t; importa H1, SH de molderto_pecas). py/ do site ainda tem a versão antiga. molderto.py igual ao da v17.
+- Nada corrigido nesta rodada (só publicação).
+- PRÓXIMO (15h15): ITEM 4 com E0038 fundo=123 (conferir se molderto_pecas.py do PC mudou / tem H1 e SH; CATALOGO.csv e MODELOS.csv na raiz do Molderto – ver variação e modelos novos; rótulo "1-2-3 (sem cola)" pt/en/es; regressão; 3D do fundo 1-2-3 fechado) → fonte v18. Depois item 3 olho fino (10 complexas), itens 5/6/7.
+
+## Rodada 19 – dom 29/11 15h16–15h40
+- Contêiner novo (fonte v17 + v17_en_es + ferramentas). Biblioteca: E0038 mudou de novo (14h47): fundo=encaixado|automatico|123 E visor=nao|retangular|redondo (janela na Frente, logo na faixa de baixo). molderto.py e molderto_pecas.py iguais aos do site (H1/SH já existem). Sem E0081.
+- ITEM 4 FEITO: E0038 novo em py/; catálogo 80 estruturas / 1968 modelos (+26: MD-1943…1954 fundo 1-2-3; MD-1955…1968 com visor, 2 com 1-2-3+visor). Rótulo próprio E0038 '123' = "1-2-3 (sem cola)" (pt/en/es; o genérico "Fundo 1-2-3" segue nas outras). Nomes es dos 26 modelos. artes.json só com os 26 novos; MD-1952 (festa junina pipoca/paçoca) saía com marca de hambúrguer → trocado p/ tema festa. vitrine_cards + build_pages + build_i18n; VERSAO 2026-11-29v18.
+- Testes CPython (web.gerar com testes): E0038 3 tamanhos × 3 fundos × 3 visores = 27/27 ok (testes da faca ok, v3d ok); 26/26 modelos ok. Pyodide/página NÃO testados nesta rodada (E0038 só usa molderto_pecas, já carregado no worker; sem DEPS novas) → conferir na prévia v18.
+- Itens 1–3 nas novas: folha dos 27 mockups + 4 ângulos de fundo=123 e visor=redondo: de pé, alça em cima com furo de mão furado, visor retangular/redondo FURADO (vê-se o interior), logo abaixo da janela, fundo 1-2-3 fechado na vista de baixo, marcas inventadas.
+- Gravados no PC: `_fonte_site_v18.zip`, `_fonte_site_v18_en_es.zip`, `mockups_v18_delta.zip`.
+- PRÓXIMO (16h15): REPUBLICAR PRÉVIA v18 (fonte v18 + v18_en_es + mockups v5 cards/g0/g1 + deltas v6…v11, v13–v18); conferir no Chrome MD-1962 (1-2-3 + visor) e MD-1957 (visor redondo), E0038 trocando fundo/visor. Depois item 3 olho fino (10 complexas), itens 5/6/7. Repetir item 4 se a biblioteca mudar.
+
+## Rodada 20 – dom 29/11 16h16–16h30
+- Contêiner novo (fonte v18 + v18_en_es + ferramentas). Biblioteca mudou (15h56): E0081 NOVA (calendário do advento, kit tampa + fundo + 2 tiras de grade; portas=24|25|12|6, cabecalho, tampa) + 22 modelos (MD-1969…1990); molderto.py (só acréscimo: area_segura_ilhas); E0008 (aviso quando dedo=sim com fecho=fita).
+- Prévia v18 NÃO foi publicada nesta rodada (a biblioteca mudou antes: juntei com a v19).
+- ITEM 4 FEITO: py/ sincronizado; catálogo 81 estruturas / 1990 modelos; worker DEPS E0081 → E0048 + E0025; rótulos pt/en/es E0081 ("Portas", "24 portas"…, "Cabeçalho para logo", "Altura da tampa" Automática (meia altura)/Total); nomes es da estrutura e dos 22 modelos; E0008: o campo "Furo de dedo" some quando fecho = fita (o gerador desliga o dedo; antes o campo ficava com "sim" e era ignorado).
+- 3D/foto E0081: ajuste novo (tampa vestindo o fundo, tiras da grade escondidas dentro, `riscos` = portinhas picotadas + meia-lua desenhadas no topo – corte aberto não fura). eref3d.json com E0081. arte.js: 'advento' → tema natal (antes 4 saíam 'geral'); artes.json só com os 23 novos.
+- Testes CPython (web.gerar com testes): E0081 3 tamanhos × 4 portas × 2 cabeçalhos × 3 tampas + 22 modelos + E0008 fecho×dedo = 95 ok, 3 erros = 25 portas no P (regra real, anotado p/ estruturas). Regressão biblioteca v18 × nova (todas as estruturas × 3 tamanhos, 239 SVG): 0 diferenças (E0077 apareceu 1×: colisão das rodadas em paralelo, refeita = igual).
+- Itens 1–3 nas novas (folha dos 23 mockups + grande MD-1969): caixa deitada como calendário, tampa sobre o fundo, portinhas desenhadas no topo, cabeçalho atrás com nome legível pela frente, sem cabeçalho = logo na parede da frente; marcas inventadas.
+- Pyodide/página NÃO testados (sem Pyodide local nesta rodada) → conferir na prévia v19 (MD-1969, MD-1978 sem cabeçalho, E0081 trocando portas; E0008 com fecho=fita escondendo o dedo).
+- Obs. p/ Fable: portinhas sem número desenhado na foto (os números estão em parametros.portas – melhoria futura); em fundo escuro as linhas das portas ficam discretas.
+- Gravados no PC: `_fonte_site_v19.zip`, `_fonte_site_v19_en_es.zip`, `mockups_v19_delta.zip`.
+- PRÓXIMO (17h15): REPUBLICAR PRÉVIA v19 (fonte v19 + v19_en_es + mockups v5 cards/g0/g1 + deltas v6…v11, v13–v19); conferir no Chrome MD-1969, MD-1978, E0081 (trocar portas/cabeçalho), MD-1962 (gable 1-2-3 + visor), MD-1911 (fita sem campo de dedo). Depois item 3 olho fino (10 complexas), itens 5/6/7. Repetir item 4 se a biblioteca mudar.
+
+## Rodada 21 – dom 29/11 17h15–17h40
+- Contêiner novo (fonte v19 + v19_en_es + ferramentas + Pyodide 0.27.7 local). Biblioteca mudou (~16h55): E0082 NOVA (envoltório 5 painéis / five panel folder, FEFCO 0409/0410; fecho=fita|cola) + 25 modelos (MD-1991…2015) + molderto.py (só acréscimo: barra_sangria nas faixas só-cor).
+- Prévia v19 NÃO publicada (a biblioteca mudou de novo: juntei na v20).
+- ITEM 4 FEITO: py/ sincronizado; catálogo 82 estruturas / 2015 modelos; sem DEPS novas; rótulos pt/en/es "Fecha com fita adesiva" / "Tubo colado (abre pelas pontas)", A = "A (altura interna)"; nomes es da estrutura e dos 25 modelos; artes.json só com os 26 novos; vitrine_cards + build_pages + build_i18n; VERSAO 2026-11-29v20.
+- PROBLEMAS ACHADOS E CORRIGIDOS (site; faca NÃO mexida):
+  (1) 12 dos 25 modelos (A > 60 ou C > 800) dariam ERRO na página ("A > 60 mm pede onda B"), porque a página abre com t = 1,5. build_catalog grava `t` no modelo a partir do material (só E0082); modelo.js usa mod.t como espessura inicial; mockup_dados passa o t. Agora 25/25 geram.
+  (2) Caixa aparecia EM PÉ/de lado (tampa virada para a frente; panorâmico 20x60 em pé como painel; texto do topo de ponta-cabeça) → ajuste E0082 `up: 'n'` (deitada sobre o Fundo, tampa com logo em cima, frente de pé). eref3d.json com E0082; copia_site.sh rodado.
+- Testes: CPython web.gerar 31/31 (3 tamanhos × 2 fechos + 25 modelos, teste_ok em todos). Pyodide (Node): MD-1991…2015 25/25, E0082 4/5 (a falha = teste não passa o t do 3º tamanho; o site não usa esse tamanho). Página local (Playwright, three local): MD-1991, MD-1994, MD-2013, e=E0082, es MD-2005, en MD-2014 geram e baixam SVG+PDF; 3D da página deitado/montado em 1280 e 390, sem erro de JS.
+- Itens 1–3 nas novas: faca sem cortes fechados (nada a furar); 4 ângulos fita/cola: fechada, sem buraco, fundo fechado visto de baixo; chk_orient ok; folha dos 26 mockups: todas deitadas, tampa em cima, texto de pé, marcas inventadas.
+- Ferramenta: teste_pyodide_node.js passa o t do modelo.
+- Gravados no PC: `_fonte_site_v20.zip`, `_fonte_site_v20_en_es.zip`, `mockups_v20_delta.zip`.
+- PRÓXIMO (18h15): REPUBLICAR PRÉVIA v20 (fonte v20 + v20_en_es + mockups v5 cards/g0/g1 + deltas v6…v11, v13–v20) – PRIORIDADE (prévia no ar é a v17, três versões atrás); conferir no Chrome MD-1994 (deitada), MD-1991 (t=3, gera), MD-1969 (advento), MD-1962 (gable 1-2-3 + visor), MD-1911 (fita sem campo de dedo). Se a biblioteca mudar de novo, PUBLICAR A v20 MESMO ASSIM e incluir a nova depois. Depois item 3 olho fino, itens 5/6/7.
+
+## Rodada 22 – dom 29/11 18h15–18h40
+- Contêiner novo. Montado o site v20 (fonte v20 + v20_en_es + mockups v5 cards/g0/g1 + deltas v6…v11, v13–v20): 82 estruturas / 2015 modelos, todos com foto (0 faltando).
+- PRÉVIA REPUBLICADA v20 (Preview "previa", 10837 arquivos, zip 106,9 MB em 16 partes de 7 MB, SHA-256 45f33954…14149bbc conferido no navegador; só 'change'; aviso falso de 25 MiB de novo, subiu 10837/10837; Success).
+- Conferido no Chrome: previa…/modelo?id=MD-1994 → VERSAO 2026-11-29v20, panorâmico DEITADO, tampa com logo em cima; MD-1991 → t=3 já na página, gera, tubo deitado; MD-1969 → advento gera, deitado, cabeçalho atrás. Produção segue "Em breve" (conferido). Aba fechada.
+- Obs. p/ Fable: no 3D da página do MD-1969 (estampa xadrez escura) as portinhas quase não aparecem (já anotado na rodada 20).
+- BIBLIOTECA MUDOU: E0083_cabecalho_saquinho.py NOVA (17h28). molderto.py igual ao das 16h55 (v20).
+- Nada corrigido nesta rodada (só publicação).
+- PRÓXIMO (19h15): ITEM 4 com E0083 (conferir CATALOGO.csv/MODELOS.csv do PC: aprovada? variações, modelos novos; rótulos pt/en/es; DEPS; 3D/ajuste – cabeçalho de saquinho é peça plana dobrada, conferir posição de uso; mockups) → fonte v21. Depois item 3 olho fino (10 complexas), itens 5/6/7. Publicar v21 às 22h15.

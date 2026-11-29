@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-11-29 12:40",
+ "atualizado": "2026-11-29 18:39",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 20184,
-   "mtimeMs": 1795962655186
+   "tamanho": 21950,
+   "mtimeMs": 1795984116299
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 49836,
-   "mtimeMs": 1795962656456
+   "tamanho": 65684,
+   "mtimeMs": 1795984124489
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -18,13 +18,13 @@
   },
   "molderto/LEIA-ME.txt": {
    "origem": "Molderto/LEIA-ME.txt",
-   "tamanho": 48776,
-   "mtimeMs": 1795940920200
+   "tamanho": 49894,
+   "mtimeMs": 1795984124818
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 294126,
-   "mtimeMs": 1795962656155
+   "tamanho": 312940,
+   "mtimeMs": 1795984125140
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -68,8 +68,8 @@
   },
   "molderto/estruturas/E0008_caixa_correio.py": {
    "origem": "Molderto/estruturas/E0008_caixa_correio.py",
-   "tamanho": 11271,
-   "mtimeMs": 1795962657123
+   "tamanho": 11613,
+   "mtimeMs": 1795977376091
   },
   "molderto/estruturas/E0009_bandeja_parede_dupla.py": {
    "origem": "Molderto/estruturas/E0009_bandeja_parede_dupla.py",
@@ -218,8 +218,8 @@
   },
   "molderto/estruturas/E0038_caixa_gable_alca.py": {
    "origem": "Molderto/estruturas/E0038_caixa_gable_alca.py",
-   "tamanho": 14979,
-   "mtimeMs": 1795869429380
+   "tamanho": 22382,
+   "mtimeMs": 1795973234505
   },
   "molderto/estruturas/E0039_bandeja_inclinada.py": {
    "origem": "Molderto/estruturas/E0039_bandeja_inclinada.py",
@@ -426,10 +426,30 @@
    "tamanho": 16382,
    "mtimeMs": 1795955685823
   },
+  "molderto/estruturas/E0080_porta_garrafas_alca.py": {
+   "origem": "Molderto/estruturas/E0080_porta_garrafas_alca.py",
+   "tamanho": 16221,
+   "mtimeMs": 1795966662349
+  },
+  "molderto/estruturas/E0081_calendario_advento.py": {
+   "origem": "Molderto/estruturas/E0081_calendario_advento.py",
+   "tamanho": 16762,
+   "mtimeMs": 1795977376434
+  },
+  "molderto/estruturas/E0082_envoltorio_5_paineis.py": {
+   "origem": "Molderto/estruturas/E0082_envoltorio_5_paineis.py",
+   "tamanho": 14567,
+   "mtimeMs": 1795980923467
+  },
+  "molderto/estruturas/E0083_cabecalho_saquinho.py": {
+   "origem": "Molderto/estruturas/E0083_cabecalho_saquinho.py",
+   "tamanho": 8441,
+   "mtimeMs": 1795984116575
+  },
   "molderto/estruturas/molderto.py": {
    "origem": "Molderto/estruturas/molderto.py",
-   "tamanho": 59842,
-   "mtimeMs": 1795962656825
+   "tamanho": 61499,
+   "mtimeMs": 1795980923775
   },
   "molderto/estruturas/molderto_inclinada.py": {
    "origem": "Molderto/estruturas/molderto_inclinada.py",
@@ -763,8 +783,8 @@
   },
   "molderto/revisoes/E0038_caixa_gable_alca_revisao.md": {
    "origem": "Molderto/revisoes/E0038_caixa_gable_alca_revisao.md",
-   "tamanho": 1683,
-   "mtimeMs": 1795739391958
+   "tamanho": 6131,
+   "mtimeMs": 1795973250519
   },
   "molderto/revisoes/E0039_bandeja_inclinada_revisao.md": {
    "origem": "Molderto/revisoes/E0039_bandeja_inclinada_revisao.md",
@@ -976,6 +996,26 @@
    "tamanho": 3702,
    "mtimeMs": 1795955687518
   },
+  "molderto/revisoes/E0080_porta_garrafas_alca_revisao.md": {
+   "origem": "Molderto/revisoes/E0080_porta_garrafas_alca_revisao.md",
+   "tamanho": 3275,
+   "mtimeMs": 1795966670561
+  },
+  "molderto/revisoes/E0081_calendario_advento_revisao.md": {
+   "origem": "Molderto/revisoes/E0081_calendario_advento_revisao.md",
+   "tamanho": 3110,
+   "mtimeMs": 1795977376709
+  },
+  "molderto/revisoes/E0082_envoltorio_5_paineis_revisao.md": {
+   "origem": "Molderto/revisoes/E0082_envoltorio_5_paineis_revisao.md",
+   "tamanho": 3135,
+   "mtimeMs": 1795980933734
+  },
+  "molderto/revisoes/E0083_cabecalho_saquinho_revisao.md": {
+   "origem": "Molderto/revisoes/E0083_cabecalho_saquinho_revisao.md",
+   "tamanho": 2486,
+   "mtimeMs": 1795984124182
+  },
   "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
    "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
    "tamanho": 2750,
@@ -1163,8 +1203,8 @@
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
-   "tamanho": 36289,
-   "mtimeMs": 1795966294423
+   "tamanho": 50230,
+   "mtimeMs": 1795987297550
   },
   "molderto/site/VITRINE.md": {
    "origem": "Molderto/site/VITRINE.md",

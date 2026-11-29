@@ -377,6 +377,7 @@ def run_tests(st):
         # cola encosta no alvo
         gb = []
         for g in pc.glue:
+            if g.get('peca_alvo'): continue   # (29/11 12h17, E0080) cola numa OUTRA peca (ex.: aba da alca colada na parede da bandeja): conferida pela posicao_pecas da estrutura
             a, b = g['panel'], g['target']
             fa = onface[a][0]
             ax, val = planes[fa]
@@ -492,6 +493,7 @@ def _secao5_planos(pc, tol, polys, r, fails):
     if fo: fails.append('faces sobrepostas: %s' % fo)
     gb = []
     for g in pc.glue:
+        if g.get('peca_alvo'): continue   # (29/11 12h17) cola em outra peca
         a, b = g['panel'], g['target']; fa = onface[a][0]; n, d = allp[fa]
         if float(np.abs(f3[b][1] @ n - d).max()) > tol: gb.append((a, b, 'nao coplanar')); continue
         pg_ = proj(a, fa, g.get('poly') or None); pb = proj(b, fa)
@@ -566,13 +568,19 @@ def _art_faces(pc):
             safe = safe.difference(evit.buffer(SEGURANCA))    # (rodada 4) area coberta por outra aba/tampa ou sobre vinco de achatar: so cor, sem logo/texto
         if a.get('visivel'):
             safe = safe.intersection(Polygon(a['visivel']).buffer(-SEGURANCA, join_style=2))
+        ilhas = []
         if safe.geom_type != 'Polygon':
-            safe = max(safe.geoms, key=lambda g: g.area)
+            gs = sorted([g for g in getattr(safe, 'geoms', []) if g.geom_type == 'Polygon'], key=lambda g: -g.area)
+            safe = gs[0]
+            ilhas = [g for g in gs[1:] if g.area >= 100] if a.get('ilhas_seguras') else []   # (29/11 15h17, E0081) miolo das portas: ilhas de area segura (so quando a face pede)
         outras = unary_union([pc.panels[b['panel']].poly for b in pc.art if b['panel'] != p.id] + [Polygon(b['poligono']).buffer(0) for b in pc.art if b['panel'] != p.id and b.get('poligono')] or [Polygon()])   # (29/11 1h17, E0073) face de arte com poligono proprio (faixa) tambem barra a sangria das outras
+        _bs = [Polygon(inf['visivel']).buffer(0) for k_, inf in getattr(pc, 'so_cor_info', {}).items() if inf.get('barra_sangria') and inf.get('visivel') and k_ != p.id]
+        if _bs: outras = unary_union([outras] + _bs)   # (29/11 16h17, banca arte E0082) faixa so-cor visivel com barra_sangria: a sangria da face vizinha nao entra nela
         sang = pg.buffer(SANGRIA, join_style=2).difference(outras).union(pg).buffer(0)
         sang = sang.intersection(pc.union().buffer(SANGRIA, join_style=2)).buffer(0)   # (27/11 4h17, banca arte) sangria nunca passa de corte + 3 mm (ponta de mitra do triangulo)
         if not proib.is_empty:
-            sang = sang.difference(proib).buffer(0)   # (28/11, revisao geral) cola/fenda/furo/visor recortados da sangria (antes o union(pg) devolvia)
+            proib_s = unary_union([Polygon(n['poly']).buffer(-SANGRIA if n.get('sangria_entra') else 0) for n in pc.no_art if n.get('tipo', 'proibido') == 'proibido'] or [Polygon()])   # (29/11 12h17, banca arte E0080) furo com sangria_entra: a tinta entra 3 mm no refugo do furo
+            sang = sang.difference(proib_s).buffer(0)   # (28/11, revisao geral) cola/fenda/furo/visor recortados da sangria (antes o union(pg) devolvia)
         if sang.geom_type != 'Polygon': sang = max(sang.geoms, key=lambda g: g.area)
         alogo = a.get('area_logo')
         if a.get('principal') and not alogo and not safe.is_empty:
@@ -584,6 +592,7 @@ def _art_faces(pc):
                     'para_cima': [R(v[0] / n), R(v[1] / n)],
                     'area_segura': [(R(x), R(y)) for x, y in safe.exterior.coords[:-1]],
                     'area_segura_furos': [[(R(x), R(y)) for x, y in h.coords[:-1]] for h in safe.interiors],
+                    **({'area_segura_ilhas': [[(R(x), R(y)) for x, y in g.exterior.coords[:-1]] for g in ilhas]} if ilhas else {}),
                     'principal_logo': bool(a.get('principal')), 'nota': a.get('nota', ''), 'area_logo': alogo,
                     'area_logo_auto': bool(alogo) and not a.get('area_logo'),
                     'lado': a.get('lado', 'frente'),
@@ -672,6 +681,7 @@ def to_json(st, tests, tamanho):
                             'no referencial plano do painel pai; angulo positivo dobra para longe de quem olha (impressao por fora); '
                             'angulo negativo dobra para o lado de quem olha',
          'pecas': [], 'teste_automatico': tests}
+    if getattr(st, 'posicao_pecas', None): d['posicao_pecas'] = st.posicao_pecas   # (29/11 12h17, E0080) onde cada peca fica na caixa montada (estrutura de varias pecas)
     global _pieces_bounds_st
     _pieces_bounds_st = _pieces_bounds(st)
     for pc in st.pieces:
@@ -683,7 +693,7 @@ def to_json(st, tests, tamanho):
                         for p in pc.panels.values()],
             'corte': _corte_json(pc, U),
             'pontes': [{'id': v['id'], 'segmento': v['pts'], 'nota': v.get('nota', '')} for v in pc.vincos_extra if v.get('ponte')],
-            'vincos': [dict({'painel': pid, 'eixo': ax}, **({'reverso': True, 'nota': 'VINCO REVERSO: friso para o lado impresso (contra-faca invertida)'} if getattr(pc.panels.get(pid), 'reverso', False) else {}), **({'macio': True, 'nota': 'CURVA SUAVE: nao e vinco (nao desenhado na faca); so a faceta do 3D'} if getattr(pc.panels.get(pid), 'macio', False) else {})) for pid, ax in pc.creases()],
+            'vincos': [dict({'painel': pid, 'eixo': ax}, **({'reverso': True, 'nota': 'VINCO REVERSO: friso para o lado impresso (contra-faca invertida)'} if getattr(pc.panels.get(pid), 'reverso', False) else {}), **({'macio': True, 'nota': 'CURVA SUAVE: nao e vinco (nao desenhado na faca); so a faceta do 3D'} if getattr(pc.panels.get(pid), 'macio', False) else {}), **({'largo': True, 'nota': 'VINCO LARGO de 180 graus: regua de vinco larga / canal ~4 mm em onda E (2 mm em cartao); pre-dobrar'} if getattr(pc.panels.get(pid), 'vinco_largo', False) else {})) for pid, ax in pc.creases()],
             'vincos_tracado': [{'painel': pid, 'segmento': ax} for pid, ax in pc.creases_drawn()],
             'cola': pc.glue,
             'caixa_montada_bbox': pc.box['bbox'],

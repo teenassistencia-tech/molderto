@@ -388,3 +388,163 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 2. Tipos que faltam: porta-latas/long neck 4 ou 6 com alça (basket carrier; reservar a rodada); table tent A-frame.
 3. Rodada da BIBLIOTECA: tipo 'furo' (sangria sobre recortes); convenção da face de baixo; fichas canal = régua + 1,5 t; vinco por cima da linha de sangria no PDF/PNG; textos E0058/E0069/E0073; título longo cortado na legenda do PNG (quebrar linha); E0070 n=3 vértices quase colineares (limpar).
 4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar horário + pausar).
+
+## Rodada 29/11 12h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas).
+- APROVADA (banca 4/4, 2 voltas + volta final) – TIPO QUE FALTAVA "porta-latas/long neck com alça":
+  - E0080 Porta-garrafas com alça central (basket carrier), n=auto|4|6, alca=auto|mm. Kit de 4 peças: bandeja ECMA B + alça central de parede dupla (vinco LARGO de 180° no topo, coladas pelo verso, furo de mão 100x30 R15 a 22 mm do vinco, abas coladas no meio das paredes E/D, folga 0,5) + 1 ou 2 divisórias encaixadas por fendas (2,5 / 4,0 em onda E). Micro-ondulado E; cartão 400 g só com D <= 58 (4 latinhas). Alça auto = max(2,35 A; A+85).
+  - 22 modelos MD-1921 a MD-1942 (6/4 long necks, latas 350/473, kombucha, sucos, geleias, velas, molhos etc.). Fora por peso (> 4 kg): 6 x 600 ml e 6 x 500 ml de vidro.
+  - TOTAL: 80 aprovadas, 1942 modelos.
+- BIBLIOTECA (molderto.py, só acréscimos; regressão E0012/38/55/70/76/77/78 OK):
+  - glue[].peca_alvo: cola em OUTRA peça (o teste intra-peça pula).
+  - JSON 'posicao_pecas' (st.posicao_pecas), que diz onde cada peça fica na caixa montada.
+  - Panel.vinco_largo: vira vincos[].largo + nota (vinco de 180°, canal de ~4 mm).
+  - no_art[].sangria_entra: a sangria entra 3 mm no refugo do furo.
+- ATENÇÃO SITE (E0080):
+  - Estrutura de VÁRIAS PEÇAS: montar o 3D pelo JSON posicao_pecas.
+    - Alça: P1 em y = L/2 − t/2 com o lado impresso para a frente; P2 em y = L/2 + t/2.
+    - O x = 0 da alça fica em x = 0,5 (origem na face das abas de canto; no meio das paredes o vão vai de −t a C+t).
+    - Divisórias em x_centro.
+  - A dobra P1→P2 é de 180° (coplanar no modelo de espessura zero; P2 tem papel 'verso', mas é lado impresso para fora). Arte P2: para_cima (0,−1) na faca, repete a arte da frente (não espelhar).
+  - Face principal = P1 (alça), com area_logo manual entre a parede e o furo.
+  - Rótulos: "Unidades" n=auto|4|6 (Automático / 4 / 6); "Altura da alça" alca=auto|mm.
+  - Divisórias = só cor.
+  - Bandeja: PD = parede ESQUERDA (vista por baixo).
+- Ideias (banca/investigador):
+  - basket carrier PEÇA ÚNICA com fundo automático e divisórias da própria alça (estrutura nova);
+  - lingueta de conforto no furo; divisória presa; 2 e 12 unidades; parede alta;
+  - ficha: "kit de 4 peças / montagem manual".
+- Não feito: limpeza E0070 n=3 (vértice colinear BB no fundo/topo é necessário como junção da parede; a limpeza teria que ser só no contorno de corte – avaliar com cuidado; o site já contorna).
+- Prévia: previas\previa_2026-11-29_1217_E0080porta-garrafas.png.
+
+## Próxima rodada (13h17) – começar por aqui
+1. Fila do investigador:
+   - E0081 basket carrier PEÇA ÚNICA com fundo automático (6 long necks);
+   - E0076 canto travado sem cola (rolar o verso);
+   - cesta E0077 100% sem cola; gable com trava de fundo (E0038); E0008 fecho=fita_devolucao.
+2. Tipos que faltam: table tent A-frame (sem base).
+3. Rodada da BIBLIOTECA:
+   - tipo 'furo' (sangria sobre recortes; agora existe no_art.sangria_entra: avaliar aplicar aos visores/furos das outras estruturas);
+   - convenção da face de baixo; fichas canal = régua + 1,5 t;
+   - vinco por cima da linha de sangria no PDF/PNG (na E0080 o vinco das abas da esquerda sai cinza);
+   - textos E0058/E0069/E0073; título longo na legenda do PNG;
+   - E0070 n=3 (só no contorno de corte).
+4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar o horário + pausar).
+
+## Rodada 29/11 13h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo.
+- APROVADA (banca 4/4, 2 voltas + volta final) – fila do investigador "gable com trava de fundo":
+  - VARIAÇÃO E0038 fundo=encaixado|automatico|123: fundo 1-2-3 (snap lock, sem cola) = desenho da E0004 (F1 boca no Verso, F2 laterais, F3 língua + orelhas na Frente). Bases V 2t / laterais t / Frente 0; Hh = A + 4t; aba 2 <= 0,55(L+t) − 3; ch = orelha + 1 (ponta da língua = boca − 2 mm); k3 = max(8; 0,2L; ch + 3); F2 começa 1 mm depois da quina (alívio). Só até C 200; carga: 0,7 kg (350 g), 0,5 kg (C > 150 ou 300 g). Encaixado/automático sem mudança (JSON idêntico).
+  - 12 modelos MD-1943 a MD-1954. TOTAL: 80 aprovadas, 1954 modelos.
+- ATENÇÃO SITE (E0038): rótulo "Fundo" agora tem 3 opções: Encaixado / Automático / 1-2-3 (sem cola). Painéis novos F1, F2LE, F2LD, F3 (só cor); so_cor_info F3 = {nota face vista por baixo, cor_de F}. Fendas da trava = cortes abertos (não furam o 3D). fundo=123 dá erro com C > 200 (regra real).
+- Ideias (investigador): gable com janela; mini cupcake gable (baixa e larga); reverse 1-2-3; alça de display dobrável. Biblioteca (arte): area_segura_furos sempre separada; rótulo LOGO sobre FRENTE no PNG.
+- Prévia: previas\previa_2026-11-29_1317_E0038fundo123.png.
+
+## Próxima rodada (14h17) – começar por aqui
+1. Fila do investigador: E0081 basket carrier PEÇA ÚNICA com fundo automático (6 long necks); E0076 canto travado sem cola (rolar o verso); cesta E0077 100% sem cola; E0008 fecho=fita_devolucao; gable com janela (E0038 visor).
+2. Tipos que faltam: table tent A-frame (sem base) – avaliar se não é só variação da E0078; FEFCO 0421/0426/0310 (geometria a confirmar).
+3. Rodada da BIBLIOTECA: tipo 'furo' (sangria sobre recortes / no_art.sangria_entra); convenção da face de baixo; fichas canal = régua + 1,5 t; vinco por cima da sangria no PNG; area_segura_furos sempre separada; rótulo LOGO x nome do painel no PNG; textos E0058/E0069/E0073; título longo na legenda; E0070 n=3 (só no contorno de corte).
+4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar o horário + pausar).
+
+## Rodada 29/11 14h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo.
+- APROVADA (banca 3/3 + investigador, 2 voltas) – fila do investigador "gable com janela":
+  - VARIAÇÃO E0038 visor=nao|retangular|redondo: janela na Frente; moldura lateral max(13; 0,15 w), até o telhado max(13; 0,12 Hh), base acima de max(Tk + 12 [encaixado] / t + 12; 0,40 Hh), altura <= max(0,48 Hh; 30); mínimo 24 x 18 (senão erro: na prática A >= ~65). no_art com sangria_entra; area_logo manual na faixa abaixo da janela.
+  - 14 modelos MD-1955 a MD-1968. TOTAL: 80 aprovadas, 1968 modelos.
+- ATENÇÃO SITE (E0038): rótulo novo "Visor": Sem visor / Retangular / Redondo. Furo 'visor' no painel F (furos_painel) – tem que aparecer no 3D. visor=nao: JSON igual ao anterior (só ganhou "visor": "nao" em variacoes).
+- Ideias: mini cupcake gable (baixa/larga, com berço); casinha com telhado de verdade; gable alta com travas laterais; gable sem cola; reverse 1-2-3; janela no telhado/lateral ou 2-3 janelas.
+- Prévia: previas\previa_2026-11-29_1417_E0038visor.png.
+
+## Próxima rodada (15h17) – começar por aqui
+1. Fila do investigador: E0081 basket carrier PEÇA ÚNICA com fundo automático (6 long necks); E0076 canto travado sem cola; cesta E0077 100% sem cola; E0008 fecho=fita_devolucao; mini cupcake gable (estrutura ou modelos da E0038 + berço E0022?).
+2. Tipos que faltam: table tent A-frame (avaliar se não é variação da E0078); FEFCO 0421/0426/0310.
+3. Rodada da BIBLIOTECA: + cortes internos ANTES do contorno (plotter); arcos reais no SVG; camada informativa do acetato; contorno da area_logo no PNG; aviso logo pequena; (itens antigos) tipo 'furo'/sangria_entra nos outros visores; face de baixo; fichas canal; vinco sobre sangria no PNG; area_segura_furos; textos E0058/E0069/E0073; título longo; E0070 n=3.
+4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar o horário + pausar).
+
+## Rodada 29/11 15h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": item E0008 (fecho=fita força dedo=nao sem avisar).
+  - Corrigido no gerador: quando dedo=sim é pedido com fecho=fita, o JSON ganha parametros.avisos (texto para o site mostrar).
+  - A faca não muda (sem banca).
+- APROVADA (banca 3/3 + investigador; 2 voltas + volta final) – TIPO NOVO de Natal:
+  - E0081 Calendário do advento, kit de 4 peças:
+    - tampa ECMA B com N portas;
+    - fundo ECMA B;
+    - grade de tiras encaixadas (desenho E0025): tira longa e tira curta.
+  - Variações: portas=24|25|12|6, cabecalho=sim|nao, tampa=auto|total|mm.
+  - Porta:
+    - picote 4/1 em 3 lados, cantos R1 com o corte cruzando;
+    - dobradiça = CONTRA-VINCO de ponta a ponta;
+    - meia-lua R = min(6, dh/5) com vinco no diâmetro;
+    - margem md = max(5 [6 se C > 250]; 0,12 da célula);
+    - margem do lado da meia-lua: mdR = max(md, rp + 1,25 + folga/2).
+  - Grade H = A − 0,5. 400 g se max(C, L) > 260. A de 25 a 80.
+  - 22 modelos: MD-1969 a MD-1990.
+  - TOTAL: 81 aprovadas, 1990 modelos.
+- BIBLIOTECA (molderto.py, só acréscimo; regressão E0007/08/12/25/48/80 OK): art[].ilhas_seguras=True → faces[].area_segura_ilhas. Antes as ilhas da área segura eram descartadas; agora saem nesse campo (o miolo das portas).
+- ATENÇÃO SITE (E0081):
+  - Rótulos:
+    - "Portas": 24 / 25 / 12 / 6;
+    - "Cabeçalho para logo": Sim / Não;
+    - "Tampa": Automática / Total / altura.
+  - parametros.portas[]: numero (ordem embaralhada sugerida), poligono, dobradica, area_numero (para desenhar o número, de pé como a face B), polegar (x, y, r). Tudo no referencial da faca da tampa no JSON.
+  - As portas são cortes abertos: NÃO furam o 3D (pode desenhar o contorno).
+  - Área segura do topo = area_segura + area_segura_ilhas. O número vai sempre na area_numero de cada porta; não tratar cada ilha como uma porta.
+  - Sem cabeçalho: a face principal = parede FRENTE da tampa (faixa baixa) + parametros.avisos.
+  - Tiras da grade = só cor.
+  - posicao_pecas dá onde fica cada tira; o cabeçalho é um compartimento sem porta.
+  - params.vincos_reversos: dobradiças DPxx (traço azul igual; o sentido está na ficha).
+- E0008: parametros.avisos aparece quando o site manda dedo=sim com fecho=fita (mostrar o aviso). Alternativa: esconder o campo dedo quando fecho=fita.
+- Prévia: previas\previa_2026-11-29_1517_E0081calendario.png.
+
+## Próxima rodada (16h17) – começar por aqui
+1. Fila do investigador:
+   - E0081 porta 24 maior / portas redondas ou em estrela;
+   - 24 gavetinhas (calendário do advento de gavetas, estrutura nova);
+   - basket carrier PEÇA ÚNICA com fundo automático (próximo código livre: E0082);
+   - E0076 canto travado sem cola; cesta E0077 100% sem cola; E0008 fecho=fita_devolucao (desenho real a confirmar antes);
+   - mini cupcake gable.
+2. Tipos que faltam: table tent A-frame (ver se é variação da E0078); FEFCO 0421/0426/0310.
+3. Rodada da BIBLIOTECA:
+   - traço mínimo de 3,0 em picote();
+   - cortes internos antes do contorno;
+   - arcos reais no SVG;
+   - itens antigos: sangria_entra nos outros visores, face de baixo, fichas canal, vinco sobre sangria, textos E0058/E0069/E0073, título longo, E0070 n=3.
+4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar o horário + pausar).
+
+## Rodada 29/11 16h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo.
+- APROVADA (banca 4/4; 2 voltas + volta final da arte) – TIPO NOVO (FEFCO que faltava):
+  - E0082 Caixa envoltório 5 painéis para itens longos (five panel folder / wrap, família FEFCO 04 tipo 0409/0410), papelão ondulado.
+  - Costas (A+t+1) | Fundo (L+2t+1) | Frente (A+2t+1) | Tampa (Fundo+t) | Aba de fechamento (Frente−3) por fora das Costas; comprimento C+4t+1.
+  - Cabeceiras: parede de ponta do Fundo A+t/2+1 (chanfro 45° + vinco recuado t+1), abas de pó (Costas−4t, fenda 2t de fundo reto) por dentro, aba da Tampa min(Hf−3; max(20; 0,5A)) por fora.
+  - Variação fecho=fita|cola (cola = tubo colado na fábrica, carrega pela ponta). C >= 1,5 max(L,A); A>60 ou C>800 = onda B; C>1200 = onda C/BC (texto). parametros.avisos se a peça > 1600 mm.
+  - 25 modelos MD-1991 a MD-2015. TOTAL: 82 aprovadas, 2015 modelos.
+- BIBLIOTECA (molderto.py, só acréscimo; regressão E0072/E0078 OK): so_cor_info[k].barra_sangria=True + 'visivel' → a sangria das faces vizinhas NÃO entra na faixa só-cor visível.
+- ATENÇÃO SITE (E0082): rótulo novo "Fecho": Fita / Cola de fábrica (tubo). Costas = só cor (cor_de AF, faixa visível 3 mm); com A pequeno CE/CD viram só cor (cor_de TE/TD). Sem recortes internos. parametros.avisos (peça grande). Fundo do 3D: deitada sobre o Fundo, Tampa para -Z.
+- Ideias (investigador): fecho=trava sem fita (prioridade), fita de rasgo, furo de gancho, cartão p/ pequenos, chanfro t/2 nas quinas.
+- Prévia: previas\previa_2026-11-29_1617_E0082envoltorio.png.
+
+## Próxima rodada (17h17) – começar por aqui
+1. Fila do investigador: E0082 fecho=trava (lingueta, sem fita); E0081 porta 24 maior / redondas; 24 gavetinhas (advento de gavetas); basket carrier PEÇA ÚNICA com fundo automático (próximo código livre: E0083); E0076 canto travado sem cola; cesta E0077 100% sem cola; mini cupcake gable.
+2. Tipos que faltam: table tent A-frame (avaliado 16h17: sem base fixa o ângulo só com tirante/lingueta = quase a E0078 fecho=trava; deixar como ideia); FEFCO 0421/0426/0310.
+3. Rodada da BIBLIOTECA: traço mínimo 3,0 em picote(); cortes internos antes do contorno; arcos reais no SVG; barra_sangria nos outros so_cor com faixa visível; itens antigos (sangria_entra, face de baixo, fichas canal, vinco sobre sangria, textos E0058/E0069/E0073, título longo, E0070 n=3).
+4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar o horário + pausar).
+
+## Rodada 29/11 17h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo.
+- APROVADA (banca 4/4; 2 voltas) – TIPO NOVO (papelaria/sacolas):
+  - E0083 Cabeçalho para saquinho (header card / bag topper), cartão.
+  - Frente (A) | [Lombada 2t ou Topo L+t] | Verso (A); furo euro (fenda 30, ou 25 se C<100, bossa Ø12, R1) ou redondo Ø6 nas 2 folhas, espelhado no eixo da dobra; ponte 10 (mínimo 7); faixa de grampo 12 mm (evitar_texto); folga furo–grampo >= 5.
+  - L=0: vinco único se t<0,35; vinco duplo 2t se t>=0,35 (painel "Lombada", só cor). L>0: Topo L+t (só cor se < 12 mm).
+  - Mínimos: C 50, A 25; euro A>=36 e C>=55; redondo A>=30. cantos=retos = R0.
+  - 24 modelos MD-2016 a MD-2039. TOTAL: 83 aprovadas, 2039 modelos.
+- ATENÇÃO SITE (E0083): rótulos "Furo": Euro / Redondo / Sem furo; "Cantos": Arredondados / Retos; L = "Fole do topo (0 = dobra simples)". 3D: pendurado, dobra em cima; Verso de pé por trás (na faca plana fica de ponta-cabeça, de propósito). Furos = furos_painel de F e V. Painel T ("Topo" ou "Lombada (vinco duplo)") só cor quando estreito.
+- Para a BIBLIOTECA (banca E0083): vinco desenhado POR CIMA da guia de arte no PNG/PDF (hoje aparece cinza); ponto de partida do contorno no meio da borda de baixo (não na ponta de uma dobra); arcos reais (A no SVG); nome mais claro para poligono_sangria_furos (o fundo passa por cima do furo); rótulos FRENTE/LOGO AQUI dentro da área segura.
+- Ideias E0083 (investigador): verso mais curto (prioridade), furo delta/slot longo, sem dobra, faixa de fita adesiva, topo recortado, picote.
+- Prévia: previas\previa_2026-11-29_1717_E0083cabecalho.png.
+
+## Próxima rodada (18h17) – começar por aqui
+1. INVENTOR (18h17): 2 caixas inéditas, banca completa de 5 (ler INVENCOES.csv antes).
+2. Se sobrar tempo: fila do investigador (E0082 fecho=trava; E0083 verso curto; 24 gavetinhas; basket carrier peça única; E0076 canto travado; E0077 sem cola; mini cupcake gable). Próximo código livre: E0084. Próximo modelo: MD-2040.
+3. Rodada da BIBLIOTECA: itens acima + os antigos (traço mínimo 3,0 em picote(); cortes internos antes do contorno; barra_sangria nos outros so_cor; sangria_entra; face de baixo; fichas canal; vinco sobre sangria; textos E0058/E0069/E0073; título longo; E0070 n=3).
+4. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar o horário + pausar).
