@@ -362,3 +362,8 @@ REGRAS DO NEGOCIO - PRECOS (atualizado 27/11, aprovados pelo Paulo 27/11 09h00; 
   parede que da a volta = UMA face de arte (painel W0 com 'poligono' = faixa inteira e 'paineis'), evitar_texto 3 mm de cada lado da emenda; para_cima do disco aponta para a emenda (fica atras da logo).
   BIBLIOTECA molderto.py (SITE: sincronizar): _art_faces -> sangria das outras faces respeita o 'poligono' proprio; faces exportam 'paineis'. Regressao: arte identica em E0002/E0042/E0043/E0063/E0071/E0072.
   Fila (investigador): tampa rasa com pescoco (shoulder), tubo alto telescopico (A > 1,2 C), faixa em 2 partes (G/folha), visor na tampa.
+
+- (29/11 04h17) TRAVA DE FRICCAO (ombros = vinco da lingueta encurtado) so funciona se houver CONTRA-PECA encostando no ombro (aba de po ou parede a <= 0,3 mm); em canto de EMENDA sem aba de po
+  o ombro nao prende em nada -> deixar o vinco inteiro desse lado. Nunca encurtar um vinco que termina num arco concavo tangente (raiz R1): o corte vira chifre < t; com ombro, canto convexo R0,5-1 e corte reto unico.
+- (29/11 04h17) Visor em parede que recebe lingueta(s): margem Tk + 6 do lado de cada lingueta; se a faixa fora da janela < 20 mm a logo principal vai para a tampa (visor_prisma ja faz). E0032 ganhou visor na Lateral direita.
+- (29/11 05h17) Dobra de 180 graus (aba que volta por dentro da parede): furo espelho = espelho pelo vinco DESLOCADO +t (a dobra gasta ~t), sem folga na borda de carga e folga max(1,5; t/2) nos outros lados; aba que encosta por dentro da parede tira 2t da medida interna (compensar no vinco a vinco); JSON com dobra.angulo = 180.

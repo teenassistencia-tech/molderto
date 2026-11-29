@@ -228,3 +228,68 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 1. E0063 trava mortise + picote de abrir (prioridade antiga do investigador).
 2. FEFCO 0421/0426/0310 (páginas públicas do Pacdora não detalham painéis – investigador tem que achar geometria em outra fonte pública/FEFCO); alça na E0060/E0064/E0065; variações E0071 (visor/fundo duplo); E0073 tubo telescópico alto.
 3. FECHAMENTO: 06h17 (revisão geral E0054–E0074 por amostragem + kit de teste físico com X0005 e X0006 + resumo ao Paulo). Próximo INVENTOR: 18h17.
+
+## Rodada 29/11 04h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas).
+- Contêiner novo (shapely/reportlab/pymupdf reinstalados).
+- APROVADA (banca 4/4, 2 voltas): VARIAÇÃO E0032 visor=nao|retangular|redondo (janela na Lateral direita, via visor_prisma) – 9 modelos MD-1744 a MD-1752. TOTAL: 74 aprovadas, 1752 modelos.
+- ATENÇÃO SITE (E0032_caixa_fatia_bolo.py mudou – SINCRONIZAR; default visor=nao gera a mesma faca): variação/rótulo "Visor na lateral" visor=nao|retangular|redondo (Sem visor / Retangular / Redondo). Com visor a faixa fora da janela fica < 20 mm -> logo principal vai para a TAMPA (TC), Lateral direita principal=False. Janela < 15x25 dá erro explicado (precisa A >= ~77 com fecho reta; ex.: 110x80x70 recusa). Montagem do fundo na reversa corrigida ("lingueta por dentro da Lateral esquerda").
+- RASCUNHO: E0063 trava=sim (ombros) REPROVADA por vinco (ombros sem contra-peça) e corte (chifre de ~1 mm no encontro com o arco R1). Gerador da E0063 NÃO mudou. Como refazer: revisoes/E0032_caixa_fatia_bolo_revisao_visor_2026-11-29.md (fim do arquivo).
+- Investigador (fatia): falta fundo auto-lock/mortise e versão deitada com janela no topo; (wedge) picote de abrir é padrão de mercado.
+- Prévia: previas\previa_2026-11-29_0417_E0032_visor.png.
+
+## Próxima rodada (05h17) – começar por aqui
+1. E0063 picote de abrir (tear strip) OU trava refeita (opção A slit lock na aba de pó da Frente / B lingueta justa na quina; vinco das Costas inteiro; sem arco côncavo junto do ombro).
+2. E0032 fundo travado (auto-lock/crash-lock ou mortise) – prioridade 1 do investigador para a fatia.
+3. FEFCO 0421/0426/0310; alça na E0060/E0064/E0065; variações E0071 (visor/fundo duplo); E0073 tubo telescópico alto.
+4. FECHAMENTO: 06h17 (revisão geral E0054–E0074 + variações por amostragem; kit de teste físico com X0005 e X0006 + 1 faca de cada tipo novo; resumo ao Paulo). Próximo INVENTOR: 18h17.
+
+## Rodada 29/11 05h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas).
+- Contêiner novo (shapely/pymupdf reinstalados).
+- APROVADA (banca 4/4, 2 voltas): VARIAÇÃO E0011 alca=nao|vazada (caixa de papelão 0201/0203 com alça vazada 90x30 R15 nas Laterais + furo espelho na aba menor do topo, 2 camadas na mão) – 9 modelos MD-1753 a MD-1761 (mudança, arquivo morto, feira, 6 vinhos, cesta de Natal, brinquedos, 0203 ferramentas/livros). TOTAL: 74 aprovadas, 1761 modelos.
+- ATENÇÃO SITE (E0011_caixa_papelao_0201.py mudou – SINCRONIZAR; default alca=nao gera a mesma faca): variação/rótulo "Alça" alca=nao|vazada (Sem alça / Alça vazada). Com alça: abas menores do TOPO (TLE/TLD) encurtadas (hfl = dt+30+t+fo+25) e com dobra.angulo = 180 (encostam por dentro da Lateral: no 3D o furo mostra 2 camadas); Wc = C + 3t (C interno mantido); topo do furo dt = 30 (t < 3,5) / 35 (onda C); furos = cortes fechados (corte.extras) -> furo no 3D; JSON-ish pc.alca não exportado (só checks). Exige L >= 150, A >= 120 (erro explicado); aba batendo no fundo dá erro explicado. Pacdora NÃO tem 0201 com furo de mão (investigador: MELHOR).
+- Ideias: alca=aba (push-in flap, prioridade do investigador/corte); tipo 'furo' na biblioteca (sangria passa por cima do furo – arte); vinco 3t desenhado para dobra de 180°.
+- Prévia: previas\previa_2026-11-29_0517_E0011_alca.png.
+
+## Próxima rodada (06h17) = FECHAMENTO – começar por aqui
+1. Revisão geral por amostragem (E0054–E0074 + variações: E0032 visor, E0011 alça, E0061/E0062/E0065/E0069/E0070/E0072/E0073) com os 4 agentes.
+2. Kit de teste físico em kit_teste\ (1 faca de cada TIPO novo desde o último kit + X0005 e X0006 com passo a passo).
+3. Resumo curto ao Paulo (SendUserMessage) + prévia e kit (SendUserFile). Próximo INVENTOR: 18h17.
+
+## Rodada 29/11 06h17 = FECHAMENTO – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (a aspa da E0069 no CATALOGO já está certa).
+- Nenhuma estrutura nova (fechamento). TOTAL: 74 aprovadas, 1761 modelos.
+- REVISÃO GERAL (4 agentes, 2 rodadas, 12 facas por amostragem) + varredura automática dos 21 geradores E0054–E0074 em ~470 tamanhos: 0 falhas. Nada de "corrigir já". Ver revisoes\_revisao_geral_2026-11-29_fechamento.md.
+- X0006: gerador aceitava A 40–47 que falhava no teste (cola do fole) → limite A >= 50 (invencoes\X0006...\X0006_caixa_tampa_painel.py; tamanhos aprovados iguais). ATENÇÃO SITE: nada (invenção não está no site).
+- KIT: kit_teste\KIT_TESTE_FISICO_2026-11-29.pdf (33 págs: 21 tipos novos + E0032 visor + E0011 alça + X0005/X0006 com passo a passo; tamanhos pequenos regenerados para caber 1:1 em A4/A3; reduzidos: E0011 38%, E0057 caixa 89%, E0060 64%, X0005 75%, X0006 84%). Gerador do kit: kit_teste\kit_2026-11-29.py.
+- Prévia: previas\previa_2026-11-29_0617_fechamento.png. Resumo enviado ao Paulo.
+
+## Próxima rodada (07h17) – começar por aqui
+1. Tipos que faltam (investigador, ordem): mailer com fita de abrir + fecho adesivo (variação da E0008/ondulado); berço/calço recortado para produto; bandeja shelf-ready/PDQ; porta-latas/garrafas 4 ou 6 com alça; envelope rígido de papelão.
+2. Rodada da BIBLIOTECA (com regressão + banca): tipo 'furo' (sangria 3 mm por cima de recortes/visores; tira a borda branca de E0011 alça, E0058 dedo, E0067 meia-lua) + convenção única da face de baixo (topo do texto para a FRENTE; muda B de E0055/E0058/E0067/E0072) – ATENÇÃO SITE ao terminar.
+3. E0072 +1 mm de folga em C e L (vinco) – mudança estrutural: teste + banca + ATENÇÃO SITE.
+4. Textos: E0058 aviso de material (cartão próprio p/ bandeja vincada; caldo), E0069 pré-dobra da lingueta TR e alça; legendas dos PNGs com acento; cota/rótulos sobrepostos no PNG da E0073; título cortado no PNG da E0058.
+5. Baixa prioridade: raio 0,5 mm na raiz dos dentes E0071/E0073 e ≤ 1 mm na cúspide do coração; E0063 picote/trava; E0032 fundo travado; FEFCO 0421/0426/0310.
+6. INVENTOR: rodada 18h17 de hoje (X0001–X0006 existem). ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar horário + pausar).
+
+## Rodada 29/11 07h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas).
+- Contêiner novo (shapely/reportlab/pymupdf reinstalados).
+- APROVADAS (banca 4/4, 2 voltas):
+  - E0075 Envelope rígido (rigid mailer) – Envelopes, pop 5 – fecho=fita|lingueta – 24 modelos MD-1762 a MD-1785.
+  - E0076 Bandeja shelf-ready (SRP/PDQ, frente rebaixada, laterais em rampa) – Display de balcão, pop 4 – frente=40|30|50|60 – 23 modelos MD-1786 a MD-1808.
+  - E0077 Cestinha com alça (basket box) – Caixa surpresa, pop 4 – alca=auto|mm – 22 modelos MD-1809 a MD-1830.
+  TOTAL: 77 aprovadas, 1830 modelos.
+- ATENÇÃO SITE:
+  - E0075: envelope de pé (up (0,1,0)), caixa fina bbox z de −g a 0; rótulo "Fecho" fecho=fita|lingueta (Fita autoadesiva / Lingueta). Fole g = max(L+2t, max(3,5;3t)+t). Fita = cola 'lado':'verso' na T2 (alvo K). Lingueta: T2 escondida (sem arte).
+  - E0076: rótulo "Altura da frente" frente=40|30|50|60 (% de A; mín. 25 mm). Teste exige só fundo e verso como faces cheias (frente/laterais não são retângulos cheios). Padrão t = 1,5 (micro-ondulado).
+  - E0077: alça AD/AE fora da caixa (bbox até a alça; bbox_cobertura = corpo; planos_extra z_alca). Limites C ≤ 200, L ≤ 160, A ≤ 120 e erro se planificado > 1000 mm (mostrar a mensagem: "acima disso use ondulado"). Rótulo "Alça" alca=auto (ou altura em mm).
+- Lições: (1) vincos paralelos (vinco duplo) ≥ max(3,5 mm; 3t) – o teste com espessura zero não pega; (2) aba de cola que entra no vão gasta mais 1 t (vão sob a aba = g − 2t); (3) canal da contra-faca = régua + 1,5 t (cartão 0,6 ~ 1,6 mm; onda E ~3; onda B 5–6) – fichas antigas (E0072 etc.) ainda dizem 0,8 mm: revisar numa rodada de biblioteca.
+- Prévia: previas\previa_2026-11-29_0717_E0075-E0077.png.
+
+## Próxima rodada (08h17) – começar por aqui
+1. Fila do investigador: E0076 canto travado sem cola (FEFCO 0422/0426) – variação ou estrutura irmã; E0075 fita de rasgar (tear strip) + variação plana L=0; E0077 versão sem cola (pontas da alça com fenda/lingueta).
+2. Tipos que faltam: mailer com fita de abrir (E0008/ondulado); berço/calço recortado para produto; porta-latas/garrafas 4 ou 6 com alça.
+3. Rodada da BIBLIOTECA: tipo 'furo' (sangria sobre recortes) + convenção da face de baixo + fichas com canal = régua + 1,5t; E0072 +1 mm de folga; textos E0058/E0069/E0073 (ver 07h17 do item 4 anterior).
+4. INVENTOR: 18h17 de hoje. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar horário + pausar).

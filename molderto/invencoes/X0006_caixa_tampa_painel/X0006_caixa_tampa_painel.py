@@ -19,7 +19,7 @@ def build(C, L, A, t=0.4, abertura='105'):
     C, L, A, t = float(C), float(L), float(A), float(t)
     th = float(abertura)
     assert 100 <= th <= 110, 'abertura da tampa entre 100 e 110 graus'
-    assert C >= 80 and L >= 80 and 40 <= A <= 110, 'minimos: C 80, L 80; A entre 40 e 110 mm'
+    assert C >= 80 and L >= 80 and 50 <= A <= 110, 'minimos: C 80, L 80; A entre 50 e 110 mm (abaixo de ~48 mm a cola do fole cai fora do pouso da aba - teste automatico 29/11)'
     assert t <= 0.5, 'invencao em cartao (t <= 0,5 mm); ondulado nao testado'
     h = math.radians(th / 2)
     st = Structure(CODE, SLUG, 'Caixa Tampa-Painel (tampa fica aberta sozinha)', 'Stay-Open Box (self-standing lid panel)', 'Exclusivas Molderto',

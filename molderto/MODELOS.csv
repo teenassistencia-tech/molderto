@@ -1742,3 +1742,90 @@ MD-1740;E0074;fecho=fendas;Luva sem cola (encaixe) para copo 12 oz (360 ml);Glue
 MD-1741;E0074;fecho=fendas;Luva sem cola (encaixe) para copo 16 oz (480 ml);Glueless slot-lock cup sleeve 16 oz (480 ml);Alimentos;70;86;71;Cartão 300 g
 MD-1742;E0074;fecho=cola;Luva para copo de chocolate quente / cappuccino 300 ml;Hot chocolate / cappuccino cup sleeve 300 ml;Alimentos;66;82;55;Kraft 300 g
 MD-1743;E0074;fecho=cola;Luva para copo de milkshake / smoothie 500 ml;Milkshake / smoothie cup sleeve 500 ml;Alimentos;76;90;70;Cartão 300 g
+MD-1744;E0032;"fecho=reta; visor=retangular";Caixa para fatia de bolo com visor (bolo de 25 cm, 1/8);Cake slice box with window (25 cm cake, 1/8);Alimentos;125;100;80;Cartão duplex 350 g para alimentos (forrar ou usar barreira) + acetato PET 0,2 mm
+MD-1745;E0032;"fecho=reta; visor=retangular";Caixa para fatia de bolo com visor (bolo de 30 cm, 1/8);Cake slice box with window (30 cm cake, 1/8);Alimentos;150;120;90;Cartão duplex 350 g para alimentos (forrar ou usar barreira) + acetato PET 0,2 mm
+MD-1746;E0032;"fecho=reta; visor=retangular";Caixa para fatia de bolo com visor (bolo de 20 cm, 1/8);Cake slice box with window (20 cm cake, 1/8);Alimentos;100;80;80;Cartão duplex 350 g para alimentos (forrar ou usar barreira) + acetato PET 0,2 mm
+MD-1747;E0032;"fecho=reta; visor=retangular";Caixa para fatia de bolo alto com visor (naked cake);Tall cake slice box with window (naked cake);Alimentos;125;95;120;Cartão duplex 350 g para alimentos (forrar ou usar barreira) + acetato PET 0,2 mm
+MD-1748;E0032;"fecho=reta; visor=retangular";Caixa para fatia de bolo de casamento com visor;Wedding cake slice box with window;Alimentos;110;80;90;Cartão duplex 350 g para alimentos (forrar ou usar barreira) + acetato PET 0,2 mm
+MD-1749;E0032;"fecho=reta; visor=redondo";Caixa para fatia de bolo alto com visor redondo;Tall cake slice box with round window;Alimentos;125;95;120;Cartão duplex 350 g para alimentos (forrar ou usar barreira) + acetato PET 0,2 mm
+MD-1750;E0032;"fecho=reta; visor=redondo";Caixa para fatia de panetone com visor redondo;Panettone slice box with round window;Alimentos;130;95;110;Cartão duplex 350 g para alimentos (forrar ou usar barreira) + acetato PET 0,2 mm
+MD-1751;E0032;"fecho=reversa; visor=retangular";Caixa para fatia de bolo com visor (25 cm, 1/8, fecho reverso);Cake slice box with window (25 cm, 1/8, reverse tuck);Alimentos;125;100;80;Cartão duplex 350 g para alimentos (forrar ou usar barreira) + acetato PET 0,2 mm
+MD-1752;E0032;"fecho=reversa; visor=retangular";Caixa para fatia de torta mousse com visor (fecho reverso);Mousse cake slice box with window (reverse tuck);Alimentos;115;90;75;Cartão duplex 350 g para alimentos (forrar ou usar barreira) + acetato PET 0,2 mm
+MD-1753;E0011;"abas=encontro; alca=vazada";Caixa de mudança P com alça;Moving box S with hand holes;Papelão ondulado;400;300;300;Papelão ondulado onda C (4 mm) kraft
+MD-1754;E0011;"abas=encontro; alca=vazada";Caixa de mudança M com alça;Moving box M with hand holes;Papelão ondulado;500;350;350;Papelão ondulado onda C (4 mm) kraft
+MD-1755;E0011;"abas=encontro; alca=vazada";Caixa para arquivo morto com alça;Archive storage box with hand holes;Papelão ondulado;380;260;280;Papelão ondulado onda B (3 mm) kraft
+MD-1756;E0011;"abas=encontro; alca=vazada";Caixa de feira / hortifrúti com alça;Produce box with hand holes;Papelão ondulado;500;300;200;Papelão ondulado onda B (3 mm) kraft
+MD-1757;E0011;"abas=encontro; alca=vazada";Caixa para 6 garrafas de vinho com alça;6 wine bottles box with hand holes;Papelão ondulado;250;170;340;Papelão ondulado onda C (4 mm) kraft
+MD-1758;E0011;"abas=encontro; alca=vazada";Caixa para cesta de Natal com alça;Christmas hamper box with hand holes;Papelão ondulado;350;250;200;Papelão ondulado onda B (3 mm) kraft
+MD-1759;E0011;"abas=encontro; alca=vazada";Caixa para brinquedos com alça;Toy storage box with hand holes;Papelão ondulado;400;300;250;Papelão ondulado onda B (3 mm) kraft
+MD-1760;E0011;"abas=sobrepostas; alca=vazada";Caixa reforçada para ferramentas com alça;Full overlap tool box with hand holes;Papelão ondulado;450;250;200;Papelão ondulado onda C (4 mm) kraft
+MD-1761;E0011;"abas=sobrepostas; alca=vazada";Caixa reforçada para livros com alça;Full overlap book box with hand holes;Papelão ondulado;400;300;250;Papelão ondulado onda C (4 mm) kraft
+MD-1762;E0075;fecho=fita;Envelope rígido para foto 10x15;Rigid mailer for 4x6 photo;Envelopes;105;1;155;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1763;E0075;fecho=fita;Envelope rígido para foto 13x18;Rigid mailer for 5x7 photo;Envelopes;135;1;185;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1764;E0075;fecho=fita;Envelope rígido para foto 15x21;Rigid mailer for 6x8 photo;Envelopes;155;1;215;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1765;E0075;fecho=fita;Envelope rígido para foto 20x25;Rigid mailer for 8x10 photo;Envelopes;205;1;255;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1766;E0075;fecho=fita;Envelope rígido A5 (não dobre);Rigid mailer A5 (do not bend);Envelopes;152;2;214;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1767;E0075;fecho=fita;Envelope rígido A4 (documentos);Rigid mailer A4 (documents);Envelopes;214;2;301;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1768;E0075;fecho=fita;Envelope rígido A4 com fole 10 mm;Rigid mailer A4 with 10 mm gusset;Envelopes;214;10;301;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1769;E0075;fecho=fita;Envelope rígido A3 (pôster/print);Rigid mailer A3 (poster/print);Envelopes;301;2;424;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1770;E0075;fecho=fita;Envelope rígido para certificado;Rigid mailer for certificate;Envelopes;214;3;301;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1771;E0075;fecho=fita;Envelope rígido para disco de vinil 12";Rigid mailer for 12" vinyl record;Envelopes;316;5;316;Micro-ondulado onda E 1,5 mm kraft
+MD-1772;E0075;fecho=fita;Envelope rígido para CD/DVD;Rigid mailer for CD/DVD;Envelopes;128;10;128;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1773;E0075;fecho=fita;Envelope rígido para quadro fino 20x30;Rigid mailer for thin frame 20x30;Envelopes;205;15;305;Micro-ondulado onda E 1,5 mm kraft
+MD-1774;E0075;fecho=fita;Envelope rígido para quadro fino 30x40;Rigid mailer for thin frame 30x40;Envelopes;305;15;405;Micro-ondulado onda E 1,5 mm kraft
+MD-1775;E0075;fecho=fita;Envelope rígido para calendário;Rigid mailer for calendar;Envelopes;220;8;320;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1776;E0075;fecho=fita;Envelope rígido para livro infantil fino;Rigid mailer for thin picture book;Envelopes;220;12;280;Micro-ondulado onda E 1,5 mm kraft
+MD-1777;E0075;fecho=fita;Envelope rígido para planner/caderno;Rigid mailer for planner/notebook;Envelopes;160;20;230;Micro-ondulado onda E 1,5 mm kraft
+MD-1778;E0075;fecho=fita;Envelope rígido para cartela de bijuteria;Rigid mailer for jewelry card;Envelopes;110;8;160;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1779;E0075;fecho=fita;Envelope rígido para adesivos e cartões;Rigid mailer for stickers and cards;Envelopes;110;3;160;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1780;E0075;fecho=fita;Envelope rígido para máscara/capa de celular;Rigid mailer for phone case;Envelopes;100;18;190;Micro-ondulado onda E 1,5 mm kraft
+MD-1781;E0075;fecho=lingueta;Envelope rígido com lingueta para convite;Tuck flap rigid mailer for invitation;Envelopes;155;3;215;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1782;E0075;fecho=lingueta;Envelope rígido com lingueta A5;Tuck flap rigid mailer A5;Envelopes;152;5;214;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1783;E0075;fecho=lingueta;Envelope rígido com lingueta A4;Tuck flap rigid mailer A4;Envelopes;214;5;301;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1784;E0075;fecho=lingueta;Envelope rígido com lingueta para kit de cartões;Tuck flap rigid mailer for card set;Envelopes;110;15;160;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1785;E0075;fecho=lingueta;Envelope rígido reutilizável para documentos;Reusable tuck flap document mailer;Envelopes;230;10;320;Cartão kraft/triplex 400 g (0,6 mm)
+MD-1786;E0076;frente=40;Display shelf-ready para chocolates em barra;Shelf-ready tray for chocolate bars;Display de balcão;200;120;60;Cartão triplex 400 g
+MD-1787;E0076;frente=40;Display shelf-ready para balas e pirulitos;Shelf-ready tray for candies and lollipops;Display de balcão;220;150;80;Cartão triplex 400 g
+MD-1788;E0076;frente=30;Display shelf-ready para chicletes (frente baixa);Shelf-ready tray for gum (low front);Display de balcão;180;110;60;Cartão triplex 400 g
+MD-1789;E0076;frente=50;Display shelf-ready para paçoca;Shelf-ready tray for peanut candy;Display de balcão;200;140;70;Cartão triplex 400 g
+MD-1790;E0076;frente=40;Display shelf-ready para barra de cereal;Shelf-ready tray for cereal bars;Display de balcão;240;150;90;Micro-ondulado onda E 1,5 mm kraft
+MD-1791;E0076;frente=40;Display shelf-ready para sabonetes;Shelf-ready tray for soaps;Display de balcão;300;200;100;Micro-ondulado onda E 1,5 mm kraft
+MD-1792;E0076;frente=50;Display shelf-ready para cosméticos (batom/esmalte);Shelf-ready tray for cosmetics;Display de balcão;220;160;80;Micro-ondulado onda E 1,5 mm kraft
+MD-1793;E0076;frente=40;Display shelf-ready para salgadinhos;Shelf-ready tray for snack bags;Display de balcão;350;250;150;Micro-ondulado onda E 1,5 mm kraft
+MD-1794;E0076;frente=30;Display shelf-ready para biscoitos;Shelf-ready tray for cookies;Display de balcão;380;280;120;Micro-ondulado onda E 1,5 mm kraft
+MD-1795;E0076;frente=40;Display shelf-ready para temperos (sachês);Shelf-ready tray for spice sachets;Display de balcão;260;160;100;Micro-ondulado onda E 1,5 mm kraft
+MD-1796;E0076;frente=60;Display shelf-ready para latas;Shelf-ready tray for cans;Display de balcão;400;270;120;Papelão ondulado onda B 3 mm kraft
+MD-1797;E0076;frente=50;Display shelf-ready para potes de geleia;Shelf-ready tray for jam jars;Display de balcão;360;240;110;Papelão ondulado onda B 3 mm kraft
+MD-1798;E0076;frente=40;Display shelf-ready para garrafinhas de água;Shelf-ready tray for small water bottles;Display de balcão;400;270;150;Papelão ondulado onda B 3 mm kraft
+MD-1799;E0076;frente=30;Display shelf-ready para pacotes de café;Shelf-ready tray for coffee packs;Display de balcão;400;300;150;Papelão ondulado onda B 3 mm kraft
+MD-1800;E0076;frente=40;Display shelf-ready para acessórios de celular;Shelf-ready tray for phone accessories;Display de balcão;300;200;120;Micro-ondulado onda E 1,5 mm kraft
+MD-1801;E0076;frente=50;Display shelf-ready para pilhas;Shelf-ready tray for batteries;Display de balcão;240;160;90;Micro-ondulado onda E 1,5 mm kraft
+MD-1802;E0076;frente=40;Display shelf-ready para meias;Shelf-ready tray for socks;Display de balcão;320;220;120;Micro-ondulado onda E 1,5 mm kraft
+MD-1803;E0076;frente=30;Display shelf-ready para lápis e canetas;Shelf-ready tray for pencils and pens;Display de balcão;250;160;70;Micro-ondulado onda E 1,5 mm kraft
+MD-1804;E0076;frente=40;Display shelf-ready para brinquedos pequenos;Shelf-ready tray for small toys;Display de balcão;400;300;150;Papelão ondulado onda B 3 mm kraft
+MD-1805;E0076;frente=50;Display shelf-ready para ração em sachê;Shelf-ready tray for pet food pouches;Display de balcão;400;250;140;Papelão ondulado onda B 3 mm kraft
+MD-1806;E0076;frente=60;Display shelf-ready para ovos de Páscoa pequenos;Shelf-ready tray for small Easter eggs;Display de balcão;350;250;120;Micro-ondulado onda E 1,5 mm kraft
+MD-1807;E0076;frente=40;Display shelf-ready para panetone mini;Shelf-ready tray for mini panettone;Display de balcão;450;300;130;Papelão ondulado onda B 3 mm kraft
+MD-1808;E0076;frente=40;Display shelf-ready para hortifruti (feira);Shelf-ready tray for produce;Display de balcão;500;350;200;Papelão ondulado onda B 3 mm kraft
+MD-1809;E0077;alca=auto;Cestinha de lembrancinha de aniversário;Birthday favor basket;Caixa surpresa;70;70;50;Cartão triplex 300 g
+MD-1810;E0077;alca=auto;Cestinha para 4 brigadeiros;Basket for 4 brigadeiros;Caixa surpresa;75;75;40;Cartão triplex 300 g
+MD-1811;E0077;alca=auto;Cestinha para 9 docinhos;Basket for 9 sweets;Caixa surpresa;110;110;40;Cartão triplex 300 g
+MD-1812;E0077;alca=auto;Cestinha de Páscoa para ovo pequeno;Easter basket for small egg;Caixa surpresa;100;80;60;Cartão triplex 350 g
+MD-1813;E0077;alca=auto;Cestinha de Páscoa para mini ovos;Easter basket for mini eggs;Caixa surpresa;120;90;60;Cartão triplex 350 g
+MD-1814;E0077;alca=auto;Cestinha de bombons;Chocolate basket;Caixa surpresa;120;90;50;Cartão triplex 350 g
+MD-1815;E0077;alca=auto;Cestinha de chá de bebê;Baby shower favor basket;Caixa surpresa;80;60;50;Cartão triplex 300 g
+MD-1816;E0077;alca=auto;Cestinha de batizado;Baptism favor basket;Caixa surpresa;80;80;50;Cartão triplex 300 g
+MD-1817;E0077;alca=auto;Cestinha de casamento (bem-casado);Wedding favor basket;Caixa surpresa;90;70;45;Cartão triplex 300 g
+MD-1818;E0077;alca=auto;Cestinha de Natal para biscoitos;Christmas cookie basket;Caixa surpresa;150;100;70;Cartão triplex 350 g
+MD-1819;E0077;alca=auto;Cestinha de pipoca para festa;Party popcorn basket;Caixa surpresa;100;80;80;Cartão triplex 300 g
+MD-1820;E0077;alca=auto;Cestinha de piquenique infantil;Kids picnic basket;Caixa surpresa;150;100;70;Cartão triplex 350 g
+MD-1821;E0077;alca=auto;Cestinha de morangos;Strawberry basket;Caixa surpresa;120;90;60;Cartão triplex 350 g
+MD-1822;E0077;alca=auto;Cestinha de sabonetes artesanais;Handmade soap basket;Caixa surpresa;130;90;60;Cartão triplex 350 g
+MD-1823;E0077;alca=auto;Cestinha de flores (vaso pequeno);Flower basket (small pot);Caixa surpresa;100;100;80;Cartão triplex 350 g
+MD-1824;E0077;alca=auto;Cestinha de Dia das Mães;Mother's Day basket;Caixa surpresa;150;110;70;Cartão triplex 350 g
+MD-1825;E0077;alca=auto;Cestinha de Halloween (doces);Halloween treat basket;Caixa surpresa;100;100;70;Cartão triplex 300 g
+MD-1826;E0077;alca=auto;Cestinha de festa junina (pé de moleque);June festival basket;Caixa surpresa;90;90;50;Cartão triplex 300 g
+MD-1827;E0077;alca=auto;Cestinha de coelhinho (Páscoa infantil);Bunny Easter basket;Caixa surpresa;90;90;70;Cartão triplex 300 g
+MD-1828;E0077;alca=auto;Cestinha de macarons;Macaron basket;Caixa surpresa;130;70;45;Cartão triplex 350 g
+MD-1829;E0077;alca=auto;Cestinha grande para kit café da manhã;Large breakfast kit basket;Caixa surpresa;200;150;100;Cartão triplex 400 g
+MD-1830;E0077;alca=auto;Cestinha para cupcake;Cupcake basket;Caixa surpresa;90;90;70;Cartão triplex 300 g

@@ -12,3 +12,6 @@ H na linha da dobradiça (check 3D 0,0 mm); faixa do fole com alívio 1,5x45 no 
 Vinco, corte, arte APROVO; investigador SIM; inventor SIM. Teste automático OK (erro 0,40) nos 3 tamanhos. Canto Q: ninguém exige raio.
 ## Anotado
 Teste físico: parada a 105° após 24 h fechada (memória do vinco HR); 20 ciclos sem descolar/rasgar em H; área de cola no P 98 mm² (se descolar, reduzir recuo). area_logo da Frente nula (editor). Alternativa de mercado: tampa encaixada em fenda do verso (display lid).
+
+## 29/11/2026 06h17 – revisão do fechamento
+Varredura automática: com A entre 40 e ~47 mm o teste falhava (área de cola do fole FGE/FGD fora do pouso real em PEI/PDI). Limite do gerador mudado para A >= 50 mm (erro explicado). Tamanhos aprovados pela banca não mudam. Status continua "aguardando teste do Paulo".
