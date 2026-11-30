@@ -1,6 +1,10 @@
+FONTE ATUAL (29/11 22h10): `site\_fonte_site_v23.zip` + `site\_fonte_site_v23_en_es.zip` + POR ÚLTIMO `site\_fonte_site_v23c_worker.zip` (só o `_worker.js` corrigido) – NO AR EM PRODUÇÃO (molderto.com) desde 29/11 22h05; prévia = v23 com worker antigo (sem diferença visível). Imagens = mockups v5 cards/g0/g1 + deltas v6…v11, v13–v22.
+FONTE ATUAL (29/11 21h35): `site\_fonte_site_v23.zip` + `site\_fonte_site_v23_en_es.zip` (descompactar OS DOIS) – VERSAO 2026-11-29v23 = v22 + pagamento Pix (C1: sem Fundadores, página Assinar com Pix, `_worker.js` + `_routes.json`). Mesmas 83 estruturas / 2058 modelos e as MESMAS imagens da v22 (mockups v5 cards/g0/g1 + deltas v6…v11, v13–v22). PRÉVIA NO AR = v20. ÀS 22h15 PUBLICAR A v22 (ordem do Paulo: antes do código novo); a v23 vai numa publicação seguinte.
 # MOLDERTO – trabalho do fim de semana (28–30/11/2026)
 
-FONTE ATUAL (29/11 17h35): `site\_fonte_site_v20.zip` + `site\_fonte_site_v20_en_es.zip` (descompactar OS DOIS) – VERSAO 2026-11-29v20, 82 estruturas / 2015 modelos + imagens = as mesmas da v19 + `mockups_v20_delta.zip` por último (E0082 + MD-1991…2015). PRÉVIA NO AR = v20 (publicada 29/11 18h35).
+FONTE ATUAL (29/11 20h40): `site\_fonte_site_v22.zip` + `site\_fonte_site_v22_en_es.zip` (descompactar OS DOIS) – VERSAO 2026-11-29v22, 83 estruturas / 2058 modelos + imagens = as mesmas da v21 + `mockups_v22_delta.zip` por último (MD-2040…2058). PRÉVIA NO AR = v20 (v21/v22 NÃO publicadas).
+(antigo, 29/11 19h40): `site\_fonte_site_v21.zip` + `site\_fonte_site_v21_en_es.zip` (descompactar OS DOIS) – VERSAO 2026-11-29v21, 83 estruturas / 2039 modelos + imagens = as mesmas da v20 + `mockups_v21_delta.zip` por último (E0083 + MD-2016…2039). PRÉVIA NO AR = v20 (v21 NÃO publicada).
+(antigo, 29/11 17h35): `site\_fonte_site_v20.zip` + `site\_fonte_site_v20_en_es.zip` – VERSAO 2026-11-29v20, 82 estruturas / 2015 modelos + mockups até `mockups_v20_delta.zip`. Publicada 29/11 18h35.
 (antigo, 29/11 16h30): `site\_fonte_site_v19.zip` + `site\_fonte_site_v19_en_es.zip` (descompactar OS DOIS) – VERSAO 2026-11-29v19, 81 estruturas / 1990 modelos + imagens = as mesmas da v18 + `mockups_v19_delta.zip` por último (E0081 + MD-1969…1990). PRÉVIA NO AR = v17 (v18/v19 NÃO publicadas).
 (antigo, 29/11 15h40): `site\_fonte_site_v18.zip` + `site\_fonte_site_v18_en_es.zip` (descompactar OS DOIS) – VERSAO 2026-11-29v18, 80 estruturas / 1968 modelos + imagens = as mesmas da v17 + `mockups_v18_delta.zip` por último (E0038 + MD-1943…1968). PRÉVIA NO AR = v17 (v18 NÃO publicada).
 (antigo, 29/11 13h30): `site\_fonte_site_v17.zip` + `site\_fonte_site_v17_en_es.zip` (descompactar OS DOIS na raiz; pastas en/ e es/ foram para o 2º zip porque o arquivo único passava de 25 MB) – VERSAO 2026-11-29v17, 80 estruturas / 1942 modelos + imagens = as mesmas da v16 + `mockups_v17_delta.zip` por último (E0080 + MD-1921…1942). PRÉVIA NO AR = v17 (publicada 29/11 14h35).
@@ -23,6 +27,46 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
   copiar chk3.js para tools/vitrine; `python3 dados_var.py` (todas as estruturas × cada opção de variação → dados 3D + SVG da faca),
   `node chk3.js <dados> <img>` (4 ângulos: frente 3/4, trás 3/4, cima, baixo + faca PNG), `folha.py E00NN saida.jpg`.
 
+## >>> PAULO LIBEROU A PRODUÇÃO (dom 29/11 21h46): "Então já pode publicar. Só vai adicionando conforme for saindo mais caixas" <<<
+- 22h15: publicar a **v23** em PRODUÇÃO (molderto.com; Create deployment → Production) E na prévia, pelo método do PROGRESSO.md. Antes, testes de sempre (Playwright local, 390/1280, pt/en/es, sem erro de JS). Depois conferir no Chrome: molderto.com (não pode mais aparecer "Em breve"), /assinar, /precos sem Fundadores, 5 modelos gerando faca, /api/pix respondendo. Se algo quebrar em produção: rollback para a implantação anterior que funcionava (não para o "Em breve") e avisar o Paulo.
+- Production já tem WOOVI_APPID (Secret) e WOOVI_AMBIENTE=producao (texto, 29/11 21h47) → o Pix é REAL em produção. Logo depois da publicação: mandar ao Paulo 1 linha com o link do /assinar para ele fazer um Pix de teste e avisar (o reembolso é feito depois pelo painel do Woovi).
+- A partir de agora TODA republicação vai para PRODUÇÃO e PRÉVIA (prévia primeiro, conferir, depois produção), incluindo as correções do Fable (segunda 08h15) e cada lote de estruturas novas.
+- NOVO IDIOMA: HINDI (hi) para a Índia (Paulo: "preciso do site também indiano"). Fazer como en/es: build_i18n com hi, seletor de idioma, hreflang hi-IN, páginas /hi/…, nomes das estruturas/modelos em hindi; no .com o seletor mostra English, Español, हिन्दी, Português. Preço para a Índia: cobrança internacional pelo Paddle (Função D) – Paddle cuida do imposto da Índia (GST); valor em USD/INR a definir com o Paulo (sugerir).
+
+## >>> FUNÇÃO C – ASSINATURA E PAGAMENTO PELO WOOVI (Paulo, dom 29/11 21h08: "já faz os pix e tudo que precisa pro site") <<<
+Preços: Mensal R$ 49,90 · Anual R$ 397 · Sob medida R$ 5,00 assinante / R$ 19,90 avulso · Privado R$ 79,90. SEM plano "Fundadores" (Paulo não quer). Teste só no SANDBOX do Woovi. Chave/AppID: quem gera e cola é o PAULO (Cloudflare → Pages → molderto → Settings → Variables and Secrets, ambiente Preview). Conta em serviço novo (e-mail) só com OK dele.
+- C1 – FEITO na fonte v23 (29/11 21h15, testado com Woovi simulado): Fundadores removido de tudo (início, preços, assinar, pt/en/es, config.js, site.js, i18n.js). Página /assinar (pt/en/es): escolhe Mensal/Anual, nome, e-mail → "Pagar com Pix" → QR Code + copia-e-cola na própria página → acompanha a cada 4 s → "Pagamento confirmado, vale até dd/mm/aaaa". Pagamento ÚNICO por Pix (sem renovação automática). `_worker.js` (modo avançado do Pages; `_routes.json` faz ele atender SÓ /api/*, o resto do site continua estático): POST /api/pix cria a cobrança no Woovi (`/api/v1/charge`, correlationID mt-<plano>-<uuid>, expira em 1 h); GET /api/pix?id= consulta o status. Variáveis: WOOVI_APPID (Secret) e WOOVI_AMBIENTE ('sandbox' padrão | 'producao'). Sem AppID → 503 e a página diz "pagamento sendo ativado" (com e-mail de contato). Se o Pages não aceitar o _worker.js no envio pelo painel, /api dá 404 e a página mostra a mesma mensagem (nada quebra).
+- C2 – A FAZER: publicar a v23 na prévia e conferir se /api/pix responde (503 sem chave = worker ativo). Mandar ao Paulo o passo a passo para ele criar a conta/AppID SANDBOX no Woovi e colar WOOVI_APPID no ambiente Preview. Testar Pix de teste no sandbox. Webhook do Woovi (/api/woovi-webhook, conferir a assinatura) + banco D1 (tabela assinaturas: e-mail, plano, pago_em, vale_ate, correlationID).
+- C3 – A FAZER: liberar o download SEM marca d'água para quem pagou (login simples por e-mail + código, ou código do pagamento guardado no aparelho e conferido no servidor); envio de e-mail (código/recibo/aviso de vencimento) PRECISA de serviço de e-mail → pedir OK ao Paulo. Avulso Sob medida (R$ 19,90/5,00/79,90) por Pix depois.
+
+## >>> PRIORIDADE Nº 1 DA TAREFA DO SITE (Paulo, dom 29/11 20h27) <<<
+Paulo decidiu: o Molderto tem que fazer a pessoa assinar EM VEZ do Pacdora. As duas funções que mais prendem cliente no Pacdora passam a ser a prioridade do site, ANTES dos itens 3/5/6/7 (que viram "se sobrar tempo"). Começar já na rodada das 21h15. Meta: pronto na prévia em 2–3 semanas.
+Continuam valendo: republicar a prévia v22 às 22h15 (antes de mexer no código novo), a verificação do Fable na madrugada de segunda e o resumo das 8h15. Produção molderto.com continua "Em breve". Só prévia.
+
+FUNÇÃO A – "Minha arte na caixa" (subir a arte e ver em 3D)
+- Dois jeitos, como no Pacdora:
+  1) Arte da faca inteira: a pessoa baixa a faca (já existe), desenha no programa dela e sobe a arte do tamanho da faca (PNG/JPG/SVG; PDF depois). A arte é aplicada no 3D usando as coordenadas da faca (cada painel do 3D sai da faca → UV = posição na faca). Avisar se a proporção da imagem não bate com a faca.
+  2) Por face: escolhe a face (Frente, Topo, Lateral…), sobe uma imagem/logo, ajusta tamanho, posição e giro; cor de fundo da caixa. Ver no 3D na hora.
+- Tudo no navegador (a imagem NÃO vai para servidor: privacidade + Cloudflare Pages estático). Guardar a montagem só no aparelho (try/catch).
+- Funcionar nas 83 estruturas; começar por 3–5 simples (cartucho, tampa-fundo, gaveta, gable E0038, sacola), testar orientação com o chk_orient (arte de pé no mundo), depois estender a todas.
+- Também baixar a FACA COM A ARTE (PDF/SVG com corte e vinco por cima da arte) – é o que a gráfica precisa.
+
+FUNÇÃO B – Exportar mockup
+- Botão "Baixar imagem": PNG em alta (2000–4000 px) do ângulo atual, fundo transparente ou cor/cena simples (mesa clara, estúdio), sombra suave.
+- Ângulos prontos (frente 3/4, cima, aberta/fechada quando a estrutura tiver animação).
+- Depois: vídeo/GIF curto girando a caixa (MP4/WebM pelo navegador).
+- Marca d'água pequena "molderto" no plano grátis (decidir com o Paulo).
+
+ORDEM SUGERIDA: (1) estudar como o 3D da vitrine monta os painéis e gerar UV pela faca; (2) protótipo da arte por faca inteira numa estrutura; (3) por face; (4) mockup PNG; (5) estender às 83 + testes; (6) faca com arte; (7) vídeo. Anotar cada rodada aqui como sempre, com "PRÓXIMO" apontando para a etapa seguinte.
+Comparação fina com o Pacdora: o agente TROIA entra no Pacdora na segunda (login do Paulo) e anota o que o cliente faz lá – ajustar a função quando chegar.
+
+## >>> DOMÍNIOS: .com.br = BRASIL (pt) · .com = FORA (en/es) (Paulo, dom 29/11 20h48) <<<
+Paulo: "Lá fora você fala o .com. Aqui no Brasil .com.br". Feito em 29/11 20h55: molderto.com.br adicionado no Cloudflare (conta teenassistencia, plano Free) e nameservers trocados no Registro.br para grace.ns.cloudflare.com / matias.ns.cloudflare.com ("DNS atualizado com sucesso"). Propagação: 1–24 h.
+A FAZER (tarefa do site, numa rodada de trabalho, quando a zona molderto.com.br aparecer como ACTIVE no Cloudflare):
+1. Pages, projeto "molderto" → Custom domains → adicionar molderto.com.br e www.molderto.com.br (hoje recusa: "transfer DNS management" até a zona ativar). Produção continua "Em breve" nos dois até o Paulo dizer "pode publicar".
+2. Site: idioma pelo domínio – molderto.com.br abre em português (pt) por padrão; molderto.com abre em inglês (en) por padrão (com troca para es e pt no seletor). Links canônicos/hreflang e sitemap: pt → https://molderto.com.br/…, en/es → https://molderto.com/… . Testar na prévia (simular pelo host) antes.
+3. E-mail continua contato@molderto.com (Zoho, no .com). O .com.br está com MX nulo e SPF "-all" (sem e-mail) – deixar assim.
+
 ## PARA A TAREFA DAS ESTRUTURAS
 - ~~E0027~~ (resolvido 28/11 10h): NÃO é erro – `recorte` = meia-lua no Topo da LUVA; `dedo` = furo de dedo na frente da GAVETA. Cada variação tira o seu. Nada a fazer.
 - E0013 `recorte=meia_lua`: as meias-luas ficam no painel "Verso (baixo)". Conferir se não deveriam ficar na frente/topo (onde o dedo puxa a gaveta/bandeja). Só observação.
@@ -36,6 +80,8 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
 
 - E0081 (obs.): `portas=25` no tamanho P do site (220×170×30) dá erro "compartimento menor que 30 mm" (regra real; o site mostra o erro). Talvez um P maior para 25 portas.
 - E0082 (obs.): o 3º tamanho padrão (1000×150×100) traz t=3 dentro do SIZES; o site só usa o tamanho do meio, ok. Modelos com A > 60 ou C > 800 PRECISAM de onda B (t ≥ 3): o MODELOS.csv não tem coluna de espessura – o site agora tira o t do texto do material ("onda B"→3, "onda C"→4, "onda E"→1,5) só para a E0082. Se houver outras estruturas com essa regra, vale uma coluna `t` no MODELOS.csv.
+- E0083 (obs.): `verso=curto` exige A ≥ 48 com furo euro (≥ 41 com redondo) → no tamanho do meio do site (120×0×45) curto+euro dá erro (regra real; o site mostra o erro e o rótulo diz "A ≥ 48 mm"). Talvez um tamanho padrão com A ≥ 50.
+- E0083 (obs.): `verso=curto` + `furo=nao`: a área da logo (acima da faixa de grampo) fica com ~7 mm de altura (MD-2058: logo minúscula na foto). Talvez permitir logo também na parte solta de baixo da Frente.
 - E0008 (obs.): `fecho=fita` força `dedo=nao` dentro do gerador sem avisar; no site o campo "Furo de dedo" continua aparecendo com "sim" e é ignorado. Talvez o gerador devesse dar erro claro, ou o CATALOGO dizer "dedo (só com lingueta)". Só observação.
 
 ## Rodada 1 – sáb 28/11 09h08–09h50
@@ -279,3 +325,58 @@ FERRAMENTAS DE CONFERÊNCIA: `site\_conferencia_fds.zip` (lista_cortes.py, dados
 - BIBLIOTECA MUDOU: E0083_cabecalho_saquinho.py NOVA (17h28). molderto.py igual ao das 16h55 (v20).
 - Nada corrigido nesta rodada (só publicação).
 - PRÓXIMO (19h15): ITEM 4 com E0083 (conferir CATALOGO.csv/MODELOS.csv do PC: aprovada? variações, modelos novos; rótulos pt/en/es; DEPS; 3D/ajuste – cabeçalho de saquinho é peça plana dobrada, conferir posição de uso; mockups) → fonte v21. Depois item 3 olho fino (10 complexas), itens 5/6/7. Publicar v21 às 22h15.
+
+## Rodada 23 – dom 29/11 19h15–19h45
+- Contêiner novo (fonte v20 + v20_en_es + ferramentas; sem Pyodide local). Biblioteca: só E0083 nova (molderto.py igual ao da v20). Sem E0084.
+- ITEM 4 FEITO: E0083 cabeçalho para saquinho (header card / bag topper; furo=euro|redondo|nao, cantos=arredondados|retos; L = fole do topo 0–40) + 24 modelos (MD-2016…2039) → 83 estruturas / 2039 modelos. Catálogo das 82 antigas e 2015 modelos idêntico ao da v20. t padrão 0,4 (do gerador). Sem DEPS novas.
+- Rótulos pt/en/es: "Furo de pendurar", "Redondo (Ø 6 mm)", "Sem furo", "Arredondados", "Retos". Nomes es da estrutura e dos 24 modelos. eref3d.json com E0083; copia_site.sh rodado; vitrine_cards + build_pages + build_i18n (sem nome es: 0); VERSAO 2026-11-29v21.
+- arte.js: tema 'doce' agora pega balas/pirulito/jujuba (MD-2017 e MD-2029 "saquinho de balas" saíam como moda); MD-2037 (parafusos/ferragens) saía 'festa' por causa de "kit" → trocado à mão para 'envio'.
+- Testes CPython (web.gerar com testes): 3 tamanhos × 3 furos × 2 cantos = 18/18 + 24/24 modelos, teste_ok em todos; faca com corte #E30613 contínuo e vinco #009FE3 tracejado.
+- Itens 1–3 nas novas: folha dos 25 mockups + 4 ângulos MD-2016 (dobra simples) e MD-2036 (fole 15): cartão de pé, dobra em cima, furo euro FURADO nas 2 folhas (bossa para cima, vê-se através), furo redondo furado, sem furo ok, fole com topo reto e laterais abertas, verso com arte de pé; chk_orient 6/6 ok; marcas inventadas.
+- Pyodide/página NÃO testados nesta rodada → conferir na prévia v21 (MD-2016, MD-2028 redondo, MD-2036 fole, E0083 trocando furo/cantos).
+- Obs. p/ Fable: em en/es o campo L aparece com o nome genérico (largura) – no E0083 L é o fole do topo; em pt aparece "fole do topo, 0 a 40; 0 = dobra simples". O cartão aparece sozinho (sem o saquinho plástico – o saquinho não faz parte da faca).
+- Cuidado ferramenta: rodar o gerador pela linha de comando grava em site/exemplos/ (apaguei os 8 arquivos E0083 que caíram lá).
+- Gravados no PC: `_fonte_site_v21.zip`, `_fonte_site_v21_en_es.zip`, `mockups_v21_delta.zip`.
+- PRÓXIMO (20h15): repetir item 4 se aparecer E0084; senão item 3 olho fino (10 complexas) e itens 5/6/7. 22h15: REPUBLICAR PRÉVIA v21 (fonte v21 + v21_en_es + mockups v5 cards/g0/g1 + deltas v6…v11, v13–v21; ou v22 se houver) e conferir no Chrome MD-2016, MD-2028, MD-2036.
+
+## Rodada 24 – dom 29/11 20h15–20h45
+- Contêiner novo (fonte v21 + v21_en_es + ferramentas; sem Pyodide local). Biblioteca mudou às 19h29 (sem estrutura nova; última = E0083): E0082 ganhou `fecho=trava` (linguetas na aba de fechamento entram em fendas no vinco Costas/Fundo, sem fita); E0083 ganhou `verso=igual|curto` (verso só até abaixo do furo + faixa de grampo); molderto.py (só acréscimo: ilhas_seguras + area_logo). MODELOS.csv +19 (MD-2040…2049 E0082 trava; MD-2050…2058 E0083 verso curto).
+- ITEM 4 FEITO: py/ sincronizado; catálogo 83 estruturas / 2058 modelos (antigos idênticos, só 'pop' reordenado). Rótulos pt/en/es: E0082 "Trava sem fita (linguetas nas fendas)"; campo novo "Verso (atrás)" com "Igual à frente" / "Curto (economiza cartão; A ≥ 48 mm)". Nomes es dos 19 modelos. artes.json só com os 19 novos (MD-2049 churrasco → casa; MD-2057 bijuteria → joia; MD-2058 presente → festa; MD-2044 pincéis → papel). vitrine_cards + build_pages + build_i18n (sem nome es: 0); VERSAO 2026-11-29v22.
+- Testes CPython (web.gerar com testes): 19/19 modelos + E0082 3 tamanhos × 3 fechos (9/9) + E0083 3 tamanhos × 12 combinações = 30/36 (6 erros = regra real do verso curto com A pequeno, anotado p/ estruturas). Corte e vinco presentes em todos.
+- Itens 1–3 nas novas (faca + 4 ângulos de MD-2040/2043/2048/2050/2054/2056/2058 + folha dos 19 cards; chk_orient 19/19 ok): envoltório deitado, fechado, fendas da trava furadas e linguetas visíveis por baixo/atrás; cabeçalho de pé, furo euro/redondo furado, verso curto mais baixo que a frente (vê-se o lado de dentro da Frente embaixo, correto), fole ok; marcas inventadas.
+- Pyodide/página NÃO testados → conferir na prévia v22 (MD-2040 trava, MD-2050 verso curto, E0083 trocando verso, E0082 trocando fecho).
+- Obs. p/ Fable: MD-2058 (sem furo, verso curto) com logo muito pequena (área da logo de 7 mm – regra do gerador, anotado).
+- Gravados no PC: `_fonte_site_v22.zip`, `_fonte_site_v22_en_es.zip`, `mockups_v22_delta.zip`.
+- PRÓXIMO (21h15): repetir item 4 se a biblioteca mudar; senão item 3 olho fino (10 complexas) e itens 5/6/7. 22h15: REPUBLICAR PRÉVIA v22 (fonte v22 + v22_en_es + mockups v5 cards/g0/g1 + deltas v6…v11, v13–v22) e conferir no Chrome MD-2040, MD-2050, MD-2016, MD-2036, E0083 (verso curto).
+- (Paulo 29/11 20h27) MUDANÇA DE PRIORIDADE: ver o bloco ">>> PRIORIDADE Nº 1" no topo. 21h15: começar a FUNÇÃO A (etapa 1). 22h15: republicar a prévia v22 primeiro, depois seguir a função A.
+- (Paulo 29/11 20h55) DOMÍNIO .com.br: ver o bloco ">>> DOMÍNIOS" no topo (ligar o .com.br ao Pages quando a zona ativar; pt no .com.br, en no .com).
+
+## Rodada 25 – dom 29/11 21h15–21h35
+- Contêiner novo (fonte v22 + v22_en_es). O bloco FUNÇÃO C não existia no registro → escrito agora no topo (C1/C2/C3).
+- FUNÇÃO C / C1 FEITA (fonte v23, ver o bloco). Arquivos novos: `_worker.js`, `_routes.json`, `assets/assinar.js`; mudados: build_pages.py, build_i18n.py, site.js, i18n.js, style.css, config.js (VERSAO 2026-11-29v23, sem PRECO_FUNDADOR).
+- Testes (servidor local que roda o _worker.js com o Woovi SIMULADO, Playwright): pt/en/es × 390/1280 – gera QR + copia-e-cola, confirma o pagamento, sem rolagem lateral, sem erro de JS; sem AppID → mensagem "sendo ativado"; dados inválidos → 400; id inválido → 400. Nenhuma página com "fundador/founder".
+- Woovi de verdade NÃO testado (sem AppID; o Paulo é quem gera). Formato da API usado: POST /api/v1/charge {correlationID, value em centavos, comment, expiresIn, customer{name,email}} → charge.brCode / qrCodeImage; GET /api/v1/charge/{id} → status ACTIVE|COMPLETED|EXPIRED. Conferir no sandbox.
+- Biblioteca: CATALOGO.csv/MODELOS.csv mudaram às 20h30 (depois da v22) → entra na rodada de 02h15 (item 4).
+- Gravados no PC: `_fonte_site_v23.zip`, `_fonte_site_v23_en_es.zip`.
+- PRÓXIMO (22h15): REPUBLICAR PRÉVIA v22 (fonte v22 + v22_en_es + mockups v5 cards/g0/g1 + deltas v6…v11, v13–v22) e conferir MD-2040, MD-2050, MD-2016, MD-2036. Se der tempo, começar a FUNÇÃO A etapa 1 (UV pela faca em caixa3d-core.js). Publicação da v23 (C2) numa rodada de trabalho seguinte (09h15+ de segunda, ou junto com a correção do Fable às 08h15).
+- (Claude da conversa, 29/11 21h40, com o Paulo) MUDANÇA PARA 22h15: republicar a prévia já com a **v23** (fonte v23 + v23_en_es + mockups v5 cards/g0/g1 + deltas v6…v11, v13–v22), não a v22 – o Paulo quer ver o /assinar hoje. Conferir no Chrome: /assinar (pt/en/es), preços sem Fundadores, /api/pix respondendo (503 "sendo ativado" = worker ativo) + MD-2040, MD-2050, MD-2016, MD-2036. Mandar ao Paulo 1 mensagem curta (SendUserMessage) com o link da página /assinar da prévia.
+- CHAVES JÁ CADASTRADAS (29/11 21h20): Cloudflare → Pages molderto → ambiente **Production** → Secret WOOVI_APPID = chave de PRODUÇÃO do Woovi (API "Molderto Site", escopos só CHARGE/CUSTOMER/SUBSCRIPTION/WEBHOOK/reembolso, sem saque). Ambiente **Preview**: SEM chave ainda – o sandbox do Woovi abre (conta faccionblink, empresa "Paulo Alberto Bearari Faccion - ME", plano percentual), mas a tela "Nova API" do sandbox mostra a lista de escopos VAZIA e não deixa salvar (tentado 2x) → perguntar ao suporte Woovi na segunda. Quando for ao ar: em Production criar a variável de texto WOOVI_AMBIENTE=producao (senão o worker chama o sandbox com a chave de produção e falha). Alternativa de teste real: 1 Pix de R$ 1,00 em produção + reembolso (grátis), só com OK do Paulo.
+- (Paulo 29/11 21h38) FUNÇÃO D – PAGAMENTO INTERNACIONAL (molderto.com, en/es): cartão em dólar + Apple/Google Pay pelo PADDLE (merchant of record: cuida dos impostos de fora; ~5% + US$ 0,50; também aceita Pix/Pix Automático). Fazer DEPOIS que o Pix do Brasil (C) estiver funcionando: montar a integração (Paddle Billing, checkout overlay, webhook → mesma tabela de assinaturas, preços em USD a definir com o Paulo). Criar a conta Paddle: abrir o cadastro no Chrome perfil Teen e chamar o Paulo (SendUserMessage curto) só para o que é dele (senha, documentos, dados bancários). O Paulo pediu: menos explicação, mais execução – mensagens a ele curtas.
+- (29/11 21h45) PADDLE: conta criada e e-mail verificado (vendors.paddle.com, negócio "Molderto", Private, Brasil, Rua Sete de Setembro 347 – Serra Negra/SP, site molderto.com, login contato@molderto.com, Chrome perfil Teen). Falta: (1) conta SANDBOX do Paddle para a integração (sandbox-vendors.paddle.com) e (2) "Verify your account" – o Paddle revisa o SITE NO AR (preços, termos, reembolso), então fazer quando o Paulo disser "pode publicar". Ao precisar do Paulo: deixar a tela e o e-mail com o código ABERTOS e mandar 1 linha ("digita X e clica em Y").
+
+
+## Rodada EXTRA 26 – dom 29/11 21h50–22h10 (pedida pelo Paulo pelo fire manual; SUBSTITUI a das 22h15 – NÃO republicar de novo às 22h15)
+- Teste local (Playwright 390/1280, pt/en/es, início/preços/assinar/catálogo/modelo): sem erro de JS, sem rolagem lateral, nada de "Fundador"; "em breve" só no aviso da arte (ok).
+- PRÉVIA v23 publicada (previa.molderto.pages.dev, 11062 arquivos, zip 108,6 MB em 16 partes, SHA-256 19b84d2d…ba0ed0200 conferido; só 'change'; aviso falso de 25 MiB; Success). Conferido: VERSAO v23, /assinar ok, /api/pix responde (400 para dados vazios = worker ativo), MD-2040 gera faca.
+- PRODUÇÃO v23 publicada (molderto.com): home sem "Em breve", /precos sem Fundadores, /assinar 200, en/es 200.
+- PROBLEMA ACHADO: /api/pix em produção dava 502 (página de erro do Cloudflare – o Cloudflare troca a resposta 502 do worker pela página dele). Log em tempo real (Pages → implantação → Functions → Begin log stream) mostrou o Woovi recusando: 400 "Emoji não é permitido no comentário" – era o travessão "–" em "Molderto – assinatura mensal".
+- CORRIGIDO em `_worker.js` (v23c): comentário com hífen comum; falhas do Woovi agora voltam 424 (não 502) e vão para o log (console.log 'woovi falhou' com status e erro); erro geral também no log. Produção republicada 2x (v23b com log, v23c com a correção; SHA 9842ce33… conferido).
+- TESTE REAL em produção: POST /api/pix → 200, R$ 49,90, brCode + QR, teste=false; GET status → ACTIVE. (Ficou 1 cobrança de teste em aberto no Woovi, nome "Teste Molderto", expira em 1 h, ninguém pagou.) MD-2050 gera em molderto.com.
+- Mensagem enviada ao Paulo com molderto.com/assinar para o Pix de teste.
+- Obs.: 2 abas do Cloudflare/molderto ficaram abertas no Chrome Teen (saíram do grupo e não deu para fechar).
+- Gravado no PC: `_fonte_site_v23c_worker.zip`.
+- PRÓXIMO: 23h15/00h15/01h15 não trabalhar. 02h15 estruturas novas (item 4) → gerar v24 A PARTIR da v23 + v23c_worker. Na próxima publicação a prévia recebe o worker novo. Depois: C2 webhook Woovi (/api/woovi-webhook) + D1, conferir pagamento confirmado do Pix de teste do Paulo (status COMPLETED na página).
+
+## Rodada agendada 22h15 – dom 29/11 22h15
+- Registro lido: a Rodada EXTRA 26 (21h50–22h10) já publicou a v23 (+v23c) em PRÉVIA e PRODUÇÃO e já mandou ao Paulo o link molderto.com/assinar. Conforme anotado, NÃO republiquei nem mandei mensagem de novo.
+- PRÓXIMO: 23h15/00h15/01h15 encerrar logo. 02h15 estruturas novas (item 4) → v24 a partir da v23 + v23c_worker.

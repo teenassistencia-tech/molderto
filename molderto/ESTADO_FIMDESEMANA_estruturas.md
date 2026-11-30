@@ -548,3 +548,131 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 2. Se sobrar tempo: fila do investigador (E0082 fecho=trava; E0083 verso curto; 24 gavetinhas; basket carrier peça única; E0076 canto travado; E0077 sem cola; mini cupcake gable). Próximo código livre: E0084. Próximo modelo: MD-2040.
 3. Rodada da BIBLIOTECA: itens acima + os antigos (traço mínimo 3,0 em picote(); cortes internos antes do contorno; barra_sangria nos outros so_cor; sangria_entra; face de baixo; fichas canal; vinco sobre sangria; textos E0058/E0069/E0073; título longo; E0070 n=3).
 4. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (mudar o horário + pausar).
+
+## Rodada 29/11 18h17 – feita (AGENTE INVENTOR)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações já anotadas).
+- INVENTOR propôs 2 ideias -> projetadas e banca completa de 5 (2 voltas) -> 5/5 de acordo -> "aguardando teste do Paulo":
+  - X0007 Caixa Empilha-Trava (invencoes\X0007_caixa_empilha_trava\): corpo correio sem cola (caixa_parede_dupla); lateral externa sobe numa lingueta DUPLA (LE/LD dobra 180 e desce 8 mm) cortada do papel da faixa do topo + lateral interna (sem refugo); janela na borda da tampa e janela de empilhar no vinco fundo/lateral (1,8 mm no fundo, folga 1 mm/lado, s+1,5 de altura); linguetas das laterais internas a 1/4 e 3/4 (ponte >= 6). Logo principal = FRENTE. Tamanhos P 160x160x60, M 160x160x90, G 220x220x100. Variação saliencia auto|6-14.
+  - X0008 Caixa Fundo Secreto (invencoes\X0008_caixa_fundo_secreto\): corpo correio sem cola; lateral interna em degrau (alta -> ressalto RE/RD contra-vinco -> espelho EE/ED com linguetas em fendas novas); 2a peça fundo falso com 2 pernas h-0,5 e puxador em U só de corte. Tamanhos P 100x100x60, M 180x120x80, G 220x160x100. Variação h auto|10-0,25A.
+  - IDEIA.txt (passo a passo) e revisao.md em cada pasta. INVENCOES.csv: + X0007, X0008. NÃO entram em MODELOS.csv.
+  - Investigador: princípios já em patentes expiradas/domínio público; execuções nossas não achadas -> Exclusivas ok, patente fraca (não pedir).
+- Para o FECHAMENTO (seg 01h17): pôr X0007 (P 160x160x60 não cabe em A3? planificado 412x561 -> A2; ou reduzir) e X0008 (P 100x100x60) no kit de teste físico com o passo a passo do IDEIA.txt.
+- Para a BIBLIOTECA (anotado): vincos_extra sem recuo (X0007 2º trecho faixa/lateral interna); legenda "folha mínima" da 2ª peça com lados invertidos (X0008 fundo falso).
+- Prévia: previas\previa_2026-11-29_1817_X0007_X0008_invencoes.png.
+- Invenções hoje (29/11): X0005/X0006 (rodada 0h17, conta como a de sábado à noite) e X0007/X0008 (18h17, agendada). Não fazer mais invenções neste fim de semana.
+
+## Próxima rodada (19h17) – começar por aqui
+1. Fila do investigador: E0082 fecho=trava; E0083 verso curto; 24 gavetinhas (advento de gavetas); basket carrier peça única; E0076 canto travado; E0077 sem cola; mini cupcake gable. Próximo código livre: E0084. Próximo modelo: MD-2040.
+2. Tipos que faltam: FEFCO 0421/0426/0310.
+3. Rodada da BIBLIOTECA: itens anotados (traço mínimo 3,0 em picote(); cortes internos antes do contorno; arcos reais no SVG; barra_sangria nos outros so_cor; vinco por cima da guia de arte; recuo em vincos_extra; folha mínima da 2ª peça; E0070 n=3 vértices quase colineares; etc.).
+4. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (kit com X0007/X0008; mudar o horário + pausar).
+
+## Rodada 29/11 19h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo.
+- APROVADAS (banca 3/3 + investigador; 2 voltas) – VARIAÇÕES NOVAS da fila do investigador:
+  - E0082 fecho=trava (fecha sem fita): 2 linguetas (3 se Cb >= 700) na borda da Aba de fechamento, pescoço 3 mm (R2 por dentro), lingueta afunilada R4, ll = max(15, 2t+13), vinco em yT1+HF−t; fenda sobre o vinco Costas/Fundo de −(2t+1) a +(t+1), largura lingueta+2, R2, recuo_vinco 1,5; com trava HF = A+3t+1, Ha = HF−t−3, Hf +t. Furos: B (furos_painel) + faixa visível das Costas (so_cor_info V 'furos'). 10 modelos MD-2040 a MD-2049.
+  - E0083 verso=curto: Av = max(dobra até base do furo + 17; 25; 0,5A), exige Av <= A−8; grampo nos 12 mm de baixo do Verso (mesma altura na Frente); Frente com ilhas_seguras + area_logo no pedaço de cima. Box: faces z1/y1 (sem z0). 9 modelos MD-2050 a MD-2058.
+  - TOTAL: 83 aprovadas, 2058 modelos.
+- BIBLIOTECA (molderto.py, só acréscimo): em _art_faces, com ilhas_seguras + area_logo dada, a parte da área segura que contém a logo vira a principal (antes = a maior). Regressão: E0082 fita/cola e E0083 padrão OK.
+- CATALOGO.csv: variações E0082 "fecho=fita|cola|trava"; E0083 + "verso=igual|curto".
+- ATENÇÃO SITE: E0082 rótulo "Fecho": + "Trava (sem fita)"; furos da fenda em B e em visivel_so_cor V ('furos'). E0083 rótulo novo "Verso": Igual / Curto (economiza cartão); erro claro se A pequena ("verso curto pede A maior"); Frente traz area_segura_ilhas.
+- Ideias: E0082 ombro de retenção 1,5 mm/lado (fenda continua pescoço+2), dedeira, fita de rasgo. Rótulo "Lombada (vinco duplo)" sobreposto ao vinco no PNG (biblioteca).
+- Prévia: previas\previa_2026-11-29_1917_E0082trava_E0083curto.png.
+
+## Próxima rodada (20h17) – começar por aqui
+1. Fila do investigador: 24 gavetinhas (advento de gavetas); basket carrier peça única com fundo automático; E0076 canto travado sem cola; E0077 sem cola; mini cupcake gable; E0081 porta 24 maior / redondas. Próximo código livre: E0084. Próximo modelo: MD-2059.
+2. Tipos que faltam: FEFCO 0421/0426/0310 (o investigador confirmar o desenho antes).
+3. Rodada da BIBLIOTECA: itens anotados (traço mínimo 3,0 em picote(); cortes internos antes do contorno; arcos reais no SVG; barra_sangria nos outros so_cor; vinco por cima da guia de arte; rótulo de painel estreito sobre o vinco; recuo em vincos_extra; folha mínima da 2ª peça; E0070 n=3 vértices quase colineares).
+4. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (kit com X0007/X0008; mudar o horário + pausar).
+
+## Rodada 29/11 20h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações já anotadas).
+- APROVADA (banca 3/3 + investigador; 2 voltas) – TIPO NOVO (papelaria / bebidas):
+  - E0084 Colar de garrafa (gargantilha / bottle neck hanger), cartão 300–350 g. C largura, L = Ø do furo (gargalo 16–45), A altura.
+  - furo=estrela (6 fendas a 0/60°… se L<24, senão 8 a 22,5°; fenda 4–6 mm, ponta >= 8 mm da borda) | liso (L = Ø tampa + 1); formato=retangular (R3) | arco (meia-lua concêntrica ao furo quando cabe); face=simples | dobrado (folheto atrás, vinco SIMPLES 180°, para 5 mm abaixo do furo/fendas; 1 ponto de cola/fita).
+  - Mínimos: ponte = max(12; 0,3L; fenda+8,5); lados = max(10; 0,25L; fenda+8); >= 30 mm de arte abaixo do furo.
+  - 24 modelos MD-2059 a MD-2082. TOTAL: 84 aprovadas, 2082 modelos.
+- ATENÇÃO SITE (E0084): rótulos "Furo": Estrela (segura no gargalo) / Liso; "Formato": Retangular / Arco; "Face": Simples / Com folheto; L = "Diâmetro do furo (gargalo)". 3D: peça plana pendurada, furo em cima; folheto atrás de pé (na faca plana fica de ponta-cabeça, de propósito). Furo = furos_painel de F; fendas são corte aberto (não tiram papel). Erro claro se C pequeno para estrela ("use furo=liso").
+- Pendências (não bloqueantes, banca vinco): teste próprio "ponte até a ponta das fendas"; limpar código morto do vinco duplo no gerador.
+- Ideias (investigador): furo=fenda_lateral (slit to hole) para tampa larga/bomba; furo oval/fechadura; furo para cordão; folheto sanfona; topo chanfrado.
+- BIBLIOTECA: legenda mostra "Cola" em peça sem cola.
+- Prévia: previas\previa_2026-11-29_2017_E0084colar.png.
+
+## Próxima rodada (21h17) – começar por aqui
+1. Fila do investigador: E0084 furo=fenda_lateral; 24 gavetinhas (advento de gavetas); basket carrier peça única com fundo automático; E0076 canto travado sem cola; E0077 sem cola; mini cupcake gable; E0081 porta 24 maior / redondas. Próximo código livre: E0085. Próximo modelo: MD-2083.
+2. Tipos que faltam: FEFCO 0421/0426/0310 (investigador confirmar o desenho antes).
+3. Rodada da BIBLIOTECA: itens anotados (+ legenda "Cola" só quando houver cola).
+4. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (kit com X0007/X0008; mudar o horário + pausar).
+
+## Rodada 29/11 21h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": só observações; corrigida a do E0083 (verso curto + sem furo = logo minúscula, MD-2058).
+- APROVADAS (banca 3/3 + investigador; 2 voltas):
+  - E0084 VARIAÇÃO furo=fenda_lateral (slit to hole): furo liso Ø L (gargalo + 1) + fenda a 30° até a borda direita; retangular: últimos 3 mm perpendiculares à borda; sobrepasso 0,5 mm no refugo; cartão 250–300 g (350 só arco); zona evitar_texto da fenda. 9 modelos MD-2083 a MD-2091.
+  - E0083 AJUSTE furo=nao + verso=curto: area_logo na parte de BAIXO da Frente (maior); notas Frente/Verso sem furo; montagem "sem furo: não pendura". Faca igual (sem modelo novo; MD-2058 melhora).
+  - TOTAL: 84 aprovadas, 2091 modelos.
+- CATALOGO.csv: E0084 "furo=estrela|liso|fenda_lateral".
+- ATENÇÃO SITE: E0084 rótulo "Furo": + "Fenda lateral (tampa larga / válvula)"; fenda = corte aberto (não é furo; sugestão da banca arte: desenhar a linha da fenda na textura 3D). E0083 sem furo + curto: area_logo agora embaixo (refazer mockup MD-2058); no P avisar "logo pequena; para logo maior use verso=igual".
+- BIBLIOTECA (anotado, não feito): vinco duplo 0,8 mm do E0083 L=0 apertado p/ fio 2 pt; path do contorno começar no meio da base (não na ponta do vinco); nós colineares; rótulos sobrepostos no PNG (seta x "LOGO AQUI", "Lombada" sobre o vinco); variável `seg` morta no E0084.
+- Ideias: E0084 cupom destacável com picote, furo oval, formatos escudo/gota.
+- Prévia: previas\previa_2026-11-29_2117_E0084fenda_E0083semfuro.png.
+
+## Próxima rodada (22h17) – começar por aqui
+1. Fila do investigador: 24 gavetinhas (advento de gavetas); basket carrier peça única com fundo automático; E0076 canto travado sem cola; E0077 sem cola (cantos travados – trabalho maior); mini cupcake gable; E0081 porta 24 maior / redondas; E0084 furo oval / cupom picotado. Próximo código livre: E0085. Próximo modelo: MD-2092.
+2. Tipos que faltam: FEFCO 0421/0426/0310 (investigador confirmar o desenho antes).
+3. Rodada da BIBLIOTECA: itens anotados (+ vinco duplo E0083 L=0; início do path).
+4. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (kit com X0007/X0008; mudar o horário + pausar).
+
+## Rodada 29/11 22h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (site publicou v23 + v23c; próxima inclusão de estruturas às 02h15).
+- APROVADA (banca 3/3 + investigador; 2 voltas) – VARIAÇÃO E0081 formato_porta=redonda:
+  - porta circular centrada no espaço da porta; picote 4/1 no arco de 270° (ponte 1,5 nas pontas e no vão da meia-lua); dobradiça = CONTRA-VINCO reto na corda da esquerda (90° de arco, 1,41 r); meia-lua rp = min(6, dh/5, 0,42 r) na ponta direita, vinco na corda entre os cruzamentos, nick 0,5 mm no ápice (2 cortes); ficha_faca própria (fio curvo R, meia-lua fio separado).
+  - JSON portas[]: + formato='redonda', circulo (xc, yc, r), area_numero_zona_segura=True, nota "contorno D = círculo truncado na corda"; poligono = o D.
+  - Retangular sem mudança (JSON idêntico + variação). 10 modelos MD-2092 a MD-2101.
+  - TOTAL: 84 aprovadas, 2101 modelos.
+- CATALOGO.csv: E0081 + "formato_porta=retangular|redonda".
+- ATENÇÃO SITE (E0081): rótulo novo "Formato das portas": Retangulares / Redondas (pt/en/es: Rectangular/Round, Rectangulares/Redondas). Desenhar a porta pelo poligono (D), não pelo círculo inteiro; número dentro de area_numero (é zona segura própria, mesmo fora de area_segura_ilhas no P). Portas continuam sem furar o 3D.
+- Ideias: porta 24 maior (prioridade do investigador), portas mistas, porta estrela; arcos nativos no SVG; rótulo "TAMPA" do PNG sobre as portas (biblioteca); mdR +0,5 opcional no P.
+- Prévia: previas\previa_2026-11-29_2217_E0081portaredonda.png.
+
+## Próxima rodada (23h17) – começar por aqui
+1. Fila: E0081 porta 24 maior → portas mistas → estrela; 24 gavetinhas (estrutura nova); basket carrier peça única com fundo automático; E0076 canto travado; E0077 sem cola; mini cupcake gable; E0084 furo oval / cupom picotado. Próximo código livre: E0085. Próximo modelo: MD-2102.
+2. Tipos que faltam: FEFCO 0421/0426/0310 (investigador confirmar o desenho antes).
+3. Rodada da BIBLIOTECA: itens anotados.
+4. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (kit com X0007/X0008; mudar o horário + pausar).
+
+## Rodada 29/11 23h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (site publicou v23/v23c; próxima inclusão de estruturas às 02h15).
+- APROVADA (banca 3/3 + investigador; 2 voltas) – VARIAÇÃO E0081 porta24=normal|grande (só portas=24 + retangular):
+  - grade 5x5: 23 portas normais + porta 24 em 2 células lado a lado no canto FRENTE-DIREITA (sem tira no meio); ordem embaralhada sem o 24.
+  - porta 24: dobradiça (contra-vinco) no lado LONGO de trás, abre para TRÁS; picote 4/1 nos lados e 3/1 na frente, cantos da frente R1; meia-lua no MEIO da frente (margem da frente = mdR); area_numero a 3,5 mm das faixas (14,6–24 mm de altura).
+  - grade: "tira curta da porta 24" (peça nova tira_curta_24) começa num toco (w/2+1+6) antes da 1ª tira longa, topo do toco rebaixado 4 mm.
+  - JSON: portas[] da 24 com 'grande': True, 'abre_para': 'tras', celula_mm dupla; posicao_pecas.tira_curta_24 (x_centro, y_de, y_ate).
+  - Retangular normal e redonda: JSON idêntico ao aprovado (só + variação). P/M/G de exemplo: 240x200x30, 280x210x35, 360x270x40 (220x170 com cabeçalho não cabe 5 linhas).
+  - 10 modelos MD-2102 a MD-2111. TOTAL: 84 aprovadas, 2111 modelos.
+- CATALOGO.csv: E0081 + "porta24=normal|grande".
+- ATENÇÃO SITE (E0081): rótulo novo "Porta 24": Normal / Grande (dupla) (en: Normal / Big (double); es: Normal / Grande (doble)); só aparece com 24 portas retangulares; erro claro com portas redondas ou C/L pequenos ("compartimento menor que 30 mm"). A porta 24 abre para trás (dobradiça em cima, na borda de trás). Peça nova "Tira curta da porta 24" no kit.
+- Anotado (biblioteca/ideias): sem cabeçalho, area_segura principal da face B = maior ilha (miolo de uma porta; parece lugar de logo); folga da fenda w = t+0,8; "24" centralizado contornando a meia-lua; porta 24 no centro da última fileira; porta de armário 2 folhas.
+- Prévia: previas\previa_2026-11-29_2317_E0081porta24grande.png.
+
+## Próxima rodada (00h17) – começar por aqui
+1. Fila: E0081 portas mistas → estrela; 24 gavetinhas (estrutura nova); basket carrier peça única com fundo automático; E0076 canto travado; E0077 sem cola; mini cupcake gable; E0084 furo oval / cupom picotado. Próximo código livre: E0085. Próximo modelo: MD-2112.
+2. Tipos que faltam: FEFCO 0421/0426/0310 (investigador confirmar o desenho antes).
+3. Rodada da BIBLIOTECA: itens anotados.
+4. ÚLTIMA rodada/FECHAMENTO: seg 30/11 01h17 (kit com X0007/X0008; mudar o horário + pausar).
+
+## Rodada 30/11 00h17 – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo.
+- APROVADA (banca 3/3 + investigador; 2 voltas) – VARIAÇÃO E0084 cupom=nao|sim (só face=simples):
+  - cupom embaixo Hc = max(25, min(40, 0,25 A)); entalhe duplo R3 nas 2 laterais na altura do picote (ponta em x=3 / C−3); picote de x=4 a C−4 (ponte 1 mm na ponta de cada entalhe), traço ~3,8 / ponte 1; A mínimo: área da logo entre picote e furo >= 25 mm (erro claro).
+  - JSON: traços em corte.extras com "tipo":"picote"; area_logo explícita entre picote+5,5 e zona do furo−3,5; area_segura_ilhas = cupom; parametros.cupom {y_picote, altura, linha, entalhes, picote_mm, ilha{nome,poligono,uso,qr_max_mm,margem_branca_mm}, nota_3d}.
+  - BIBLIOTECA (molderto.py, só acréscimo): extra_cuts com tipo='picote' saem em camada própria "Picote" (PDF OCG + grupo SVG id="picote"); legenda mostra "Picote" quando existe e Vinco/Cola só quando existem (resolve o item "legenda Cola em peça sem cola"). Regressão: JSON/SVG de E0008/E0084 antigos idênticos.
+  - 10 modelos MD-2112 a MD-2121. TOTAL: 84 aprovadas, 2121 modelos.
+- CATALOGO.csv: E0084 + "cupom=nao|sim".
+- ATENÇÃO SITE (E0084): rótulo novo "Cupom destacável": Não / Sim (en: Tear-off coupon: No / Yes; es: Cupón desprendible: No / Sí); só com "Face" = Simples (erro claro com folheto). 3D: picote NÃO é furo – desenhar parametros.cupom.linha tracejada 4/1 na textura; entalhes já estão no contorno. Ilha do cupom (QR/desconto) em parametros.cupom.ilha.
+- Pendências cosméticas: rótulo CUPOM/ilha no PNG; rótulos sobrepostos no arco/fenda lateral.
+- Ideias (investigador): G ~90x190 com cupom 60–90 mm; cupom + folheto; cupom lateral com picote vertical.
+- Prévia: previas\previa_2026-11-30_0017_E0084cupom.png.
+
+## Próxima rodada (01h17) = ÚLTIMA / FECHAMENTO
+- Não começar estrutura nova. Banca de revisão geral por amostragem (aprovadas desde o fechamento de dom 06h17: E0072+ e variações), kit de teste físico (1 faca de cada TIPO novo + X0007/X0008 com passo a passo) em kit_teste\, resumo ao Paulo, mudar o horário da tarefa ("CRON_TZ=America/Sao_Paulo 17 23,0,1,2,3,4,5,6 * * *", nome "Molderto – estruturas de caixas na madrugada") e PAUSAR (enabled=false).
+- Fila para quando o Paulo religar: E0081 portas mistas/estrela; 24 gavetinhas; basket carrier peça única; E0076 canto travado; E0077 sem cola; mini cupcake gable; E0084 furo oval / cupom grande / cupom+folheto; FEFCO 0421/0426/0310. Próximo código livre: E0085. Próximo modelo: MD-2122.

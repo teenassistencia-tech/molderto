@@ -1,20 +1,20 @@
 {
- "atualizado": "2026-11-29 18:39",
+ "atualizado": "2026-11-30 00:40",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 21950,
-   "mtimeMs": 1795984116299
+   "tamanho": 22478,
+   "mtimeMs": 1796009344848
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 65684,
-   "mtimeMs": 1795984124489
+   "tamanho": 82684,
+   "mtimeMs": 1796009345550
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
-   "tamanho": 2888,
-   "mtimeMs": 1795924133670
+   "tamanho": 4085,
+   "mtimeMs": 1795988660369
   },
   "molderto/LEIA-ME.txt": {
    "origem": "Molderto/LEIA-ME.txt",
@@ -23,8 +23,8 @@
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 312940,
-   "mtimeMs": 1795984125140
+   "tamanho": 327742,
+   "mtimeMs": 1796009345222
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -433,23 +433,23 @@
   },
   "molderto/estruturas/E0081_calendario_advento.py": {
    "origem": "Molderto/estruturas/E0081_calendario_advento.py",
-   "tamanho": 16762,
-   "mtimeMs": 1795977376434
+   "tamanho": 32602,
+   "mtimeMs": 1796005765979
   },
   "molderto/estruturas/E0082_envoltorio_5_paineis.py": {
    "origem": "Molderto/estruturas/E0082_envoltorio_5_paineis.py",
-   "tamanho": 14567,
-   "mtimeMs": 1795980923467
+   "tamanho": 19421,
+   "mtimeMs": 1795991391201
   },
   "molderto/estruturas/E0083_cabecalho_saquinho.py": {
    "origem": "Molderto/estruturas/E0083_cabecalho_saquinho.py",
-   "tamanho": 8441,
-   "mtimeMs": 1795984116575
+   "tamanho": 11922,
+   "mtimeMs": 1795998453153
   },
   "molderto/estruturas/molderto.py": {
    "origem": "Molderto/estruturas/molderto.py",
-   "tamanho": 61499,
-   "mtimeMs": 1795980923775
+   "tamanho": 63449,
+   "mtimeMs": 1796009346426
   },
   "molderto/estruturas/molderto_inclinada.py": {
    "origem": "Molderto/estruturas/molderto_inclinada.py",
@@ -1003,18 +1003,18 @@
   },
   "molderto/revisoes/E0081_calendario_advento_revisao.md": {
    "origem": "Molderto/revisoes/E0081_calendario_advento_revisao.md",
-   "tamanho": 3110,
-   "mtimeMs": 1795977376709
+   "tamanho": 7716,
+   "mtimeMs": 1796005766294
   },
   "molderto/revisoes/E0082_envoltorio_5_paineis_revisao.md": {
    "origem": "Molderto/revisoes/E0082_envoltorio_5_paineis_revisao.md",
-   "tamanho": 3135,
-   "mtimeMs": 1795980933734
+   "tamanho": 4594,
+   "mtimeMs": 1795991392671
   },
   "molderto/revisoes/E0083_cabecalho_saquinho_revisao.md": {
    "origem": "Molderto/revisoes/E0083_cabecalho_saquinho_revisao.md",
-   "tamanho": 2486,
-   "mtimeMs": 1795984124182
+   "tamanho": 4617,
+   "mtimeMs": 1795998471014
   },
   "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
    "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
@@ -1203,8 +1203,8 @@
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
-   "tamanho": 50230,
-   "mtimeMs": 1795987297550
+   "tamanho": 71331,
+   "mtimeMs": 1796001374854
   },
   "molderto/site/VITRINE.md": {
    "origem": "Molderto/site/VITRINE.md",
@@ -1565,6 +1565,46 @@
    "origem": "Teen Quadros Online/01 Mesversario/base/gera.py",
    "tamanho": 4901,
    "mtimeMs": 1795644799194
+  },
+  "molderto/estruturas/E0084_colar_garrafa.py": {
+   "origem": "Molderto/estruturas/E0084_colar_garrafa.py",
+   "tamanho": 18488,
+   "mtimeMs": 1796009346748
+  },
+  "molderto/invencoes/X0007_caixa_empilha_trava/IDEIA.txt": {
+   "origem": "Molderto/invencoes/X0007_caixa_empilha_trava/IDEIA.txt",
+   "tamanho": 2652,
+   "mtimeMs": 1795988646046
+  },
+  "molderto/invencoes/X0007_caixa_empilha_trava/revisao.md": {
+   "origem": "Molderto/invencoes/X0007_caixa_empilha_trava/revisao.md",
+   "tamanho": 2428,
+   "mtimeMs": 1795988652437
+  },
+  "molderto/invencoes/X0007_caixa_empilha_trava/X0007_caixa_empilha_trava.py": {
+   "origem": "Molderto/invencoes/X0007_caixa_empilha_trava/X0007_caixa_empilha_trava.py",
+   "tamanho": 14002,
+   "mtimeMs": 1795988646351
+  },
+  "molderto/invencoes/X0008_caixa_fundo_secreto/IDEIA.txt": {
+   "origem": "Molderto/invencoes/X0008_caixa_fundo_secreto/IDEIA.txt",
+   "tamanho": 2284,
+   "mtimeMs": 1795988652753
+  },
+  "molderto/invencoes/X0008_caixa_fundo_secreto/revisao.md": {
+   "origem": "Molderto/invencoes/X0008_caixa_fundo_secreto/revisao.md",
+   "tamanho": 1657,
+   "mtimeMs": 1795988659276
+  },
+  "molderto/invencoes/X0008_caixa_fundo_secreto/X0008_caixa_fundo_secreto.py": {
+   "origem": "Molderto/invencoes/X0008_caixa_fundo_secreto/X0008_caixa_fundo_secreto.py",
+   "tamanho": 10665,
+   "mtimeMs": 1795988653064
+  },
+  "molderto/revisoes/E0084_colar_garrafa_revisao.md": {
+   "origem": "Molderto/revisoes/E0084_colar_garrafa_revisao.md",
+   "tamanho": 5980,
+   "mtimeMs": 1796009345854
   }
  }
 }

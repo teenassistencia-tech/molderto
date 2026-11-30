@@ -1,0 +1,29 @@
+X0007 - CAIXA EMPILHA-TRAVA (Stack-Lock Box) - Exclusivas Molderto
+Status: aguardando teste do Paulo (banca 5/5 de acordo em 29/11/2026, 18h17, 2 voltas)
+
+PARA QUEM: delivery de confeitaria e salgados, encomendas de Natal com varias caixas, "combo torre" (bolo + docinhos + salgados).
+O QUE RESOLVE: a pilha de caixas desliza na bag da moto ou no banco do carro e o doce chega amassado. Aqui as caixas de MESMA
+base C x L (alturas diferentes) TRAVAM umas nas outras ao empilhar e viram uma torre firme.
+POR QUE E DIFERENTE: a lingueta sai da propria parede rolada de uma caixa-correio SEM COLA, atravessa a tampa articulada por um
+entalhe e e cortada sem refugo. O principio de "lingueta que entra embaixo da caixa de cima" so aparece em patentes EXPIRADAS de
+papelao industrial (US6247593, US6938820, US5549241, US9522761 - investigador). Nao achado no Pacdora. Patente: fraca (nao pedir).
+
+COMO MONTA (faca P 160x160x60, cartao 350-400 g)
+1. Vincar tudo. Destacar a lingueta de cada lateral (sai do meio da faixa do topo) e QUEBRAR o vinco da ponta dela.
+2. Levantar Frente e Verso; dobrar as 4 orelhas para dentro.
+3. Levantar cada lateral e ROLAR a lateral interna por cima das orelhas (linguetas nas fendas do fundo). A lingueta de empilhar
+   fica EM PE no meio do topo; dobrar a metade de dentro dela 180 graus para baixo (desce 8 mm por dentro da parede).
+4. Rolar a frente interna e encaixar nas fendas do fundo.
+5. Encher e fechar a tampa: os 2 entalhes da borda da tampa abracam as 2 linguetas; abas laterais por dentro; lingueta da tampa
+   por tras da frente.
+6. EMPILHAR: baixar a caixa de cima reto, com os entalhes de baixo das laterais sobre as linguetas da caixa de baixo, ate assentar.
+7. DESEMPILHAR: levantar a caixa de cima na vertical.
+
+LOGO: FRENTE (e o que aparece na pilha). Tampa = arte secundaria (fica coberta e raspa na pilha: sugerir verniz). Lingueta e
+borda dos entalhes: so cor, sem texto.
+MATERIAL: triplex/duplex 350-400 g, fibra ao longo de C. Saliencia da lingueta 8 mm (A ate 80) ou 10 mm.
+O QUE O PAULO DEVE CONFERIR: torre de 3 caixas (P+M+G da mesma base) com ~1 kg cada, inclinada 15 graus e empurrao lateral
+(freada): a pilha segura? a lingueta entorta? 10 ciclos de empilhar/desempilhar sem rasgar; a metade de dentro da lingueta entra
+sem ondular a lateral interna; a faixa lateral da tampa (2 pedacos) ainda segura a aba depois de varias aberturas.
+SE A PILHA SOLTAR (banca vinco): correcao A = linguetinha de 3 mm na ponta da metade de dentro numa fenda horizontal da parede
+externa 8 mm abaixo do topo; correcao B = aceitar refugo e reduzir o entalhe da lateral interna. Producao: vinco duplo na ponta.

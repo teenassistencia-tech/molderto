@@ -5,8 +5,11 @@ Cabeceiras: o Fundo levanta a parede de ponta, as abas de po das laterais entram
 Uso: produtos longos e estreitos (poster em tubo, ferramenta, perfil, barra, luminaria, varal, tripe, guarda-chuva, kit de pecas).
 C x L x A = medidas INTERNAS (C = comprimento, o lado maior). Onda E (1,5) ate A 60; onda B (3) acima.
 fecho=fita (envolve o produto e fecha com fita adesiva) | cola (aba de fechamento colada nas Costas na fabrica: vira tubo, carrega pelas pontas)
-Uso: python E0082_envoltorio_5_paineis.py C L A [t] [--var fecho=fita|cola]"""
-from molderto import Structure, Piece, R, rect, fillet, cli
+      trava (29/11 19h17: linguetas na borda da aba de fechamento entram em fendas no vinco Costas/Fundo; fecha SEM fita)
+Uso: python E0082_envoltorio_5_paineis.py C L A [t] [--var fecho=fita|cola|trava]"""
+from shapely.geometry import Polygon, box as sbox
+from shapely.ops import unary_union
+from molderto import Structure, Piece, R, rect, rrect, fillet, cli
 from molderto_pecas import cola_recuada
 
 CODE, SLUG = 'E0082', 'envoltorio_5_paineis'
@@ -15,7 +18,7 @@ SIZES = [(300, 60, 40, 1.5), (600, 100, 60, 1.5), (1000, 150, 100, 3.0)]
 
 def build(C, L, A, t=1.5, fecho='fita'):
     C, L, A, t = float(C), float(L), float(A), float(t)
-    assert fecho in ('fita', 'cola'), 'fecho = fita ou cola'
+    assert fecho in ('fita', 'cola', 'trava'), 'fecho = fita, cola ou trava'
     assert 150 <= C <= 1500 and 30 <= L <= 400 and 20 <= A <= 300, 'C 150 a 1500, L 30 a 400, A 20 a 300 mm'
     assert 1.0 <= t <= 5.0, 'espessura 1 a 5 mm (papelao ondulado onda E, B ou C)'
     assert C >= 1.5 * max(L, A), 'envoltorio e para item LONGO: C >= 1,5 x o maior entre L e A (para caixa curta use E0011 / E0036)'
@@ -23,12 +26,14 @@ def build(C, L, A, t=1.5, fecho='fita'):
     assert not (C > 800 and t < 2.5), 'C > 800 mm pede onda B (t >= 3): onda E nao segura o comprimento'
     Fy = R(L + 2 * t + 1.0)          # Fundo vinco a vinco: L + 2t (as laterais dobram para dentro) + 1 mm de folga
     Cb = R(C + 4 * t + 1.0)          # comprimento: parede de ponta (t) + aba de po (t) em cada ponta + 1 mm de folga
-    HF = R(A + 2 * t + 1.0)          # (banca vinco) Frente vinco a vinco: dobra nas 2 pontas (Fundo e Tampa) -> A + 2t + 1 mm de folga
+    HF = R(A + (3 * t if fecho == 'trava' else 2 * t) + 1.0)   # (banca vinco 29/11 19h17) trava: + t (a lingueta deita sobre o Fundo, embaixo do produto)
+    # (banca vinco) Frente vinco a vinco: dobra nas 2 pontas (Fundo e Tampa) -> A + 2t + 1 mm de folga
     HV = R(HF - t)                   # (banca vinco) Costas: borda livre rente a face interna da Tampa
     Hl = HF
-    Hf = R(A + t / 2 + 1.0)          # parede de ponta (aba do Fundo): para t/2 abaixo da face interna da Tampa
+    Hf = R(A + t / 2 + 1.0 + (t if fecho == 'trava' else 0.0))          # parede de ponta (aba do Fundo): para t/2 abaixo da face interna da Tampa
     Ty = R(Fy + t)                   # Tampa: do vinco da Frente ate a face externa das Costas
-    Ha = R(HF - 3.0)                 # aba de fechamento: borda livre 3 mm acima da quina do Fundo (nao engancha no transporte)
+    Ha = R(HF - 3.0 - (t if fecho == 'trava' else 0.0))   # trava: borda sobe t (o vinco da lingueta fica na face interna do Fundo)
+    #               # aba de fechamento: borda livre 3 mm acima da quina do Fundo (nao engancha no transporte)
     Ht = R(min(Hf - 3.0, max(20.0, 0.5 * A)))   # aba da Tampa na cabeceira (por fora da parede de ponta)
     g = R(2 * t)                     # fenda de fundo reto entre aba de po e Fundo/Tampa
     Dw = R((Fy - 2 * t) / 2.0 - 1.5) # aba de po: as 2 de cada ponta param 3 mm uma da outra
@@ -55,6 +60,8 @@ def build(C, L, A, t=1.5, fecho='fita'):
                        'Na fabrica: dobrar a Tampa e colar a Aba de fechamento por fora das Costas (faixa verde no verso da aba). A caixa sai como um tubo achatado.',
                        'Abrir o tubo, fechar UMA cabeceira: abas de po para dentro, parede de ponta do Fundo para cima e aba da Tampa por fora (fita).',
                        'Colocar o produto pela outra ponta e fechar a segunda cabeceira do mesmo jeito; uma faixa de fita em cada cabeceira.']
+    if fecho == 'trava':
+        st.montagem = st.montagem[:5] + ['Descer a Aba de fechamento por fora das Costas e empurrar cada lingueta na fenda do vinco Costas/Fundo (a lingueta entra e deita por dentro, sobre o Fundo). Fecha sem fita; para envio pelo correio, uma faixa de fita em cada cabeceira (sobre a aba da Tampa) e recomendada.']
     pc = Piece('envoltorio', 'Envoltório', 'Wrap')
     # Fundo (raiz, visto por baixo) x 0..Cb, y 0..Fy
     pc.add('B', 'Fundo (por baixo)', 'Bottom (underside)', 'face', rect(0, 0, Cb, Fy))
@@ -67,7 +74,42 @@ def build(C, L, A, t=1.5, fecho='fita'):
            'F', [(t, yT0), (Cb - t, yT0)], 90)
     # Aba de fechamento (sobre as Costas, por fora)
     af = fillet([(t, yT1), (Cb - t, yT1), (Cb - t, R(yT1 + Ha)), (t, R(yT1 + Ha))], {2: rr, 3: rr})
+    travas = []
+    if fecho == 'trava':
+        # (29/11 19h17, investigador) fecho sem fita: pescoco (3 mm, ate a quina) + lingueta (dobra 90 graus e entra na fenda do vinco Costas/Fundo)
+        nl = 2 if Cb < 700 else 3
+        wl = R(min(50.0, max(25.0, 0.08 * Cb)))           # largura do pescoco / base da lingueta
+        ye = R(yT1 + Ha + 3.0)                             # fim do pescoco = altura da quina externa Costas/Fundo
+        ll = R(max(15.0, 2 * t + 13.0))                    # lingueta: passa a fenda e deita >= 12 mm sobre o Fundo
+        xs_ = [R(t + (Cb - 2 * t) * (i + 0.5) / nl) for i in range(nl)]
+        if nl == 2: xs_ = [R(t + 0.25 * (Cb - 2 * t)), R(Cb - t - 0.25 * (Cb - 2 * t))]
+        g_af = Polygon(af)
+        for xc in xs_:
+            g_af = g_af.union(sbox(xc - wl / 2, yT1 + Ha - 1.0, xc + wl / 2, ye))
+        g_af = g_af.buffer(2.0, 16).buffer(-2.0, 16)       # R2 nos cantos de dentro (pescoco x borda da aba): sem canto vivo que rasga
+        pts = [(R(x), R(y)) for x, y in g_af.exterior.coords[:-1]]
+        # vertices exatos nas pontas do pescoco (eixo do vinco da lingueta)
+        af = []
+        for p in pts:
+            if p not in af: af.append(p)
+        for xc in xs_:
+            for q in ((R(xc - wl / 2), ye), (R(xc + wl / 2), ye)):
+                assert any(abs(a - q[0]) < 0.02 and abs(b - q[1]) < 0.02 for a, b in af), ('vertice do pescoco', q)
+        af = [min([(R(xc - wl / 2), ye), (R(xc + wl / 2), ye)] + [p], key=lambda q: abs(q[0] - p[0]) + abs(q[1] - p[1])) if abs(p[1] - ye) < 0.02 else p for p in af for xc in [min(xs_, key=lambda c: abs(c - p[0]))]]
+        travas = [(xc, wl, ye, ll) for xc in xs_]
     pc.add('AF', 'Aba de fechamento', 'Closing flap', 'aba', af, 'T', [(t, yT1), (Cb - t, yT1)], 90)
+    for i, (xc, wl, ye, ll) in enumerate(travas):
+        x0, x1 = R(xc - wl / 2), R(xc + wl / 2)
+        lg = fillet([(x1, ye), (R(x1 - 4), R(ye + ll)), (R(x0 + 4), R(ye + ll)), (x0, ye)], {1: 4.0, 2: 4.0})   # ponta afunilada R4: entra facil na fenda
+        pc.add('L%d' % (i + 1), 'Lingueta %d' % (i + 1), 'Lock tab %d' % (i + 1), 'aba', lg, 'AF', [(x0, ye), (x1, ye)], 90)
+        pc.no_art.append({'poly': lg, 'motivo': 'lingueta (entra na fenda, fica por dentro)', 'tipo': 'escondido_aceita_sangria'})
+        # fenda no vinco Costas/Fundo, 1 mm de folga por lado; atravessa o vinco (o vinco e interrompido com recuo)
+        ws0, ws1 = R(-(2 * t + 1.0)), R(t + 1.0)   # (banca vinco) a lingueta atravessa as Costas ate 1,5t acima do vinco: fenda maior do lado das Costas
+        fd = rrect(R(xc - wl / 2 - 1.0), ws0, R(xc + wl / 2 + 1.0), ws1, min(2.0, (ws1 - ws0) / 2 - 0.01))
+        pc.extra_cuts.append({'pts': fd, 'closed': True, 'nome': 'fenda da lingueta %d' % (i + 1), 'recuo_vinco': 1.5})
+        pc.no_art.append({'poly': [(R(x), R(y)) for x, y in Polygon(fd).buffer(2.0).exterior.coords[:-1]], 'motivo': 'fenda da trava (+2 mm)', 'tipo': 'proibido'})
+        pc.checks.append(('lingueta %d deita >= 12 mm sobre o Fundo depois da fenda' % (i + 1), ll - (ws1 + t), max(12.0 - 0.0, ll - (ws1 + t)), 0.01))
+        pc.checks.append(('fenda %d mais larga que a lingueta (folga 1 mm por lado)' % (i + 1), (wl + 2.0) - wl, 2.0, 0.01))
     # paredes de ponta (abas do Fundo) com chanfro 45 graus na quina e vinco recuado (licao E0072)
     vr = R(t + 1.0)
     CEp = [(0, 0), (0, Fy), (-t, R(Fy - t)), (-Hf, R(Fy - t)), (-Hf, t), (-t, t)]
@@ -107,6 +149,13 @@ def build(C, L, A, t=1.5, fecho='fita'):
     # Costas ficam escondidas sob a aba de fechamento (so a faixa de 3 mm junto do Fundo aparece): so cor
     pc.so_cor = ['V']
     pc.so_cor_info = {'V': {'cor_de': 'AF', 'visivel': rect(t, -3.0, Cb - t, 0), 'barra_sangria': True, 'nota': 'Costas cobertas pela Aba de fechamento; so a faixa de 3 mm junto do Fundo fica a vista (mesma cor da aba)' + ('; SEM impressao sob a cola' if fecho == 'cola' else '')}}
+    if travas:   # (banca arte 29/11 19h17) pedaco da fenda que cai na faixa visivel das Costas tambem vira furo no 3D
+        fv = []
+        for c in pc.extra_cuts:
+            if c['nome'].startswith('fenda da lingueta'):
+                gg = Polygon(c['pts']).intersection(pc.panels['V'].poly)
+                if gg.area > 0.01: fv.append([(R(x), R(y)) for x, y in gg.exterior.coords[:-1]])
+        pc.so_cor_info['V']['furos'] = fv   # (banca arte r2) padrao E0061: 'furos' acompanha a translacao da faca
     if fecho == 'cola':   # (banca arte) area que recebe cola nas Costas: sem tinta/verniz/laminacao
         pc.no_art.append({'poly': rect(t, -HV, Cb - t, -3.0), 'motivo': 'recebe a cola da aba de fechamento (sem tinta, verniz ou laminacao)', 'tipo': 'proibido'})
     pc.no_art.append({'poly': rect(t, -HV, Cb - t, -3.0), 'motivo': 'Costas cobertas pela aba de fechamento' + (' (recebe cola)' if fecho == 'cola' else ''), 'tipo': 'evitar_texto'})
@@ -118,7 +167,7 @@ def build(C, L, A, t=1.5, fecho='fita'):
     # arte
     pc.art.append({'panel': 'T', 'up3d': (0, -1, 0), 'principal': True, 'nota': 'Tampa (face principal, logo): topo do texto para as Costas (lido pela Frente)'})
     pc.art.append({'panel': 'F', 'up3d': (0, 0, -1), 'nota': 'Frente (lateral comprida, limpa): para cima = Tampa'})
-    pc.art.append({'panel': 'AF', 'up3d': (0, 0, -1), 'nota': 'Aba de fechamento = lateral de tras vista por fora: para cima = Tampa' + ('; evitar texto pequeno nos 25 mm junto da borda livre (fita)' if fecho == 'fita' else '')})
+    pc.art.append({'panel': 'AF', 'up3d': (0, 0, -1), 'nota': 'Aba de fechamento = lateral de tras vista por fora: para cima = Tampa' + ('; evitar texto pequeno nos 25 mm junto da borda livre (fita)' if fecho == 'fita' else ('; pescocos das linguetas aparecem embaixo da aba (fundo continuo)' if fecho == 'trava' else ''))})
     pc.art.append({'panel': 'B', 'up3d': (0, 1, 0), 'nota': 'Fundo (por baixo): dados/etiqueta; topo do texto para a Frente'})
     cab = ('CE', 'CD', 'TE', 'TD') if Hl - Ht >= 12 else ('TE', 'TD')   # parede de ponta com menos de 12 mm a vista: so cor
     if Hl - Ht < 12:
@@ -134,7 +183,8 @@ def build(C, L, A, t=1.5, fecho='fita'):
                   ('Tampa = Fundo + t (chega na face externa das Costas)', Ty, Fy + t, 0.01),
                   ('abas de pó de cada ponta param >= 2 mm uma da outra', (Fy - 2 * t) - 2 * Dw >= 2.0, True, 0),
                   ('aba da Tampa menor que a parede de ponta', Ht < Hf, True, 0),
-                  ('aba de fechamento para 3 mm acima do Fundo', Hl - Ha, 3.0, 0.01),
+                  ('aba de fechamento para 3 mm acima do Fundo' + (' (+t na trava)' if fecho == 'trava' else ''), Hl - Ha, 3.0 + (t if fecho == 'trava' else 0.0), 0.01),
+                  ('fendas da trava longe das abas de po (>= 10 mm)', min([min(x - wl / 2 - 1 - (t + Dw), (Cb - t - Dw) - (x + wl / 2 + 1)) for x, wl, _, _ in travas] or [99]) >= 10, True, 0),
                   ('fendas das abas de pó = 2t (fundo reto)', g, 2 * t, 0.01)]
     st.params['ficha_faca'] = ('regua de vinco: onda E 2 pt / onda B 3 pt; canal = regua + 1,5 t; pre-dobrar os vincos das cabeceiras (cruzam a onda); '
                                'fendas das abas de po 2t de fundo reto; pontes (nicks) 0,4 mm em onda E e 0,6 a 0,8 mm em onda B/C: uma a cada 150-200 mm nas bordas longas '

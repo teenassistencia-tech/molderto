@@ -571,6 +571,9 @@ def _art_faces(pc):
         ilhas = []
         if safe.geom_type != 'Polygon':
             gs = sorted([g for g in getattr(safe, 'geoms', []) if g.geom_type == 'Polygon'], key=lambda g: -g.area)
+            if a.get('ilhas_seguras') and a.get('area_logo'):   # (29/11 19h17, banca arte E0083 verso curto) area_logo dada: a parte que a contem vira a area segura principal
+                _cl = Polygon(a['area_logo']).centroid
+                gs.sort(key=lambda g: 0 if g.buffer(0.01).contains(_cl) else 1)
             safe = gs[0]
             ilhas = [g for g in gs[1:] if g.area >= 100] if a.get('ilhas_seguras') else []   # (29/11 15h17, E0081) miolo das portas: ilhas de area segura (so quando a face pede)
         outras = unary_union([pc.panels[b['panel']].poly for b in pc.art if b['panel'] != p.id] + [Polygon(b['poligono']).buffer(0) for b in pc.art if b['panel'] != p.id and b.get('poligono')] or [Polygon()])   # (29/11 1h17, E0073) face de arte com poligono proprio (faixa) tambem barra a sangria das outras
@@ -837,8 +840,18 @@ def export_pdf(st, path, tamanho):
         U = pc.union()
         c.drawPath(path_(list(U.exterior.coords[:-1])), stroke=1, fill=0)
         for s in pc.internal_cuts(): c.drawPath(path_(s, False), stroke=1, fill=0)
-        for e in pc.extra_cuts: c.drawPath(path_(e['pts'], e['closed']), stroke=1, fill=0)
+        for e in pc.extra_cuts:
+            if e.get('tipo') == 'picote': continue   # (30/11 0h17, banca corte E0084 cupom) picote em camada propria
+            c.drawPath(path_(e['pts'], e['closed']), stroke=1, fill=0)
     endlayer()
+    _tem_picote = any(e.get('tipo') == 'picote' for pc in st.pieces for e in pc.extra_cuts)
+    if _tem_picote:
+        layer('Picote')
+        c.setStrokeColor(CUT); c.setLineWidth(LW); c.setLineCap(0)
+        for pc in st.pieces:
+            for e in pc.extra_cuts:
+                if e.get('tipo') == 'picote': c.drawPath(path_(e['pts'], e['closed']), stroke=1, fill=0)
+        endlayer()
     # --- textos e cotas
     layer('Textos')
     for pc in st.pieces:
@@ -880,8 +893,13 @@ def export_pdf(st, path, tamanho):
     for s in _legend_lines(st, tamanho):
         txt(s, lx, y, 6.2, col=K, center=False); y -= 4.2
     y -= 3
-    for name, kind in (('Corte', 'cut'), ('Vinco (dobra)', 'fold'), ('Cola (lado impresso)', 'glue'), ('Cola no verso da aba', 'glueb'), ('Arte: area segura, sangria e seta "para cima"', 'art')):
-        if kind == 'cut': c.setStrokeColor(CUT); c.setLineWidth(LW * 2); c.line(*P(lx, y), *P(lx + 10, y))
+    _tem_vinco = any(len(pc.creases_drawn()) for pc in st.pieces)
+    _tem_cola = any(pc.glue for pc in st.pieces)
+    _itens = [('Corte', 'cut')] + ([('Picote (fio de picote 4x1)', 'perf')] if _tem_picote else []) + ([('Vinco (dobra)', 'fold')] if _tem_vinco else []) + \
+             ([('Cola (lado impresso)', 'glue'), ('Cola no verso da aba', 'glueb')] if _tem_cola else []) + [('Arte: area segura, sangria e seta "para cima"', 'art')]   # (30/11 0h17) legenda so com o que existe na faca
+    for name, kind in _itens:
+        if kind == 'perf': c.setStrokeColor(CUT); c.setLineWidth(LW * 2); c.setDash(1.6 * mm, 0.4 * mm); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
+        elif kind == 'cut': c.setStrokeColor(CUT); c.setLineWidth(LW * 2); c.line(*P(lx, y), *P(lx + 10, y))
         elif kind == 'fold': c.setStrokeColor(FOLD); c.setLineWidth(LW * 2); c.setDash(2 * mm, 1 * mm); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
         elif kind == 'glue': c.setFillColor(GLUE); c.rect(*P(lx, y - 1.5), 10 * mm, 3 * mm, stroke=0, fill=1)
         elif kind == 'glueb': c.setStrokeColor(GLUEL); c.setLineWidth(0.15 * mm); c.setDash(0.5 * mm, 0.7 * mm); c.rect(*P(lx, y - 1.5), 10 * mm, 3 * mm, stroke=1, fill=0); c.setDash()
@@ -899,7 +917,7 @@ def export_pdf(st, path, tamanho):
     txt('Vista externa (lado impresso). Cotas, nomes e legenda nao sao impressos na producao.', bx0, by0 - 12, 5.5, col=TXT, center=False)
     endlayer()
     c.save()
-    _add_layers(path, ['Arte', 'Cola', 'Vinco', 'Corte', 'Textos'])
+    _add_layers(path, ['Arte', 'Cola', 'Vinco', 'Corte'] + (['Picote'] if _tem_picote else []) + ['Textos'])
     return PW, PH
 
 
@@ -961,8 +979,15 @@ def export_svg(st, path, tamanho):
         U = pc.union()
         o.append('<path id="contorno_%s" d="%s"/>' % (pc.id, d(list(U.exterior.coords[:-1]), True)))
         for s in pc.internal_cuts(): o.append('<path d="%s"/>' % d(s, False))
-        for e in pc.extra_cuts: o.append('<path d="%s"/>' % d(e['pts'], e['closed']))
+        for e in pc.extra_cuts:
+            if e.get('tipo') == 'picote': continue
+            o.append('<path d="%s"/>' % d(e['pts'], e['closed']))
     o.append('</g>')
+    _pic = [(pc, e) for pc in st.pieces for e in pc.extra_cuts if e.get('tipo') == 'picote']
+    if _pic:   # (30/11 0h17, banca corte E0084 cupom) camada propria: o faquista monta 1 fio de picote, nao tracos soltos
+        o.append('<g id="picote" inkscape:groupmode="layer" inkscape:label="Picote" fill="none" stroke="%s" stroke-width="0.2" stroke-linecap="butt">' % CUT_RGB)
+        for k_, (pc, e) in enumerate(_pic): o.append('<path id="picote_%s_%d" d="%s"/>' % (pc.id, k_, d(e['pts'], e['closed'])))
+        o.append('</g>')
     o.append('<g id="textos" inkscape:groupmode="layer" inkscape:label="Textos" fill="%s" font-family="Helvetica,Arial,sans-serif" text-anchor="middle">' % TXT_RGB)
     for pc in st.pieces:
         for p in pc.panels.values():

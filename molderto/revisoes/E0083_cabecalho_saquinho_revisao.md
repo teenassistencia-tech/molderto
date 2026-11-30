@@ -16,3 +16,16 @@ Não aplicado (acordo dos 4): arte 1–3 conferidos com shapely = falso alarme (
 VINCO APROVO; CORTE APROVO; ARTE APROVO (retirou itens 1–3); INVESTIGADOR IGUAL/MELHOR.
 ACORDO: APROVADO (4/4). 24 modelos MD-2016 a MD-2039.
 Ideias (prioridade do investigador): 1) verso mais curto (A_tras < A_frente); 2) furo delta / slot longo; depois sem dobra, faixa de fita adesiva, topo recortado, picote.
+
+
+## 29/11/2026 19h17 – variação nova verso=curto
+Proposta (prioridade do investigador): Verso só até cobrir o furo + 5 mm + faixa de grampo 12 mm: Av = max(dobra até base do furo + 17; 25; 0,5A), exige Av <= A−8. Grampo nos 12 mm de baixo do Verso (mesma altura na Frente).
+Rodada 1: VINCO aprovou (vinco igual; espelho dos furos ok; obs.: Frente fica solta abaixo dos grampos). CORTE aprovou. ARTE reprovou (a faixa de grampo corta a Frente: area_segura só com um pedaço e às vezes a logo ia para o pé do cartão). INVESTIGADOR: IGUAL/MELHOR (mercado faz folhas iguais); faltas apontadas já existem (furo redondo, sem furo).
+Correções: Frente com ilhas_seguras + area_logo calculada sempre no pedaço de CIMA (entre a faixa de grampo e a dobra, fora do furo +5,5); nota da Frente com a parte solta. Biblioteca (acréscimo): com ilhas_seguras + area_logo dada, a parte que contém a logo vira a area_segura principal.
+Rodada 2: VINCO, CORTE e ARTE aprovaram.
+RESULTADO: APROVADA. Modelos MD-2050 a MD-2058. Obs. antiga (investigador): rótulo "Lombada (vinco duplo)" sobre o vinco no PNG (cosmético, item da biblioteca).
+
+## 29/11/2026 21h17 – AJUSTE furo=nao + verso=curto (obs. do site: MD-2058 logo minúscula) – APROVADO (2 voltas)
+- A area_logo da Frente vai para a parte de BAIXO (solta, à vista) quando ela é maior que a faixa de cima (120x0x45: 42x14 mm em vez de ~7 mm de altura; 160x15x55: 63x21). Notas da Frente e do Verso reescritas para o caso sem furo (Verso: só validade/contato, EAN não cabe); passo de montagem "conferir furos" vira "sem furo: não pendura". Geometria da faca igual.
+- Volta 1 e 2: VINCO, CORTE, ARTE: APROVO. Investigador: estrutura genérica de mercado.
+- Pendências de BIBLIOTECA (afetam modelos já aprovados, não bloqueiam): vinco duplo 0,8 mm no L=0 apertado para fio 2 pt (alinhar com E0084: vinco simples canal = fio + 1,5t ou fios ≥ 1,1 mm); path do contorno começa na ponta do vinco (começar no meio da base); nós colineares; rótulo "Lombada" sobre o vinco no PNG. Site: no P (80x0x40) avisar "logo pequena (27x9 mm); para logo maior use verso=igual".

@@ -2038,3 +2038,85 @@ MD-2036;E0083;furo=euro;Cabeçalho com fole para saquinho de brinquedo;Gusseted 
 MD-2037;E0083;furo=euro;Cabeçalho com fole para kit de parafusos / ferragens;Gusseted header card for hardware kit bag;Sacolas;120;10;50;Cartão duplex 350 g
 MD-2038;E0083;furo=euro;Cabeçalho com fole para saquinho de granola 500 g;Gusseted header card for 500 g granola bag;Sacolas;160;25;60;Cartão kraft 350 g
 MD-2039;E0083;furo=euro, cantos=retos;Cabeçalho de cantos retos para saquinho (corte comum);Square corner bag header card (common-line cut);Sacolas;100;0;45;Cartão supremo 300 g
+MD-2040;E0082;fecho=trava;Caixa para pôster enrolado A1 com trava (fecha sem fita);Box for rolled A1 poster with lock tabs (no tape);Papelão ondulado;620;75;75;Papelão ondulado onda B 3 mm kraft
+MD-2041;E0082;fecho=trava;Caixa para nível de bolha 60 cm com trava;Box for 60 cm spirit level with lock tabs;Papelão ondulado;620;70;40;Micro-ondulado onda E 1,5 mm kraft
+MD-2042;E0082;fecho=trava;Caixa para facas de cozinha com trava (sem fita);Box for kitchen knives with lock tabs (no tape);Papelão ondulado;380;120;40;Micro-ondulado onda E 1,5 mm kraft
+MD-2043;E0082;fecho=trava;Caixa para régua 30 cm com trava;Box for 30 cm ruler with lock tabs;Papelão ondulado;330;50;20;Micro-ondulado onda E 1,5 mm kraft
+MD-2044;E0082;fecho=trava;Caixa para kit de pincéis com trava (reabre e fecha);Box for paintbrush kit with lock tabs (reclosable);Papelão ondulado;340;100;30;Micro-ondulado onda E 1,5 mm kraft
+MD-2045;E0082;fecho=trava;Caixa para incenso / varetas com trava;Box for incense sticks with lock tabs;Papelão ondulado;300;60;30;Micro-ondulado onda E 1,5 mm kraft
+MD-2046;E0082;fecho=trava;Caixa para luminária de LED (barra) com trava;Box for LED bar light with lock tabs;Papelão ondulado;620;80;50;Micro-ondulado onda E 1,5 mm kraft
+MD-2047;E0082;fecho=trava;Caixa para teclado de computador com trava;Box for computer keyboard with lock tabs;Papelão ondulado;460;160;40;Micro-ondulado onda E 1,5 mm kraft
+MD-2048;E0082;fecho=trava;Caixa para tripé de câmera com trava;Box for camera tripod with lock tabs;Papelão ondulado;650;110;110;Papelão ondulado onda B 3 mm kraft
+MD-2049;E0082;fecho=trava;Caixa para espeto de churrasco (kit) com trava;Box for barbecue skewer kit with lock tabs;Papelão ondulado;650;120;40;Micro-ondulado onda E 1,5 mm kraft
+MD-2050;E0083;verso=curto;Cabeçalho de verso curto para saquinho de biscoitos;Short-back header card for cookie bag;Sacolas;100;0;55;Cartão supremo 300 g
+MD-2051;E0083;verso=curto;Cabeçalho de verso curto para saquinho de meias;Short-back header card for socks bag;Sacolas;100;0;60;Cartão supremo 300 g
+MD-2052;E0083;verso=curto;Cabeçalho de verso curto para acessório de celular;Short-back header card for phone accessory bag;Sacolas;110;0;60;Cartão couchê fosco 300 g
+MD-2053;E0083;verso=curto;Cabeçalho de verso curto para saquinho de petiscos pet;Short-back header card for pet treats bag;Sacolas;150;0;70;Cartão supremo 350 g
+MD-2054;E0083;verso=curto;Cabeçalho de verso curto para saquinho de café 250 g (com fole);Short-back gusseted header card for 250 g coffee bag;Sacolas;120;15;65;Cartão kraft 350 g
+MD-2055;E0083;verso=curto;Cabeçalho de verso curto para saquinho de granola (com fole);Short-back gusseted header card for granola bag;Sacolas;160;20;70;Cartão kraft 350 g
+MD-2056;E0083;furo=redondo, verso=curto;Cabeçalho de verso curto para saquinho de balas (furo redondo);Short-back header card for candy bag (round hole);Sacolas;90;0;50;Cartão supremo 300 g
+MD-2057;E0083;furo=redondo, verso=curto;Cabeçalho de verso curto para saquinho de bijuteria (furo redondo);Short-back header card for jewelry bag (round hole);Sacolas;80;0;50;Cartão couchê fosco 300 g
+MD-2058;E0083;furo=nao, verso=curto;Cabeçalho de verso curto sem furo para saquinho de presente;Short-back header card for gift bag (no hole);Sacolas;100;0;50;Cartão couchê fosco 300 g
+MD-2059;E0084;furo=estrela;Colar para garrafa de vinho;Wine bottle neck hanger;Formatos especiais;60;30;130;Cartão supremo 350 g
+MD-2060;E0084;furo=estrela, formato=arco;Colar arco para garrafa de vinho;Arched wine bottle neck hanger;Formatos especiais;60;30;140;Cartão couchê fosco 350 g
+MD-2061;E0084;furo=estrela, face=dobrado;Colar com folheto para vinho (harmonização);Wine neck hanger with leaflet (pairing);Formatos especiais;60;30;150;Cartão couchê fosco 300 g
+MD-2062;E0084;furo=estrela, formato=arco, face=dobrado;Colar arco com folheto para espumante;Arched neck hanger with leaflet for sparkling wine;Formatos especiais;70;32;160;Cartão couchê fosco 300 g
+MD-2063;E0084;furo=estrela;Colar para cerveja long neck;Long neck beer bottle hanger;Formatos especiais;50;26;100;Cartão kraft 300 g
+MD-2064;E0084;furo=estrela, formato=arco;Colar arco para cerveja artesanal;Arched craft beer neck hanger;Formatos especiais;50;26;110;Cartão kraft 350 g
+MD-2065;E0084;furo=estrela, face=dobrado;Colar com folheto para cerveja artesanal;Craft beer neck hanger with leaflet;Formatos especiais;55;26;130;Cartão kraft 300 g
+MD-2066;E0084;furo=estrela;Colar para garrafa de azeite;Olive oil bottle neck hanger;Formatos especiais;60;30;120;Cartão kraft 350 g
+MD-2067;E0084;furo=estrela, face=dobrado;Colar com folheto de receita para azeite;Olive oil neck hanger with recipe leaflet;Formatos especiais;60;30;150;Cartão supremo 300 g
+MD-2068;E0084;furo=estrela;Colar para cachaça artesanal;Craft cachaça neck hanger;Formatos especiais;60;30;130;Cartão kraft 350 g
+MD-2069;E0084;furo=estrela, formato=arco;Colar arco para cachaça de presente;Arched gift cachaça neck hanger;Formatos especiais;70;30;150;Cartão texturizado 350 g
+MD-2070;E0084;furo=estrela;Colar para garrafinha de suco / kombucha;Juice / kombucha bottle neck hanger;Formatos especiais;50;26;100;Cartão supremo 300 g
+MD-2071;E0084;furo=estrela;Colar para garrafa de água saborizada;Flavored water bottle neck hanger;Formatos especiais;54;28;105;Cartão supremo 300 g
+MD-2072;E0084;furo=liso;Colar furo liso para vinho (tampa de rosca);Plain-hole wine neck hanger (screw cap);Formatos especiais;60;31;130;Cartão supremo 350 g
+MD-2073;E0084;furo=liso, formato=arco;Colar arco furo liso para licor;Arched plain-hole liqueur neck hanger;Formatos especiais;60;30;130;Cartão couchê fosco 350 g
+MD-2074;E0084;furo=liso;Colar furo liso para frasco de perfume;Plain-hole perfume bottle hanger;Formatos especiais;46;20;90;Cartão couchê fosco 300 g
+MD-2075;E0084;furo=estrela;Colar para garrafa de Natal (vinho);Christmas wine neck hanger;Formatos especiais;70;30;150;Cartão texturizado 350 g
+MD-2076;E0084;furo=estrela, formato=arco, face=dobrado;Colar arco com mensagem para presente;Arched gift neck hanger with message leaflet;Formatos especiais;70;30;170;Cartão couchê fosco 300 g
+MD-2077;E0084;furo=estrela;Colar para garrafa de molho / pimenta;Hot sauce bottle neck hanger;Formatos especiais;50;24;100;Cartão kraft 300 g
+MD-2078;E0084;furo=estrela, formato=arco;Colar arco para mel / melado;Arched honey bottle neck hanger;Formatos especiais;56;28;115;Cartão kraft 300 g
+MD-2079;E0084;furo=estrela;Colar grande para garrafão / whisky;Large whisky bottle neck hanger;Formatos especiais;80;36;170;Cartão supremo 350 g
+MD-2080;E0084;furo=estrela, face=dobrado;Colar com folheto para lembrancinha de casamento;Wedding favor neck hanger with leaflet;Formatos especiais;60;26;140;Cartão couchê fosco 300 g
+MD-2081;E0084;furo=liso, face=dobrado;Colar furo liso com folheto para óleo / vinagre;Plain-hole neck hanger with leaflet for oil / vinegar;Formatos especiais;60;30;150;Cartão supremo 300 g
+MD-2082;E0084;furo=estrela;Colar para garrafinha de lembrancinha (mini);Mini favor bottle neck hanger;Formatos especiais;46;20;95;Cartão supremo 300 g
+MD-2083;E0084;furo=fenda_lateral;Colar fenda lateral para sabonete líquido (válvula pump);Slit-to-hole neck hanger for liquid soap (pump);Formatos especiais;50;26;100;Cartão supremo 300 g
+MD-2084;E0084;furo=fenda_lateral, formato=arco;Colar arco fenda lateral para hidratante (pump);Arched slit-to-hole neck hanger for lotion (pump);Formatos especiais;56;28;110;Cartão couchê fosco 350 g
+MD-2085;E0084;furo=fenda_lateral, face=dobrado;Colar fenda lateral com folheto para óleo corporal;Slit-to-hole neck hanger with leaflet for body oil;Formatos especiais;54;26;130;Cartão couchê fosco 250 g
+MD-2086;E0084;furo=fenda_lateral;Colar fenda lateral para vinho com rolha de cera;Slit-to-hole neck hanger for wax-sealed wine;Formatos especiais;60;31;130;Cartão supremo 300 g
+MD-2087;E0084;furo=fenda_lateral, formato=arco, face=dobrado;Colar arco fenda lateral com folheto para espumante;Arched slit-to-hole neck hanger with leaflet for sparkling wine;Formatos especiais;70;32;160;Cartão couchê fosco 300 g
+MD-2088;E0084;furo=fenda_lateral;Colar fenda lateral para álcool em gel / spray;Slit-to-hole neck hanger for hand sanitizer / spray;Formatos especiais;50;24;100;Cartão supremo 250 g
+MD-2089;E0084;furo=fenda_lateral, formato=arco;Colar arco fenda lateral para difusor de aromas;Arched slit-to-hole neck hanger for reed diffuser;Formatos especiais;56;26;115;Cartão texturizado 350 g
+MD-2090;E0084;furo=fenda_lateral;Colar fenda lateral para garrafa térmica / squeeze;Slit-to-hole neck hanger for thermal bottle / squeeze;Formatos especiais;70;34;150;Cartão kraft 300 g
+MD-2091;E0084;furo=fenda_lateral, face=dobrado;Colar fenda lateral com folheto para cachaça com tampa de madeira;Slit-to-hole neck hanger with leaflet for wooden-cap cachaça;Formatos especiais;64;30;150;Cartão kraft 300 g
+MD-2092;E0081;formato_porta=redonda, portas=24;Calendário do advento 24 portas redondas para bombons;24 round-door advent calendar for bonbons;Formatos especiais;240;180;30;Cartão triplex 350 g
+MD-2093;E0081;formato_porta=redonda, portas=24;Calendário do advento 24 portas redondas para chocolates (G);24 round-door advent calendar for chocolates (L);Formatos especiais;300;220;35;Cartão triplex 400 g
+MD-2094;E0081;formato_porta=redonda, portas=24;Calendário do advento 24 portas redondas para mini cosméticos;24 round-door advent calendar for mini cosmetics;Formatos especiais;360;270;60;Cartão triplex 400 g
+MD-2095;E0081;formato_porta=redonda, portas=24;Calendário do advento 24 portas redondas retrato (em pé);24 round-door advent calendar portrait;Formatos especiais;190;260;30;Cartão triplex 350 g
+MD-2096;E0081;formato_porta=redonda, portas=24, cabecalho=nao;Calendário do advento 24 portas redondas sem cabeçalho;24 round-door advent calendar without header;Formatos especiais;260;180;30;Cartão triplex 350 g
+MD-2097;E0081;formato_porta=redonda, portas=25;Calendário do advento 25 portas redondas para doces;25 round-door advent calendar for sweets;Formatos especiais;250;270;30;Cartão triplex 400 g
+MD-2098;E0081;formato_porta=redonda, portas=12;Calendário 12 dias portas redondas para brigadeiros;12-day round-door calendar for brigadeiros;Formatos especiais;200;190;35;Cartão triplex 350 g
+MD-2099;E0081;formato_porta=redonda, portas=12;Calendário 12 dias portas redondas para chás;12-day round-door calendar for teas;Formatos especiais;240;220;30;Cartão triplex 350 g
+MD-2100;E0081;formato_porta=redonda, portas=6;Caixa 6 portas redondas surpresa para doces;6 round-door surprise box for sweets;Formatos especiais;180;160;35;Cartão triplex 350 g
+MD-2101;E0081;formato_porta=redonda, portas=6, cabecalho=nao;Caixa 6 portas redondas para bijuterias sem cabeçalho;6 round-door box for jewelry without header;Formatos especiais;200;140;30;Cartão triplex 350 g
+MD-2102;E0081;porta24=grande, portas=24;Calendário do advento 24 portas com porta 24 grande para bombons;24-door advent calendar with big door 24 for bonbons;Formatos especiais;240;200;30;Cartão triplex 350 g
+MD-2103;E0081;porta24=grande, portas=24;Calendário do advento porta 24 grande para chocolates (G);Advent calendar with big door 24 for chocolates (L);Formatos especiais;300;240;35;Cartão triplex 400 g
+MD-2104;E0081;porta24=grande, portas=24;Calendário do advento porta 24 grande para mini cosméticos;Advent calendar with big door 24 for mini cosmetics;Formatos especiais;360;270;60;Cartão triplex 400 g
+MD-2105;E0081;porta24=grande, portas=24;Calendário do advento porta 24 grande retrato (em pé);Advent calendar with big door 24, portrait;Formatos especiais;220;300;35;Cartão triplex 400 g
+MD-2106;E0081;porta24=grande, portas=24, cabecalho=nao;Calendário do advento porta 24 grande sem cabeçalho;Advent calendar with big door 24 without header;Formatos especiais;240;180;30;Cartão triplex 350 g
+MD-2107;E0081;porta24=grande, portas=24;Calendário do advento porta 24 grande para chás;Advent calendar with big door 24 for teas;Formatos especiais;300;260;40;Cartão triplex 400 g
+MD-2108;E0081;porta24=grande, portas=24;Calendário do advento porta 24 grande para brinquedinhos;Advent calendar with big door 24 for small toys;Formatos especiais;360;300;50;Cartão triplex 400 g
+MD-2109;E0081;porta24=grande, portas=24;Calendário do advento porta 24 grande para biscoitos;Advent calendar with big door 24 for cookies;Formatos especiais;280;230;30;Cartão triplex 400 g
+MD-2110;E0081;porta24=grande, portas=24, cabecalho=nao;Calendário do advento porta 24 grande para bijuterias sem cabeçalho;Advent calendar with big door 24 for jewelry without header;Formatos especiais;260;200;30;Cartão triplex 350 g
+MD-2111;E0081;porta24=grande, portas=24;Calendário do advento porta 24 grande para meias e acessórios;Advent calendar with big door 24 for socks and accessories;Formatos especiais;360;320;70;Cartão triplex 400 g
+MD-2112;E0084;cupom=sim;Colar de garrafa de vinho com cupom de desconto;Wine bottle neck hanger with discount coupon;Formatos especiais;60;30;150;Cartão supremo 300 g
+MD-2113;E0084;cupom=sim;Colar de garrafa de azeite com cupom destacável;Olive oil bottle neck hanger with tear-off coupon;Formatos especiais;55;28;140;Cartão supremo 300 g
+MD-2114;E0084;cupom=sim;Colar de cerveja artesanal com cupom QR;Craft beer neck hanger with QR coupon;Formatos especiais;50;26;130;Cartão kraft 300 g
+MD-2115;E0084;cupom=sim, formato=arco;Colar de garrafa em arco com cupom para cachaça;Arched bottle neck hanger with coupon for cachaça;Formatos especiais;60;30;160;Cartão supremo 350 g
+MD-2116;E0084;cupom=sim, furo=liso;Colar de garrafa de suco com cupom (furo liso);Juice bottle neck hanger with coupon (plain hole);Formatos especiais;55;32;140;Cartão supremo 300 g
+MD-2117;E0084;cupom=sim, furo=fenda_lateral;Colar para frasco com válvula e cupom (fenda lateral);Pump bottle neck hanger with coupon (side slit);Formatos especiais;60;30;150;Cartão supremo 300 g
+MD-2118;E0084;cupom=sim;Colar de garrafa de kombucha com cupom de recompra;Kombucha bottle neck hanger with repurchase coupon;Formatos especiais;55;28;140;Cartão kraft 300 g
+MD-2119;E0084;cupom=sim;Colar de espumante de Natal com cupom;Christmas sparkling wine neck hanger with coupon;Formatos especiais;70;32;170;Cartão supremo 350 g
+MD-2120;E0084;cupom=sim, formato=arco;Colar de perfume em arco com cupom de amostra;Arched perfume neck hanger with sample coupon;Formatos especiais;50;20;120;Cartão supremo 300 g
+MD-2121;E0084;cupom=sim;Colar de garrafa grande com cupom (promoção de mercado);Large bottle neck hanger with coupon (store promotion);Formatos especiais;80;36;180;Cartão supremo 350 g

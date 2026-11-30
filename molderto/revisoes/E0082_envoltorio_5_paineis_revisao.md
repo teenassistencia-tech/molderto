@@ -20,3 +20,11 @@ Não aplicado (acordo dos 4): R1 na geometria do fundo das fendas (criaria corte
 
 ACORDO: APROVADO (4/4). 25 modelos MD-1991 a MD-2015.
 Ideias: fecho=trava sem fita (prioridade), fita de rasgo, furo de gancho (five panel hanger), versão cartão para tamanhos pequenos, chanfro t/2 para fechar o furinho das quinas.
+
+
+## 29/11/2026 19h17 – variação nova fecho=trava (fecha sem fita)
+Proposta (fila do investigador): 2 linguetas (3 se comprimento >= 700) na borda da Aba de fechamento, com pescoço de 3 mm, entram em fendas cortadas sobre o vinco Costas/Fundo e deitam por dentro sobre o Fundo.
+Rodada 1: VINCO reprovou (vinco da lingueta no plano médio do Fundo: a lingueta batia no Fundo; fenda curta do lado das Costas; lingueta embaixo do produto tirava altura útil). CORTE aprovou (obs.: trava segura só por atrito; ombro de retenção opcional). ARTE aprovou com ressalva (pedaço da fenda na faixa visível das Costas não virava furo no 3D). INVESTIGADOR: IGUAL/MELHOR (fornecedores públicos só mostram abas sobrepostas com fita); ideias: dedeira para abrir, fita de rasgo.
+Correções: vinco da lingueta em yT1+HF−t (Ha = HF−t−3); fenda de −(2t+1) a +(t+1), largura lingueta + 1 mm por lado, R2, vinco interrompido 1,5 mm; ll = max(15, 2t+13) (deita >= 12 mm depois da fenda); HF = A+3t+1 (HV e Hf sobem t); furos da fenda também na faixa visível das Costas (so_cor_info V 'furos').
+Rodada 2: VINCO aprovou; CORTE aprovou; ARTE reprovou só por coordenada (furos gravados em 'furos_painel', que não acompanha a translação) -> corrigido para 'furos' (padrão E0061) -> ARTE aprovou.
+RESULTADO: APROVADA (3/3 + investigador). Modelos MD-2040 a MD-2049. Ideias: ombro de retenção 1,5 mm/lado (fenda continua pescoço+2), dedeira, fita de rasgo.
