@@ -715,3 +715,6 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 
 ## Rodada 30/11 07h17 – só conferência
 - Fechamento já feito (01h17). Tentei de novo mudar o horário e pausar: recusado de novo. Sem estrutura nova, sem mensagem.
+
+## Rodada 30/11 08h17 – só conferência
+- Fechamento já feito (01h17). Tentei de novo mudar o horário e pausar: recusado de novo. Sem estrutura nova, sem mensagem.
