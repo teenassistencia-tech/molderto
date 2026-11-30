@@ -48,7 +48,7 @@ def build(C, L, A, t=0.4, furo='euro', cantos='arredondados', verso='igual'):
                    {'furo': furo, 'cantos': cantos, 'verso': verso},
                    ['Cortar (fibra do cartao paralela a dobra do topo).',
                     ('Vincar a linha azul e dobrar ao meio: a Frente e o Verso ficam por fora.' if t < 0.35 else
-                     'Vincar as 2 linhas azuis (vinco duplo, %g mm entre elas: cartao grosso nao racha) e dobrar ao meio: a Frente e o Verso ficam por fora.' % R(2 * t)) if L == 0 else
+                     'Vincar a linha azul (vinco simples com canal largo; cartao 300-350 g: pre-dobrar com a regua) e dobrar ao meio: a Frente e o Verso ficam por fora.') if L == 0 else
                     'Vincar as 2 linhas azuis: o Topo fica reto (largura L) e Frente e Verso descem paralelas.',
                     'Encaixar a boca do saquinho (ja fechado/selado) ate encostar na dobra. Saquinho com ziper ou solda grossa: usar fole L >= 3.',
                     ('Prender embaixo com 2 grampos na faixa de grampo (12 mm de baixo) ou fita dupla face entre o cartao e o saquinho.' if verso == 'igual' else
@@ -57,7 +57,7 @@ def build(C, L, A, t=0.4, furo='euro', cantos='arredondados', verso='igual'):
     pc = Piece('cabecalho', 'Cabecalho', 'Header card')
     rc = 3.0 if cantos == 'arredondados' else 0.0       # canto livre convexo: R3 arredondado; retos = R0 (banca corte: canto convexo nao rasga, permite corte comum)
     rc = min(rc, A / 4)
-    duplo = L > 0 or t >= 0.35                           # (banca vinco) dobra de 180 graus em cartao >= 0,35 mm: vinco duplo 2t
+    duplo = L > 0                # (revisao geral 30/11, banca vinco/corte) L = 0: vinco SIMPLES de 180 graus (2 vincos a 2t = 0,8 mm nao se faz em faca de aco)
     Lt = R(L + t) if L > 0 else (R(2 * t) if duplo else 0.0)   # topo reto entre os 2 vincos (fole interno L)
     yT = A + Lt                                          # inicio do Verso
     # Frente: cantos de baixo arredondados, lado de cima reto (vinco)

@@ -676,3 +676,30 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 ## Próxima rodada (01h17) = ÚLTIMA / FECHAMENTO
 - Não começar estrutura nova. Banca de revisão geral por amostragem (aprovadas desde o fechamento de dom 06h17: E0072+ e variações), kit de teste físico (1 faca de cada TIPO novo + X0007/X0008 com passo a passo) em kit_teste\, resumo ao Paulo, mudar o horário da tarefa ("CRON_TZ=America/Sao_Paulo 17 23,0,1,2,3,4,5,6 * * *", nome "Molderto – estruturas de caixas na madrugada") e PAUSAR (enabled=false).
 - Fila para quando o Paulo religar: E0081 portas mistas/estrela; 24 gavetinhas; basket carrier peça única; E0076 canto travado; E0077 sem cola; mini cupcake gable; E0084 furo oval / cupom grande / cupom+folheto; FEFCO 0421/0426/0310. Próximo código livre: E0085. Próximo modelo: MD-2122.
+
+## Rodada 30/11 01h17 = ÚLTIMA / FECHAMENTO – feita
+- Seção "PARA A TAREFA DAS ESTRUTURAS": nada novo (só observações antigas; aspas da E0069 já certas).
+- Nenhuma estrutura nova. TOTAL: 84 aprovadas, 2121 modelos (sem modelo novo).
+- REVISÃO GERAL (4 agentes, 2 rodadas + volta 3) por amostragem de 11 facas E0075–E0084 + varredura automática de 845 combinações (0 falhas). Ver revisoes\_revisao_geral_2026-11-30_fechamento.md.
+- CORRIGIDAS (teste OK + banca 3/3 na volta 3):
+  - E0075: fole g = max(L+3t+1; max(3,5;3t)+t) (antes L+2t: folga zero com a lingueta). Exemplos refeitos.
+  - E0083: com L=0 agora vinco SIMPLES de 180° (sai a "Lombada (vinco duplo)" de 2 vincos a 0,8 mm – inviável em faca de aço). Exemplos refeitos.
+- PENDENTE (não aplicado): E0080 alívio no encontro chanfro da aba/lâmina da alça (fillet no polígono da aba reprovou no teste). Próxima rodada: furo de alívio Ø3–4 mm centrado no fim do vinco, unido ao refugo.
+- ATENÇÃO SITE:
+  - E0075 e E0083: JSON mudou (fole maior; E0083 com L=0 tem só 2 painéis F e V, dobra direta em y=A, sem painel T). Refazer mockups/3D desses modelos.
+  - REGRA GERAL (banca 4/4): gerar CADA modelo com o t do material do MODELOS.csv, como já é feito na E0082: cartão 250–300 g → 0,4; 350 g → 0,5; 400 g/450 g → 0,6; onda E/micro-ondulado → 1,5; onda B → 3; onda C/BC → 4. Ex.: E0081 com triplex 400 g → t=0,6 (senão a tampa não veste); E0076 onda B → t=3; E0075 micro-ondulado → t=1,5. Geradores testados nesses t: OK.
+- KIT: kit_teste\KIT_TESTE_FISICO_2026-11-30.pdf (20 págs: 10 tipos E0075–E0084 + X0007/X0008 com passo a passo). Gerador: kit_teste\kit_2026-11-30.py.
+- Prévia: previas\previa_2026-11-30_0117_fechamento.png. Resumo enviado ao Paulo. Tarefa mudada para só madrugada e PAUSADA.
+
+## Quando o Paulo religar – começar por aqui
+1. E0080 furo de alívio (acima) + itens da BIBLIOTECA da revisão geral (teste no t máximo + folga mínima; camada própria picote/contra-vinco; orelhas R0,8; micro-espinhos E0082; fendas grade E0081 = t+0,4; lombada E0083 com L=3).
+2. Tipos que faltam (investigador, ordem): caixa com janela genérica (tampa encaixada/fundo automático, back-open window); caixa rígida revestida (miolo + revestimento); copo/pote com tampa; calço para cosméticos; cartela de bijuteria; prisma triangular; shoulder box; hot dog; handbag box; envelope com janela; display de chão; blind box (versão nossa).
+3. Fila antiga: E0081 portas mistas/estrela; 24 gavetinhas; basket carrier peça única; E0076 canto travado / picote de destacar; E0077 sem cola; mini cupcake gable; E0084 furo oval / cupom grande; FEFCO 0421/0426/0310. Próximo código livre: E0085. Próximo modelo: MD-2122.
+- ATENÇÃO: NÃO consegui mudar o horário nem pausar a tarefa (o sistema exige a aprovação do Paulo numa conversa ao vivo). Se esta tarefa rodar de novo antes do Paulo mexer: o FECHAMENTO JÁ FOI FEITO (30/11 01h17) – não refazer; encerrar logo sem estrutura nova (e sem mensagem), até o Paulo religar/ajustar.
+
+## Rodada 30/11 02h17 – só conferência
+- Fechamento já feito (01h17). Tentei de novo mudar o horário e pausar: o sistema recusou de novo (precisa da aprovação do Paulo numa conversa ao vivo).
+- Mandei UMA PushNotification ao Paulo pedindo para pausar a tarefa. Próximas rodadas: NÃO mandar aviso de novo; encerrar logo, sem estrutura nova e sem mensagem.
+
+## Rodada 30/11 03h17 – só conferência
+- Fechamento já feito (01h17). Tentei de novo mudar o horário e pausar: recusado de novo. Sem estrutura nova, sem mensagem (aviso já enviado às 02h17).

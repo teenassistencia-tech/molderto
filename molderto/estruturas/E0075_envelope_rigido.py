@@ -20,7 +20,7 @@ def build(C, L, A, t=0.6, fecho='fita'):
     assert 0.3 <= t <= 1.6, 'espessura do material 0,3 a 1,6 mm (cartao 300 g a micro-ondulado onda E)'
     W = R(C + 2 * t + 2.0)                      # folga 1 mm por lado; paredes laterais por fora do conteudo
     H = R(A + 2 * t + 2.0)                      # folga 1 mm em cima e embaixo (fundo e topo)
-    g = R(max(L + 2 * t, max(3.5, 3 * t) + t))  # (banca 07h17) fole: vao sob a aba de cola g - 2t >= L; vincos paralelos >= max(3,5; 3t)
+    g = R(max(L + 3 * t + 1.0, max(3.5, 3 * t) + t))  # (revisao geral 30/11) folga 1 mm + t da lingueta entre Costas e conteudo  # (banca 07h17) fole: vao sob a aba de cola g - 2t >= L; vincos paralelos >= max(3,5; 3t)
     gs = R(g - t)                               # parede lateral: aba de cola pousa por DENTRO da Frente
     gt = R(g + t) if fecho == 'fita' else R(g - t)   # parede de topo: aba de fechar por FORA (fita) ou por DENTRO (lingueta) das Costas
     ws = R(min(max(12.0, 0.08 * W), 18.0))      # aba de cola lateral
@@ -85,7 +85,7 @@ def build(C, L, A, t=0.6, fecho='fita'):
     pc.box = {'bbox': (0, W, 0, H, -g, 0), 'faces': ['x0', 'x1', 'y0', 'y1', 'z0', 'z1']}
     pc.checks += [('largura externa = conteudo + 2t + 2 mm de folga', W, C + 2 * t + 2, 0.01),
                   ('altura externa = conteudo + 2t + 2 mm de folga', H, A + 2 * t + 2, 0.01),
-                  ('vao sob a aba de cola (fole - 2t) >= espessura do conteudo', g - 2 * t >= L - 0.001, True, 0),
+                  ('vao sob a aba de cola (fole - 2t) >= conteudo + t (lingueta) + 1 mm', g - 2 * t >= L + t + 1.0 - 0.001, True, 0),
                   ('vincos paralelos >= max(3,5; 3t) mm', min(g, gs, gt) >= max(3.5, 3 * t) - 0.001, True, 0),
                   ('parede lateral = fole - t (aba de cola por dentro da Frente)', gs, g - t, 0.01),
                   ('parede de topo = fole %s t' % ('+' if fecho == 'fita' else '-'), gt, g + t if fecho == 'fita' else g - t, 0.01),
