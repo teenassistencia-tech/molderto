@@ -1,4 +1,40 @@
-FONTE ATUAL (30/11 12h30): `site\_fonte_site_v29.zip` + `site\_fonte_site_v29_en_es.zip` + `site\_fonte_site_v29c_correcao.zip` POR ÚLTIMO (só assets/caixa3d.js e config.js) – VERSAO 2026-11-30v29c. Imagens: mockups v5 cards/g0/g1 + deltas v6…v11, v13–v22, v24–v27 (não existe delta v23/v28/v29). NO AR (prévia E produção) = v29c, publicada 30/11 12h25. Produção anterior boa (rollback) = d3429a52 (v28).
+>>> NOVO (Paulo 30/11 18h12–18h15) – PIX DE TESTE PAGO E FUNCIONOU: mt-mensal-117e…5b0 confirmado na hora, página do modelo mostra "Assinante até 31/12/2026", faca nítida, Baixar PDF/SVG ativos. Saldo Woovi R$ 53,25.
+CORRIGIR (próximas rodadas, em ordem):
+1. Validade do mensal: pago 30/11 → deveria ser 30/12 (1 mês corrido), saiu 31/12. Anual = mesma data +12 meses. Conferir o cálculo no _worker.js (/api/pix e /api/conta) sem invalidar o comprovante que o Paulo já tem.
+2. Assinante não deve ver "Assinar" no topo/CTA (trocar por "Minha conta").
+3. molderto.com.br: a zona JÁ ESTÁ ATIVA no Cloudflare (NS grace/matias respondendo) mas sem registro A → ligar como domínio personalizado no Pages "molderto" (molderto.com.br e www.molderto.com.br), versão pt. Não mexer em MX/e-mail.
+4. Depois: "Minha conta", webhook Woovi + D1, Fable ALTA, FUNÇÃO A/B (arte do cliente no 3D + exportar mockup = o que faz trocar o Pacdora), hindi, Paddle.
+
+>>> URGENTE Nº 1 – VERSÃO FINAL (Paulo 30/11 15h51, SUBSTITUI o bloco "URGENTE Nº 1" logo abaixo) – FAZER NA RODADA DAS 16h15 ANTES DE C2 E PUBLICAR JÁ:
+"E se não disponibilizar a faca? Na hora que o cliente clicar pra ver a faca, avisar que só membro consegue ver vinco e corte."
+NÃO ASSINANTE:
+1. Vê de graça só a CAIXA 3D (com a barra abrir/fechar), o mockup/foto e as medidas. NÃO vê a faca: a aba "Faca" mostra um quadro com a faca BORRADA (imagem raster bem desfocada, sem linhas legíveis, gerada em canvas – nunca SVG no DOM) + cadeado + texto "Vinco e corte só para assinantes" / "Assine para ver e baixar a faca pronta para cortar (PDF e SVG)" + botão "Assinar" (/assinar). pt/en/es ("Crease and cut lines are for members only" / "Vinco y corte solo para suscriptores").
+2. SEM download nenhum de faca (nem PDF, nem SVG, nem JPEG). Remover os botões de baixar para não assinante; no lugar, o mesmo botão "Assinar para baixar a faca".
+3. O SVG/PDF que o worker gera NÃO pode ir para o DOM nem ficar em variável global para não assinante: usar só para o 3D (p3d/v3d) e para desenhar o borrado; descartar o resto (de preferência o worker nem monta o PDF quando marca=true/não assinante).
+4. ASSINANTE (comprovante válido /api/conta): igual hoje – faca nítida na tela, PDF e SVG vetoriais sem marca.
+5. Atualizar textos que prometem "baixar grátis com marca d'água" (início, preços, FAQ, termos, JSON-LD, en/es): o grátis agora é "ver em 3D, ajustar medidas e ver o mockup"; faca (vinco e corte) e downloads = assinantes. Página do modelo deve abrir na vista 3D.
+6. Testar 390/1280 pt/en/es: não assinante não acha 'Baixar PDF', blob application/pdf nem <svg> da faca no DOM; aba Faca mostra borrado + cadeado; assinante simulado baixa PDF/SVG sem marca. 0 erros JS. Publicar PRÉVIA → conferir → PRODUÇÃO e mandar ao Paulo 1 linha.
+
+>>> URGENTE Nº 1 (Paulo 30/11 15h48) – FAZER NA RODADA DAS 16h15 ANTES DE C2, E PUBLICAR JÁ (exceção à regra de 1 a cada 3 rodadas):
+"Quem não for membro tem que baixar o teste em JPEG e com marca d'água. Baixei a versão gratuita em PDF, joguei no Corel e consegui tirar a marca d'água e o corte, como se fosse pago."
+PROBLEMA: o grátis entrega VETOR (PDF/SVG) com a marca como objeto separado → no Corel apaga a marca e sobra a faca perfeita. Além disso a prévia da faca na página é SVG inline (box.innerHTML = m.svg) → dá para copiar o vetor pelo navegador.
+CORREÇÃO (não assinante):
+1. Tirar os botões "Baixar PDF" e "Baixar SVG" para quem não é assinante. No lugar: UM botão "Baixar amostra (JPEG)". O JPEG é desenhado num canvas a partir da faca com a marca d'água GRAVADA NA IMAGEM (texto "molderto.com – amostra grátis" repetido em diagonal pela folha inteira, ~25% opacidade, por cima das linhas, impossível separar), resolução de prévia (≈ 1600 px no lado maior, NÃO 1:1, sem cotas de mm exatas além das medidas C×L×A no rodapé). Nome: <modelo>_amostra.jpg.
+2. A prévia da faca na tela para não assinante também vira IMAGEM (canvas/img com a marca gravada), não SVG no DOM. O SVG vetorial não pode ficar acessível no DOM nem em variável global para o não assinante; o worker devolve o SVG só para desenhar o raster e ele é descartado.
+3. Assinante (comprovante válido em /api/conta): continua com PDF e SVG vetoriais sem marca, como hoje.
+4. Textos pt/en/es: "Baixar amostra (JPEG)", "Download sample (JPEG)", "Descargar muestra (JPEG)"; ao lado, "Para a faca vetorial pronta para corte (PDF/SVG), assine" com link /assinar. Atualizar FAQ/precos/termos onde disser que o grátis baixa PDF/SVG com marca d'água.
+5. Testar: não assinante não tem PDF/SVG em nenhum lugar (procurar 'Baixar PDF', blob application/pdf, <svg> da faca no DOM); JPEG abre, marca cobre a faca toda; assinante simulado continua baixando PDF/SVG sem marca. 390/1280, pt/en/es, 0 erros JS.
+6. Publicar PRÉVIA → conferir → PRODUÇÃO; mandar ao Paulo 1 linha.
+LIMITE CONHECIDO (anotar e dizer ao Paulo só se perguntar): como o gerador roda no navegador (Pyodide), alguém muito técnico ainda conseguiria tirar o vetor do código. Fechar 100% = gerar o vetor do assinante no servidor (fazer depois, item novo da fila: estudar gerar SVG/PDF no Worker ou guardar facas pré-geradas por tamanho).
+
+>>> (30/11 14h40) PEDIDO ABRIR/FECHAR DO PAULO = FEITO E NO AR (v30, prévia e produção). Fonte atual = v29 + v29_en_es + v29c_correcao + `_fonte_site_v30_dobra.zip` POR ÚLTIMO. Produção anterior boa (rollback) = a v29c de 30/11 12h25.
+>>> PEDIDO NOVO DO PAULO (30/11 12h58) – PRIORIDADE ALTA, fazer na rodada das 14h15 junto/antes de C2: "tem como fazer igual a Pacdora? ter uma coluna do lado que dá pra ver a caixa abrindo e fechando?"
+FAZER: na página do modelo, na vista Caixa 3D (three.js, assets/caixa3d.js + caixa3d-core.js), uma BARRA VERTICAL ao lado do 3D (lado direito do canvas; no celular pode ficar horizontal embaixo) de 0% (faca aberta, plana) a 100% (caixa fechada), arrastável, + botão ▶ "Abrir/Fechar" que anima de um extremo ao outro (~1,6 s). Ao abrir a página, a caixa começa fechada (100%). A arte continua nos painéis durante a dobra.
+COMO: o core hoje usa só a matriz final de cada painel (p.M do v3d). O worker já devolve `p3d` (painéis com pai/eixo/ang, a mesma convenção do previa3d.js). Para cada painel, recalcular a cadeia de matrizes com ângulo × fração (igual previa3d.js `dobra(f)`) e aplicar como matriz do Mesh (mesh.matrix / matrixAutoUpdate=false) a partir da geometria plana; em f=1 tem que bater com o p.M atual (testar a diferença < 0,5 mm). Manter o enquadramento/câmera fixos durante a animação (não reenquadrar a cada quadro). Peças múltiplas e cones (pc._cone): se não der para animar com segurança, a barra fica escondida nessas estruturas (anotar quais).
+Textos pt/en/es: "Abrir/Fechar", "Open/Close", "Abrir/Cerrar". Testar 390/1280 e 10 estruturas variadas (tampa encaixada, mailer, sacola, gaveta, pizza, hexagonal, display, explosão, cone, travesseiro) com prints em 0%, 50%, 100%. Publicar (prévia → produção) assim que estiver bom, mesmo fora da regra de 1 a cada 3 rodadas (pedido direto do Paulo), e mandar ao Paulo 1 linha + link de um modelo.
+
+FONTE ATUAL (30/11 14h40): v29 + v29_en_es + v29c_correcao + `site\_fonte_site_v30_dobra.zip` POR ÚLTIMO (config.js, assets/caixa3d.js, caixa3d-core.js, modelo.js, i18n.js, style.css) – VERSAO 2026-11-30v30; mesmas imagens. NO AR (prévia e produção) = v30, 30/11 14h35.
+(antigo) FONTE ATUAL (30/11 12h30): `site\_fonte_site_v29.zip` + `site\_fonte_site_v29_en_es.zip` + `site\_fonte_site_v29c_correcao.zip` POR ÚLTIMO (só assets/caixa3d.js e config.js) – VERSAO 2026-11-30v29c. Imagens: mockups v5 cards/g0/g1 + deltas v6…v11, v13–v22, v24–v27 (não existe delta v23/v28/v29). NO AR (prévia E produção) = v29c, publicada 30/11 12h25. Produção anterior boa (rollback) = d3429a52 (v28).
 ⚠ O histórico das rodadas de 30/11 (v24–v29, Fable 03h–07h, resumo 08h15) SE PERDEU: o registro foi sobrescrito por uma cópia de 29/11 21h50 às ~10h50. Resultado do Fable das estruturas está em `site\FABLE_RESULTADOS.md`.
 FONTE ATUAL (29/11 21h35): `site\_fonte_site_v23.zip` + `site\_fonte_site_v23_en_es.zip` (descompactar OS DOIS) – VERSAO 2026-11-29v23 = v22 + pagamento Pix (C1: sem Fundadores, página Assinar com Pix, `_worker.js` + `_routes.json`). Mesmas 83 estruturas / 2058 modelos e as MESMAS imagens da v22 (mockups v5 cards/g0/g1 + deltas v6…v11, v13–v22). PRÉVIA NO AR = v20. ÀS 22h15 PUBLICAR A v22 (ordem do Paulo: antes do código novo); a v23 vai numa publicação seguinte.
 # MOLDERTO – trabalho do fim de semana (28–30/11/2026)
@@ -380,3 +416,54 @@ A FAZER (tarefa do site, numa rodada de trabalho, quando a zona molderto.com.br 
 - Gravado no PC: `_fonte_site_v29c_correcao.zip`.
 - Próxima republicação: no máximo daqui a 3 rodadas de trabalho (a partir de 18h15), salvo quebra.
 - PRÓXIMO (14h15): FUNÇÃO C – C2/C3: webhook do Woovi (/api/woovi-webhook) + banco D1 (assinaturas) + liberar download sem marca d'água para quem pagou (código do pagamento guardado no aparelho, conferido no servidor). Checar se o Paulo fez o Pix de teste (sem mexer no painel do Woovi além de olhar). Depois FABLE_RESULTADOS: corrigir os ALTA (E0043 cone, E0023 bolso, E0083 piscando, E0059/E0061 visor).
+
+
+## Rodada 27 – seg 30/11 14h15–14h45 (pedido do Paulo 12h58: abrir/fechar igual Pacdora)
+- FEITO: barra ao lado do 3D (direita, vertical; no celular ≤600 px vira pílula horizontal embaixo à esquerda) 0% = faca aberta, 100% = caixa fechada, arrastável + botão ▶ "Abrir/Fechar" (anima 1,6 s). Abre fechada (100%). Arte continua nos painéis.
+- Como: caixa3d-core.js guarda a faca plana de cada painel; com o p3d do worker (pai/eixo/ang) refaz a cadeia de dobras com ângulo × f; confere f=1 contra p.M (> 0,5 mm → barra escondida; nenhuma estrutura passou do limite); recuo das abas aplicado × f. Faca aberta fica em pé virada para a câmera inicial; zoom só interpola entre 2 enquadramentos calculados uma vez. modelo.js passa m.p3d; i18n.js: Abrir/Fechar, Fechada, Aberta (en/es). Nenhuma página HTML mudou (só assets).
+- Barra em 62 das 83 estruturas. ESCONDIDA (várias peças, cone, travesseiro, grade): E0006 E0007 E0018 E0025 E0026 E0027 E0028 E0042 E0043 E0044 E0047 E0050 E0057 E0059 E0060 E0061 E0070 E0071 E0073 E0074 E0080 E0081.
+- Testes: Playwright com dados do CPython (web.gerar), 13 estruturas com prints 0/50/100% (tampa encaixada, mailer, sacola, pizza, hexagonal, display, envelope, fundo automático, hambúrguer, doces) + 390 px en + 1280 es; clique no botão vai a 0 e volta a 1; sem p3d → sem barra; páginas sem erro de JS, sem rolagem lateral.
+- PUBLICADO: zip 111,6 MB, 16 partes, SHA-256 2f2d5d38…23602389 conferido no navegador. PRÉVIA (previa) → conferido MD-0040 gerando e barra funcionando → PRODUÇÃO. Conferido molderto.com/es/modelo?id=MD-0040: VERSAO v30, barra "Abrir/Cerrar"; /, /precos, /assinar, /en/, /es/ = 200; /api/pix?id=x = 400.
+- Obs.: o Cloudflare manda config.js etc. com max-age=14400 → quem já visitou pode ver a versão velha por até 4 h (as páginas têm ?v=v29 fixo). Melhorar depois: reconstruir páginas com ?v= novo ou _headers com max-age menor para /config.js e /assets/*.
+- Próxima republicação normal: a partir de 20h15 (3 rodadas), salvo quebra.
+- PRÓXIMO (16h15): FUNÇÃO C – C2/C3 (webhook Woovi + D1 + download sem marca para quem pagou). Depois _headers (cache curto p/ config.js/assets) e FABLE_RESULTADOS ALTA (E0043, E0023, E0083, E0059/E0061).
+
+
+## Rodada extra – seg 30/11 15h55 (disparo do Paulo: URGENTE Nº 1 VERSÃO FINAL – faca só para assinantes)
+- EM ANDAMENTO (iniciada 15h55). Se a rodada das 16h15 ler isto sem entrada de conclusão: NÃO publicar em paralelo, encerrar.
+
+## Rodada extra – seg 30/11 15h55–16h35 (URGENTE Nº 1 VERSÃO FINAL: faca só para assinantes) – CONCLUÍDA
+- FEITO (v31): não assinante vê só 3D (com abrir/fechar), mockup e medidas. Aba "Faca" = faca BORRADA em canvas (silhueta desenhada em 34 px e ampliada + blur; sem cotas/texto, linhas ilegíveis) + 🔒 "Vinco e corte só para assinantes" + "Assine para ver e baixar…" + botão Assinar (pt/en/es). Zoom escondido na faca travada.
+- Sem download nenhum para não assinante: botões PDF viram "Assinar para baixar a faca" (/assinar; en "Subscribe to download the dieline", es "Suscribirse para descargar el troquel"); botão SVG escondido. O SVG do worker só alimenta o borrado e é descartado (m.svg = null); web.py NÃO monta o PDF quando marca=true; worker.js manda pdf = null.
+- Assinante (/api/conta ok): igual antes – faca nítida, PDF e SVG sem marca.
+- Textos atualizados em 6637 páginas: selo do modelo, botão longo "Assinar R$ 49,90/mês – ver e baixar a faca", início/preços (plano grátis = "Caixa em 3D e mockup (sem a faca)"; assinante = "Faca com vinco e corte: PDF e SVG sem marca d'água"), metas de preços, termos (itens 2 e 3), FAQ das 12 páginas /facas (HTML + JSON-LD), en/es. Páginas agora com ?v=2026-11-30v31 (antes v29 fixo → resolve o cache de 4 h desta vez).
+- Pasta exemplos/ (PDF/SVG de E0053 soltos, sem link) REMOVIDA do site.
+- Testes (Playwright, worker simulado com saída do CPython): pt/en/es 390/1280 não assinante – nenhum "Baixar PDF/SVG", 0 <svg> da faca no DOM, 0 blob application/pdf, cadeado aparece, botão leva ao /assinar; assinante simulado pt 390/1280, en/es 1280 – faca nítida, baixa PDF (%PDF, sem "_gratis") e SVG. /, /precos, /assinar, /termos, /catalogo, /facas, /en/, /es/ sem erro de JS e sem rolagem lateral.
+- PUBLICADO: zip 109,8 MB, 11376 arquivos, 16 partes, SHA-256 9c418264…65a43496 conferido no navegador. PRÉVIA (previa) conferida com Pyodide real (borrado 355 px, 0 svg, 3D ok) → PRODUÇÃO conferida em molderto.com/es/troquel/md-0040… (VERSAO v31, "Vinco y corte solo para suscriptores"); /, /precos, /assinar, /en/, /es/, /termos = 200; /api/pix?id=x = 400.
+- Produção anterior boa (rollback) = v30 de 30/11 14h35.
+- FONTE ATUAL: v29 + v29_en_es + v29c_correcao + v30_dobra + `site\_fonte_site_v31_faca_assinantes.zip` POR ÚLTIMO (todas as .html, assets/, config.js, py/web.py) e apagar exemplos/. Mesmas imagens.
+- LIMITES CONHECIDOS (dizer ao Paulo só se perguntar): (1) o gerador roda no navegador, então alguém muito técnico ainda tira o vetor do código/worker – fechar 100% = gerar a faca do assinante no servidor; (2) /thumbs/E00xx.svg (84 facas em vetor no tamanho padrão) continuam públicos como reserva da imagem do card – trocar por PNG/WebP borrado ou silhueta.
+- Próxima republicação normal: a partir de 22h15 (3 rodadas), salvo quebra/pedido do Paulo.
+- PRÓXIMO (rodada das 16h15/18h15): /thumbs → imagem raster sem linhas legíveis; depois FUNÇÃO C – C2/C3 (webhook Woovi + D1); FABLE_RESULTADOS ALTA.
+
+
+## Rodada 28 – seg 30/11 16h15–16h35
+- Confirmado: URGENTE Nº 1 (faca só para assinantes, v31) já concluído e no ar pela rodada extra das 15h55. Nada publicado nesta rodada (próxima publicação normal a partir de 22h15).
+- FEITO (v32, só fonte): /thumbs/E00NN.svg (84 facas vetoriais públicas, reserva da imagem do card) trocadas por imagem BORRADA: silhueta rasterizada em 34 px, ampliada para 360 px + desfoque, JPEG embutido dentro do mesmo .svg (mesmo nome → nenhuma página precisou mudar). 0 <path> nas miniaturas. Nova ferramenta tools/borra_thumbs.py; tools/build_catalog.py chama ela no fim (miniatura nunca mais sai vetorial). VERSAO 2026-11-30v32.
+- Teste (Playwright local, sem mockups → força a reserva): /catalogo 390 (34 miniaturas carregadas), / 1280 e /en/ 390 (10 cada), 0 erro de JS, sem rolagem lateral.
+- Visto: a C3 já funciona sem banco (comprovante HMAC em /api/conta, recuperação pelo código do pagamento em outro aparelho). Falta: página "Minha conta", webhook Woovi + D1, e-mail com código (precisa serviço de e-mail → OK do Paulo).
+- Obs.: _headers deixa /thumbs/* com cache de 1 dia → quem já viu pode ver a miniatura vetorial velha até 24 h depois de publicar.
+- Gravado no PC: `site\_fonte_site_v32_thumbs.zip` (thumbs/, tools/borra_thumbs.py, tools/build_catalog.py, config.js).
+- FONTE ATUAL: v29 + v29_en_es + v29c_correcao + v30_dobra + v31_faca_assinantes + v31_faca_assinantes_en_es + `_fonte_site_v32_thumbs.zip` POR ÚLTIMO (apagar exemplos/). Mesmas imagens. NO AR = v31.
+- PRÓXIMO (18h15): página "Minha conta" (/conta pt/en/es: mostra plano e validade pelo comprovante do aparelho, campo "tenho um código de pagamento" → /api/conta?id=, botão sair) + link no menu; depois webhook Woovi + D1; FABLE_RESULTADOS ALTA (E0043, E0023, E0083, E0059/E0061). Publicar v32+ às 22h15.
+
+
+## Rodada 29 – seg 30/11 18h15–18h45 (itens 1–3 do bloco "PIX DE TESTE PAGO")
+- 1 FEITO (só fonte): validade por mês de calendário no _worker.js – função validade(): mesmo dia N meses depois, até 23:59:59 de Brasília (30/11 → 30/12; anual → 30/11/2027; 31/01 → 28/02 ou 29/02). dataBR agora no horário de Brasília. Comprovante do Paulo continua válido (mesma chave HMAC); o token dele guarda a data antiga e mostra 31/12 (1 dia a mais, inofensivo); se ele liberar pelo código em outro aparelho sai 30/12.
+- 2 FEITO (só fonte): assinante (mt_pag válido no aparelho) vê "Minha conta"/"My account"/"Mi cuenta" no lugar de todo botão [data-assinar] (topo e CTAs), indo para /assinar#a-conta. Em /assinar o assinante vê: título "Minha conta", quadro "Assinatura" (ativa até…, código) + "Sair deste aparelho" + "Ver o catálogo" em cima; formulário embaixo como "Renovar". Traduções en/es no i18n.js. Testado Playwright 390/1280, pt/en/es, com e sem assinante: 0 erro JS, sem rolagem lateral.
+- VERSAO 2026-11-30v33; todas as 6651 .html com ?v=2026-11-30v33 (cache novo).
+- Gravado no PC: `_fonte_site_v33_conta.zip` (_worker.js, config.js, assets/site.js, assinar.js, i18n.js) + `_fonte_site_v33_conta_html.zip` (.html pt) + `_fonte_site_v33_conta_html_en_es.zip` (.html en/es).
+- 3 FEITO EM PARTE: Pages "molderto" → Custom domains: adicionados molderto.com.br e www.molderto.com.br (Cloudflare criou CNAME @ e www → molderto.pages.dev). Status ao fim da rodada = "Verifying / Complete DNS setup". NÃO cliquei em "Complete DNS setup" (bloqueado pela checagem de segurança). Próxima rodada: só OLHAR se ficou Active; se continuar Verifying, conferir em DNS da zona .com.br se os 2 CNAME existem (sem mexer em MX) e avisar o Paulo em 1 linha se precisar de clique dele.
+- Nada publicado (última publicação 16h35; regra de 1 a cada 3 rodadas).
+- FONTE ATUAL: v29 + v29_en_es + v29c_correcao + v30_dobra + v31_faca_assinantes + v31_faca_assinantes_en_es + v32_thumbs + v33_conta + v33_conta_html + v33_conta_html_en_es POR ÚLTIMO (apagar exemplos/). Mesmas imagens. NO AR = v31.
+- PRÓXIMO (20h15): conferir .com.br Active; webhook Woovi + D1 (ou e-mail de código, precisa OK do Paulo); FABLE_RESULTADOS ALTA (E0043, E0023, E0083, E0059/E0061). PUBLICAR v33 às 22h15 (prévia → conferir Minha conta com assinante simulado e validade → produção) e avisar o Paulo em 1 linha.

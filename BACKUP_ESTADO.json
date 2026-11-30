@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30 12:37",
+  "atualizado": "2026-11-30 18:50",
   "arquivos": {
     "molderto/CATALOGO.csv": {
       "origem": "Molderto/CATALOGO.csv",
@@ -1258,8 +1258,8 @@
     },
     "molderto/site/TRABALHO_FIMDESEMANA.md": {
       "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
-      "tamanho": 71673,
-      "mtimeMs": 1796052183111
+      "tamanho": 89026,
+      "mtimeMs": 1796073685955
     },
     "molderto/site/VITRINE.md": {
       "origem": "Molderto/site/VITRINE.md",
@@ -1520,6 +1520,11 @@
       "origem": "Molderto/site/tools/teste.js",
       "tamanho": 2025,
       "mtimeMs": 1795744343191
+    },
+    "molderto/site/tools/teste_faca_assinantes.js": {
+      "origem": "Molderto/site/tools/teste_faca_assinantes.js",
+      "tamanho": 4866,
+      "mtimeMs": 1796065908601
     },
     "molderto/site/tools/teste_pyodide_node.js": {
       "origem": "Molderto/site/tools/teste_pyodide_node.js",
