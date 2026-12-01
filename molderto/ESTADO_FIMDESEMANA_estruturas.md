@@ -718,3 +718,9 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 
 ## Rodada 30/11 08h17 – só conferência
 - Fechamento já feito (01h17). Tentei de novo mudar o horário e pausar: recusado de novo. Sem estrutura nova, sem mensagem.
+
+## Rodada 30/11 23h17 – só conferência
+- Fechamento já feito (01h17). A tarefa agora está no horário da madrugada (mudado às 09h08 de 30/11), mas segue ATIVA e com o nome antigo. Não refiz o fechamento, não comecei estrutura nova e não mandei mensagem. Não tentei pausar de novo (a mudança de horário veio de fora; pode ter sido o Paulo). Se o Paulo quiser estruturas novas, começar pelo bloco "Quando o Paulo religar".
+
+## Rodada 01/12 00h17 – só conferência
+- Fechamento já feito (30/11 01h17). Tarefa segue ATIVA no horário da madrugada, nome antigo. Nenhum pedido novo do Paulo para religar as estruturas (TRABALHO_FIMDESEMANA.md sem item novo). Sem estrutura nova, sem mensagem. Não tentei pausar.
