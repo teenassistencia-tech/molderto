@@ -733,3 +733,12 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 
 ## Rodada 01/12 03h17 – só conferência
 - Fechamento já feito (30/11 01h17). Tarefa segue ATIVA no horário da madrugada. TRABALHO_FIMDESEMANA.md sem pedido novo para as estruturas (site publicou v38 às 02h15). Sem estrutura nova, sem mensagem, não tentei pausar.
+
+## Rodada 01/12 04h17 – só conferência
+- Fechamento já feito (30/11 01h17). Tarefa segue ATIVA no horário da madrugada, nome antigo. Tentei pausar/renomear: recusado (precisa aprovação do Paulo ao vivo). Sem estrutura nova, sem mensagem.
+
+## Rodada 01/12 05h17 – só conferência
+- Fechamento já feito (30/11 01h17). Tarefa segue ATIVA no horário da madrugada. Seção "PARA A TAREFA DAS ESTRUTURAS" sem item novo (site na rodada 36: webhook Woovi v39). Sem estrutura nova, sem mensagem, não tentei pausar.
+
+## Rodada 01/12 06h17 – só conferência
+- Fechamento já feito (30/11 01h17). Tarefa segue ATIVA no horário da madrugada, nome antigo (próxima: 01/12 23h17). Seção "PARA A TAREFA DAS ESTRUTURAS" sem item novo e nenhum pedido do Paulo para religar. Sem estrutura nova, sem mensagem, não tentei pausar.
