@@ -570,3 +570,11 @@ A FAZER (tarefa do site, numa rodada de trabalho, quando a zona molderto.com.br 
 - Gravado: `site\_fonte_site_v38_projeto_angulo.zip` (config.js VERSAO 2026-12-01v38, assets/editor-arte.js, caixa3d.js, caixa3d-core.js, style.css). Parte da v37 (editor-arte/style da v37 + caixa3d* da v35b/c).
 - FONTE ATUAL: … + v35d_quadrado_arte (3) + `_fonte_site_v36_pdf_impressao.zip` + `_fonte_site_v37_ia_fundo_resolucao.zip` + `_fonte_site_v38_projeto_angulo.zip` POR ÚLTIMO. Na publicação: ?v= dos .html = v38. Mesma atenção da v37 sobre o _worker.js.
 - PRÓXIMO (02h15): PUBLICAR v38 (prévia → conferir editor real com Pyodide: salvar/continuar, ângulos, PDF, remover fundo → produção; IA continua desligada em produção). Depois: ETAPA 3 parte conta (projetos no D1 para logados, "Meus projetos" em /conta), ligação AI na prévia + klein-4b, webhook Woovi, hindi, Paddle.
+
+## Rodada 35 – ter 01/12 02h15–02h35 (PUBLICAÇÃO v38) – CONCLUÍDA
+- Montado do zero: mockups_v5 cards/g0/g1 + deltas v6…v11, v13…v22, v24…v27 + _fonte v29, v29_en_es, v29c, v30, v31 (2), v32, v33 (3), v34 (3), v35c (3), v35d (3), v36, v37, v38 POR ÚLTIMO; sem PROGRESSO.md, tools/, exemplos/. ?v= dos .html → 2026-12-01v38 (31029 trocas). _worker.js = o da v37 (v34 + /api/ia só acrescentado; nenhum worker mais novo existia).
+- Zip 114,2 MB, 11400 entradas (11383 arquivos no Cloudflare), 16 partes, SHA-256 dba1f2f3…d44d493a9ac conferido no navegador.
+- PRÉVIA (previa.molderto.pages.dev) conferida: VERSAO v38; editor real abre (MD-0001), enviar imagem → "✓ Salvo neste aparelho", selo "Ótima (750 dpi)", ângulo Frente ok no 3D, 0 erro JS; reabrir em /en/dieline/md-0001 → faixa "You have a saved project…". /api/ia = 401 (prévia).
+- PRODUÇÃO publicada (rollback = implantação anterior 26023e3e, v35d). Conferido molderto.com: VERSAO v38; /, /precos, /assinar, /en/, /es/, /entrar, /conta, /termos = 200; /api/eu 200; /api/pix?id=x 400; /api/ia 503 (IA desligada, certo); molderto.com.br 200; /es/troquel/md-0001-caja-para-lapiz-labial abre editor com "Ángulo del mockup" e "Quitar fondo".
+- Nada novo de fonte (FONTE ATUAL igual à rodada 34). Abas fechadas.
+- PRÓXIMO (04h15): ETAPA 3 parte conta (tabela projetos no D1 para logados + "Meus projetos" em /conta); depois ligação AI na prévia + klein-4b, webhook Woovi, hindi, Paddle. Próxima publicação normal: a partir da rodada das 08h15.

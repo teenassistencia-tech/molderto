@@ -724,3 +724,12 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 
 ## Rodada 01/12 00h17 – só conferência
 - Fechamento já feito (30/11 01h17). Tarefa segue ATIVA no horário da madrugada, nome antigo. Nenhum pedido novo do Paulo para religar as estruturas (TRABALHO_FIMDESEMANA.md sem item novo). Sem estrutura nova, sem mensagem. Não tentei pausar.
+
+## Rodada 01/12 01h17 – só conferência
+- Fechamento já feito (30/11 01h17). Tarefa segue ATIVA no horário da madrugada. Seção "PARA A TAREFA DAS ESTRUTURAS" do TRABALHO_FIMDESEMANA.md sem item novo (só observações antigas) e nenhum pedido do Paulo para religar. Sem estrutura nova, sem mensagem, não tentei pausar.
+
+## Rodada 01/12 02h17 – só conferência
+- Fechamento já feito (30/11 01h17). Tarefa segue ATIVA no horário da madrugada. Sem pedido novo do Paulo para religar. Sem estrutura nova, sem mensagem, não tentei pausar.
+
+## Rodada 01/12 03h17 – só conferência
+- Fechamento já feito (30/11 01h17). Tarefa segue ATIVA no horário da madrugada. TRABALHO_FIMDESEMANA.md sem pedido novo para as estruturas (site publicou v38 às 02h15). Sem estrutura nova, sem mensagem, não tentei pausar.
