@@ -1,3 +1,12 @@
+>>> 01/12 ~21h10 — v54 PUBLICADA (home pt/en/es/hi no estilo da landing Pacdora)
+- Vídeo do topo: botão de pausar/continuar (.hv-pausa).
+- Novo bloco "Tudo sobre arte e faca de embalagem. Crie com a Molderto." com 4 quadros (mockup, IA, faca, 3D).
+- "Principais categorias de embalagem" + botão "Ver todos os 2121 modelos".
+- NOVO "Principais categorias de modelos de faca (dieline)": 8 estruturas em traço (assets/dl/E*.svg) + "Ver as 84 estruturas".
+- NOVO "As ferramentas da Molderto": gerador de mockup, faca profissional, caixa 3D, estampa com IA (cartões alternados com telas ilustrativas em HTML).
+- NOVO FAQ (6 perguntas) e final "DESBRAVE SUAS IDEIAS" com a caixinha tremendo.
+- Removida a seção antiga "Categorias" (1 foto por quadrado). Fonte: _fonte_site_v54_home_pacdora.zip (inclui home3.py). Bancada/Troia chamado para revisar.
+
 >>> 01/12 ~20h50 — v50→v53 (Claude, direto com o Paulo)
 - v50: selos "Arte criada com IA" escondidos (.selo-ia display:none); textos "criada com IA" tirados da home.
 - v52: vídeo do topo v3 (dobra contínua, arte terracota neutra, 13 s) — Paulo aprovou "pode colocar".
@@ -713,6 +722,3 @@ A FAZER (tarefa do site, numa rodada de trabalho, quando a zona molderto.com.br 
 - FONTE ATUAL: … + v46 + v47 + v48 + v49 + `_fonte_site_v50_hindi_nomes.zip` POR ÚLTIMO; na publicação rodar tools/hi/seletor_hi.py <pasta> e manter rodapé CNPJ + vídeo.
 - FALTA hindi parte 3: termos/privacidade/reembolso em hindi (/hi/terms, /hi/privacy, /hi/refund), sitemap com /hi/, 404 hi.
 - PRÓXIMO (22h15): REGISTRO NOVO TRABALHO_DEZEMBRO.md (este passou de ~150 KB) → hindi parte 3 (legais hi + sitemap). Publicar v50 a partir de 0h15 (última publicação 20h20) ou junto do que sair. Depois domínios; Paddle.
-
-
->>> CONTINUA EM TRABALHO_DEZEMBRO.md (01/12 22h40 – este registro passou de 150 KB).

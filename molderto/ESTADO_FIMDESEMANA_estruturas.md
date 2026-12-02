@@ -756,3 +756,22 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 - E0087 Caixa rígida gaveta (cartonagem) – banca 4/4 (2 voltas + confirmação da mitra). revisoes\E0087_caixa_rigida_gaveta_revisao.md. Modelos MD-2173…MD-2200 (28). Total 87 estruturas / 2.200 modelos. Prévia: previas\previa_2026-12-02_0017_E0087.png. Anotado no TRABALHO_DEZEMBRO.md.
 - Inventor: não rodei nesta noite (prioridade em tipos comuns).
 - PRÓXIMO (ordem): (1) E0087 variações do investigador: meia-lua na boca da luva, luva de 1 boca, divisória/berço; (2) E0085 tipo=conjunto; (3) E0086 dedeira; (4) tipos novos: caixa rígida livro com ímã, shoulder box rígida, rígida dobrável, rígida tampa articulada, caixa duas portas, blind box, copo/pote com tampa. Próximo código livre: E0088. Próximo modelo: MD-2201.
+
+## Rodada 02/12 01h17 – 1 APROVADA
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe no TRABALHO_DEZEMBRO.md (nada pedido).
+- E0088 Caixa rígida com fecho magnético (tipo livro) – banca 4/4 (2 voltas + confirmação da arte). revisoes\E0088_caixa_rigida_ima_revisao.md. Modelos MD-2201…MD-2228 (28). Total 88 estruturas / 2.228 modelos. Prévia: previas\previa_2026-12-02_0117_E0088.png. Anotado no TRABALHO_DEZEMBRO.md.
+- Lições: aba da caixa ímã é FIXA (L com a tampa, J2 = t+0,2); só a lombada é dobradiça (J1 = t+0,6) com reforço colado com a tampa a 90°; corte entre borda que dobra e papel do vão termina na quina (raio não resolve).
+- PRÓXIMO (ordem): (1) caixa ímã DOBRÁVEL (collapsible magnetic, vai plana) – estrutura nova; (2) caixa rígida porta dupla (double-door); (3) berço/divisória para E0086/E0087/E0088; (4) E0087 meia-lua/luva 1 boca; (5) E0085 tipo=conjunto; (6) blind box, copo/pote com tampa. Próximo código livre: E0089. Próximo modelo: MD-2229.
+
+## Rodada 02/12 02h17 – 1 APROVADA
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe no TRABALHO_DEZEMBRO.md (nada pedido).
+- E0089 Caixa rígida com ombro (pescoço) – banca 4/4 (2 voltas + confirmação do corte). revisoes\E0089_caixa_rigida_ombro_revisao.md. Modelos MD-2229…MD-2256 (28). Total 89 estruturas / 2.256 modelos. Prévia: previas\previa_2026-12-02_0217_E0089.png. Anotado no TRABALHO_DEZEMBRO.md.
+- Lições: emenda do papel e canto de topo do tubo SEMPRE no verso (raiz = frente); pescoço colado no fundo precisa de enchimento (colarinho de cartão 0,5 medido abaixo da virada de 12 mm); virada até o piso em caixa alta estoura a folha → assert de folha 72x102 em toda peça.
+- PRÓXIMO (ordem): (1) caixa ímã DOBRÁVEL (collapsible magnetic, vai plana); (2) caixa rígida porta dupla; (3) berço/divisória para E0086–E0089; (4) E0089 pescoço com altura própria/contrastante + pescoço em 2 peças (C+L > 450); (5) rígida redonda com pescoço; (6) E0087 meia-lua/luva 1 boca; (7) E0085 tipo=conjunto; (8) blind box, copo/pote com tampa. Próximo código livre: E0090. Próximo modelo: MD-2257.
+
+## Rodada 02/12 03h17 – 1 APROVADA
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe no TRABALHO_DEZEMBRO.md (nada pedido).
+- E0090 Copo / pote de papel cônico com fundo e tampa (Alimentos) – banca 4/4 (2 voltas). revisoes\E0090_pote_papel_tampa_revisao.md. Modelos MD-2257…MD-2282 (26). Total 90 estruturas / 2.282 modelos. Prévia: previas\previa_2026-12-02_0317_E0090.png. Anotado no TRABALHO_DEZEMBRO.md.
+- Lições: dente que entra num cone tem que ter BATENTE (ponta na mesa) e entrar pela boca; disco plano poligonal x parede curva: flecha do lado <= 0,35 mm (escolher N) e ponta >= 3,5 mm (escolher recuo); dentes sem "pernas" de 0,6 mm (corte reto ao vértice, vinco recuado 0,6); V de refugo entre dentes >= 30 graus; em peça curva, dizer no JSON para que lado psi cresce no mundo.
+- PRÓXIMO (ordem): (1) caixa ímã DOBRÁVEL (collapsible magnetic) – estudar bem a dobradiça (folga t vs 2t em 90/180 graus) antes de desenhar; (2) caixa rígida porta dupla; (3) berço/divisória para E0086–E0089; (4) E0090 tampa a 90+α com aro em arco, alça, bowl largo; (5) envelope com janela (E0019 visor); (6) blind box. Próximo código livre: E0091. Próximo modelo: MD-2283.
+

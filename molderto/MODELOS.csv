@@ -2199,3 +2199,85 @@ MD-2197;E0087;padrão;Caixa gaveta rígida para gravata;Rigid tie drawer box;Gav
 MD-2198;E0087;padrão;Caixa gaveta rígida para camiseta / kit presente;Rigid T-shirt gift drawer box;Gaveta;300;220;80;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
 MD-2199;E0087;"puxador=furo; forro=sim";Caixa gaveta rígida kit corporativo;Rigid corporate gift drawer box;Gaveta;300;220;100;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
 MD-2200;E0087;"puxador=furo; forro=nao";Caixa gaveta rígida para vinho (garrafa deitada);Rigid wine bottle drawer box;Gaveta;340;100;100;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2201;E0088;padrão;Caixa ímã para presente 20x13x5 cm;Magnetic gift box 20x13x5 cm;Tampa encaixada;203;127;51;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2202;E0088;padrão;Caixa ímã para presente 19x12x5 cm;Magnetic gift box 19x12x5 cm;Tampa encaixada;190;120;50;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2203;E0088;padrão;Caixa ímã para perfume;Magnetic perfume box;Tampa encaixada;120;90;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2204;E0088;padrão;Caixa ímã para celular / acessório;Magnetic phone / accessory box;Tampa encaixada;180;100;50;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2205;E0088;padrão;Caixa ímã para relógio;Magnetic watch box;Tampa encaixada;110;90;70;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2206;E0088;padrão;Caixa ímã para joias / bijuteria 10x10x5 cm;Magnetic jewelry box 10x10x5 cm;Tampa encaixada;100;100;50;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2207;E0088;padrão;Caixa ímã para anel / brinco 8x8x4 cm;Magnetic ring / earring box 8x8x4 cm;Tampa encaixada;80;80;40;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2208;E0088;padrão;Caixa ímã para cosméticos / skincare;Magnetic cosmetics / skincare box;Tampa encaixada;200;150;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2209;E0088;padrão;Caixa ímã para kit de maquiagem;Magnetic makeup kit box;Tampa encaixada;250;180;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2210;E0088;puxador=fita;Caixa ímã para camiseta (com fita);Magnetic T-shirt box (ribbon pull);Tampa encaixada;300;230;80;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2211;E0088;puxador=fita;Caixa ímã para camisa social (com fita);Magnetic dress shirt box (ribbon pull);Tampa encaixada;340;260;90;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2212;E0088;padrão;Caixa ímã para kit corporativo / welcome kit;Magnetic corporate welcome kit box;Tampa encaixada;300;220;100;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2213;E0088;padrão;Caixa ímã para vinho (1 garrafa deitada);Magnetic wine box (1 bottle);Tampa encaixada;340;100;100;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2214;E0088;padrão;Caixa ímã para whisky / destilado;Magnetic spirits bottle box;Tampa encaixada;320;110;110;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2215;E0088;padrão;Caixa ímã para chocolate / bombons;Magnetic chocolate box;Tampa encaixada;200;200;40;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2216;E0088;padrão;Caixa ímã para cachaça artesanal;Magnetic craft liquor box;Tampa encaixada;320;100;100;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2217;E0088;puxador=fita;Caixa ímã para Natal / presente de fim de ano;Magnetic Christmas gift box;Tampa encaixada;250;200;80;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2218;E0088;puxador=fita;Caixa ímã para Dia das Mães;Magnetic Mother's Day gift box;Tampa encaixada;220;160;70;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2219;E0088;padrão;Caixa ímã para padrinhos / madrinhas;Magnetic bridesmaid / groomsman box;Tampa encaixada;250;180;90;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2220;E0088;padrão;Caixa ímã para convite de casamento;Magnetic wedding invitation box;Tampa encaixada;200;150;30;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2221;E0088;padrão;Caixa ímã para óculos de sol;Magnetic sunglasses box;Tampa encaixada;170;80;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2222;E0088;padrão;Caixa ímã para caneta / kit escrita;Magnetic pen gift box;Tampa encaixada;180;70;30;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2223;E0088;padrão;Caixa ímã para fone de ouvido;Magnetic earphones box;Tampa encaixada;120;120;50;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2224;E0088;padrão;Caixa ímã para velas aromáticas;Magnetic candle gift box;Tampa encaixada;200;100;100;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2225;E0088;padrão;Caixa ímã para sabonetes artesanais;Magnetic handmade soap box;Tampa encaixada;200;120;40;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2226;E0088;padrão;Caixa ímã para pen drive / cartão;Magnetic USB / gift card box;Tampa encaixada;100;70;25;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2227;E0088;fecho=nenhum;Caixa rígida tipo livro sem ímã (fecho por encosto);Rigid book-style box (no magnet);Tampa encaixada;200;150;50;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2228;E0088;forro=nao;Caixa ímã econômica sem forro no piso;Magnetic box without tray liner;Tampa encaixada;200;150;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2229;E0089;padrão;Caixa com pescoço para perfume 100 ml;Shoulder box for 100 ml perfume;Tampa encaixada;70;50;140;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2230;E0089;padrão;Caixa com pescoço para perfume 50 ml;Shoulder box for 50 ml perfume;Tampa encaixada;55;45;115;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2231;E0089;padrão;Caixa com pescoço para vela aromática;Shoulder box for scented candle;Tampa encaixada;90;90;100;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2232;E0089;padrão;Caixa com pescoço para vela grande;Shoulder box for large candle;Tampa encaixada;110;110;120;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2233;E0089;padrão;Caixa com pescoço para relógio;Shoulder box for watch;Tampa encaixada;100;100;80;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2234;E0089;padrão;Caixa com pescoço para joias 8x8 cm;Jewelry shoulder box 8x8 cm;Tampa encaixada;80;80;50;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2235;E0089;padrão;Caixa com pescoço para colar / pulseira;Necklace / bracelet shoulder box;Tampa encaixada;160;100;45;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2236;E0089;padrão;Caixa com pescoço para cosméticos / skincare;Cosmetics / skincare shoulder box;Tampa encaixada;150;100;80;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2237;E0089;padrão;Caixa com pescoço para sérum / óleo (conta-gotas);Serum / dropper bottle shoulder box;Tampa encaixada;50;50;130;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2238;E0089;padrão;Caixa com pescoço para kit de maquiagem;Makeup kit shoulder box;Tampa encaixada;200;140;70;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2239;E0089;padrão;Caixa alta com pescoço para garrafa de vinho;Tall shoulder box for wine bottle;Tampa encaixada;95;95;330;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2240;E0089;padrão;Caixa alta com pescoço para whisky / destilado;Tall shoulder box for spirits bottle;Tampa encaixada;110;90;300;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2241;E0089;padrão;Caixa alta com pescoço para cachaça artesanal;Tall shoulder box for craft liquor;Tampa encaixada;90;90;310;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2242;E0089;padrão;Caixa com pescoço para chá / café especial;Shoulder box for tea / specialty coffee;Tampa encaixada;100;70;140;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2243;E0089;padrão;Caixa com pescoço para chocolate / trufas;Shoulder box for chocolates / truffles;Tampa encaixada;150;150;50;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2244;E0089;padrão;Caixa com pescoço para mel / geleia artesanal;Shoulder box for honey / jam jar;Tampa encaixada;80;80;110;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2245;E0089;padrão;Caixa com pescoço para fone de ouvido;Shoulder box for earphones;Tampa encaixada;120;120;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2246;E0089;padrão;Caixa com pescoço para celular / acessório;Shoulder box for phone / accessory;Tampa encaixada;180;100;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2247;E0089;padrão;Caixa com pescoço para óculos;Shoulder box for glasses;Tampa encaixada;170;80;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2248;E0089;padrão;Caixa com pescoço para padrinhos / madrinhas;Bridesmaid / groomsman shoulder box;Tampa encaixada;200;150;90;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2249;E0089;padrão;Caixa com pescoço para Natal / presente de fim de ano;Christmas gift shoulder box;Tampa encaixada;200;200;100;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2250;E0089;padrão;Caixa com pescoço para Dia das Mães;Mother's Day gift shoulder box;Tampa encaixada;180;130;80;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2251;E0089;padrão;Caixa com pescoço para kit corporativo / welcome kit;Corporate welcome kit shoulder box;Tampa encaixada;250;180;100;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2252;E0089;padrão;Caixa com pescoço para camiseta dobrada;Folded T-shirt shoulder box;Tampa encaixada;270;180;70;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2253;E0089;tampa=20;Caixa com pescoço de tampa rasa (pescoço à mostra);Shoulder box with shallow lid;Tampa encaixada;120;120;90;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2254;E0089;tampa=30;Caixa alta com pescoço e tampa curta;Tall shoulder box with short lid;Tampa encaixada;90;90;200;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2255;E0089;forro=nao;Caixa com pescoço econômica sem forro;Shoulder box without liners;Tampa encaixada;150;100;80;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2256;E0089;forro=nao;Caixa com pescoço lisa para revenda (sem forro);Plain shoulder box (no liners);Tampa encaixada;100;100;100;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2257;E0090;tampa=sim;Pote de papel 80 ml com tampa para brigadeiro de colher;Paper pot 80 ml with lid (dessert);Alimentos;45;58;45;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2258;E0090;tampa=sim;Pote de papel 120 ml com tampa para doces;Paper pot 120 ml with lid (sweets);Alimentos;52;68;50;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2259;E0090;tampa=nao;Potinho de papel 120 ml para doces e confeitos;Paper pot 120 ml (sweets);Alimentos;52;68;50;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2260;E0090;tampa=sim;Pote de papel 180 ml com tampa para sorvete;Paper ice cream pot 180 ml with lid;Alimentos;58;76;58;Cartão 300 g com PE (cupstock) – sorvete/úmidos
+MD-2261;E0090;tampa=nao;Pote de papel 180 ml para sorvete (sem tampa);Paper ice cream cup 180 ml;Alimentos;58;76;58;Cartão 300 g com PE (cupstock) – sorvete/úmidos
+MD-2262;E0090;tampa=sim;Pote de papel 240 ml com tampa para sorvete;Paper ice cream pot 240 ml with lid;Alimentos;65;84;62;Cartão 300 g com PE (cupstock) – sorvete/úmidos
+MD-2263;E0090;tampa=nao;Pote de papel 240 ml para sorvete (sem tampa);Paper ice cream cup 240 ml;Alimentos;65;84;62;Cartão 300 g com PE (cupstock) – sorvete/úmidos
+MD-2264;E0090;tampa=nao;Copo de papel 300 ml para pipoca;Paper popcorn cup 300 ml;Alimentos;58;82;85;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2265;E0090;tampa=sim;Copo de papel 300 ml com tampa para pipoca;Paper popcorn cup 300 ml with lid;Alimentos;58;82;85;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2266;E0090;tampa=sim;Pote de papel 340 ml com tampa para sorvete;Paper ice cream pot 340 ml with lid;Alimentos;72;92;72;Cartão 300 g com PE (cupstock) – sorvete/úmidos
+MD-2267;E0090;tampa=nao;Pote de papel 340 ml para mix de petiscos;Paper snack pot 340 ml;Alimentos;72;92;72;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2268;E0090;tampa=sim;Pote de papel 500 ml com tampa para sorvete;Paper ice cream pot 500 ml with lid;Alimentos;78;98;90;Cartão 300 g com PE (cupstock) – sorvete/úmidos
+MD-2269;E0090;tampa=nao;Pote de papel 500 ml para amendoim e petiscos;Paper snack pot 500 ml;Alimentos;78;98;90;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2270;E0090;tampa=nao;Bowl de papel 750 ml para salada seca e petiscos;Paper bowl 750 ml;Alimentos;105;145;68;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2271;E0090;tampa=sim;Bowl de papel 750 ml com tampa;Paper bowl 750 ml with lid;Alimentos;105;145;68;Cartão 300 g com PE (cupstock) – sorvete/úmidos
+MD-2272;E0090;tampa=sim;Copo de papel 400 ml com tampa para pipoca;Paper popcorn cup 400 ml with lid;Alimentos;62;88;100;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2273;E0090;tampa=nao;Copo de papel 400 ml para pipoca;Paper popcorn cup 400 ml;Alimentos;62;88;100;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2274;E0090;tampa=nao;Copo de papel 500 ml alto para pipoca de cinema;Tall paper popcorn cup 500 ml;Alimentos;70;90;110;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2275;E0090;tampa=sim;Potinho de papel 90 ml com tampa para lembrancinha;Paper favor pot 90 ml with lid;Alimentos;50;66;40;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2276;E0090;tampa=nao;Potinho de papel 90 ml para festa infantil;Paper party pot 90 ml;Alimentos;50;66;40;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2277;E0090;tampa=sim;Pote de papel 150 ml com tampa para granola;Paper pot 150 ml with lid (granola);Alimentos;55;72;55;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2278;E0090;tampa=nao;Copo de papel para batata frita e churros (300 ml);Paper cup for fries and churros 300 ml;Alimentos;58;82;85;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2279;E0090;tampa=sim;Pote de papel de Natal 240 ml com tampa para biscoitos;Christmas paper pot 240 ml with lid (cookies);Alimentos;65;84;62;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2280;E0090;tampa=sim;Pote de papel de Páscoa 180 ml com tampa para mini ovos;Easter paper pot 180 ml with lid (mini eggs);Alimentos;58;76;58;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2281;E0090;tampa=sim;Pote de papel 360 ml com tampa para pipoca gourmet;Gourmet popcorn paper pot 360 ml with lid;Alimentos;78;98;70;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2282;E0090;tampa=nao;Pote de papel 360 ml para pipoca gourmet;Gourmet popcorn paper pot 360 ml;Alimentos;78;98;70;Cartão 300 g próprio para alimento (branco ou kraft)
