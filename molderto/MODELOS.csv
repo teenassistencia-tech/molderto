@@ -2120,3 +2120,82 @@ MD-2118;E0084;cupom=sim;Colar de garrafa de kombucha com cupom de recompra;Kombu
 MD-2119;E0084;cupom=sim;Colar de espumante de Natal com cupom;Christmas sparkling wine neck hanger with coupon;Formatos especiais;70;32;170;Cartão supremo 350 g
 MD-2120;E0084;cupom=sim, formato=arco;Colar de perfume em arco com cupom de amostra;Arched perfume neck hanger with sample coupon;Formatos especiais;50;20;120;Cartão supremo 300 g
 MD-2121;E0084;cupom=sim;Colar de garrafa grande com cupom (promoção de mercado);Large bottle neck hanger with coupon (store promotion);Formatos especiais;80;36;180;Cartão supremo 350 g
+MD-2122;E0085;furo=nao;Cartela de brinco 5x5 cm;Earring card 5x5 cm;Formatos especiais;50;0;50;Cartão supremo 300 g
+MD-2123;E0085;padrão;Cartela de brinco 5x6 cm com furo euro;Earring card 5x6 cm with euro hole;Formatos especiais;50;0;60;Cartão supremo 300 g
+MD-2124;E0085;furo=redondo;Cartela de brinco 5x7 cm;Earring card 5x7 cm;Formatos especiais;50;0;70;Cartão kraft 300 g
+MD-2125;E0085;padrão;Cartela de brinco 7x9 cm;Earring card 7x9 cm;Formatos especiais;70;0;90;Cartão supremo 350 g
+MD-2126;E0085;pares=2;Cartela para 2 pares de brincos;Card for 2 pairs of earrings;Formatos especiais;60;0;90;Cartão supremo 350 g
+MD-2127;E0085;pares=3;Cartela para 3 pares de brincos;Card for 3 pairs of earrings;Formatos especiais;70;0;110;Cartão supremo 350 g
+MD-2128;E0085;fixacao=cruz;Cartela de brinco com cruz (corte em plotter);Earring card with cross slits (plotter cut);Formatos especiais;50;0;60;Cartão supremo 300 g
+MD-2129;E0085;fixacao=cruz, furo=redondo;Cartela de brinco kraft com cruz;Kraft earring card with cross slits;Formatos especiais;60;0;80;Cartão kraft 350 g
+MD-2130;E0085;furo=nao;Cartela de brinco de balcão (sem furo de pendurar);Counter earring card (no hang hole);Formatos especiais;60;0;60;Cartão supremo 300 g
+MD-2131;E0085;cantos=retos;Cartela de brinco cantos retos 6x8 cm;Square-corner earring card 6x8 cm;Formatos especiais;60;0;80;Couchê fosco 350 g
+MD-2132;E0085;padrão;Cartela de brinco de prata 925;Sterling silver earring card;Formatos especiais;50;0;70;Cartão texturizado 350 g
+MD-2133;E0085;padrão;Cartela de brinco de argola;Hoop earring card;Formatos especiais;70;0;90;Cartão supremo 350 g
+MD-2134;E0085;pares=2, furo=redondo;Cartela de brinco infantil (2 pares);Kids earring card (2 pairs);Formatos especiais;50;0;80;Cartão supremo 300 g
+MD-2135;E0085;padrão;Cartela de brinco de semijoia (folheado);Gold-plated earring card;Formatos especiais;60;0;70;Couchê fosco 350 g
+MD-2136;E0085;tipo=colar;Cartela de colar 7x10 cm;Necklace card 7x10 cm;Formatos especiais;70;0;100;Cartão supremo 350 g
+MD-2137;E0085;tipo=colar;Cartela de colar com pingente;Necklace card with pendant;Formatos especiais;80;0;120;Cartão supremo 350 g
+MD-2138;E0085;tipo=colar, furo=redondo;Cartela de colar kraft;Kraft necklace card;Formatos especiais;70;0;110;Cartão kraft 350 g
+MD-2139;E0085;tipo=colar;Cartela de gargantilha / choker;Choker card;Formatos especiais;90;0;130;Couchê fosco 400 g
+MD-2140;E0085;tipo=colar, furo=nao;Cartela de colar de balcão;Counter necklace card;Formatos especiais;80;0;110;Cartão supremo 350 g
+MD-2141;E0085;tipo=colar;Cartela de colar de semijoia;Gold-plated necklace card;Formatos especiais;70;0;120;Cartão texturizado 400 g
+MD-2142;E0085;tipo=pulseira, furo=redondo;Cartela de pulseira 6x8 cm;Bracelet card 6x8 cm;Formatos especiais;60;0;80;Cartão supremo 350 g
+MD-2143;E0085;tipo=pulseira, furo=redondo;Cartela de pulseira de miçangas;Beaded bracelet card;Formatos especiais;60;0;90;Cartão kraft 350 g
+MD-2144;E0085;tipo=pulseira;Cartela de pulseira elástica;Stretch bracelet card;Formatos especiais;70;0;90;Cartão supremo 350 g
+MD-2145;E0085;tipo=pulseira, furo=nao;Cartela de relógio / pulseira de balcão;Watch / bracelet counter card;Formatos especiais;70;0;100;Couchê fosco 400 g
+MD-2146;E0085;tipo=pulseira;Cartela de pulseira de semijoia;Gold-plated bracelet card;Formatos especiais;60;0;100;Cartão texturizado 400 g
+MD-2147;E0086;padrão;Caixa rígida para bijuteria 10x10x5 cm;Rigid jewelry box 10x10x5 cm;Tampa encaixada;100;100;50;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2148;E0086;padrão;Caixa rígida para anel / brinco 8x8x4 cm;Rigid ring / earring box 8x8x4 cm;Tampa encaixada;80;80;40;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2149;E0086;padrão;Caixa rígida para relógio;Rigid watch box;Tampa encaixada;110;90;70;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2150;E0086;padrão;Caixa rígida para perfume 100 ml;Rigid perfume box 100 ml;Tampa encaixada;70;70;140;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2151;E0086;tampa=total;Caixa rígida para vela aromática;Rigid scented candle box;Tampa encaixada;100;100;110;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2152;E0086;padrão;Caixa rígida para kit de cosméticos;Rigid cosmetics kit box;Tampa encaixada;200;150;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2153;E0086;padrão;Caixa rígida para kit presente 15x15x5 cm;Rigid gift kit box 15x15x5 cm;Tampa encaixada;150;150;50;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2154;E0086;padrão;Caixa rígida para kit presente 20x20x8 cm;Rigid gift kit box 20x20x8 cm;Tampa encaixada;200;200;80;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2155;E0086;padrão;Caixa rígida para camisa dobrada;Rigid folded shirt box;Tampa encaixada;320;240;60;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2156;E0086;padrão;Caixa rígida 30x22x10 cm (kit presente grande);Rigid gift box 30x22x10 cm (large kit);Tampa encaixada;300;220;100;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2157;E0086;tampa=total;Caixa rígida para garrafa de vinho;Rigid wine bottle box;Tampa encaixada;95;95;330;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2158;E0086;padrão;Caixa rígida para chocolate / trufas;Rigid chocolate / truffle box;Tampa encaixada;160;110;40;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2159;E0086;padrão;Caixa rígida para bombons (12);Rigid bonbon box (12);Tampa encaixada;160;120;35;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2160;E0086;padrão;Caixa rígida para caneca;Rigid mug box;Tampa encaixada;120;100;110;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2161;E0086;padrão;Caixa rígida para celular;Rigid phone box;Tampa encaixada;170;90;50;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2162;E0086;padrão;Caixa rígida para fone de ouvido;Rigid earphone box;Tampa encaixada;110;110;50;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2163;E0086;tampa=total;Caixa rígida para padrinhos de casamento;Rigid wedding party gift box;Tampa encaixada;200;150;80;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2164;E0086;padrão;Caixa rígida para lembrancinha de maternidade;Rigid baby shower favor box;Tampa encaixada;80;80;60;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2165;E0086;padrão;Caixa rígida para kit de Natal;Rigid Christmas gift kit box;Tampa encaixada;250;200;90;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2166;E0086;padrão;Caixa rígida para kit Dia das Mães;Rigid Mother's Day gift box;Tampa encaixada;200;200;90;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2167;E0086;padrão;Caixa rígida para panetone 500 g;Rigid panettone box 500 g;Tampa encaixada;160;160;130;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2168;E0086;padrão;Caixa rígida para gravata;Rigid tie box;Tampa encaixada;250;80;40;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2169;E0086;padrão;Caixa rígida para óculos de sol;Rigid sunglasses box;Tampa encaixada;160;70;55;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2170;E0086;tampa=total;Caixa rígida para convite de casamento;Rigid wedding invitation box;Tampa encaixada;160;160;40;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2171;E0086;padrão;Caixa rígida para sabonetes artesanais (3);Rigid handmade soap box (3);Tampa encaixada;200;80;40;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2172;E0086;padrão;Caixa rígida para chá / infusões;Rigid tea box;Tampa encaixada;180;100;70;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2173;E0087;padrão;Caixa gaveta rígida para anel;Rigid ring drawer box;Gaveta;50;50;30;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2174;E0087;padrão;Caixa gaveta rígida para brinco;Rigid earring drawer box;Gaveta;60;60;25;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2175;E0087;padrão;Caixa gaveta rígida para joias pequena;Small rigid jewelry drawer box;Gaveta;80;80;30;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2176;E0087;padrão;Caixa gaveta rígida para colar;Rigid necklace drawer box;Gaveta;100;70;30;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2177;E0087;padrão;Caixa gaveta rígida para pulseira;Rigid bracelet drawer box;Gaveta;180;60;30;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2178;E0087;padrão;Caixa gaveta rígida para relógio;Rigid watch drawer box;Gaveta;110;110;70;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2179;E0087;padrão;Caixa gaveta rígida para kit de semijoias;Rigid fashion jewelry set drawer box;Gaveta;150;100;35;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2180;E0087;padrão;Caixa gaveta rígida para óculos;Rigid sunglasses drawer box;Gaveta;160;70;50;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2181;E0087;"puxador=fita; forro=nao";Caixa gaveta rígida para perfume 50 ml;Rigid 50 ml perfume drawer box;Gaveta;120;80;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2182;E0087;"puxador=fita; forro=nao";Caixa gaveta rígida para perfume 100 ml;Rigid 100 ml perfume drawer box;Gaveta;150;100;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2183;E0087;padrão;Caixa gaveta rígida para kit skincare / cosméticos;Rigid skincare kit drawer box;Gaveta;200;150;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2184;E0087;"puxador=furo; forro=nao";Caixa gaveta rígida para sabonete artesanal;Rigid handmade soap drawer box;Gaveta;100;70;35;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2185;E0087;"puxador=fita; forro=nao";Caixa gaveta rígida para vela aromática;Rigid scented candle drawer box;Gaveta;100;100;100;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2186;E0087;padrão;Caixa gaveta rígida para 4 bombons;Rigid 4-chocolate drawer box;Gaveta;120;120;35;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2187;E0087;padrão;Caixa gaveta rígida para 12 trufas / doces finos;Rigid 12-sweets drawer box;Gaveta;200;150;40;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2188;E0087;padrão;Caixa gaveta rígida para 6 brigadeiros;Rigid 6-brigadeiro drawer box;Gaveta;130;90;35;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2189;E0087;padrão;Caixa gaveta convite de padrinhos;Groomsmen proposal drawer box;Gaveta;200;150;60;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2190;E0087;padrão;Caixa gaveta convite de madrinhas (com taça);Bridesmaid proposal drawer box (with glass);Gaveta;250;180;80;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2191;E0087;"puxador=fita; forro=nao";Caixa gaveta lembrancinha de casamento;Wedding favor drawer box;Gaveta;80;80;40;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2192;E0087;"puxador=fita; forro=nao";Caixa gaveta lembrancinha de maternidade;Maternity favor drawer box;Gaveta;90;90;40;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2193;E0087;"puxador=nenhum; forro=sim";Caixa gaveta para pendrive / cartão-presente;Gift card & USB drawer box;Gaveta;100;70;20;Papelão rígido (paraná) 1,5 mm + revestimento couchê 150 g
+MD-2194;E0087;padrão;Caixa gaveta rígida para caneta;Rigid pen drawer box;Gaveta;170;50;30;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2195;E0087;padrão;Caixa gaveta para fotos 10x15;10x15 photo drawer box;Gaveta;160;110;40;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2196;E0087;padrão;Caixa gaveta para fotos polaroid;Instant photo drawer box;Gaveta;100;90;40;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2197;E0087;padrão;Caixa gaveta rígida para gravata;Rigid tie drawer box;Gaveta;160;110;40;Papelão rígido (paraná) 2 mm + revestimento couchê 150 g
+MD-2198;E0087;padrão;Caixa gaveta rígida para camiseta / kit presente;Rigid T-shirt gift drawer box;Gaveta;300;220;80;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2199;E0087;"puxador=furo; forro=sim";Caixa gaveta rígida kit corporativo;Rigid corporate gift drawer box;Gaveta;300;220;100;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g
+MD-2200;E0087;"puxador=furo; forro=nao";Caixa gaveta rígida para vinho (garrafa deitada);Rigid wine bottle drawer box;Gaveta;340;100;100;Papelão rígido (paraná) 2,5 mm + revestimento couchê 150 g

@@ -742,3 +742,17 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 
 ## Rodada 01/12 06h17 – só conferência
 - Fechamento já feito (30/11 01h17). Tarefa segue ATIVA no horário da madrugada, nome antigo (próxima: 01/12 23h17). Seção "PARA A TAREFA DAS ESTRUTURAS" sem item novo e nenhum pedido do Paulo para religar. Sem estrutura nova, sem mensagem, não tentei pausar.
+
+## >>> RELIGADO PELO PAULO (01/12 21h40): "voltar a criar caixas TODA MADRUGADA" – rodadas 23h17…6h17, resumo às 6h17 <<<
+## Rodada 01/12 23h17 (noite 01–02/12) – 2 APROVADAS
+- E0085 Cartela de bijuteria (brinco/colar/pulseira) e E0086 Caixa rígida tampa e fundo (cartonagem, 6 peças) – banca 4/4 em 2 voltas (revisoes\). Modelos MD-2122…MD-2172 (51). Total 86 estruturas / 2.172 modelos.
+- Biblioteca: camada "MeioCorteV" (pc.meio_corte_v) + pc.vinco_leve (nota JSON). Regressão JSON idêntica em E0007/E0012/E0080/E0084.
+- Prévia: previas\previa_2026-12-02_noite.png. Anotado em site\TRABALHO_DEZEMBRO.md ("ESTRUTURAS NOVAS PARA PUBLICAR").
+- PRÓXIMO (ordem): (1) E0085 tipo=conjunto (colar + 1 par de brincos, 9x12/10x15) – variação nova, banca; (2) E0086 dedeira; (3) tipos novos do investigador: caixa rígida livro com ímã, caixa rígida com ombro/pescoço (shoulder), caixa rígida gaveta, rígida dobrável, rígida tampa articulada, caixa duas portas, prisma triangular (Toblerone), blind box, hot dog, copo/pote com tampa. Próximo código livre: E0087. Próximo modelo: MD-2173.
+- Inventor (0h17): opcional, máx. 2 ideias.
+
+## Rodada 02/12 00h17 – 1 APROVADA
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe no TRABALHO_DEZEMBRO.md (nada pedido).
+- E0087 Caixa rígida gaveta (cartonagem) – banca 4/4 (2 voltas + confirmação da mitra). revisoes\E0087_caixa_rigida_gaveta_revisao.md. Modelos MD-2173…MD-2200 (28). Total 87 estruturas / 2.200 modelos. Prévia: previas\previa_2026-12-02_0017_E0087.png. Anotado no TRABALHO_DEZEMBRO.md.
+- Inventor: não rodei nesta noite (prioridade em tipos comuns).
+- PRÓXIMO (ordem): (1) E0087 variações do investigador: meia-lua na boca da luva, luva de 1 boca, divisória/berço; (2) E0085 tipo=conjunto; (3) E0086 dedeira; (4) tipos novos: caixa rígida livro com ímã, shoulder box rígida, rígida dobrável, rígida tampa articulada, caixa duas portas, blind box, copo/pote com tampa. Próximo código livre: E0088. Próximo modelo: MD-2201.
