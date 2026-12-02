@@ -2281,3 +2281,54 @@ MD-2279;E0090;tampa=sim;Pote de papel de Natal 240 ml com tampa para biscoitos;C
 MD-2280;E0090;tampa=sim;Pote de papel de Páscoa 180 ml com tampa para mini ovos;Easter paper pot 180 ml with lid (mini eggs);Alimentos;58;76;58;Cartão 300 g próprio para alimento (branco ou kraft)
 MD-2281;E0090;tampa=sim;Pote de papel 360 ml com tampa para pipoca gourmet;Gourmet popcorn paper pot 360 ml with lid;Alimentos;78;98;70;Cartão 300 g próprio para alimento (branco ou kraft)
 MD-2282;E0090;tampa=nao;Pote de papel 360 ml para pipoca gourmet;Gourmet popcorn paper pot 360 ml;Alimentos;78;98;70;Cartão 300 g próprio para alimento (branco ou kraft)
+MD-2283;E0091;fecho=lingueta;Caixa portas duplas para 4 brigadeiros;Double door box for 4 brigadeiros;Formatos especiais;70;70;35;Cartão triplex 300 g
+MD-2284;E0091;fecho=lingueta;Caixa portas duplas para 6 brigadeiros;Double door box for 6 brigadeiros;Formatos especiais;105;70;35;Cartão triplex 300 g
+MD-2285;E0091;fecho=lingueta;Caixa portas duplas para 12 docinhos;Double door box for 12 sweets;Formatos especiais;140;105;35;Cartão triplex 300 g
+MD-2286;E0091;fecho=fita;Caixa portas duplas com fita para 9 bombons;Double door box with ribbon for 9 chocolates;Formatos especiais;110;110;35;Cartão triplex 300 g
+MD-2287;E0091;fecho=lingueta;Caixa portas duplas para 2 cupcakes;Double door box for 2 cupcakes;Formatos especiais;160;85;90;Cartão triplex 350 g
+MD-2288;E0091;fecho=lingueta;Caixa portas duplas para 4 cupcakes;Double door box for 4 cupcakes;Formatos especiais;170;170;90;Cartão triplex 350 g
+MD-2289;E0091;fecho=fita;Caixa portas duplas para panetone 500 g;Double door box for 500 g panettone;Formatos especiais;165;165;120;Cartão triplex 350 g
+MD-2290;E0091;fecho=fita;Caixa portas duplas para panetone 1 kg;Double door box for 1 kg panettone;Formatos especiais;200;200;140;Cartão triplex 400 g
+MD-2291;E0091;fecho=fita;Caixa de Natal portas duplas para chocotone;Christmas double door box for chocolate panettone;Formatos especiais;125;125;100;Cartão triplex 350 g
+MD-2292;E0091;fecho=fita;Caixa presente portas duplas para caneca;Double door gift box for mug;Formatos especiais;125;95;110;Cartão triplex 350 g
+MD-2293;E0091;fecho=lingueta;Caixa portas duplas para sabonete artesanal;Double door box for handmade soap;Formatos especiais;95;65;35;Cartão triplex 300 g
+MD-2294;E0091;fecho=fita;Caixa portas duplas para vela aromática;Double door box for scented candle;Formatos especiais;90;90;100;Cartão triplex 350 g
+MD-2295;E0091;fecho=fita;Caixa portas duplas para kit de cosméticos;Double door box for cosmetics kit;Formatos especiais;220;150;70;Cartão triplex 350 g
+MD-2296;E0091;fecho=fita;Caixa portas duplas para roupa de bebê;Double door box for baby clothes;Formatos especiais;250;200;70;Cartão triplex 400 g
+MD-2297;E0091;fecho=fita;Caixa portas duplas para camiseta;Double door box for t-shirt;Formatos especiais;300;220;60;Cartão triplex 400 g
+MD-2298;E0091;fecho=lingueta;Caixa portas duplas para kit café da manhã;Double door box for breakfast kit;Formatos especiais;300;220;100;Cartão triplex 400 g
+MD-2299;E0091;fecho=fita;Caixa de Dia das Mães portas duplas;Mother's Day double door gift box;Formatos especiais;200;140;70;Cartão triplex 350 g
+MD-2300;E0091;fecho=fita;Caixa de Páscoa portas duplas para ovo 250 g;Easter double door box for 250 g egg;Formatos especiais;160;120;110;Cartão triplex 350 g
+MD-2301;E0091;fecho=lingueta;Caixa portas duplas para 10 macarons;Double door box for 10 macarons;Formatos especiais;125;95;50;Cartão triplex 300 g
+MD-2302;E0091;fecho=lingueta;Caixa portas duplas para cookies;Double door box for cookies;Formatos especiais;150;150;50;Cartão triplex 300 g
+MD-2303;E0091;fecho=fita;Caixa portas duplas para kit de chá;Double door box for tea kit;Formatos especiais;200;100;80;Cartão triplex 350 g
+MD-2304;E0091;fecho=fita;Caixa padrinho portas duplas (casamento);Double door groomsman gift box (wedding);Formatos especiais;220;160;80;Cartão triplex 350 g
+MD-2305;E0091;fecho=lingueta;Caixa portas duplas para lembrancinha;Double door favor box;Formatos especiais;100;100;50;Cartão triplex 300 g
+MD-2306;E0091;fecho=fita;Caixa portas duplas para perfume;Double door box for perfume;Formatos especiais;110;80;140;Cartão triplex 350 g
+MD-2307;E0091;fecho=lingueta;Caixa portas duplas para brownie;Double door box for brownie;Formatos especiais;90;90;40;Cartão triplex 300 g
+MD-2308;E0091;fecho=fita;Caixa portas duplas para pão de mel (6);Double door box for 6 honey cakes;Formatos especiais;180;120;45;Cartão triplex 300 g
+MD-2309;E0091;"fecho=lingueta; visor=retangular";Caixa portas duplas com visor para 6 brigadeiros;Double door box with window for 6 brigadeiros;Formatos especiais;105;85;35;Cartão triplex 300 g
+MD-2310;E0091;"fecho=lingueta; visor=retangular";Caixa portas duplas com visor para 12 docinhos;Double door box with window for 12 sweets;Formatos especiais;140;105;35;Cartão triplex 300 g
+MD-2311;E0091;"fecho=lingueta; visor=retangular";Caixa portas duplas com visor para 20 docinhos;Double door box with window for 20 sweets;Formatos especiais;175;140;35;Cartão triplex 350 g
+MD-2312;E0091;"fecho=lingueta; visor=retangular";Caixa portas duplas com visor para 4 cupcakes;Double door box with window for 4 cupcakes;Formatos especiais;170;170;90;Cartão triplex 350 g
+MD-2313;E0091;"fecho=lingueta; visor=redondo";Caixa portas duplas com visor redondo para 1 cupcake;Double door box with round window for 1 cupcake;Formatos especiais;95;95;90;Cartão triplex 300 g
+MD-2314;E0091;"fecho=lingueta; visor=retangular";Caixa portas duplas com visor para 10 macarons;Double door box with window for 10 macarons;Formatos especiais;125;95;50;Cartão triplex 300 g
+MD-2315;E0091;"fecho=lingueta; visor=retangular";Caixa portas duplas com visor para cookies;Double door box with window for cookies;Formatos especiais;150;150;50;Cartão triplex 300 g
+MD-2316;E0091;"fecho=lingueta; visor=redondo";Caixa portas duplas com visor redondo para brownie;Double door box with round window for brownie;Formatos especiais;100;100;40;Cartão triplex 300 g
+MD-2317;E0091;"fecho=lingueta; visor=retangular";Caixa portas duplas com visor para sabonete artesanal;Double door box with window for handmade soap;Formatos especiais;100;85;40;Cartão triplex 300 g
+MD-2318;E0091;"fecho=lingueta; visor=retangular";Caixa portas duplas com visor para kit café da manhã;Double door box with window for breakfast kit;Formatos especiais;300;220;100;Cartão triplex 400 g
+MD-2319;E0091;"fecho=lingueta; visor=redondo";Caixa portas duplas com visor redondo para lembrancinha;Double door favor box with round window;Formatos especiais;110;110;50;Cartão triplex 300 g
+MD-2320;E0091;"fecho=lingueta; visor=retangular";Caixa portas duplas com visor para pão de mel (6);Double door box with window for 6 honey cakes;Formatos especiais;180;120;45;Cartão triplex 300 g
+MD-2321;E0091;"fecho=fita; visor=retangular";Caixa portas duplas com visor e fita para 16 bombons;Double door box with window and ribbon for 16 chocolates;Formatos especiais;150;150;35;Cartão triplex 350 g
+MD-2322;E0091;"fecho=fita; visor=retangular";Caixa portas duplas com visor e fita para panetone 500 g;Double door box with window and ribbon for 500 g panettone;Formatos especiais;165;165;120;Cartão triplex 350 g
+MD-2323;E0091;"fecho=fita; visor=retangular";Caixa portas duplas com visor e fita para panetone 1 kg;Double door box with window and ribbon for 1 kg panettone;Formatos especiais;200;200;140;Cartão triplex 400 g
+MD-2324;E0091;"fecho=fita; visor=redondo";Caixa de Natal portas duplas com visor redondo para chocotone;Christmas double door box with round window for chocolate panettone;Formatos especiais;130;130;100;Cartão triplex 350 g
+MD-2325;E0091;"fecho=fita; visor=retangular";Caixa de Páscoa portas duplas com visor para ovo 250 g;Easter double door box with window for 250 g egg;Formatos especiais;160;125;110;Cartão triplex 350 g
+MD-2326;E0091;"fecho=fita; visor=retangular";Caixa de Dia das Mães portas duplas com visor;Mother's Day double door box with window;Formatos especiais;200;140;70;Cartão triplex 350 g
+MD-2327;E0091;"fecho=fita; visor=retangular";Caixa portas duplas com visor e fita para kit de cosméticos;Double door box with window and ribbon for cosmetics kit;Formatos especiais;220;150;70;Cartão triplex 350 g
+MD-2328;E0091;"fecho=fita; visor=retangular";Caixa portas duplas com visor para roupa de bebê;Double door box with window for baby clothes;Formatos especiais;250;200;70;Cartão triplex 400 g
+MD-2329;E0091;"fecho=fita; visor=redondo";Caixa portas duplas com visor redondo para vela aromática;Double door box with round window for scented candle;Formatos especiais;125;125;100;Cartão triplex 350 g
+MD-2330;E0091;"fecho=fita; visor=retangular";Caixa portas duplas com visor para kit de chá;Double door box with window for tea kit;Formatos especiais;200;120;80;Cartão triplex 350 g
+MD-2331;E0091;"fecho=fita; visor=retangular";Caixa padrinho portas duplas com visor (casamento);Double door groomsman box with window (wedding);Formatos especiais;220;160;80;Cartão triplex 350 g
+MD-2332;E0091;"fecho=fita; visor=redondo";Caixa portas duplas com visor redondo para caneca;Double door box with round window for mug;Formatos especiais;130;125;110;Cartão triplex 350 g
+MD-2333;E0091;"fecho=fita; visor=retangular";Caixa portas duplas com visor para cesta de frutas secas;Double door box with window for dried fruit;Formatos especiais;240;180;60;Cartão triplex 400 g

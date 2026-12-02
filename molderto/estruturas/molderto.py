@@ -698,7 +698,7 @@ def to_json(st, tests, tamanho):
             'pontes': [{'id': v['id'], 'segmento': v['pts'], 'nota': v.get('nota', '')} for v in pc.vincos_extra if v.get('ponte')],
             **({'meio_corte_v': True, 'nota_vincos': 'papelao rigido: as linhas de dobra sao MEIO-CORTE EM V 90 graus pelo lado de dentro (mesa de corte com ferramenta V ou vincadeira de V com parada); faca de aco corta so o contorno'} if getattr(pc, 'meio_corte_v', False) else {}),
             **({'vinco_leve': True, 'nota_vincos': getattr(pc, 'vinco_leve')} if getattr(pc, 'vinco_leve', False) else {}),
-            'vincos': [dict({'painel': pid, 'eixo': ax}, **({'reverso': True, 'nota': 'VINCO REVERSO: friso para o lado impresso (contra-faca invertida)'} if getattr(pc.panels.get(pid), 'reverso', False) else {}), **({'macio': True, 'nota': 'CURVA SUAVE: nao e vinco (nao desenhado na faca); so a faceta do 3D'} if getattr(pc.panels.get(pid), 'macio', False) else {}), **({'largo': True, 'nota': 'VINCO LARGO de 180 graus: regua de vinco larga / canal ~4 mm em onda E (2 mm em cartao); pre-dobrar'} if getattr(pc.panels.get(pid), 'vinco_largo', False) else {})) for pid, ax in pc.creases()],
+            'vincos': [dict({'painel': pid, 'eixo': ax}, **({'reverso': True, 'nota': 'VINCO REVERSO: friso para o lado impresso (contra-faca invertida)'} if getattr(pc.panels.get(pid), 'reverso', False) else {}), **({'macio': True, 'nota': 'CURVA SUAVE: nao e vinco (nao desenhado na faca); so a faceta do 3D'} if getattr(pc.panels.get(pid), 'macio', False) else {}), **({'largo': True, 'nota': 'VINCO LARGO de 180 graus: regua de vinco larga / canal ~4 mm em onda E (2 mm em cartao); pre-dobrar'} if getattr(pc.panels.get(pid), 'vinco_largo', False) else {}), **({'meio_vinco': True, 'nota': 'MEIO VINCO (vinco leve): regua 0,1-0,2 mm mais baixa ou vinco de 1 pt; tracejado curto 1/1 na faca'} if getattr(pc.panels.get(pid), 'meio_vinco', False) else {})) for pid, ax in pc.creases()],
             'vincos_tracado': [{'painel': pid, 'segmento': ax} for pid, ax in pc.creases_drawn()],
             'cola': pc.glue,
             'caixa_montada_bbox': pc.box['bbox'],
@@ -830,9 +830,16 @@ def export_pdf(st, path, tamanho):
     for pc in st.pieces:
         if getattr(pc, 'meio_corte_v', False): continue   # (02/12 23h17, banca corte E0086) papelao rigido: V em camada propria
         for pid, ax in pc.creases_drawn():
+            _mv = getattr(pc.panels.get(pid), 'meio_vinco', False)   # (02/12 4h17, banca vinco E0091) meio vinco: tracejado curto 1/1 + rotulo
+            if _mv: c.setDash(1 * mm, 1 * mm)
             if len(ax) > 2: c.drawPath(path_(ax, False), stroke=1, fill=0)   # (27/11) vinco curvo (polilinha)
             else: c.line(*P(*ax[0]), *P(*ax[-1]))
+            if _mv: c.setDash(2 * mm, 1 * mm)
     c.setDash()
+    for pc in st.pieces:
+        for p in pc.panels.values():
+            if getattr(p, 'meio_vinco', False) and p.axis:
+                txt('MEIO VINCO', (p.axis[0][0] + p.axis[1][0]) / 2, (p.axis[0][1] + p.axis[1][1]) / 2 + 1.2, 5, 0, True, FOLD)
     for pc in st.pieces:   # (27/11 1h17) vinco reverso identificado na faca
         for p in pc.panels.values():
             if getattr(p, 'reverso', False) and p.axis:
@@ -988,7 +995,9 @@ def export_svg(st, path, tamanho):
     o.append('<g id="vinco" inkscape:groupmode="layer" inkscape:label="Vinco" fill="none" stroke="%s" stroke-width="0.2" stroke-dasharray="2 1">' % FOLD_RGB)
     for pc in st.pieces:
         if getattr(pc, 'meio_corte_v', False): continue
-        for k_, (pid, ax) in enumerate(pc.creases_drawn()): o.append('<path id="vinco_%s_%s_%d" d="%s"/>' % (pc.id, pid, k_, d(ax, False)))
+        for k_, (pid, ax) in enumerate(pc.creases_drawn()):
+            if getattr(pc.panels.get(pid), 'meio_vinco', False): o.append('<path id="meiovinco_%s_%s_%d" stroke-dasharray="1 1" d="%s"/>' % (pc.id, pid, k_, d(ax, False)))   # (02/12 4h17, E0091)
+            else: o.append('<path id="vinco_%s_%s_%d" d="%s"/>' % (pc.id, pid, k_, d(ax, False)))
     o.append('</g>')
     if any(getattr(pc, 'meio_corte_v', False) for pc in st.pieces):   # (02/12 23h17, banca corte E0086) camada propria do V
         o.append('<g id="meio_corte_v" inkscape:groupmode="layer" inkscape:label="Meio-corte V" fill="none" stroke="#F39200" stroke-width="0.2" stroke-dasharray="3 0.8 0.6 0.8">')

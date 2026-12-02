@@ -775,3 +775,21 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 - Lições: dente que entra num cone tem que ter BATENTE (ponta na mesa) e entrar pela boca; disco plano poligonal x parede curva: flecha do lado <= 0,35 mm (escolher N) e ponta >= 3,5 mm (escolher recuo); dentes sem "pernas" de 0,6 mm (corte reto ao vértice, vinco recuado 0,6); V de refugo entre dentes >= 30 graus; em peça curva, dizer no JSON para que lado psi cresce no mundo.
 - PRÓXIMO (ordem): (1) caixa ímã DOBRÁVEL (collapsible magnetic) – estudar bem a dobradiça (folga t vs 2t em 90/180 graus) antes de desenhar; (2) caixa rígida porta dupla; (3) berço/divisória para E0086–E0089; (4) E0090 tampa a 90+α com aro em arco, alça, bowl largo; (5) envelope com janela (E0019 visor); (6) blind box. Próximo código livre: E0091. Próximo modelo: MD-2283.
 
+## Rodada 02/12 04h17 – 1 APROVADA
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe no TRABALHO_DEZEMBRO.md (nada pedido).
+- E0091 Caixa de portas duplas (tampa de 2 portas, cartão) – banca 4/4 (2 voltas + confirmação do corte). revisoes\E0091_caixa_portas_duplas_revisao.md. Modelos MD-2283…MD-2308 (26). Total 91 estruturas / 2.308 modelos. Prévia: previas\previa_2026-12-02_0417_E0091.png. Anotado no TRABALHO_DEZEMBRO.md.
+- Biblioteca: flag de painel `meio_vinco` (tracejado 1/1 + rótulo; JSON). Regressão E0012/E0077 idêntica.
+- Lições: aba que desce por dentro da lateral → vinco recuado 1,5t + 0,5; passagem porta→aba em DIAGONAL (degrau reto de ~1 mm dá V de refugo ~22°); lingueta que entra em fenda: meio vinco exatamente sobre a fenda + ponta 6 mm; cobertura de face com recuo de folga → usar cover.
+- Investigador: Pacdora só tem mockup rígido "double door" – lacuna nossa. Pedidos: visor numa porta, ímã/adesivo, alça, berço, proporção alta.
+- PRÓXIMO (ordem): (1) caixa ímã DOBRÁVEL (collapsible magnetic); (2) caixa rígida porta dupla; (3) E0091 variações (visor, berço); (4) berço/divisória para E0086–E0089; (5) envelope com janela; (6) blind box. Próximo código livre: E0092. Próximo modelo: MD-2309.
+
+## Rodada 02/12 05h17 – 1 VARIAÇÃO APROVADA (meta da noite já batida: 7 estruturas novas E0085–E0091)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe no TRABALHO_DEZEMBRO.md (nada pedido).
+- E0091 + VISOR (visor=nao|retangular|redondo na porta da frente; logo principal vai para a porta de trás) – banca 4/4 (rodada 1: arte reprovou area_logo da DV com fita; corrigido; rodada 2 todos APROVO). revisoes\E0091_caixa_portas_duplas_visor_revisao.md. Modelos MD-2309…MD-2333 (25). Total 91 estruturas / 2.333 modelos. Prévia: previas\previa_2026-12-02_0517_E0091_visor.png. Anotado no TRABALHO_DEZEMBRO.md. Regressão visor=nao idêntica.
+- Lições: acetato a 3 mm da dobradiça e colado DEPOIS da pré-dobra; janela larga enfraquece porta → margem lateral max(12; 0,15·Bx); quando a logo muda de face, a area_logo explícita tem que ir junto (a automática descentra perto do laço).
+- Fila da banca: janela com tamanho paramétrico → janela nas 2 portas → oval/coração, visor na parede da frente, fecho ímã/adesivo; biblioteca: camada de montagem não impressa (contorno do acetato), círculos em arcos.
+- PRÓXIMO (06h17 = RESUMO ao Paulo): (1) caixa ímã DOBRÁVEL; (2) E0091 janela paramétrica; (3) berço/divisória E0086–E0089; (4) envelope com janela; (5) blind box. Próximo código livre: E0092. Próximo modelo: MD-2334.
+
+## Rodada 02/12 06h17 – RESUMO da noite enviado ao Paulo
+- Noite 01–02/12: 7 estruturas novas aprovadas (E0085–E0091) + variação visor na E0091; nenhuma em rascunho. Total 91 estruturas / 2.333 modelos. Sem estrutura nova nesta rodada (só resumo).
+- Próxima noite começa pelo PRÓXIMO da rodada 05h17. Próximo código livre: E0092. Próximo modelo: MD-2334.
