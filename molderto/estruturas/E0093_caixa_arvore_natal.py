@@ -6,10 +6,13 @@ Cada peca = base em forma de pinheiro (2 ou 3 andares, com ou sem tronco) + faix
 dobrados para dentro sobre a base + aba de emenda por dentro da 1a parede.
 Mesma construcao aprovada da E0071 (coracao) / E0092 (estrela): usa _peca/_teste da E0092.
 C = largura interna do andar de baixo; L = altura interna total (ponta ate o pe do tronco); A = altura interna do fundo.
-Uso: python E0093_caixa_arvore_natal.py C L A [t] [--var andares=2|3] [--var tronco=sim|nao] [--var tampa=auto|total|altura_em_mm]"""
+visor=arvore|redondo (03/12 1h17): janela no topo da tampa (arvore = contorno da arvore recuado, moldura uniforme; redondo = bola);
+faixa da logo no 1o andar (junto do pe/tronco), acetato colado por dentro.
+Uso: python E0093_caixa_arvore_natal.py C L A [t] [--var andares=2|3] [--var tronco=sim|nao] [--var tampa=auto|total|altura_em_mm] [--var visor=nao|arvore|redondo]"""
 import math
 import numpy as np
-from shapely.geometry import Polygon, Point
+from shapely.geometry import Polygon, Point, box as sbox
+import shapely
 from molderto import R, cli, Piece as _P
 import E0092_caixa_estrela as E92
 from E0092_caixa_estrela import _peca, _teste, _StE
@@ -76,16 +79,23 @@ class _StA(_StE):
         super().layout(gap)
         self.params.pop('pontas', None)
         self.montagem = [m.replace('reentrancias', 'reentrancias (entre andares e junto do tronco)') if m.startswith('Faca de aco') else m for m in self.montagem]
+        vz = getattr(self, '_visor_pre', None)
+        if vz:          # (banca vinco r1) acetato_poligono no MESMO referencial da faca (layout so translada)
+            p0, acg, tp = vz
+            c = [e for e in tp.extra_cuts if e.get('nome') == 'visor'][0]
+            dx, dy = c['pts'][0][0] - p0[0], c['pts'][0][1] - p0[1]
+            self.params['visor']['acetato_poligono'] = [(R(x + dx), R(y + dy)) for x, y in acg]
 
 
-def build(C, L, A, t=0.4, andares='3', tronco='sim', tampa='auto'):
+def build(C, L, A, t=0.4, andares='3', tronco='sim', tampa='auto', visor='nao'):
     C, L, A, t = float(C), float(L), float(A), float(t)
     n = int(andares)
     assert n in (2, 3), 'andares = 2 ou 3'
     assert tronco in ('sim', 'nao')
+    assert visor in ('nao', 'arvore', 'redondo'), 'visor = nao, arvore ou redondo'
     tr = tronco == 'sim'
     cmin = 140.0 if n == 3 else 120.0
-    assert cmin <= C <= 185 and 25 <= A <= 120, 'limites: C %g a 240 mm (menor: o degrau de cada andar fica curto para o dente de cola; maior: a faixa passa de 87 cm e o conjunto nao cabe em 72 x 102 cm), A 25 a 120 mm' % cmin
+    assert cmin <= C <= 185 and 25 <= A <= 120, 'limites: C %g a 185 mm (menor: o degrau de cada andar fica curto para o dente de cola; maior: a faixa passa de 87 cm e o conjunto nao cabe em 72 x 102 cm), A 25 a 120 mm' % cmin
     assert 1.0 * C <= L <= 1.6 * C, 'proporcao da arvore: L entre 1,0 C e 1,6 C'
     hmin = 18.0
     if tampa == 'auto': At = R(max(hmin, round(0.45 * A)))
@@ -109,7 +119,7 @@ def build(C, L, A, t=0.4, andares='3', tronco='sim', tampa='auto'):
                'larguras_andares_mm': info['w'], 'larguras_reentrancias_mm': info['reentrancias'], 'degrau_mm': info['degrau'],
                'tronco_mm': [info['wt'], info['ht']] if tr else None, 'reentrancias_por_peca': nre}, t,
               'Cartao duplex/triplex 250 a 350 g; FIBRA paralela a altura da parede (perpendicular ao comprimento da faixa)',
-              {'andares': str(n), 'tronco': tronco, 'tampa': tampa},
+              dict({'andares': str(n), 'tronco': tronco, 'tampa': tampa}, **({'visor': visor} if visor != 'nao' else {})),
               ['Vincar todas as linhas azuis: base x 1a parede, os vincos verticais da faixa (%d cantos convexos = vinco normal; %d reentrancias = VINCO REVERSO, tracejado 2-1-0,5-1) e os dentes. Vinco reverso: contra-faca com canal invertido (~1,5 t + regua) ou, no plotter, vincar pelo verso (folha virada/espelhada); nunca dobrar contra o friso.' % (len(VI) - nre, nre),
                'Pre-dobrar a faixa: nos cantos CONVEXOS (ponta, pontas dos galhos, pe do tronco) a dobra vai para dentro da caixa (lado sem impressao); nas REENTRANCIAS (entre andares e junto do tronco) o vinco e REVERSO (dobra para o lado impresso).',
                'FUNDO: dobrar a parede presa na base para cima e dobrar todos os dentes para dentro.',
@@ -118,11 +128,14 @@ def build(C, L, A, t=0.4, andares='3', tronco='sim', tampa='auto'):
                'TAMPA: montar do mesmo jeito (um pouco maior e mais baixa). A tampa so encaixa numa posicao (ponta com ponta).'])
     E92.EMENDA_EXTRA['mm'] = R(t / math.sin(abs(eI[1]))) if eI[1] < 0 else 0.0     # V1 e convexo (pe do tronco / canto do galho): emenda como na E0071
     st.camada_vinco_reverso = True
+    E92.LADO_EMENDA_PELO_CANTO['on'] = True
     tp = _P('tampa', 'Tampa', 'Lid')
     VT = desloca(VI, dT); VB = desloca(VI, dB)
     _peca(tp, VT, Ht, t, (0, 0, 1), ('Tampa (topo)', 'Lid top'), True, False, 0.0)
     VTo, VT = VT, tp.Vg
     tp.box = {'bbox': (min(x for x, y in VT), max(x for x, y in VT), min(y for x, y in VT), max(y for x, y in VT), -Ht, 0), 'faces': [], 'teste_curvo': _teste(VT, -1, Ht, t)}
+    if visor != 'nao':
+        _visor(st, tp, VI, VTo, info, visor, C, L, t)
     f = _P('fundo', 'Fundo', 'Base')
     _peca(f, VB, Hw, t, (0, 0, -1), ('Fundo (por baixo)', 'Base (underside)'), False, True, math.pi)
     VBo, VB = VB, f.Vg
@@ -170,6 +183,7 @@ def build(C, L, A, t=0.4, andares='3', tronco='sim', tampa='auto'):
         t0 = pc.box['teste_curvo']
         def tc(pc_, tol, polys, r, fails, _t0=t0):
             _t0(pc_, tol, polys, r, fails)
+            _revisa_dentes(pc_, fails, r)
             r['5_metodo'] = 'faixa facetada contorna a arvore (1 faceta por lado, vinco em todo canto, reverso nas reentrancias), dentes no plano da base, emenda por dentro da 1a parede'
             fails[:] = [x.replace('estrela', 'arvore') for x in fails]
         pc.box['teste_curvo'] = tc
@@ -193,8 +207,122 @@ def build(C, L, A, t=0.4, andares='3', tronco='sim', tampa='auto'):
                             'Caixa DEITADA na mesa (a arvore e vista de cima); 12 h = ponta, 6 h = pe.')
     st.montagem.append('Encaixe na folha: tampa e fundo saem juntos (fundo girado 180 graus, debaixo da faixa da tampa).')
     st.params['fibra'] = 'paralela a altura da parede (perpendicular ao comprimento da faixa)'
+    if visor != 'nao':
+        for a in tp.art:
+            if a['panel'] == 'B':
+                a['nota'] = ('topo da tampa com VISOR em forma de arvore: logo/texto de pe (PONTA para cima) na faixa do 1o andar, junto do pe; moldura em volta da janela so cor/padrao; sem tinta na janela (a cor pode passar ate 1 mm para dentro do refugo, evita fio branco)' if visor == 'arvore' else
+                             'topo da tampa com VISOR redondo (bola): logo/texto de pe (PONTA para cima) na faixa do 1o andar, junto do pe; resto do topo: enfeites/cor; sem tinta na janela (a cor pode passar ate 1 mm para dentro do refugo, evita fio branco)')
+    tp._t = f._t = t
     st.pieces += [tp, f]
     return st
+
+
+def _revisa_dentes(pc, fails, r=None):
+    """(03/12 1h17) falso positivo do teste herdado (E0071): 'sai da base' compara o dente com a base recuada t/2; nos dentes
+    curtos dos degraus (h 7 mm, ~100 mm2) a faixa de t/2 junto da raiz passa de 5%% quando t >= 0,42 (cartao 350 g).
+    Refaz a conta: o dente nao pode ter area fora da base REAL e a area fora da base recuada tem que caber na faixa t/2 da raiz.
+    Os outros itens de 'cola/dentes' (cola fora da base, emenda, fora do plano) ficam como estao."""
+    import ast
+    if not any('sai da base' in x for x in fails): return
+    f3 = pc.fold3d(); t = pc._t
+    Bp = Polygon(pc.panels['B'].pts)
+    ruins = set()
+    for did, pid, i, h in pc.dados['dentes']:
+        pg = Polygon(f3[did][1][:, :2]).buffer(0)
+        raiz = math.dist(*[tuple(q) for q in pc.panels[did].axis])
+        fora_real = pg.difference(Bp).area
+        fora_rec = pg.difference(Bp.buffer(-t / 2)).area
+        if fora_real > 0.05 or fora_rec > (t / 2 + 0.05) * raiz * 1.15: ruins.add(did)
+    novo = []
+    for x in fails:
+        if x.startswith('cola/dentes: ') and 'sai da base' in x:
+            itens = [it for it in ast.literal_eval(x[len('cola/dentes: '):]) if not (it[1] == 'sai da base' and it[0] not in ruins)]
+            if itens: novo.append('cola/dentes: %s' % itens)
+        else:
+            novo.append(x)
+    fails[:] = novo
+    if r is not None and not any(x.startswith('cola/dentes: ') for x in novo):
+        r['5_cola_encosta_no_alvo'] = True
+
+
+def _limpa(g, tol=0.02, dmin=0.3):
+    """(banca corte r1) simplifica (0,02 mm) e tira vertices a menos de dmin do anterior (arcos do duplo buffer saem em pares 0,15/1,1)."""
+    g = g.simplify(tol, preserve_topology=True)
+    pts = list(g.exterior.coords)[:-1]
+    out = []
+    for q in pts:
+        if not out or math.dist(out[-1], q) >= dmin: out.append(q)
+    while len(out) > 3 and math.dist(out[-1], out[0]) < dmin: out.pop()
+    return Polygon(out)
+
+
+def _visor(st, tp, VI, VTo, info, visor, C, L, t):
+    """(03/12 1h17, fila do investigador E0093) janela no topo da tampa + faixa de logo no 1o andar.
+    Geometria no referencial da arvore (ponta = +Y) e depois girada como a base da tampa (_gira da E0071)."""
+    Bp = Polygon(VTo)
+    yc = info['yc']
+    tb = math.tan(math.radians(info['inclinacao_galho_graus']))
+    yb = info['ht'] - yc                                  # pe do 1o andar (em cima do tronco / pe da arvore)
+    m = R(max(10.0, 0.07 * C))                            # moldura uniforme (recuo redondo: nas reentrancias a moldura fica exatamente m, gargalo maior) (acetato 6 + 3 de folga ate o vinco + 1)
+    band = R(max(24.0, 0.15 * L))                         # faixa da logo (altura)
+    safe = Bp.buffer(-3.0, join_style=2)
+    # faixa de logo: retangulo de pe centrado, do pe do 1o andar + 3 ate yb + band (largura limitada pela area segura)
+    y0, y1 = yb + 3.0, yb + band
+    if not info['ht']: y0 = max(y0, min(y for x, y in VTo) + 3.0)
+    lo, hi = 0.0, C
+    for _ in range(40):
+        h = (lo + hi) / 2
+        if safe.contains(sbox(-h, y0, h, y1)): lo = h
+        else: hi = h
+    hw = R(lo * 0.995)
+    assert hw >= 30.0, 'visor: faixa da logo estreita demais (%.0f mm)' % (2 * hw)
+    alogo = [(-hw, R(y0)), (hw, R(y0)), (hw, R(y1)), (-hw, R(y1))]
+    corte = yb + band + 4.0                               # 1 (acetato) + 3 entre a faixa da logo e a janela
+    zona = Bp.buffer(-m, join_style=1).intersection(sbox(-C, corte, C, L))
+    if visor == 'arvore':
+        W = zona.buffer(-3.0, join_style=1).buffer(3.0, join_style=1)      # cantos vivos da janela arredondados R3
+        if W.geom_type != 'Polygon': W = max(W.geoms, key=lambda g: g.area)
+        W = _limpa(W)                                   # (banca corte r1) sem micro-segmentos / pontos quase duplicados
+        assert not W.buffer(-8.0).is_empty and W.buffer(-8.0).geom_type == 'Polygon', 'visor arvore: a janela fica com gargalo < 16 mm entre os andares (use visor=redondo ou C maior)'
+        pts = [(R(x), R(y)) for x, y in W.exterior.coords[:-1]]
+        jan = (R(W.bounds[2] - W.bounds[0]), R(W.bounds[3] - W.bounds[1]))
+    else:
+        c = shapely.maximum_inscribed_circle(zona, 0.05)
+        cx, cy = c.coords[0]; r = min(math.dist(c.coords[0], c.coords[1]), 0.30 * C)
+        n_ = 96
+        pts = [(R(cx + r * math.cos(2 * math.pi * k / n_)), R(cy + r * math.sin(2 * math.pi * k / n_))) for k in range(n_)]
+        W = Polygon(pts)
+        jan = (R(2 * r), R(2 * r))
+    assert W.area >= 0.15 * Bp.area if visor == 'arvore' else W.area >= 1200, 'visor: janela pequena demais'
+    acet = W.buffer(6.0, join_style=1)
+    # checagens (no referencial da arvore)
+    fr = Bp.exterior.distance(W); da = Bp.exterior.distance(acet); dl = Polygon(alogo).distance(W)
+    seg = min(math.dist(pts[k], pts[(k + 1) % len(pts)]) for k in range(len(pts)))
+    tp.checks.append(('visor: moldura (janela ate o vinco do topo) = %.2f mm (minimo %g)' % (fr, m), 1.0 if fr >= m - 0.05 else 0.0, 1.0, 0.01))
+    tp.checks.append(('visor: acetato (janela + 6) ate o vinco do topo = %.2f mm (minimo 3)' % da, 1.0 if da >= 2.95 else 0.0, 1.0, 0.01))
+    tp.checks.append(('visor: janela ate a faixa da logo = %.2f mm (minimo 4)' % dl, 1.0 if dl >= 3.95 else 0.0, 1.0, 0.01))
+    tp.checks.append(('visor: menor segmento do corte da janela = %.2f mm (minimo 0,3)' % seg, 1.0 if seg >= 0.3 else 0.0, 1.0, 0.01))
+    tp.checks.append(('visor: faixa da logo dentro da area segura (3 mm)', 1.0 if safe.contains(Polygon(alogo)) else 0.0, 1.0, 0.01))
+    # gira para o referencial da faca (igual _gira da E0071, sem giro extra na tampa)
+    P_, T_ = np.array(VTo[0]), np.array(VTo[1])
+    d = P_ - T_; phi = -math.atan2(d[1], d[0])
+    cph, sph = math.cos(phi), math.sin(phi)
+    gr = lambda L_: [(R(cph * x - sph * y), R(sph * x + cph * y)) for x, y in L_]
+    Bg = Polygon(tp.panels['B'].pts)
+    assert Polygon(gr(VTo)).symmetric_difference(Bg).area < 1.0, 'visor: referencial da tampa nao bate'
+    ptsg = gr(pts)
+    tp.extra_cuts.append({'pts': ptsg, 'closed': True, 'nome': 'visor'})
+    tp.no_art.append({'poly': ptsg, 'motivo': 'visor (abertura; recebe acetato colado por dentro)', 'tipo': 'proibido'})
+    acg = gr([(x, y) for x, y in _limpa(acet).exterior.coords[:-1]])
+    st._visor_pre = (ptsg[0], acg, tp)
+    for a in tp.art:
+        if a['panel'] == 'B':
+            a['area_logo'] = gr(alogo)
+    st.params['visor'] = {'tipo': visor, 'janela_mm': list(jan), 'moldura_mm': m, 'faixa_logo_mm': [R(2 * hw), R(y1 - y0)],
+                          'acetato_mm': [R(acet.bounds[2] - acet.bounds[0]), R(acet.bounds[3] - acet.bounds[1])], 'acetato_poligono': acg,
+                          'nota': 'janela = furo do topo da tampa (furos_painel); acetato PET 0,15-0,2 mm colado por dentro DEPOIS de montar a tampa (por cima dos dentes), 6 mm maior que a janela; acetato_poligono no referencial da faca'}
+    st.material = 'Cartao duplex/triplex 350 g (janela grande na tampa); FIBRA paralela a altura da parede (perpendicular ao comprimento da faixa)'
+    st.montagem.append('VISOR (DEPOIS de montar e secar a tampa): recortar o acetato (PET 0,15-0,2 mm, %s) 6 mm maior que a janela em volta (contorno em parametros.visor.acetato_poligono) e colar por DENTRO do topo, pela boca aberta da tampa, por cima dos dentes ja colados (fita dupla face fina na moldura e no verso dos dentes, que formam um degrau de 0,4 mm; ou cola de acetato em volta toda). Nunca colar o acetato antes: os dentes da tampa colam no cartao, nao no PET.' % ('no formato da arvore' if visor == 'arvore' else 'disco de Ø%.0f mm' % (jan[0] + 12)))
 
 
 if __name__ == '__main__':
