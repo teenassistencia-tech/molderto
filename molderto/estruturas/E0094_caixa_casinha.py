@@ -8,7 +8,9 @@ Janelas (variacao): 2 janelas com cruz na Frente (ou 1, se a Frente for estreita
 Porta (variacao): porta em arco que ABRE (corte em 3 lados + contra-vinco de dobradica a esquerda).
 Natal (casinha de biscoito/gengibre), lembrancinha de festa, chas, doces, kit presente.
 C x L x A = medida interna do corpo (C = largura da Frente/beiral; L = profundidade = largura do oitao; A = altura da parede ate o beiral).
-Uso: python E0094_caixa_casinha.py C L A [t] [--var fundo=encaixado|automatico|123] [--var telhado=auto|mm] [--var janelas=nao|sim] [--var porta=nao|abre]"""
+Fita (variacao, 03/12 4h17): 2 furos de fita no telhado de tras, logo abaixo da cumeeira (pendurar na arvore; no por dentro; ate 150 g).
+Chamine (variacao, 03/12 4h17): 2a peca - tubo de 4 paredes com a base cortada na inclinacao do telhado + 4 abinhas que colam no telhado de tras.
+Uso: python E0094_caixa_casinha.py C L A [t] [--var fundo=encaixado|automatico|123] [--var telhado=auto|mm] [--var janelas=nao|sim] [--var porta=nao|abre] [--var fita=nao|sim] [--var chamine=nao|sim]"""
 import math
 import numpy as np
 from shapely.geometry import Polygon, box as sbox
@@ -19,11 +21,13 @@ CODE, SLUG = 'E0094', 'caixa_casinha'
 SIZES = [(70, 50, 60), (100, 70, 90), (150, 100, 120)]
 
 
-def build(C, L, A, t=0.45, fundo='encaixado', telhado='auto', janelas='nao', porta='nao'):
+def build(C, L, A, t=0.45, fundo='encaixado', telhado='auto', janelas='nao', porta='nao', fita='nao', chamine='nao'):
     C, L, A, t = float(C), float(L), float(A), float(t)
     assert fundo in ('encaixado', 'automatico', '123'), 'fundo = encaixado, automatico ou 123'
     assert janelas in ('nao', 'sim'), 'janelas = nao ou sim'
     assert porta in ('nao', 'abre'), 'porta = nao ou abre'
+    assert fita in ('nao', 'sim'), 'fita = nao ou sim'
+    assert chamine in ('nao', 'sim'), 'chamine = nao ou sim'
     tri = fundo == '123'
     assert 60 <= C <= 300 and 45 <= L <= 200 and L <= C and 45 <= A <= 300, 'C 60 a 300; L 45 a 200 (L <= C); A 45 a 300'
     assert 0.3 <= t <= 0.6, 'espessura 0,3 a 0,6 mm (cartao 250 a 400 g)'
@@ -33,6 +37,8 @@ def build(C, L, A, t=0.45, fundo='encaixado', telhado='auto', janelas='nao', por
     var = {'fundo': fundo, 'telhado': telhado}
     if janelas != 'nao': var['janelas'] = janelas
     if porta != 'nao': var['porta'] = porta
+    if fita != 'nao': var['fita'] = fita
+    if chamine != 'nao': var['chamine'] = chamine
     st = Structure(CODE, SLUG, 'Caixa casinha (telhado de 2 águas)', 'House box (gable roof)', 'Formatos especiais',
                    'casinha: corpo colado de 4 paredes com oitões nas laterais + telhado de 2 águas com cumeeira travada por lingueta (sem cola); fundo %s' % {'encaixado': 'encaixado (ECMA A20)', 'automatico': 'automático (ECMA A60)', '123': '1-2-3 / snap lock (sem cola)'}[fundo],
                    {'C': C, 'L': L, 'A': A, 'telhado_mm': hr}, t, 'Cartão duplex/triplex 300 a 350 g (C acima de 200: 350 a 400 g)', var,
@@ -282,6 +288,132 @@ def build(C, L, A, t=0.45, fundo='encaixado', telhado='auto', janelas='nao', por
         pc.checks += [('janelas a >= 9 mm dos vincos da Frente (acetato 5 mm + 4)', min(dmin, MV), MV, 0.01),
                       ('janelas acima da lingueta/abas do fundo + 5 mm', min(yw0 - ylow - 5.0, 0.0), 0.0, 0.01)]
         st.montagem.insert(1, 'Janelas (opcional, para alimentos): colar acetato PET 0,15-0,2 mm por DENTRO da Frente, 5 mm maior que cada janela, antes de fechar o corpo; cola só na moldura.')
+
+    # ---- (03/12 4h17) FITA: 2 furos no telhado de tras, logo abaixo da cumeeira, dos 2 lados da fenda (no por dentro)
+    sa_, ca_ = math.sin(alpha), math.cos(alpha)
+    Dfl = R(min(Df, (Wl / 2 - 3.5 - 10.0) / sa_))            # abas do oitao por baixo do telhado: x de 0 a Dfl em cada ponta
+    zonas = [rect(x[0], R(Hh + hyp - Kc - 2.0), x[1], R(Hh + rlV)),                                   # faixa coberta pela cumeeira + 2 mm
+             rect(R(xcV - w / 2 - 4.0), R(ys - hs - 3.0), R(xcV + w / 2 + 4.0), R(ys + hs + 3.0))]       # fenda da lingueta + 3 mm
+    if fita == 'sim':
+        rf = 2.25
+        yf = R(Hh + hyp - Kc - 5.0)                           # centro: 2,75 mm abaixo da borda da cumeeira (furo livre, a cumeeira abre sem desatar)
+        dxf = R(w / 2 + 1.0 + 3.0 + rf)                       # 3 mm entre o furo e a ponta da fenda
+        furos_f = []
+        for sg in (-1, 1):
+            cf_ = circle(R(xcV + sg * dxf), yf, rf, 32)
+            pc.extra_cuts.append({'pts': cf_, 'closed': True, 'nome': 'furo da fita'})
+            pc.no_art.append({'poly': cf_, 'motivo': 'furo da fita (abertura)', 'tipo': 'proibido', 'sangria_entra': True})
+            furos_f.append(cf_)
+            zonas.append(list(Polygon(cf_).buffer(2.0, 64).exterior.coords)[:-1])
+        assert xcV - dxf - rf >= x[0] + Dfl + 1.5, 'fita: Frente estreita demais para os furos da fita (furo cairia sobre a aba do oitão; aumente C)'
+        st.params['fita'] = {'furos': furos_f, 'diametro_mm': R(2 * rf), 'distancia_da_cumeeira_mm': R(Kc + 5.0), 'entre_furos_mm': R(2 * dxf),
+                             'nota': 'fita 3 a 6 mm: cada ponta entra de fora para dentro por um furo do telhado de trás e leva um nó próprio por dentro (a fita não cruza sobre a fenda; antes de fechar); a cumeeira abre sem desatar. Pendurar só produto leve (até 150 g).'}
+        pc.checks += [('furo da fita a >= 2,5 mm da borda da cumeeira', R(Kc + 5.0 - rf - Kc), 2.75, 0.01),
+                      ('furo da fita a 3 mm da ponta da fenda', R(dxf - rf - (w / 2 + 1.0)), 3.0, 0.01)]
+        st.montagem.append('Fita (pendurar), fita de 3 a 6 mm: passar cada ponta de fora para dentro por um furo do telhado de trás e dar UM NÓ EM CADA PONTA, junto do furo (a fita não cruza por dentro sobre a fenda). Fazer ANTES de baixar o telhado da frente. Até 150 g.')
+    pch = None
+    if chamine == 'sim':
+        # tubo de 4 paredes (Wh = largura + t), base cortada na inclinacao alpha; abinhas de 5 mm dobradas para FORA colam no telhado de tras
+        gh = 5.0; ta_ = math.tan(alpha)
+        from shapely.ops import unary_union as _uu
+        U_proib = _uu([Polygon(z_).buffer(0) for z_ in zonas])
+        TEVr = sbox(x[0] + 2.0, Hh + 3.0, x[1] - 2.0, Hh + rlV).buffer(0.01, join_style=2)   # tolerancia de arredondamento (xL ja encosta em x1 - 2)
+        ah0 = R(min(max(0.14 * C, 14.0), 28.0))
+        pos = None
+        for ah in [ah0] + [R(v_) for v_ in np.arange(ah0 - 1.0, 13.99, -1.0)] + ([14.0] if ah0 > 14.0 else []):   # (4h17) telhado curto: chamine mais fina (min 14)
+            Wh = R(ah + t); lz = Wh / ca_                      # lz = comprimento da pegada ao longo do telhado
+            xL = R(x[1] - 2.0 - gh - Wh)                       # ponta direita do telhado de tras (vista de tras)
+            s0 = R(hyp - Kc - 2.0 - gh - lz)
+            while s0 >= 3.0 + gh - 1e-9:
+                ring = sbox(xL - gh, Hh + s0 - gh, xL + Wh + gh, Hh + s0 + lz + gh)
+                if TEVr.contains(ring) and ring.buffer(-0.01).intersection(U_proib).is_empty:
+                    pos = s0; break
+                s0 = R(s0 - 0.5)
+            if pos is not None: break
+        assert pos is not None, 'chaminé: não cabe no telhado de trás (aumente L - a profundidade - ou C, ou use chamine=nao)'
+        s0 = pos; su = s0 + lz
+        rise = R(max(8.0, 0.35 * Wh))
+        Hup = R((hyp - su) * sa_ + rise)                      # parede de cima: passa da cumeeira 'rise' mm (aparece de frente)
+        Hlo = R(Hup + Wh * ta_)
+        pch = Piece('chamine', 'Chaminé', 'Chimney')
+        xs_ = [0.0, Wh, R(2 * Wh), R(3 * Wh), R(4 * Wh - t)]
+        base = [lambda u: 0.0, lambda u: u * ta_, lambda u: Wh * ta_, lambda u: (Wh - u) * ta_]
+        nmc = [('CB', 'Parede de baixo (beiral)', 'Lower wall (eave side)'), ('CL1', 'Lateral da chaminé', 'Chimney side'),
+               ('CA', 'Parede de cima (cumeeira)', 'Upper wall (ridge side)'), ('CL2', 'Lateral da chaminé', 'Chimney side')]
+        qq = {}
+        for i, (cid, cpt, cen) in enumerate(nmc):
+            xa_, xb_ = xs_[i], xs_[i + 1]
+            ya_, yb_ = R(base[i](0.0)), R(base[i](xb_ - xa_))
+            e_ = np.array([xb_ - xa_, yb_ - ya_]); e_ /= np.linalg.norm(e_)
+            q0_ = (R(xa_ + 0.5 * e_[0]), R(ya_ + 0.5 * e_[1])); q1_ = (R(xb_ - 0.5 * e_[0]), R(yb_ - 0.5 * e_[1]))
+            qq[cid] = (q0_, q1_, e_)
+            pts_ = [(xa_, ya_), q0_, q1_, (xb_, yb_), (xb_, Hlo), (xa_, Hlo)]     # pontas da abinha como vertices (borda comum exata)
+            par_ = None if i == 0 else nmc[i - 1][0]
+            ax_ = None if i == 0 else [(xa_, ya_), (xa_, Hlo)]
+            pch.add(cid, cpt, cen, 'face', pts_, par_, ax_, 90)
+        # aba de cola do tubo (esquerda da parede de baixo -> por dentro da lateral 2)
+        Gc = R(max(7.0, min(10.0, 0.5 * ah))); ych = 2.0
+        gpc = [(0.0, 1.5), (-Gc, R(1.5 + Gc * ta_ + 1.0)), (-Gc, R(Hlo - 1.0 - ych)), (0.0, R(Hlo - 1.0))]   # borda de baixo acompanha o telhado (+1 mm)
+        pch.add('CCOLA', 'Aba de cola', 'Glue flap', 'glue', gpc, 'CB', [(0.0, 1.5), (0.0, R(Hlo - 1.0))], 90)
+        gcc = cola_recuada(gpc, [(0.0, 1.5), (0.0, R(Hlo - 1.0))])
+        pch.glue.append({'panel': 'CCOLA', 'target': 'CL2', 'poly': gcc, 'lado': 'frente', 'nota': 'cola no lado impresso da aba; gruda por dentro da lateral 2 (fecha o tubo)'})
+        pch.no_art.append({'poly': gcc, 'motivo': 'cola', 'tipo': 'proibido'})
+        # abinhas da base (dobram para FORA e colam no telhado): angulo = 90 - alpha (baixo), 90 (laterais), 90 + alpha (cima)
+        angs = [-(90 - math.degrees(alpha)), -90.0, -(90 + math.degrees(alpha)), -90.0]
+        for i, (cid, _, _) in enumerate(nmc):
+            q0t, q1t, e = qq[cid]; nrm = np.array([e[1], -e[0]])     # normal para baixo (fora da parede)
+            q0, q1 = np.array(q0t), np.array(q1t)
+            tab_ = [q0t, q1t, tuple(q1 - e * gh + nrm * gh), tuple(q0 + e * gh + nrm * gh)]
+            tab_ = [q0t, q1t] + [(R(a_), R(b_)) for a_, b_ in tab_[2:]]
+            tid = 'AB' + cid
+            pab = pch.add(tid, 'Abinha da base', 'Base tab', 'glue', tab_, cid, [tab_[0], tab_[1]], R(angs[i]))
+            pab.reverso = True                                # (banca vinco r1) dobra para o lado impresso = CONTRA-VINCO
+            pch.glue.append({'panel': tid, 'target': 'TEV', 'peca_alvo': 'caixa', 'poly': tab_, 'lado': 'verso',
+                             'nota': 'cola no VERSO (sem impressão) da abinha; gruda no telhado de trás da casinha, na área marcada "recebe cola"'})
+            pch.so_cor.append(tid)
+        pch.so_cor_info = {('AB' + c[0]): {'nota': 'abinha da base: fica por cima do telhado de trás (visível) - usar a cor do telhado de trás (TEV da peça caixa)'} for c in nmc}
+        pch.vincos_extra = []
+        # pegada no telhado de tras (faca da casinha) + area que recebe cola
+        peg = rect(xL, R(Hh + s0), R(xL + Wh), R(Hh + su))
+        anel = rect(R(xL - gh), R(Hh + s0 - gh), R(xL + Wh + gh), R(Hh + su + gh))
+        # (banca arte r1) pegada REAL das 4 abinhas no telhado (trapezios de 45 graus), recuada 0,75 mm: so ali fica sem tinta/verniz
+        y0_, y1_ = Hh + s0, Hh + su; xr_ = xL + Wh
+        tabs_t = [[(xL + 0.5, y0_), (xr_ - 0.5, y0_), (xr_ - 0.5 - gh, y0_ - gh), (xL + 0.5 + gh, y0_ - gh)],
+                  [(xL + 0.5, y1_), (xr_ - 0.5, y1_), (xr_ - 0.5 - gh, y1_ + gh), (xL + 0.5 + gh, y1_ + gh)],
+                  [(xr_, y0_ + 0.5), (xr_, y1_ - 0.5), (xr_ + gh, y1_ - 0.5 - gh), (xr_ + gh, y0_ + 0.5 + gh)],
+                  [(xL, y0_ + 0.5), (xL, y1_ - 0.5), (xL - gh, y1_ - 0.5 - gh), (xL - gh, y0_ + 0.5 + gh)]]
+        cola_t = []
+        for tq in tabs_t:
+            gq = Polygon(tq).buffer(-0.75, join_style=2)
+            cola_t.append([(R(a_), R(b_)) for a_, b_ in gq.exterior.coords[:-1]])
+            pc.no_art.append({'poly': cola_t[-1], 'motivo': 'chaminé: recebe a cola da abinha (sem tinta nem verniz)', 'tipo': 'proibido'})
+            pc.glue.append({'panel': 'TEV', 'target': 'TEV', 'poly': cola_t[-1], 'lado': 'verso', 'marca': True,
+                            'nota': 'MARCA (não impressa): onde cola a abinha da chaminé no telhado de trás'})
+        pc.no_art.append({'poly': peg, 'motivo': 'chaminé: fica coberto pela chaminé (só cor, sem logo/texto)', 'tipo': 'evitar_texto'})
+        st.params['chamine'] = {'pegada_no_telhado': peg, 'area_cola': cola_t, 'contorno_com_abinhas': anel, 'lado_mm': ah, 'altura_baixo_mm': Hlo, 'altura_cima_mm': Hup,
+                                'acima_da_cumeeira_mm': rise, 'distancia_do_beiral_mm': R(s0), 'x_no_telhado_mm': R(xL - x[0]),
+                                'nota': 'peça 2 (chamine): tubo colado de 4 paredes, base cortada na inclinação do telhado; as 4 abinhas da base dobram para fora e colam no telhado de trás (TEV) dentro de area_cola (4 polígonos = abinhas recuadas 0,75 mm; o resto do anel recebe tinta). Passa %g mm acima da cumeeira (aparece de frente).' % rise}
+        st.posicao_pecas = {'referencia': 'caixa montada da peça caixa: Verso em z = 0, x de 0 a C+t ao longo do beiral (como o Verso na faca), y para cima, telhado de trás sobe para -z',
+                            'chamine': {'origem_pre': [R(xL), R(Hh + s0 * sa_), R(-s0 * ca_)],
+                                        'nota': 'ponto (0,0) da faca da chaminé (canto de baixo-esquerdo da parede de baixo CB) vai para "origem"; CB no plano z = origem_z (lado impresso para +z, de costas para a casinha), x da chaminé = x da casinha, y para cima; CL1 em x = origem_x + %g, CA em z = origem_z - %g, CL2 em x = origem_x' % (Wh, Wh)}}
+        # teste 3D da chamine: planos (n para fora), tubo + plano do telhado
+        pch.box = {'bbox': (0, Wh, 0, Hlo, -Wh, 0), 'faces': [],
+                   'planos3d': {'CB': ((0, 0, 1.0), 0.0), 'CA': ((0, 0, -1.0), Wh), 'CL1': ((1.0, 0, 0), Wh), 'CL2': ((-1.0, 0, 0), 0.0),
+                                'TELHADO': ((0.0, R(-ca_, ), R(-sa_)), 0.0), 'TOPO': ((0, 1.0, 0), Hlo)},
+                   'faces3d': {'CB': [(0, 0, 0), (Wh, 0, 0), (Wh, Hlo, 0), (0, Hlo, 0)],
+                               'CL1': [(Wh, 0, 0), (Wh, R(Wh * ta_), -Wh), (Wh, Hlo, -Wh), (Wh, Hlo, 0)],
+                               'CA': [(Wh, R(Wh * ta_), -Wh), (0, R(Wh * ta_), -Wh), (0, Hlo, -Wh), (Wh, Hlo, -Wh)],
+                               'CL2': [(0, 0, 0), (0, R(Wh * ta_), -Wh), (0, Hlo, -Wh), (0, Hlo, 0)]},
+                   'fora_ok': tuple('AB' + c[0] for c in nmc)}
+        for cid, cpt, _ in nmc:
+            pch.art.append({'panel': cid, 'up3d': (0, 1, 0), 'principal': False, 'nota': 'chaminé (%s): tijolinhos/cor; topo aberto' % cpt.lower()})
+        pch.checks += [('chamine: parede de baixo - parede de cima = lado x tg(inclinacao)', R(Hlo - Hup), Wh * ta_, 0.02),
+                       ('chamine passa da cumeeira (mm)', R(Hup - (hyp - su) * sa_), rise, 0.02),
+                       ('chamine: abinhas fora da faixa da cumeeira/fenda/furos', anel and Polygon(anel).buffer(-0.01).intersection(U_proib).is_empty, True, 0)]
+        pch.cotas_h = [(-Gc, 0, '%g' % Gc), (0, Wh, '%g' % Wh), (Wh, 2 * Wh, '%g' % Wh), (2 * Wh, 3 * Wh, '%g' % Wh), (3 * Wh, xs_[4], '%g' % R(xs_[4] - 3 * Wh))]
+        pch.cotas_v = [(0, Hlo, '%.1f' % Hlo)]
+        st.camada_vinco_reverso = True
+        st.montagem.insert(1, 'Chaminé (peça 2), ANTES de fechar o corpo, com a casinha aberta sobre a mesa: colar a aba de cola por dentro da lateral (tubo); dobrar as 4 abinhas da base para FORA (contra-vinco; a de cima abre %g graus); passar cola por baixo delas e colar no telhado de trás, nas 4 marcas (a parede mais alta fica do lado do beiral). Pressionar 1 min.' % R(90 + math.degrees(alpha)))
     # ---- caixa montada (referencial da faca: Verso em z = 0, caixa atras) - igual a E0038
     zr = -Wl / 2; yr = Hh + hr
     pl = {'V': ((0, 0, 1.0), 0.0), 'F': ((0, 0, -1.0), Wl), 'LE': ((1.0, 0, 0), Wc), 'LD': ((-1.0, 0, 0), 0.0), 'B': ((0, -1.0, 0), 0.0)}
@@ -324,7 +456,16 @@ def build(C, L, A, t=0.45, fundo='encaixado', telhado='auto', janelas='nao', por
     st.params['folha_minima_mm'] = [R(Px + 10), R(Py + 10)]
     assert max(Px, Py) <= 1010 and min(Px, Py) <= 710, 'planificado passa da folha 72 x 102: diminua as medidas'
     st.params['ficha_faca'] = 'vinco 2 pt; fibra paralela ao beiral (horizontal); cumeeira: vinco normal de %g graus, pré-dobrar; LP: MEIO VINCO (régua 0,1-0,2 mm mais baixa ou 1 pt), tracejado curto; fenda 2 mm pontas R1' % R(2 * math.degrees(alpha)) + ('; porta: corte em 3 lados + CONTRA-VINCO (dobradiça para o lado impresso)' if porta != 'nao' else '') + ('; janelas: vidros com cantos R1, travessa 3 mm' if janelas != 'nao' else '')
+    if fita == 'sim':
+        st.params['ficha_faca'] += '; furos da fita Ø4,5: VAZADOR tubular com saída de refugo (não régua curvada)'
+    if pch is not None:
+        st.params['ficha_faca'] += '; chaminé: vinco 2 pt; abinhas da base = CONTRA-VINCO (friso para o lado impresso), pré-dobrar a de cima a %g graus' % R(90 + math.degrees(alpha))
     st.pieces.append(pc)
+    if pch is not None:
+        st.pieces.append(pch)
+        Pw = Px + 34 + (pch.bounds()[2] - pch.bounds()[0]); Ph = max(Py, pch.bounds()[3] - pch.bounds()[1])
+        assert max(Pw, Ph) <= 1010 and min(Pw, Ph) <= 710, 'planificado (casinha + chaminé) passa da folha 72 x 102: diminua as medidas'
+        st.params['folha_minima_mm'] = [R(Pw + 10), R(Ph + 10)]
     _lay = st.layout
 
     def _layout(gap=34):   # (banca arte r1) poligonos de params (porta/janelas) acompanham a faca no layout (mesmo referencial da arte/SVG)
@@ -335,6 +476,20 @@ def build(C, L, A, t=0.45, fundo='encaixado', telhado='auto', janelas='nao', por
             st.params['porta']['poligono'] = mv(st.params['porta']['poligono']); st.params['porta']['dobradica'] = mv(st.params['porta']['dobradica'])
         if 'janelas' in st.params:
             st.params['janelas']['frente'] = [mv(w_) for w_ in st.params['janelas']['frente']]
+        if 'fita' in st.params:
+            st.params['fita']['furos'] = [mv(w_) for w_ in st.params['fita']['furos']]
+        if 'chamine' in st.params:
+            cp_ = st.params['chamine']
+            cp_['pegada_no_telhado'] = mv(cp_['pegada_no_telhado']); cp_['contorno_com_abinhas'] = mv(cp_['contorno_com_abinhas'])
+            cp_['area_cola'] = [mv(q_) for q_ in cp_['area_cola']]
+            # (banca arte r1) ancora explicita: translacao pronta das coordenadas da faca da chamine (JSON) para o 3D da casinha (JSON)
+            o_ = st.posicao_pecas['chamine']['origem_pre']
+            ox, oy, oz = R(o_[0] + dx), R(o_[1] + dy), o_[2]
+            cb0 = pch.panels['CB'].pts[0]
+            st.posicao_pecas['chamine'] = {'ancora_na_faca_chamine': [cb0[0], cb0[1]], 'origem_na_caixa': [ox, oy, oz],
+                                           'translacao': [R(ox - cb0[0]), R(oy - cb0[1]), oz],
+                                           'nota': 'dobrar a chaminé pelo JSON (CB fica no plano z = 0, lado impresso +z) e somar "translacao" a todos os pontos: cai no lugar certo do 3D da casinha (mesmo referencial do 3D da peça caixa do JSON, Verso em z = 0, telhado de trás subindo para -z). A âncora é o canto de baixo-esquerdo da parede CB; vai para origem_na_caixa. CL1 em x = origem + %g, CA em z = origem - %g, CL2 em x = origem (lado da chaminé + t).' % (Wh, Wh)}
+            st.posicao_pecas['referencia'] = 'mesmo referencial do 3D da peça caixa no JSON (o de caixa_montada_bbox/planos, depois do layout): Verso no plano z = 0 com x e y iguais aos da faca, beiral do Verso em y = %g, telhado de trás subindo para -z' % R(Hh + dy)
     st.layout = _layout
     return st
 
