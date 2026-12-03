@@ -793,3 +793,20 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 ## Rodada 02/12 06h17 – RESUMO da noite enviado ao Paulo
 - Noite 01–02/12: 7 estruturas novas aprovadas (E0085–E0091) + variação visor na E0091; nenhuma em rascunho. Total 91 estruturas / 2.333 modelos. Sem estrutura nova nesta rodada (só resumo).
 - Próxima noite começa pelo PRÓXIMO da rodada 05h17. Próximo código livre: E0092. Próximo modelo: MD-2334.
+
+## Rodada 02/12 23h17 (noite 02–03/12) – 1 APROVADA
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe no TRABALHO_DEZEMBRO.md (nada pedido).
+- Investigador (lacunas do Pacdora, só páginas públicas): janela/window box (variação), caixa de brinquedo com janela (doll box, sem usar marca), mailer poligonal flip-top (FEFCO 0470/0471), bandeja delivery com tampa travada, caixa abertura dupla (caneca), ESTRELA, esfera, caixão (Halloween), insertos com trava. (Envelope 4 abas = já é a E0019.)
+- E0092 Caixa estrela (tampa e fundo, 5 ou 6 pontas) – banca 4/4 (2 voltas). revisoes\E0092_caixa_estrela_revisao.md. Modelos MD-2334…MD-2359 (26). Total 92 estruturas / 2.359 modelos. Prévia: previas\previa_2026-12-03_0017_E0092.png. Anotado no TRABALHO_DEZEMBRO.md.
+- Biblioteca: flag st.camada_vinco_reverso (camada própria do vinco reverso SVG/PDF, rótulo na camada Textos) + _art_faces exporta posicao_relogio_h. Regressão E0071 idêntica.
+- Lições: polígono côncavo + faixa: a faixa tem que SAIR por um vértice convexo (senão passa por cima da base na faca) e o lado de fora vem da orientação do polígono; aba de emenda que contorna quina e cola por dentro = última faceta + t/sen|ângulo|; faixa longa → limitar C pela folha 66x96 e dizer o sentido da fibra.
+- PRÓXIMO (ordem): (1) E0092 visor na tampa (estrela/círculo) + pontas 4 e 8; (2) caixa de brinquedo com janela (doll box: janela frontal + cabeceira alta, aba de pendurar); (3) mailer poligonal flip-top (FEFCO 0470/0471); (4) estrela 3D facetada; (5) caixa ímã DOBRÁVEL; (6) E0091 janela paramétrica; (7) berço/divisória E0086–E0089. Próximo código livre: E0093. Próximo modelo: MD-2360.
+
+## Rodada 03/12 00h17 – 1 APROVADA
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe no TRABALHO_DEZEMBRO.md (nada pedido).
+- Inventor: não rodei (prioridade em tipos comuns/Natal; caixa ímã dobrável estudada e adiada – mecanismo da dobradiça 0–180° com parede apoiada na base precisa de estudo/teste físico antes).
+- E0093 Caixa árvore de Natal (tampa e fundo; andares=3|2, tronco=sim|nao, tampa=auto|total|mm) – banca 4/4 (2 voltas: vinco reprovou folga 1,5 → folga fixa 1,0; arte pediu notas "árvore"). revisoes\E0093_caixa_arvore_natal_revisao.md. Modelos MD-2360…MD-2385 (26). Total 93 estruturas / 2.385 modelos. Prévia: previas\previa_2026-12-03_0017_E0093.png. Anotado no TRABALHO_DEZEMBRO.md. Biblioteca sem mudança (importa E0092/E0071).
+- Investigador: Pacdora NÃO tem caixa árvore (lacuna nossa). Tipos comuns deles que faltam: divisórias/calços (insert box), caixa com janela + gancho de pendurar (doll box), caixa trapézio (tronco de pirâmide) – conferir com E0064/E0013 antes.
+- Lições: polígono com reentrâncias de ~128° (degraus): dente precisa de degrau ≥ 27 mm (canto agudo 54° come 2,5 h de cada lado); faixa de 15 facetas passa fácil de 87 cm → limitar pela folha 72x102 com assert; folga de tampa em contorno com cantos agudos = 1,0 fixa (na bissetriz vira 1/sen(β/2)).
+- Pendência de biblioteca (vinco, não bloqueante, vale E0071/E0092/E0093): emenda em canto convexo – última faceta −t e W0 +t/2.
+- PRÓXIMO (ordem): (1) E0093 visor na tampa + fita/furo de pendurar na ponta; (2) E0092 visor na tampa + pontas 4 e 8; (3) insertos/calço com trava (investigador); (4) mailer poligonal flip-top; (5) caixa ímã DOBRÁVEL (estudar dobradiça primeiro); (6) E0091 janela paramétrica; (7) berço/divisória E0086–E0089. Próximo código livre: E0094. Próximo modelo: MD-2386.

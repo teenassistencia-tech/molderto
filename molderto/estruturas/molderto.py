@@ -600,6 +600,7 @@ def _art_faces(pc):
                     'area_logo_auto': bool(alogo) and not a.get('area_logo'),
                     'lado': a.get('lado', 'frente'),
                     'visivel': a.get('visivel'), 'paineis': a.get('paineis'),
+                    **({'posicao_relogio_h': a['posicao_relogio_h']} if 'posicao_relogio_h' in a else {}),   # (03/12 0h17, banca arte E0092) posicao da parede na caixa montada (12 h = atras, 6 h = frente)
                     'furos_painel': _furos_painel(pc, pg)})   # (29/11 10h17, banca arte E0078) corte fechado que atravessa o vinco (fenda no vinco) recortado por painel, para o 3D furar cada face   # (29/11 1h17, E0073) face de arte que cobre varios paineis sem vinco (faixa da parede redonda)   # (28/11 21h17, banca arte E0071) faixa visivel estruturada (ex.: parede do fundo sob a tampa) para o 3D/editor   # (rodada 6) 'verso' = lado sem impressao padrao (pede impressao frente e verso; no verso a imagem sai espelhada em X na faca)
     return out
 
@@ -830,6 +831,7 @@ def export_pdf(st, path, tamanho):
     for pc in st.pieces:
         if getattr(pc, 'meio_corte_v', False): continue   # (02/12 23h17, banca corte E0086) papelao rigido: V em camada propria
         for pid, ax in pc.creases_drawn():
+            if getattr(st, 'camada_vinco_reverso', False) and getattr(pc.panels.get(pid), 'reverso', False): continue   # (03/12 0h17, banca E0092) reverso em camada propria
             _mv = getattr(pc.panels.get(pid), 'meio_vinco', False)   # (02/12 4h17, banca vinco E0091) meio vinco: tracejado curto 1/1 + rotulo
             if _mv: c.setDash(1 * mm, 1 * mm)
             if len(ax) > 2: c.drawPath(path_(ax, False), stroke=1, fill=0)   # (27/11) vinco curvo (polilinha)
@@ -842,9 +844,20 @@ def export_pdf(st, path, tamanho):
                 txt('MEIO VINCO', (p.axis[0][0] + p.axis[1][0]) / 2, (p.axis[0][1] + p.axis[1][1]) / 2 + 1.2, 5, 0, True, FOLD)
     for pc in st.pieces:   # (27/11 1h17) vinco reverso identificado na faca
         for p in pc.panels.values():
-            if getattr(p, 'reverso', False) and p.axis:
+            if getattr(p, 'reverso', False) and p.axis and not getattr(st, 'camada_vinco_reverso', False):
                 txt('VINCO REVERSO', (p.axis[0][0] + p.axis[1][0]) / 2, (p.axis[0][1] + p.axis[1][1]) / 2 + 1.2, 5, 0, True, FOLD)
     endlayer()
+    _tem_rev = getattr(st, 'camada_vinco_reverso', False) and any(getattr(pc.panels.get(pid), 'reverso', False) for pc in st.pieces for pid, ax in pc.creases_drawn())
+    if _tem_rev:   # (03/12 0h17, banca vinco/corte E0092) vinco REVERSO em camada propria, tracejado 2-1-0,5-1 (o rotulo vai para a camada Textos)
+        layer('VincoReverso')
+        c.setStrokeColor(FOLD); c.setLineWidth(LW); c.setDash([2 * mm, 1 * mm, 0.5 * mm, 1 * mm])
+        for pc in st.pieces:
+            for pid, ax in pc.creases_drawn():
+                if not getattr(pc.panels.get(pid), 'reverso', False): continue
+                if len(ax) > 2: c.drawPath(path_(ax, False), stroke=1, fill=0)
+                else: c.line(*P(*ax[0]), *P(*ax[-1]))
+        c.setDash()
+        endlayer()
     if _tem_v:   # (02/12 23h17, banca corte E0086) meio-corte em V 90 graus (papelao rigido): NAO e fio de vinco
         layer('MeioCorteV')
         c.setStrokeColor(VCUT); c.setLineWidth(LW); c.setDash([3 * mm, 0.8 * mm, 0.6 * mm, 0.8 * mm])
@@ -916,12 +929,18 @@ def export_pdf(st, path, tamanho):
     _tem_vinco = any(len(pc.creases_drawn()) for pc in st.pieces if not getattr(pc, 'meio_corte_v', False))
     _tem_v2 = any(getattr(pc, 'meio_corte_v', False) for pc in st.pieces)
     _tem_cola = any(pc.glue for pc in st.pieces)
-    _itens = [('Corte', 'cut')] + ([('Picote (fio de picote 4x1)', 'perf')] if _tem_picote else []) + ([('Vinco (dobra)', 'fold')] if _tem_vinco else []) + ([('Meio-corte em V 90 graus (lado de dentro, papelao rigido)', 'vcut')] if _tem_v2 else []) + \
+    if _tem_rev:
+        for pc in st.pieces:
+            for p in pc.panels.values():
+                if getattr(p, 'reverso', False) and p.axis:
+                    txt('VINCO REVERSO', (p.axis[0][0] + p.axis[1][0]) / 2, (p.axis[0][1] + p.axis[1][1]) / 2 + 1.2, 5, 0, True, TXT)
+    _itens = [('Corte', 'cut')] + ([('Picote (fio de picote 4x1)', 'perf')] if _tem_picote else []) + ([('Vinco (dobra)', 'fold')] if _tem_vinco else []) + ([('Vinco REVERSO (friso p/ o lado impresso)', 'foldrev')] if _tem_rev else []) + ([('Meio-corte em V 90 graus (lado de dentro, papelao rigido)', 'vcut')] if _tem_v2 else []) + \
              ([('Cola (lado impresso)', 'glue'), ('Cola no verso da aba', 'glueb')] if _tem_cola else []) + [('Arte: area segura, sangria e seta "para cima"', 'art')]   # (30/11 0h17) legenda so com o que existe na faca
     for name, kind in _itens:
         if kind == 'perf': c.setStrokeColor(CUT); c.setLineWidth(LW * 2); c.setDash(1.6 * mm, 0.4 * mm); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
         elif kind == 'cut': c.setStrokeColor(CUT); c.setLineWidth(LW * 2); c.line(*P(lx, y), *P(lx + 10, y))
         elif kind == 'vcut': c.setStrokeColor(CMYKColor(0, 0.5, 1, 0)); c.setLineWidth(LW * 2); c.setDash([3 * mm, 0.8 * mm, 0.6 * mm, 0.8 * mm]); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
+        elif kind == 'foldrev': c.setStrokeColor(FOLD); c.setLineWidth(LW * 2); c.setDash([2 * mm, 1 * mm, 0.5 * mm, 1 * mm]); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
         elif kind == 'fold': c.setStrokeColor(FOLD); c.setLineWidth(LW * 2); c.setDash(2 * mm, 1 * mm); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
         elif kind == 'glue': c.setFillColor(GLUE); c.rect(*P(lx, y - 1.5), 10 * mm, 3 * mm, stroke=0, fill=1)
         elif kind == 'glueb': c.setStrokeColor(GLUEL); c.setLineWidth(0.15 * mm); c.setDash(0.5 * mm, 0.7 * mm); c.rect(*P(lx, y - 1.5), 10 * mm, 3 * mm, stroke=1, fill=0); c.setDash()
@@ -939,7 +958,7 @@ def export_pdf(st, path, tamanho):
     txt('Vista externa (lado impresso). Cotas, nomes e legenda nao sao impressos na producao.', bx0, by0 - 12, 5.5, col=TXT, center=False)
     endlayer()
     c.save()
-    _add_layers(path, ['Arte', 'Cola', 'Vinco'] + (['MeioCorteV'] if any(getattr(pc, 'meio_corte_v', False) for pc in st.pieces) else []) + ['Corte'] + (['Picote'] if _tem_picote else []) + ['Textos'])
+    _add_layers(path, ['Arte', 'Cola', 'Vinco'] + (['VincoReverso'] if _tem_rev else []) + (['MeioCorteV'] if any(getattr(pc, 'meio_corte_v', False) for pc in st.pieces) else []) + ['Corte'] + (['Picote'] if _tem_picote else []) + ['Textos'])
     return PW, PH
 
 
@@ -996,9 +1015,16 @@ def export_svg(st, path, tamanho):
     for pc in st.pieces:
         if getattr(pc, 'meio_corte_v', False): continue
         for k_, (pid, ax) in enumerate(pc.creases_drawn()):
+            if getattr(st, 'camada_vinco_reverso', False) and getattr(pc.panels.get(pid), 'reverso', False): continue   # (03/12 0h17, E0092) camada propria abaixo
             if getattr(pc.panels.get(pid), 'meio_vinco', False): o.append('<path id="meiovinco_%s_%s_%d" stroke-dasharray="1 1" d="%s"/>' % (pc.id, pid, k_, d(ax, False)))   # (02/12 4h17, E0091)
             else: o.append('<path id="vinco_%s_%s_%d" d="%s"/>' % (pc.id, pid, k_, d(ax, False)))
     o.append('</g>')
+    if getattr(st, 'camada_vinco_reverso', False):   # (03/12 0h17, banca vinco/corte E0092) vinco REVERSO: camada propria, tracejado 2-1-0,5-1
+        _rv = [(pc, pid, k_, ax) for pc in st.pieces if not getattr(pc, 'meio_corte_v', False) for k_, (pid, ax) in enumerate(pc.creases_drawn()) if getattr(pc.panels.get(pid), 'reverso', False)]
+        if _rv:
+            o.append('<g id="vinco_reverso" inkscape:groupmode="layer" inkscape:label="Vinco reverso (friso para o lado impresso)" fill="none" stroke="%s" stroke-width="0.2" stroke-dasharray="2 1 0.5 1">' % FOLD_RGB)
+            for pc, pid, k_, ax in _rv: o.append('<path id="vincorev_%s_%s_%d" d="%s"/>' % (pc.id, pid, k_, d(ax, False)))
+            o.append('</g>')
     if any(getattr(pc, 'meio_corte_v', False) for pc in st.pieces):   # (02/12 23h17, banca corte E0086) camada propria do V
         o.append('<g id="meio_corte_v" inkscape:groupmode="layer" inkscape:label="Meio-corte V" fill="none" stroke="#F39200" stroke-width="0.2" stroke-dasharray="3 0.8 0.6 0.8">')
         for pc in st.pieces:

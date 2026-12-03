@@ -2332,3 +2332,55 @@ MD-2330;E0091;"fecho=fita; visor=retangular";Caixa portas duplas com visor para 
 MD-2331;E0091;"fecho=fita; visor=retangular";Caixa padrinho portas duplas com visor (casamento);Double door groomsman box with window (wedding);Formatos especiais;220;160;80;Cartão triplex 350 g
 MD-2332;E0091;"fecho=fita; visor=redondo";Caixa portas duplas com visor redondo para caneca;Double door box with round window for mug;Formatos especiais;130;125;110;Cartão triplex 350 g
 MD-2333;E0091;"fecho=fita; visor=retangular";Caixa portas duplas com visor para cesta de frutas secas;Double door box with window for dried fruit;Formatos especiais;240;180;60;Cartão triplex 400 g
+MD-2334;E0092;"pontas=5; tampa=auto";Caixa estrela de Natal pequena (lembrancinha);Small Christmas star box (party favor);Formatos especiais;100;100;35;Cartão triplex 300 g
+MD-2335;E0092;"pontas=5; tampa=auto";Caixa estrela para 4 brigadeiros;Star box for 4 truffles;Formatos especiais;140;140;35;Cartão duplex 300 g para alimentos
+MD-2336;E0092;"pontas=5; tampa=auto";Caixa estrela para 6 bombons;Star box for 6 chocolates;Formatos especiais;160;160;35;Cartão duplex 300 g para alimentos
+MD-2337;E0092;"pontas=5; tampa=auto";Caixa estrela para bola de Natal (até Ø 60);Star box for a Christmas bauble (up to Ø 60);Formatos especiais;130;130;65;Cartão triplex 300 g
+MD-2338;E0092;"pontas=5; tampa=auto";Caixa estrela para mini panetone (100 g);Star box for a mini panettone (100 g);Formatos especiais;170;170;75;Cartão duplex 300 g para alimentos
+MD-2339;E0092;"pontas=5; tampa=auto";Caixa estrela para vela aromática;Star box for a scented candle;Formatos especiais;150;150;90;Cartão triplex 350 g
+MD-2340;E0092;"pontas=5; tampa=auto";Caixa estrela para biscoitos de Natal;Star box for Christmas cookies;Formatos especiais;180;180;50;Cartão duplex 300 g para alimentos
+MD-2341;E0092;"pontas=5; tampa=auto";Caixa estrela de presente grande;Large star gift box;Formatos especiais;200;200;80;Cartão triplex 350 g
+MD-2342;E0092;"pontas=5; tampa=auto";Caixa estrela para sabonete artesanal;Star box for handmade soap;Formatos especiais;130;130;40;Cartão triplex 300 g
+MD-2343;E0092;"pontas=5; tampa=auto";Caixa estrela para anel ou brinco;Star box for a ring or earrings;Formatos especiais;100;100;30;Cartão triplex 300 g
+MD-2344;E0092;"pontas=5; tampa=auto";Caixa estrela para cookies recheados;Star box for stuffed cookies;Formatos especiais;200;200;45;Cartão duplex 300 g para alimentos
+MD-2345;E0092;"pontas=5; tampa=auto";Caixa estrela lembrancinha de batizado;Star christening favor box;Formatos especiais;110;110;40;Cartão triplex 300 g
+MD-2346;E0092;"pontas=5; tampa=auto";Caixa estrela para 5 macarons;Star box for 5 macarons;Formatos especiais;160;160;45;Cartão duplex 300 g para alimentos
+MD-2347;E0092;"pontas=5; tampa=auto";Caixa estrela para paçoca e pé de moleque;Star box for peanut sweets;Formatos especiais;140;140;30;Cartão duplex 300 g para alimentos
+MD-2348;E0092;"pontas=5; tampa=auto";Caixa estrela lembrancinha de formatura;Star graduation favor box;Formatos especiais;140;140;50;Cartão triplex 300 g
+MD-2349;E0092;"pontas=5; tampa=auto";"Caixa estrela lembrancinha ""brilha brilha estrelinha""";Twinkle little star party favor box;Formatos especiais;120;120;45;Cartão triplex 300 g
+MD-2350;E0092;"pontas=5; tampa=total";Caixa estrela de tampa inteira para doces finos;Star box with full-depth lid for fine sweets;Formatos especiais;140;140;60;Cartão duplex 300 g para alimentos
+MD-2351;E0092;"pontas=5; tampa=total";Caixa estrela de tampa inteira para kit spa;Star box with full-depth lid for a spa kit;Formatos especiais;180;180;70;Cartão triplex 350 g
+MD-2352;E0092;"pontas=5; tampa=total";Caixa estrela de tampa inteira para enfeite de Natal;Star box with full-depth lid for a Christmas ornament;Formatos especiais;150;150;70;Cartão triplex 300 g
+MD-2353;E0092;"pontas=6; tampa=auto";Caixa estrela 6 pontas para doces de Chanucá;Six-pointed star box for Hanukkah sweets;Formatos especiais;140;140;45;Cartão duplex 300 g para alimentos
+MD-2354;E0092;"pontas=6; tampa=auto";Caixa estrela 6 pontas de Natal;Six-pointed Christmas star box;Formatos especiais;160;160;50;Cartão triplex 300 g
+MD-2355;E0092;"pontas=6; tampa=auto";Caixa estrela 6 pontas para bombons;Six-pointed star box for chocolates;Formatos especiais;130;130;35;Cartão duplex 300 g para alimentos
+MD-2356;E0092;"pontas=6; tampa=auto";Caixa estrela 6 pontas para enfeite;Six-pointed star box for an ornament;Formatos especiais;180;180;60;Cartão triplex 300 g
+MD-2357;E0092;"pontas=6; tampa=auto";Caixa estrela 6 pontas lembrancinha;Six-pointed star favor box;Formatos especiais;110;110;40;Cartão triplex 300 g
+MD-2358;E0092;"pontas=6; tampa=auto";Caixa estrela 6 pontas para vela;Six-pointed star box for a candle;Formatos especiais;170;170;90;Cartão triplex 350 g
+MD-2359;E0092;"pontas=6; tampa=total";Caixa estrela 6 pontas de tampa inteira para presente;Six-pointed star box with full-depth lid for a gift;Formatos especiais;200;200;80;Cartão triplex 350 g
+MD-2360;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para bombons;Christmas tree box for chocolates;Formatos especiais;160;200;35;Cartão triplex 300 g
+MD-2361;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para 6 bombons;Christmas tree box for 6 chocolates;Formatos especiais;140;175;30;Cartão triplex 300 g
+MD-2362;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para 12 bombons;Christmas tree box for 12 chocolates;Formatos especiais;180;225;35;Cartão triplex 350 g
+MD-2363;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para biscoitos amanteigados;Christmas tree box for butter cookies;Formatos especiais;180;225;50;Cartão duplex 350 g para alimentos
+MD-2364;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para cookies;Christmas tree box for cookies;Formatos especiais;170;215;45;Cartão duplex 350 g para alimentos
+MD-2365;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para pão de mel;Christmas tree box for honey cakes;Formatos especiais;180;225;45;Cartão duplex 350 g para alimentos
+MD-2366;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para brigadeiros;Christmas tree box for brigadeiros;Formatos especiais;170;210;40;Cartão duplex 350 g para alimentos
+MD-2367;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para presente corporativo;Christmas tree corporate gift box;Formatos especiais;180;230;60;Cartão triplex 350 g
+MD-2368;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para vela aromática;Christmas tree box for a scented candle;Formatos especiais;170;210;90;Cartão triplex 350 g
+MD-2369;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para sabonetes artesanais;Christmas tree box for handmade soaps;Formatos especiais;160;200;40;Cartão triplex 300 g
+MD-2370;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para bijuteria;Christmas tree box for jewelry;Formatos especiais;140;175;30;Cartão triplex 300 g
+MD-2371;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para chá e sachês;Christmas tree box for tea sachets;Formatos especiais;150;190;35;Cartão triplex 300 g
+MD-2372;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para amigo secreto;Christmas tree Secret Santa gift box;Formatos especiais;180;225;70;Cartão triplex 350 g
+MD-2373;E0093;"andares=3; tronco=sim; tampa=total";Caixa árvore de Natal de tampa inteira para presente;Christmas tree box with full-depth lid for a gift;Formatos especiais;180;225;60;Cartão triplex 350 g
+MD-2374;E0093;"andares=3; tronco=sim; tampa=total";Caixa árvore de Natal de tampa inteira para panetone mini;Christmas tree box with full-depth lid for a mini panettone;Formatos especiais;180;225;80;Cartão duplex 350 g para alimentos
+MD-2375;E0093;"andares=3; tronco=nao; tampa=auto";Caixa árvore de Natal sem tronco para trufas;Trunkless Christmas tree box for truffles;Formatos especiais;160;190;35;Cartão triplex 300 g
+MD-2376;E0093;"andares=3; tronco=nao; tampa=auto";Caixa árvore de Natal sem tronco para macarons;Trunkless Christmas tree box for macarons;Formatos especiais;170;200;35;Cartão duplex 350 g para alimentos
+MD-2377;E0093;"andares=3; tronco=nao; tampa=auto";Caixa árvore de Natal sem tronco para cosméticos;Trunkless Christmas tree box for cosmetics;Formatos especiais;180;215;50;Cartão triplex 350 g
+MD-2378;E0093;"andares=2; tronco=sim; tampa=auto";Caixa árvore de Natal 2 andares lembrancinha;Two-tier Christmas tree favor box;Formatos especiais;120;150;30;Cartão triplex 300 g
+MD-2379;E0093;"andares=2; tronco=sim; tampa=auto";Caixa árvore de Natal 2 andares para 4 bombons;Two-tier Christmas tree box for 4 chocolates;Formatos especiais;130;160;30;Cartão triplex 300 g
+MD-2380;E0093;"andares=2; tronco=sim; tampa=auto";Caixa árvore de Natal 2 andares para biscoitos;Two-tier Christmas tree box for cookies;Formatos especiais;160;195;40;Cartão duplex 350 g para alimentos
+MD-2381;E0093;"andares=2; tronco=sim; tampa=auto";Caixa árvore de Natal 2 andares para chocolates de festa;Two-tier Christmas tree box for party chocolates;Formatos especiais;150;185;35;Cartão triplex 300 g
+MD-2382;E0093;"andares=2; tronco=nao; tampa=auto";Caixa árvore de Natal 2 andares sem tronco lembrancinha;Two-tier trunkless Christmas tree favor box;Formatos especiais;120;140;30;Cartão triplex 300 g
+MD-2383;E0093;"andares=2; tronco=nao; tampa=auto";Caixa árvore de Natal 2 andares sem tronco para doces;Two-tier trunkless Christmas tree box for sweets;Formatos especiais;150;175;35;Cartão duplex 350 g para alimentos
+MD-2384;E0093;"andares=2; tronco=sim; tampa=total";Caixa árvore de Natal 2 andares de tampa inteira para presente;Two-tier Christmas tree box with full-depth lid for a gift;Formatos especiais;170;200;60;Cartão triplex 350 g
+MD-2385;E0093;"andares=3; tronco=sim; tampa=auto";Caixa árvore de Natal para ponteira e enfeites;Christmas tree box for ornaments;Formatos especiais;185;230;60;Cartão triplex 350 g
