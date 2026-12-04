@@ -2609,3 +2609,53 @@ MD-2607;E0006;"visor=retangular";Caixa gaveta com janela para chocolates de Nata
 MD-2608;E0006;"visor=redondo";Caixa gaveta com visor redondo para bola de Natal;Drawer box with round window for Christmas ornament;Gaveta;100;100;90;Cartão duplex 300 a 350 g
 MD-2609;E0006;"visor=retangular; recorte=nao";Caixa gaveta com janela sem recorte de dedo para sabonete;Windowed drawer box without thumb notch for soap;Gaveta;100;70;30;Cartão duplex 300 a 350 g
 MD-2610;E0006;"visor=retangular; recorte=nao";Caixa gaveta com janela sem recorte de dedo para brigadeiros;Windowed drawer box without thumb notch for brigadeiros;Gaveta;120;80;35;Cartão duplex 350 g para alimentos
+MD-2611;E0027;"visor=retangular";Caixa gaveta com janela para 9 brigadeiros;Windowed drawer box for 9 brigadeiros;Gaveta;120;120;35;Micro-ondulado onda E (1,5 mm)
+MD-2612;E0027;"visor=retangular";Caixa gaveta com janela para 16 brigadeiros;Windowed drawer box for 16 brigadeiros;Gaveta;160;160;35;Micro-ondulado onda E (1,5 mm)
+MD-2613;E0027;"visor=retangular";Caixa gaveta com janela para 12 macarons;Windowed drawer box for 12 macarons;Gaveta;200;100;50;Micro-ondulado onda E (1,5 mm)
+MD-2614;E0027;"visor=retangular";Caixa gaveta com janela para 6 cookies;Windowed drawer box for 6 cookies;Gaveta;200;130;40;Micro-ondulado onda E (1,5 mm)
+MD-2615;E0027;"visor=retangular";Caixa gaveta com janela para kit de cosméticos;Windowed drawer box for cosmetics kit;Gaveta;220;160;60;Micro-ondulado onda E (1,5 mm)
+MD-2616;E0027;"visor=retangular";Caixa gaveta com janela para kit cervejeiro (copo e petiscos);Windowed drawer box for beer gift kit;Gaveta;250;180;90;Micro-ondulado onda E (1,5 mm)
+MD-2617;E0027;"visor=retangular";Caixa gaveta com janela para camiseta dobrada;Windowed drawer box for folded T-shirt;Gaveta;300;220;60;Micro-ondulado onda E (1,5 mm)
+MD-2618;E0027;"visor=retangular";Caixa gaveta com janela para kit de Natal;Windowed drawer box for Christmas gift kit;Gaveta;300;220;80;Micro-ondulado onda E (1,5 mm)
+MD-2619;E0027;"visor=retangular";Caixa gaveta com janela para kit de chocolates Páscoa;Windowed drawer box for Easter chocolate kit;Gaveta;250;200;70;Micro-ondulado onda E (1,5 mm)
+MD-2620;E0027;"visor=retangular";Caixa gaveta com janela para kit Dia das Mães;Windowed drawer box for Mother's Day kit;Gaveta;240;180;70;Micro-ondulado onda E (1,5 mm)
+MD-2621;E0027;"visor=retangular";Caixa gaveta com janela para meias;Windowed drawer box for socks;Gaveta;200;150;50;Micro-ondulado onda E (1,5 mm)
+MD-2622;E0027;"visor=retangular";Caixa gaveta com janela para kit de velas aromáticas;Windowed drawer box for scented candle set;Gaveta;240;140;90;Micro-ondulado onda E (1,5 mm)
+MD-2623;E0027;"visor=retangular";Caixa gaveta com janela para kit de chás;Windowed drawer box for tea set;Gaveta;200;120;70;Micro-ondulado onda E (1,5 mm)
+MD-2624;E0027;"visor=retangular; recorte=ambas";Caixa gaveta com janela e dois puxadores para kit de ferramentas;Windowed drawer box with two thumb notches for tool kit;Gaveta;280;180;60;Micro-ondulado onda E (1,5 mm)
+MD-2625;E0027;"visor=retangular; recorte=nao; dedo=sim";Caixa gaveta com janela sem meia-lua para bijuterias;Windowed drawer box without notch for jewelry;Gaveta;150;150;40;Micro-ondulado onda E (1,5 mm)
+MD-2626;E0027;"visor=redondo";Caixa gaveta com janela redonda para bola de Natal;Drawer box with round window for Christmas ornament;Gaveta;120;120;110;Micro-ondulado onda E (1,5 mm)
+MD-2627;E0027;"visor=redondo";Caixa gaveta com janela redonda para caneca;Drawer box with round window for mug;Gaveta;140;140;110;Micro-ondulado onda E (1,5 mm)
+MD-2628;E0027;"visor=redondo";Caixa gaveta com janela redonda para relógio;Drawer box with round window for watch;Gaveta;120;120;60;Micro-ondulado onda E (1,5 mm)
+MD-2629;E0027;"visor=redondo";Caixa gaveta com janela redonda para bolo no pote;Drawer box with round window for cake in a jar;Gaveta;130;130;100;Micro-ondulado onda E (1,5 mm)
+MD-2630;E0027;"visor=redondo";Caixa gaveta com janela redonda para kit bebê;Drawer box with round window for baby gift kit;Gaveta;250;200;80;Micro-ondulado onda E (1,5 mm)
+MD-2631;E0027;"visor=redondo";Caixa gaveta com janela redonda para torta;Drawer box with round window for pie;Gaveta;260;260;70;Micro-ondulado onda E (1,5 mm)
+MD-2632;E0027;"visor=redondo";Caixa gaveta com janela redonda para pelúcia;Drawer box with round window for plush toy;Gaveta;220;180;120;Micro-ondulado onda E (1,5 mm)
+MD-2633;E0027;"visor=retangular";Caixa gaveta com janela em cartão para 4 brigadeiros;Windowed card drawer box for 4 brigadeiros;Gaveta;100;100;35;Cartão 450 g (t 0,6)
+MD-2634;E0027;"visor=retangular";Caixa gaveta com janela em cartão para sabonetes artesanais;Windowed card drawer box for handmade soaps;Gaveta;160;120;50;Cartão 450 g (t 0,6)
+MD-2635;E0027;"visor=redondo";Caixa gaveta com janela redonda em cartão para bem-casados;Card drawer box with round window for bem-casados;Gaveta;120;120;45;Cartão 450 g (t 0,6)
+MD-2636;E0095;"tampa=auto; formato=classico; visor=caixao";Caixa caixão com janela para 4 brigadeiros;Coffin box with window for 4 truffles;Formatos especiais;80;170;35;Cartão duplex 350 g para alimentos
+MD-2637;E0095;"tampa=auto; formato=classico; visor=caixao";Caixa caixão com janela para 6 brigadeiros;Coffin box with window for 6 truffles;Formatos especiais;90;200;35;Cartão duplex 350 g para alimentos
+MD-2638;E0095;"tampa=auto; formato=classico; visor=cruz";Caixa caixão com janela em cruz para doces de Halloween;Coffin box with cross window for Halloween candy;Formatos especiais;100;200;45;Cartão duplex 350 g para alimentos
+MD-2639;E0095;"tampa=auto; formato=classico; visor=caixao";Caixa caixão com visor para lembrancinha de Halloween;Windowed coffin favor box for Halloween;Formatos especiais;80;160;30;Cartão duplex 350 g
+MD-2640;E0095;"tampa=auto; formato=classico; visor=cruz";Caixa caixão com cruz vazada para lembrancinha;Coffin favor box with cross window;Formatos especiais;80;160;30;Cartão duplex 350 g
+MD-2641;E0095;"tampa=auto; formato=classico; visor=caixao";Caixa caixão com janela para barra de chocolate;Coffin box with window for chocolate bar;Formatos especiais;90;190;25;Cartão duplex 350 g para alimentos
+MD-2642;E0095;"tampa=auto; formato=largo; visor=caixao";Caixa caixão com janela para cupcake;Coffin box with window for cupcake;Formatos especiais;100;170;70;Cartão duplex 350 g para alimentos
+MD-2643;E0095;"tampa=auto; formato=classico; visor=cruz";Caixa caixão com janela em cruz para vela aromática;Coffin box with cross window for scented candle;Formatos especiais;100;190;60;Cartão triplex 350 g
+MD-2644;E0095;"tampa=auto; formato=classico; visor=caixao";Caixa caixão com janela para pirulitos;Coffin box with window for lollipops;Formatos especiais;85;180;30;Cartão duplex 350 g para alimentos
+MD-2645;E0095;"tampa=auto; formato=largo; visor=caixao";Caixa caixão com janela para cookies;Coffin box with window for cookies;Formatos especiais;120;200;40;Cartão duplex 350 g para alimentos
+MD-2646;E0095;"tampa=auto; formato=largo; visor=cruz";Caixa caixão com janela em cruz para kit festa gótica;Coffin box with cross window for gothic party kit;Formatos especiais;130;240;60;Cartão triplex 350 g
+MD-2647;E0095;"tampa=auto; formato=classico; visor=caixao";Caixa caixão com janela para maquiagem de Halloween;Windowed coffin box for Halloween makeup;Formatos especiais;100;200;50;Cartão triplex 350 g
+MD-2648;E0095;"tampa=auto; formato=classico; visor=cruz";Caixa caixão com janela em cruz para bijuteria gótica;Coffin box with cross window for gothic jewelry;Formatos especiais;90;180;30;Cartão triplex 350 g
+MD-2649;E0095;"tampa=auto; formato=classico; visor=caixao";Caixa caixão com janela para sabonete artesanal;Windowed coffin box for handmade soap;Formatos especiais;85;170;40;Cartão triplex 350 g
+MD-2650;E0095;"tampa=auto; formato=largo; visor=caixao";Caixa caixão com janela para macarons;Coffin box with window for macarons;Formatos especiais;110;200;45;Cartão duplex 350 g para alimentos
+MD-2651;E0095;"tampa=auto; formato=classico; visor=cruz";Caixa caixão com janela em cruz para terço;Coffin box with cross window for rosary;Formatos especiais;80;160;30;Cartão triplex 350 g
+MD-2652;E0095;"tampa=auto; formato=classico; visor=caixao";Caixa caixão com janela para pelúcia de morcego;Windowed coffin box for bat plush;Formatos especiais;150;300;80;Cartão triplex 350 g
+MD-2653;E0095;"tampa=auto; formato=largo; visor=cruz";Caixa caixão com janela em cruz para garrafinha de licor;Coffin box with cross window for liqueur mini bottle;Formatos especiais;110;230;60;Cartão triplex 350 g
+MD-2654;E0095;"tampa=auto; formato=classico; visor=caixao";Caixa caixão com janela para chocolates sortidos;Coffin box with window for assorted chocolates;Formatos especiais;120;240;35;Cartão duplex 350 g para alimentos
+MD-2655;E0095;"tampa=auto; formato=classico; visor=cruz";Caixa caixão com janela em cruz para cartas de tarô;Coffin box with cross window for tarot cards;Formatos especiais;100;200;40;Cartão triplex 350 g
+MD-2656;E0095;"tampa=auto; formato=largo; visor=caixao";Caixa caixão com janela para kit dia das bruxas;Windowed coffin box for Halloween kit;Formatos especiais;140;260;70;Cartão triplex 350 g
+MD-2657;E0095;"tampa=auto; formato=classico; visor=caixao";Caixa caixão com janela para miniatura colecionável;Windowed coffin box for collectible miniature;Formatos especiais;90;180;50;Cartão triplex 350 g
+MD-2658;E0095;"tampa=auto; formato=classico; visor=cruz";Caixa caixão com janela em cruz para vela de réchaud;Coffin box with cross window for tealight candles;Formatos especiais;85;170;30;Cartão triplex 350 g
+MD-2659;E0095;"tampa=auto; formato=largo; visor=caixao";Caixa caixão com janela para bombons de Halloween;Coffin box with window for Halloween bonbons;Formatos especiais;100;180;35;Cartão duplex 350 g para alimentos
+MD-2660;E0095;"tampa=auto; formato=largo; visor=cruz";Caixa caixão com janela em cruz para presente temático;Coffin box with cross window for themed gift;Formatos especiais;150;280;70;Cartão triplex 350 g

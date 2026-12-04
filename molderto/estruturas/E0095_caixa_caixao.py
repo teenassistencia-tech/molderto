@@ -5,10 +5,12 @@ Base em hexagono alongado convexo (formato classico de caixao: pes estreitos, om
 e e colada por DENTES dobrados para dentro sobre a base + aba de emenda por dentro da 1a parede.
 Mesma construcao aprovada da E0071 (coracao) / E0092 (estrela) / E0093 (arvore): usa _peca/_teste da E0092 e desloca/_revisa_dentes da E0093.
 C = largura interna nos ombros (maior largura); L = comprimento interno (cabeceira aos pes); A = altura interna do fundo.
-Uso: python E0095_caixa_caixao.py C L A [t] [--var tampa=auto|total|altura_em_mm] [--var formato=classico|largo]"""
+visor=caixao|cruz (04/12 5h17, fila do investigador E0095): janela no topo da tampa (caixao = contorno recuado na parte da cabeceira;
+cruz = janela em cruz latina) + faixa da logo/plaquinha logo abaixo; acetato colado por dentro DEPOIS de montar (como E0093).
+Uso: python E0095_caixa_caixao.py C L A [t] [--var tampa=auto|total|altura_em_mm] [--var formato=classico|largo] [--var visor=nao|caixao|cruz]"""
 import math, re
 import numpy as np
-from shapely.geometry import Polygon, Point
+from shapely.geometry import Polygon, Point, LineString, box as sbox
 from molderto import R, cli, Piece as _P
 import E0092_caixa_estrela as E92
 from E0092_caixa_estrela import _peca, _teste, _StE
@@ -55,11 +57,18 @@ class _StC(_StE):
             fib = 'FIBRA: atravessada na faixa (paralela a altura da parede): a faixa fica deitada no lado MAIOR da folha, entao a fibra corre no lado menor (fibra curta)'
             self.params['fibra_na_folha'] = fib
             self.montagem = [(m.split(' FIBRA:')[0] + ' ' + fib + '.') if m.startswith('Folha minima') else m for m in self.montagem]
+        vz = getattr(self, '_visor_pre', None)
+        if vz:          # (licao E0093) acetato_poligono no MESMO referencial da faca (layout so translada)
+            p0, acg, tp = vz
+            c = [e for e in tp.extra_cuts if e.get('nome') == 'visor'][0]
+            dx, dy = c['pts'][0][0] - p0[0], c['pts'][0][1] - p0[1]
+            self.params['visor']['acetato_poligono'] = [(R(x + dx), R(y + dy)) for x, y in acg]
 
 
-def build(C, L, A, t=0.4, tampa='auto', formato='classico'):
+def build(C, L, A, t=0.4, tampa='auto', formato='classico', visor='nao'):
     C, L, A, t = float(C), float(L), float(A), float(t)
     assert formato in FORMATOS, 'formato = classico ou largo'
+    assert visor in ('nao', 'caixao', 'cruz'), 'visor = nao, caixao ou cruz'
     assert 60 <= C <= 200 and 25 <= A <= 120, 'limites: C 60 a 200 mm (menor: os pes ficam curtos para o dente de cola; maior: a faixa passa de 87 cm), A 25 a 120 mm'
     assert 1.5 * C <= L <= 2.6 * C, 'proporcao do caixao: L entre 1,5 C e 2,6 C'
     hmin = 18.0
@@ -78,7 +87,7 @@ def build(C, L, A, t=0.4, tampa='auto', formato='classico'):
               'tampa e fundo de base hexagonal alongada (caixao): faixa de parede facetada presa por vinco na aresta dos pes + dentes colados na base, vinco normal nos 6 cantos (construcao da E0071/E0092/E0093)',
               dict({'C': C, 'L': L, 'A': A, 'altura_tampa': At, 'folga_tampa': folga, 'formato': formato}, **info), t,
               'Cartao duplex/triplex 250 a 350 g; FIBRA paralela a altura da parede (perpendicular ao comprimento da faixa)',
-              {'tampa': tampa, 'formato': formato},
+              dict({'tampa': tampa, 'formato': formato}, **({'visor': visor} if visor != 'nao' else {})),
               ['Vincar todas as linhas azuis: base x 1a parede (pes), os 5 vincos verticais da faixa + o da aba de emenda e os dentes.',
                'Pre-dobrar a faixa: em todos os cantos a dobra vai para dentro da caixa (lado sem impressao).',
                'FUNDO: dobrar a parede dos pes (presa na base) para cima e dobrar todos os dentes para dentro.',
@@ -92,6 +101,8 @@ def build(C, L, A, t=0.4, tampa='auto', formato='classico'):
     _peca(tp, VT, Ht, t, (0, 0, 1), ('Tampa (topo)', 'Lid top'), True, False, 0.0)
     VTo, VT = VT, tp.Vg
     tp.box = {'bbox': (min(x for x, y in VT), max(x for x, y in VT), min(y for x, y in VT), max(y for x, y in VT), -Ht, 0), 'faces': [], 'teste_curvo': _teste(VT, -1, Ht, t)}
+    if visor != 'nao':
+        _visor(st, tp, VTo, visor, C, L, t)
     f = _P('fundo', 'Fundo', 'Base')
     _peca(f, VB, Hw, t, (0, 0, -1), ('Fundo (por baixo)', 'Base (underside)'), False, True, math.pi)
     VBo, VB = VB, f.Vg
@@ -173,9 +184,87 @@ def build(C, L, A, t=0.4, tampa='auto', formato='classico'):
                             'Caixa DEITADA na mesa (o caixao e visto de cima); 12 h = cabeceira, 6 h = pes.')
     st.montagem.append('Encaixe na folha: tampa e fundo saem juntos (fundo girado 180 graus, debaixo da faixa da tampa).')
     st.params['fibra'] = 'paralela a altura da parede (perpendicular ao comprimento da faixa)'
+    if visor != 'nao':
+        for a in tp.art:
+            if a['panel'] == 'B':
+                a['nota'] = ('topo da tampa com VISOR %s: logo/nome/texto de pe (CABECEIRA para cima) na plaquinha (area_logo) logo abaixo da janela; moldura em volta da janela e o trecho dos pes: so cor/padrao/enfeite; sem tinta na janela (a sangria para na borda da janela)'
+                             % ('no formato do caixao (parte da cabeceira)' if visor == 'caixao' else 'em CRUZ'))
     tp._t = f._t = t
     st.pieces += [tp, f]
     return st
+
+
+def _visor(st, tp, VTo, visor, C, L, t):
+    """(04/12 5h17) janela no topo da tampa + faixa da logo (plaquinha) logo abaixo dela, no referencial do caixao (cabeceira = +Y),
+    depois girada como a base da tampa (mesmo metodo da E0093)."""
+    from E0093_caixa_arvore_natal import _limpa
+    Bp = Polygon(VTo)
+    x0b, y0b, x1b, y1b = Bp.bounds
+    Lt = y1b - y0b
+    m = R(max(10.0, 0.07 * C))                           # moldura (acetato 6 + 3 ate o vinco + 1), igual E0093
+    band = R(max(20.0, 0.12 * L))                        # altura da plaquinha da logo
+    safe = Bp.buffer(-3.0, join_style=2)
+    ycut = y0b + 0.42 * Lt                               # base da janela: 42% do comprimento a partir dos pes
+    y1, y0 = ycut - 4.0, ycut - 4.0 - band               # plaquinha: 4 mm abaixo da janela (1 acetato + 3)
+    lo, hi = 0.0, C
+    for _ in range(40):
+        h = (lo + hi) / 2
+        if safe.contains(sbox(-h, y0, h, y1)): lo = h
+        else: hi = h
+    hw = R(lo * 0.995)
+    assert hw >= 20.0, 'visor: plaquinha da logo estreita demais (%.0f mm): aumente C' % (2 * hw)
+    alogo = [(-hw, R(y0)), (hw, R(y0)), (hw, R(y1)), (-hw, R(y1))]
+    zona = Bp.buffer(-m, join_style=1).intersection(sbox(-C, ycut, C, 2 * L))
+    if visor == 'caixao':
+        W = zona.buffer(-3.0, join_style=1).buffer(3.0, join_style=1)          # cantos vivos R3
+    else:
+        zb = zona.bounds
+        ytop = zb[3]; Lc = ytop - ycut
+        wb = R(max(16.0, 0.20 * C))                                          # largura das barras (gargalo >= 16)
+        yb = ytop - 0.30 * Lc                                                # centro do braco (cruz latina)
+        larg = zona.intersection(LineString([(-C, yb), (C, yb)])).length
+        ab = min(larg, 0.75 * Lc, 0.70 * C)                                  # comprimento do braco
+        U = sbox(-wb / 2, ycut, wb / 2, ytop).union(sbox(-ab / 2, yb - wb / 2, ab / 2, yb + wb / 2)).intersection(zona)
+        W = U.buffer(3.0, join_style=1).buffer(-3.0, join_style=1)            # cantos de dentro R3 (nao rasga)
+        W = W.buffer(-3.0, join_style=1).buffer(3.0, join_style=1)            # cantos de fora R3
+        W = W.intersection(zona)
+    if W.geom_type != 'Polygon': W = max(W.geoms, key=lambda g: g.area)
+    W = _limpa(W, 0.02, 0.8 if visor == 'cruz' else 0.3)                  # (banca corte r1) cruz sem micro-segmentos (>= 0,8 mm nos R3)
+    assert not W.buffer(-7.9).is_empty, 'visor: janela com gargalo < 16 mm (aumente C)'
+    pts = [(R(x), R(y)) for x, y in W.exterior.coords[:-1]]
+    jan = (R(W.bounds[2] - W.bounds[0]), R(W.bounds[3] - W.bounds[1]))
+    assert W.area >= (0.15 * Bp.area if visor == 'caixao' else 900.0), 'visor: janela pequena demais'
+    acet = W.buffer(6.0, join_style=1)
+    fr = Bp.exterior.distance(W); da = Bp.exterior.distance(acet); dl = Polygon(alogo).distance(W)
+    seg = min(math.dist(pts[k], pts[(k + 1) % len(pts)]) for k in range(len(pts)))
+    Wi = W.buffer(-7.95, join_style=1)                                        # gargalo: nada mais estreito que 16 mm
+    gm_ok = (not Wi.is_empty) and Wi.geom_type == 'Polygon'                    # um so pedaco: nenhum gargalo < 16
+    gm = R(wb) if visor == 'cruz' else R(min(W.bounds[2] - W.bounds[0], W.bounds[3] - W.bounds[1]))
+    tp.checks.append(('visor: moldura (janela ate o vinco do topo) = %.2f mm (minimo %g)' % (fr, m), 1.0 if fr >= m - 0.05 else 0.0, 1.0, 0.01))
+    tp.checks.append(('visor: acetato (janela + 6) ate o vinco do topo = %.2f mm (minimo 3)' % da, 1.0 if da >= 2.95 else 0.0, 1.0, 0.01))
+    tp.checks.append(('visor: janela ate a faixa da logo = %.2f mm (minimo 4)' % dl, 1.0 if dl >= 3.95 else 0.0, 1.0, 0.01))
+    tp.checks.append(('visor: menor segmento do corte da janela = %.2f mm (minimo 0,3)' % seg, 1.0 if seg >= 0.3 else 0.0, 1.0, 0.01))
+    tp.checks.append(('visor: faixa da logo dentro da area segura (3 mm)', 1.0 if safe.contains(Polygon(alogo)) else 0.0, 1.0, 0.01))
+    tp.checks.append(('visor: nenhum trecho da janela mais estreito que 16 mm (barra/menor largura = %.1f mm)' % gm, 1.0 if gm_ok and gm >= 15.9 else 0.0, 1.0, 0.01))
+    P_, T_ = np.array(VTo[0]), np.array(VTo[1])
+    d = P_ - T_; phi = -math.atan2(d[1], d[0])
+    cph, sph = math.cos(phi), math.sin(phi)
+    gr = lambda L_: [(R(cph * x - sph * y), R(sph * x + cph * y)) for x, y in L_]
+    Bg = Polygon(tp.panels['B'].pts)
+    assert Polygon(gr(VTo)).symmetric_difference(Bg).area < 1.0, 'visor: referencial da tampa nao bate'
+    ptsg = gr(pts)
+    tp.extra_cuts.append({'pts': ptsg, 'closed': True, 'nome': 'visor'})
+    tp.no_art.append({'poly': ptsg, 'motivo': 'visor (abertura; recebe acetato colado por dentro)', 'tipo': 'proibido'})
+    acg = gr([(x, y) for x, y in _limpa(acet).exterior.coords[:-1]])
+    st._visor_pre = (ptsg[0], acg, tp)
+    for a in tp.art:
+        if a['panel'] == 'B':
+            a['area_logo'] = gr(alogo)
+    st.params['visor'] = {'tipo': visor, 'janela_mm': list(jan), 'moldura_mm': m, 'faixa_logo_mm': [R(2 * hw), R(y1 - y0)],
+                          ('largura_barra_cruz_mm' if visor == 'cruz' else 'menor_largura_mm'): gm, 'acetato_mm': [R(acet.bounds[2] - acet.bounds[0]), R(acet.bounds[3] - acet.bounds[1])], 'acetato_poligono': acg,
+                          'nota': 'janela = furo do topo da tampa (furos_painel); acetato PET 0,15-0,2 mm colado por dentro DEPOIS de montar a tampa (por cima dos dentes), 6 mm maior que a janela; acetato_poligono no referencial da faca'}
+    st.material = 'Cartao duplex/triplex 350 g (janela grande na tampa); FIBRA paralela a altura da parede (perpendicular ao comprimento da faixa)'
+    st.montagem.append('VISOR (DEPOIS de montar e secar a tampa): recortar o acetato (PET 0,15-0,2 mm, %s) 6 mm maior que a janela em volta (contorno em parametros.visor.acetato_poligono) e colar por DENTRO do topo, pela boca aberta da tampa, por cima dos dentes ja colados (fita dupla face fina na moldura e no verso dos dentes; ou cola de acetato em volta toda). Nunca colar o acetato antes: os dentes da tampa colam no cartao, nao no PET.' % ('no formato da janela' if visor == 'caixao' else 'em cruz, %.0f x %.0f mm' % (jan[0] + 12, jan[1] + 12)))
 
 
 if __name__ == '__main__':

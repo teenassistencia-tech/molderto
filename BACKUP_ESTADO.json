@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-04 03:55",
+ "atualizado": "2026-12-04 07:36",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 29342,
-   "mtimeMs": 1796365699307
+   "tamanho": 29395,
+   "mtimeMs": 1796372747143
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 121273,
-   "mtimeMs": 1796365699638
+   "tamanho": 125286,
+   "mtimeMs": 1796375907380
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -23,8 +23,8 @@
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 418833,
-   "mtimeMs": 1796365700589
+   "tamanho": 428282,
+   "mtimeMs": 1796372747620
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -163,8 +163,8 @@
   },
   "molderto/estruturas/E0027_gaveta_parede_dupla.py": {
    "origem": "Molderto/estruturas/E0027_gaveta_parede_dupla.py",
-   "tamanho": 6881,
-   "mtimeMs": 1795675341821
+   "tamanho": 11883,
+   "mtimeMs": 1796369141938
   },
   "molderto/estruturas/E0028_caixa_explosao.py": {
    "origem": "Molderto/estruturas/E0028_caixa_explosao.py",
@@ -503,8 +503,8 @@
   },
   "molderto/estruturas/E0095_caixa_caixao.py": {
    "origem": "Molderto/estruturas/E0095_caixa_caixao.py",
-   "tamanho": 13243,
-   "mtimeMs": 1796351861241
+   "tamanho": 20835,
+   "mtimeMs": 1796372748990
   },
   "molderto/estruturas/E0096_caixa_caixao_tampa_articulada.py": {
    "origem": "Molderto/estruturas/E0096_caixa_caixao_tampa_articulada.py",
@@ -835,6 +835,11 @@
    "origem": "Molderto/revisoes/E0027_gaveta_parede_dupla_revisao.md",
    "tamanho": 1196,
    "mtimeMs": 1795675393750
+  },
+  "molderto/revisoes/E0027_gaveta_parede_dupla_visor_revisao.md": {
+   "origem": "Molderto/revisoes/E0027_gaveta_parede_dupla_visor_revisao.md",
+   "tamanho": 3031,
+   "mtimeMs": 1796369161804
   },
   "molderto/revisoes/E0028_caixa_explosao_revisao.md": {
    "origem": "Molderto/revisoes/E0028_caixa_explosao_revisao.md",
@@ -1211,6 +1216,11 @@
    "tamanho": 3103,
    "mtimeMs": 1796351861543
   },
+  "molderto/revisoes/E0095_caixa_caixao_visor_revisao.md": {
+   "origem": "Molderto/revisoes/E0095_caixa_caixao_visor_revisao.md",
+   "tamanho": 2532,
+   "mtimeMs": 1796372749257
+  },
   "molderto/revisoes/E0096_caixa_caixao_tampa_articulada_revisao.md": {
    "origem": "Molderto/revisoes/E0096_caixa_caixao_tampa_articulada_revisao.md",
    "tamanho": 2919,
@@ -1433,8 +1443,8 @@
   },
   "molderto/site/TRABALHO_DEZEMBRO.md": {
    "origem": "Molderto/site/TRABALHO_DEZEMBRO.md",
-   "tamanho": 130908,
-   "mtimeMs": 1796365714687
+   "tamanho": 137052,
+   "mtimeMs": 1796372748686
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
