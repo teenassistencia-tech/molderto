@@ -22,6 +22,21 @@ SANGRIA = 3.0
 SEGURANCA = 3.0
 
 
+def buf_in(g, d, join_style=1):
+    """(04/12 0h17) buffer NEGATIVO robusto: o GEOS 3.11 (shapely 2.0.6 em wheel) devolve VAZIO em alguns poligonos validos
+    com aresta curta quase colinear (ex.: E0053 fundo triangular com ponta de 2 mm). So quando o resultado sai vazio e o
+    poligono cabe o recuo, refaz em passos menores (mesmo resultado geometrico em mitre). Fora desse caso = igual ao buffer."""
+    r = g.buffer(-d, join_style=join_style)
+    if not r.is_empty or g.is_empty: return r
+    for n in (2, 4, 5, 6, 8, 10, 12):
+        q = g
+        for _ in range(n):
+            q = q.buffer(-d / n, join_style=join_style)
+            if q.is_empty: break
+        if not q.is_empty: return q
+    return r
+
+
 def R(v):
     return round(float(v), 4)
 
@@ -414,7 +429,7 @@ def run_tests(st):
         ab = []
         for a in pc.art:
             pg = polys[a['panel']]
-            safe = pg.buffer(-SEGURANCA)
+            safe = buf_in(pg, SEGURANCA)
             if safe.is_empty or not U.buffer(0.01).contains(pg): ab.append(a['panel'])
         r['6_arte_dentro_da_faca'] = not ab and len([a for a in pc.art if a.get('principal')]) <= 1
         if ab: fails.append('arte: %s' % ab)
@@ -509,7 +524,7 @@ def _secao6_arte(pc, polys, U, r, fails):
     ab = []
     for a in pc.art:
         pg = polys[a['panel']]
-        if pg.buffer(-SEGURANCA).is_empty or not U.buffer(0.01).contains(pg): ab.append(a['panel'])
+        if buf_in(pg, SEGURANCA).is_empty or not U.buffer(0.01).contains(pg): ab.append(a['panel'])
     r['6_arte_dentro_da_faca'] = not ab and len([a for a in pc.art if a.get('principal')]) <= 1
     if ab: fails.append('arte: %s' % ab)
 
@@ -575,13 +590,13 @@ def _art_faces(pc):
         pg = Polygon(a['poligono']) if a.get('poligono') else p.poly   # (28/11) face de arte menor que o painel (ex.: cone sem a sobreposicao colada)
         proib = unary_union([Polygon(n['poly']).buffer(0) for n in pc.no_art if n.get('tipo', 'proibido') == 'proibido'] or [Polygon()])
         evit = unary_union([Polygon(n['poly']).buffer(0) for n in pc.no_art if n.get('tipo') == 'evitar_texto'] or [Polygon()])
-        safe = pg.buffer(-SEGURANCA, join_style=2)
+        safe = buf_in(pg, SEGURANCA, join_style=2)
         if not proib.is_empty:
             safe = safe.difference(proib.buffer(SEGURANCA))   # fenda, furo, visor, recorte e cola ficam a 3 mm da arte importante
         if not evit.is_empty and a.get('lado', 'frente') != 'verso':   # evitar_texto da lista vale para o lado impresso; o verso usa 'visivel'
             safe = safe.difference(evit.buffer(SEGURANCA))    # (rodada 4) area coberta por outra aba/tampa ou sobre vinco de achatar: so cor, sem logo/texto
         if a.get('visivel'):
-            safe = safe.intersection(Polygon(a['visivel']).buffer(-SEGURANCA, join_style=2))
+            safe = safe.intersection(buf_in(Polygon(a['visivel']), SEGURANCA, join_style=2))
         ilhas = []
         if safe.geom_type != 'Polygon':
             gs = sorted([g for g in getattr(safe, 'geoms', []) if g.geom_type == 'Polygon'], key=lambda g: -g.area)
@@ -950,12 +965,15 @@ def export_pdf(st, path, tamanho):
                     txt('VINCO REVERSO', (p.axis[0][0] + p.axis[1][0]) / 2, (p.axis[0][1] + p.axis[1][1]) / 2 + 1.2, 5, 0, True, TXT)
     _itens = [('Corte', 'cut')] + ([('Picote (fio de picote 4x1)', 'perf')] if _tem_picote else []) + ([('Vinco (dobra)', 'fold')] if _tem_vinco else []) + ([('Vinco REVERSO (friso p/ o lado impresso)', 'foldrev')] if _tem_rev else []) + ([('Meio-corte em V 90 graus (lado de dentro, papelao rigido)', 'vcut')] if _tem_v2 else []) + \
              ([('Cola (lado impresso)', 'glue'), ('Cola no verso da aba', 'glueb')] if _tem_cola else []) + [('Arte: area segura, sangria e seta "para cima"', 'art')]   # (30/11 0h17) legenda so com o que existe na faca
+    # (04/12 0h17) amostras da legenda em cor de REFERENCIA (nao tecnica): CAM/plotter que separa por cor nao
+    # confunde a legenda com corte/vinco. Producao: so as camadas Corte/Vinco/VincoReverso/Picote/MeioCorteV.
+    CUT_L = CMYKColor(0, 0.7, 0.7, 0.12); FOLD_L = CMYKColor(0.7, 0, 0, 0.12); VCUT_L = CMYKColor(0, 0.35, 0.7, 0.12)
     for name, kind in _itens:
-        if kind == 'perf': c.setStrokeColor(CUT); c.setLineWidth(LW * 2); c.setDash(1.6 * mm, 0.4 * mm); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
-        elif kind == 'cut': c.setStrokeColor(CUT); c.setLineWidth(LW * 2); c.line(*P(lx, y), *P(lx + 10, y))
-        elif kind == 'vcut': c.setStrokeColor(CMYKColor(0, 0.5, 1, 0)); c.setLineWidth(LW * 2); c.setDash([3 * mm, 0.8 * mm, 0.6 * mm, 0.8 * mm]); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
-        elif kind == 'foldrev': c.setStrokeColor(FOLD); c.setLineWidth(LW * 2); c.setDash([2 * mm, 1 * mm, 0.5 * mm, 1 * mm]); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
-        elif kind == 'fold': c.setStrokeColor(FOLD); c.setLineWidth(LW * 2); c.setDash(2 * mm, 1 * mm); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
+        if kind == 'perf': c.setStrokeColor(CUT_L); c.setLineWidth(LW * 2); c.setDash(1.6 * mm, 0.4 * mm); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
+        elif kind == 'cut': c.setStrokeColor(CUT_L); c.setLineWidth(LW * 2); c.line(*P(lx, y), *P(lx + 10, y))
+        elif kind == 'vcut': c.setStrokeColor(VCUT_L); c.setLineWidth(LW * 2); c.setDash([3 * mm, 0.8 * mm, 0.6 * mm, 0.8 * mm]); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
+        elif kind == 'foldrev': c.setStrokeColor(FOLD_L); c.setLineWidth(LW * 2); c.setDash([2 * mm, 1 * mm, 0.5 * mm, 1 * mm]); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
+        elif kind == 'fold': c.setStrokeColor(FOLD_L); c.setLineWidth(LW * 2); c.setDash(2 * mm, 1 * mm); c.line(*P(lx, y), *P(lx + 10, y)); c.setDash()
         elif kind == 'glue': c.setFillColor(GLUE); c.rect(*P(lx, y - 1.5), 10 * mm, 3 * mm, stroke=0, fill=1)
         elif kind == 'glueb': c.setStrokeColor(GLUEL); c.setLineWidth(0.15 * mm); c.setDash(0.5 * mm, 0.7 * mm); c.rect(*P(lx, y - 1.5), 10 * mm, 3 * mm, stroke=1, fill=0); c.setDash()
         else: c.setStrokeColor(ART); c.setLineWidth(0.15 * mm); c.setDash(0.6 * mm, 0.9 * mm); c.rect(*P(lx, y - 1.5), 10 * mm, 3 * mm, stroke=1, fill=0); c.setDash()
@@ -969,7 +987,7 @@ def export_pdf(st, path, tamanho):
                 txt(line, lx, y, 5.6, col=K, center=False); y -= 3.5; line = '   ' + w_
             else: line = (line + ' ' + w_).strip() if line.strip() else (line + w_)
         txt(line, lx, y, 5.6, col=K, center=False); y -= 3.9
-    txt('Vista externa (lado impresso). Cotas, nomes e legenda nao sao impressos na producao.', bx0, by0 - 12, 5.5, col=TXT, center=False)
+    txt('Vista externa (lado impresso). Cotas, nomes e legenda nao sao impressos na producao. Amostras da legenda em cor de referencia; faca = so camadas Corte e Vinco.', bx0, by0 - 12, 5.5, col=TXT, center=False)
     endlayer()
     c.save()
     _add_layers(path, ['Arte', 'Cola', 'Vinco'] + (['VincoReverso'] if _tem_rev else []) + (['MeioCorteV'] if any(getattr(pc, 'meio_corte_v', False) for pc in st.pieces) else []) + ['Corte'] + (['Picote'] if _tem_picote else []) + ['Textos'])

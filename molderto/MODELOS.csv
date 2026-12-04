@@ -2534,3 +2534,78 @@ MD-2532;E0095;"tampa=auto; formato=largo";Caixa caixão larga para lembrancinha;
 MD-2533;E0095;"tampa=auto; formato=largo";Caixa caixão larga para chocolates sortidos;Wide coffin box for assorted chocolates;Formatos especiais;130;220;40;Cartão duplex 350 g para alimentos
 MD-2534;E0095;"tampa=auto; formato=largo";Caixa caixão larga para bolo no pote;Wide coffin box for cake jar;Formatos especiais;120;200;90;Cartão triplex 350 g
 MD-2535;E0095;"tampa=total; formato=largo";Caixa caixão larga tampa total para presente;Wide full-lid coffin gift box;Formatos especiais;140;240;70;Cartão triplex 350 g
+MD-2536;E0019;"aba=reta; visor=endereco";Envelope DL com janela de endereço (carta);DL window envelope (letter);Envelopes;216;1;106;Papel offset 120 g
+MD-2537;E0019;"aba=reta; visor=endereco";Envelope C5 com janela (documentos A5);C5 window envelope (A5 documents);Envelopes;225;1;158;Papel offset 120 g
+MD-2538;E0019;"aba=reta; visor=endereco";Envelope C6 com janela de endereço;C6 address window envelope;Envelopes;158;1;110;Papel offset 120 g
+MD-2539;E0019;"aba=reta; visor=endereco";Envelope com janela para boleto / fatura;Window envelope for invoice / bill;Envelopes;210;1;100;Papel offset 90 a 120 g
+MD-2540;E0019;"aba=bico; visor=endereco";Envelope DL com janela e aba bico;DL window envelope with pointed flap;Envelopes;216;1;106;Papel offset 120 g
+MD-2541;E0019;"aba=bico; visor=endereco";Envelope C5 com janela e aba bico;C5 window envelope with pointed flap;Envelopes;225;1;158;Papel offset 120 g
+MD-2542;E0019;"aba=reta; visor=endereco";Envelope 10x15 com janela de nome;4x6 envelope with name window;Envelopes;150;1;100;Papel colorplus 180 g
+MD-2543;E0019;"aba=reta; visor=endereco";Envelope com janela para carta do Papai Noel;Window envelope for Santa letter;Envelopes;200;1;140;Papel colorplus 180 g
+MD-2544;E0019;"aba=reta; visor=retangular";Envelope com janela para convite de casamento 10x15;Window envelope for 4x6 wedding invitation;Envelopes;150;1;100;Papel colorplus 180 g
+MD-2545;E0019;"aba=reta; visor=retangular";Envelope com janela para convite A5;Window envelope for A5 invitation;Envelopes;210;1;148;Papel colorplus 180 g
+MD-2546;E0019;"aba=reta; visor=retangular";Envelope com janela para foto 10x15;Window envelope for 4x6 photo;Envelopes;152;1;102;Papel colorplus 180 g
+MD-2547;E0019;"aba=reta; visor=retangular";Envelope com janela para foto 13x18;Window envelope for 5x7 photo;Envelopes;178;1;127;Papel colorplus 180 g
+MD-2548;E0019;"aba=reta; visor=retangular";Envelope quadrado com janela para cartão de Natal;Square window envelope for Christmas card;Envelopes;150;2;150;Papel colorplus 180 g
+MD-2549;E0019;"aba=reta; visor=retangular";Envelope vale-presente com janela;Gift card window envelope;Envelopes;160;1;80;Papel colorplus 180 g
+MD-2550;E0019;"aba=reta; visor=retangular";Envelope com janela para certificado A4;A4 certificate window envelope;Envelopes;297;1;210;Papel offset 180 g
+MD-2551;E0019;"aba=reta; visor=retangular";Envelope com janela para convite de aniversário infantil;Window envelope for kids party invitation;Envelopes;180;1;120;Papel colorplus 180 g
+MD-2552;E0019;"aba=reta; visor=retangular";Envelope com janela para sachê de sementes;Window envelope for seed packet;Envelopes;120;3;160;Papel kraft 150 g
+MD-2553;E0019;"aba=bico; visor=retangular";Envelope com janela e aba bico para cardápio;Pointed flap window envelope for menu;Envelopes;210;1;100;Papel colorplus 180 g
+MD-2554;E0019;"aba=reta; visor=redondo";Envelope quadrado com janela redonda para convite de casamento;Square round-window envelope for wedding invitation;Envelopes;150;1;150;Papel colorplus 180 g
+MD-2555;E0019;"aba=reta; visor=redondo";Envelope para CD com janela redonda;CD envelope with round window;Envelopes;120;2;120;Papel offset 180 g
+MD-2556;E0019;"aba=reta; visor=redondo";Envelope com janela redonda para foto instantânea;Round window envelope for instant photo;Envelopes;90;1;110;Papel colorplus 180 g
+MD-2557;E0019;"aba=reta; visor=redondo";Envelope com janela redonda para chá revelação;Round window envelope for gender reveal;Envelopes;150;1;100;Papel colorplus 180 g
+MD-2558;E0019;"aba=reta; visor=redondo";Envelope com janela redonda para convite de batizado;Round window envelope for christening invitation;Envelopes;180;1;120;Papel colorplus 180 g
+MD-2559;E0019;"aba=reta; visor=redondo";Envelope com janela redonda para cartela de adesivos;Round window envelope for sticker sheet;Envelopes;130;1;130;Papel colorplus 180 g
+MD-2560;E0019;"aba=bico; visor=redondo";Envelope com janela redonda e aba bico para convite;Pointed flap round-window invitation envelope;Envelopes;180;1;120;Papel colorplus 180 g
+MD-2561;E0096;"formato=classico; dedo=sim";Caixa caixão com tampa articulada para 4 bombons;Hinged coffin box for 4 chocolates;Formatos especiais;70;140;35;Cartão triplex 300 g
+MD-2562;E0096;"formato=classico; dedo=sim";Caixa caixão de Halloween para doces P;Halloween hinged coffin treat box S;Formatos especiais;60;120;30;Cartão triplex 300 g
+MD-2563;E0096;"formato=classico; dedo=sim";Caixa caixão de Halloween para doces M;Halloween hinged coffin treat box M;Formatos especiais;90;180;40;Cartão triplex 300 g
+MD-2564;E0096;"formato=classico; dedo=sim";Caixa caixão de Halloween para doces G;Halloween hinged coffin treat box L;Formatos especiais;120;240;50;Cartão triplex 300 g
+MD-2565;E0096;"formato=classico; dedo=sim";Caixa caixão para lembrancinha de festa Wandinha;Hinged coffin party favor box;Formatos especiais;80;160;35;Cartão triplex 300 g
+MD-2566;E0096;"formato=classico; dedo=sim";Caixa caixão para 6 brigadeiros;Hinged coffin box for 6 truffles;Formatos especiais;80;170;35;Cartão triplex 300 g
+MD-2567;E0096;"formato=classico; dedo=sim";Caixa caixão para 9 brigadeiros;Hinged coffin box for 9 truffles;Formatos especiais;100;200;35;Cartão triplex 300 g
+MD-2568;E0096;"formato=classico; dedo=sim";Caixa caixão para barra de chocolate;Hinged coffin box for chocolate bar;Formatos especiais;90;200;25;Cartão triplex 300 g
+MD-2569;E0096;"formato=classico; dedo=sim";Caixa caixão para vela aromática;Hinged coffin box for scented candle;Formatos especiais;100;200;70;Cartão triplex 300 g
+MD-2570;E0096;"formato=classico; dedo=sim";Caixa caixão para sabonete artesanal;Hinged coffin box for handmade soap;Formatos especiais;70;140;40;Cartão triplex 300 g
+MD-2571;E0096;"formato=classico; dedo=sim";Caixa caixão para cookies;Hinged coffin cookie box;Formatos especiais;120;250;40;Cartão triplex 300 g
+MD-2572;E0096;"formato=classico; dedo=sim";Caixa caixão para bijuteria gótica;Hinged coffin box for gothic jewelry;Formatos especiais;60;110;25;Cartão triplex 300 g
+MD-2573;E0096;"formato=classico; dedo=sim";Caixa caixão para Dia dos Mortos;Day of the Dead hinged coffin box;Formatos especiais;100;200;45;Cartão triplex 300 g
+MD-2574;E0096;"formato=classico; dedo=sim";Caixa caixão para kit de maquiagem de Halloween;Hinged coffin box for Halloween makeup kit;Formatos especiais;150;300;60;Cartão triplex 300 g
+MD-2575;E0096;"formato=classico; dedo=nao";Caixa caixão com tampa articulada sem recorte de dedo;Hinged coffin box without finger notch;Formatos especiais;100;200;45;Cartão triplex 300 g
+MD-2576;E0096;"formato=classico; dedo=nao";Caixa caixão para convite de festa de Halloween;Hinged coffin box for Halloween invitation;Formatos especiais;80;160;25;Cartão triplex 300 g
+MD-2577;E0096;"formato=largo; dedo=sim";Caixa caixão larga com tampa articulada para doces;Wide hinged coffin treat box;Formatos especiais;100;180;40;Cartão triplex 300 g
+MD-2578;E0096;"formato=largo; dedo=sim";Caixa caixão larga para 12 bombons;Wide hinged coffin box for 12 chocolates;Formatos especiais;120;220;35;Cartão triplex 300 g
+MD-2579;E0096;"formato=largo; dedo=sim";Caixa caixão larga para cupcake;Wide hinged coffin box for cupcake;Formatos especiais;110;170;80;Cartão triplex 300 g
+MD-2580;E0096;"formato=largo; dedo=sim";Caixa caixão larga para pão de mel;Wide hinged coffin box for honey cake;Formatos especiais;100;170;40;Cartão triplex 300 g
+MD-2581;E0096;"formato=largo; dedo=sim";Caixa caixão larga para presente gótico;Wide hinged coffin gift box;Formatos especiais;140;260;60;Cartão triplex 300 g
+MD-2582;E0096;"formato=largo; dedo=sim";Caixa caixão larga para caneca;Wide hinged coffin box for mug;Formatos especiais;120;200;100;Cartão triplex 300 g
+MD-2583;E0096;"formato=largo; dedo=sim";Caixa caixão larga para pelúcia pequena;Wide hinged coffin box for small plush;Formatos especiais;150;280;80;Cartão triplex 300 g
+MD-2584;E0096;"formato=largo; dedo=nao";Caixa caixão larga sem recorte de dedo;Wide hinged coffin box without finger notch;Formatos especiais;120;220;50;Cartão triplex 300 g
+MD-2585;E0096;"formato=largo; dedo=sim";Caixa caixão larga para mini panetone de Halloween;Wide hinged coffin box for mini panettone;Formatos especiais;110;190;70;Cartão triplex 300 g
+MD-2586;E0006;"visor=retangular";Caixa gaveta com visor para sabonete artesanal;Windowed drawer box for handmade soap;Gaveta;100;70;30;Cartão duplex 300 a 350 g
+MD-2587;E0006;"visor=redondo";Caixa gaveta com visor redondo para sabonete;Drawer box with round window for soap;Gaveta;100;70;30;Cartão duplex 300 a 350 g
+MD-2588;E0006;"visor=retangular";Caixa gaveta com janela para 6 brigadeiros;Windowed drawer box for 6 brigadeiros;Gaveta;120;80;35;Cartão duplex 350 g para alimentos
+MD-2589;E0006;"visor=retangular";Caixa gaveta com janela para 12 brigadeiros;Windowed drawer box for 12 brigadeiros;Gaveta;160;120;35;Cartão duplex 350 g para alimentos
+MD-2590;E0006;"visor=redondo";Caixa gaveta com visor redondo para 9 brigadeiros;Drawer box with round window for 9 brigadeiros;Gaveta;105;105;35;Cartão duplex 350 g para alimentos
+MD-2591;E0006;"visor=retangular";Caixa gaveta com janela para bem-casados;Windowed drawer box for bem-casado sweets;Gaveta;130;65;35;Cartão duplex 350 g para alimentos
+MD-2592;E0006;"visor=retangular";Caixa gaveta com visor para lembrancinha;Windowed drawer favor box;Gaveta;100;60;30;Cartão duplex 300 a 350 g
+MD-2593;E0006;"visor=redondo";Caixa gaveta com visor redondo para lembrancinha de maternidade;Round window drawer box for baby shower favor;Gaveta;100;60;30;Cartão duplex 300 a 350 g
+MD-2594;E0006;"visor=retangular";Caixa gaveta com janela para macarons (6);Windowed drawer box for 6 macarons;Gaveta;160;60;50;Cartão duplex 350 g para alimentos
+MD-2595;E0006;"visor=retangular";Caixa gaveta com janela para trufas (8);Windowed drawer box for 8 truffles;Gaveta;140;70;35;Cartão duplex 350 g para alimentos
+MD-2596;E0006;"visor=retangular";Caixa gaveta com visor para biscoitos decorados;Windowed drawer box for decorated cookies;Gaveta;150;100;30;Cartão duplex 350 g para alimentos
+MD-2597;E0006;"visor=redondo";Caixa gaveta com visor redondo para cookie;Drawer box with round window for a cookie;Gaveta;110;110;25;Cartão duplex 350 g para alimentos
+MD-2598;E0006;"visor=retangular";Caixa gaveta com janela para meias;Windowed drawer box for socks;Gaveta;200;100;40;Cartão duplex 300 a 350 g
+MD-2599;E0006;"visor=retangular";Caixa gaveta com janela para gravata;Windowed drawer box for tie;Gaveta;200;120;50;Cartão duplex 300 a 350 g
+MD-2600;E0006;"visor=retangular";Caixa gaveta com visor para bijuteria;Windowed drawer box for jewelry;Gaveta;100;60;25;Cartão duplex 300 a 350 g
+MD-2601;E0006;"visor=redondo";Caixa gaveta com visor redondo para relógio;Drawer box with round window for watch;Gaveta;110;90;60;Cartão duplex 300 a 350 g
+MD-2602;E0006;"visor=retangular";Caixa gaveta com janela para velas aromáticas;Windowed drawer box for scented candles;Gaveta;120;80;60;Cartão duplex 300 a 350 g
+MD-2603;E0006;"visor=retangular";Caixa gaveta com janela para chá em sachê;Windowed drawer box for tea sachets;Gaveta;130;80;45;Cartão duplex 300 a 350 g
+MD-2604;E0006;"visor=retangular";Caixa gaveta com visor para cosméticos;Windowed drawer box for cosmetics;Gaveta;150;90;40;Cartão duplex 300 a 350 g
+MD-2605;E0006;"visor=redondo";Caixa gaveta com visor redondo para hidratante labial;Drawer box with round window for lip balm;Gaveta;90;60;25;Cartão duplex 300 a 350 g
+MD-2606;E0006;"visor=retangular";Caixa gaveta com janela para pão de mel;Windowed drawer box for honey cake;Gaveta;140;75;35;Cartão duplex 350 g para alimentos
+MD-2607;E0006;"visor=retangular";Caixa gaveta com janela para chocolates de Natal;Windowed drawer box for Christmas chocolates;Gaveta;160;100;35;Cartão duplex 350 g para alimentos
+MD-2608;E0006;"visor=redondo";Caixa gaveta com visor redondo para bola de Natal;Drawer box with round window for Christmas ornament;Gaveta;100;100;90;Cartão duplex 300 a 350 g
+MD-2609;E0006;"visor=retangular; recorte=nao";Caixa gaveta com janela sem recorte de dedo para sabonete;Windowed drawer box without thumb notch for soap;Gaveta;100;70;30;Cartão duplex 300 a 350 g
+MD-2610;E0006;"visor=retangular; recorte=nao";Caixa gaveta com janela sem recorte de dedo para brigadeiros;Windowed drawer box without thumb notch for brigadeiros;Gaveta;120;80;35;Cartão duplex 350 g para alimentos
