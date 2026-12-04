@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04 12:36",
+ "atualizado": "2026-12-04 18:38",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
@@ -1442,9 +1442,14 @@
    "mtimeMs": 1796090447081
   },
   "molderto/site/TRABALHO_DEZEMBRO.md": {
-   "mtimeMs": 1796390610285,
    "origem": "Molderto/site/TRABALHO_DEZEMBRO.md",
-   "tamanho": 141033
+   "tamanho": 145584,
+   "mtimeMs": 1796412252509
+  },
+  "molderto/site/TRABALHO_DEZEMBRO_2.md": {
+   "origem": "Molderto/site/TRABALHO_DEZEMBRO_2.md",
+   "tamanho": 27817,
+   "mtimeMs": 1796419393246
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
