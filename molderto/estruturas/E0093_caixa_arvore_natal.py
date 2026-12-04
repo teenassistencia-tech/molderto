@@ -287,8 +287,7 @@ def _visor(st, tp, VI, VTo, info, visor, C, L, t):
         pts = [(R(x), R(y)) for x, y in W.exterior.coords[:-1]]
         jan = (R(W.bounds[2] - W.bounds[0]), R(W.bounds[3] - W.bounds[1]))
     else:
-        c = shapely.maximum_inscribed_circle(zona, 0.05)
-        cx, cy = c.coords[0]; r = min(math.dist(c.coords[0], c.coords[1]), 0.30 * C)
+        from molderto import circulo_inscrito; cx, cy, r = circulo_inscrito(zona, 0.05); r = min(r, 0.30 * C)   # (04/12) funciona no shapely 2.0.6 do Pyodide
         n_ = 96
         pts = [(R(cx + r * math.cos(2 * math.pi * k / n_)), R(cy + r * math.sin(2 * math.pi * k / n_))) for k in range(n_)]
         W = Polygon(pts)

@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-03 18:36",
+ "atualizado": "2026-12-04 00:40",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 28070,
-   "mtimeMs": 1796286791343
+   "tamanho": 28587,
+   "mtimeMs": 1796351858038
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 111682,
-   "mtimeMs": 1796289547762
+   "tamanho": 113423,
+   "mtimeMs": 1796351859157
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -23,8 +23,8 @@
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 402135,
-   "mtimeMs": 1796286792512
+   "tamanho": 406347,
+   "mtimeMs": 1796351858607
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -488,23 +488,28 @@
   },
   "molderto/estruturas/E0092_caixa_estrela.py": {
    "origem": "Molderto/estruturas/E0092_caixa_estrela.py",
-   "tamanho": 31548,
-   "mtimeMs": 1796275788385
+   "tamanho": 31565,
+   "mtimeMs": 1796351860506
   },
   "molderto/estruturas/E0093_caixa_arvore_natal.py": {
    "origem": "Molderto/estruturas/E0093_caixa_arvore_natal.py",
-   "tamanho": 23425,
-   "mtimeMs": 1796272725974
+   "tamanho": 23442,
+   "mtimeMs": 1796351860942
   },
   "molderto/estruturas/E0094_caixa_casinha.py": {
    "origem": "Molderto/estruturas/E0094_caixa_casinha.py",
    "tamanho": 44801,
    "mtimeMs": 1796283293967
   },
+  "molderto/estruturas/E0095_caixa_caixao.py": {
+   "origem": "Molderto/estruturas/E0095_caixa_caixao.py",
+   "tamanho": 13243,
+   "mtimeMs": 1796351861241
+  },
   "molderto/estruturas/molderto.py": {
    "origem": "Molderto/estruturas/molderto.py",
-   "tamanho": 69229,
-   "mtimeMs": 1796265691754
+   "tamanho": 69907,
+   "mtimeMs": 1796351860027
   },
   "molderto/estruturas/molderto_inclinada.py": {
    "origem": "Molderto/estruturas/molderto_inclinada.py",
@@ -1186,6 +1191,11 @@
    "tamanho": 1995,
    "mtimeMs": 1796279545579
   },
+  "molderto/revisoes/E0095_caixa_caixao_revisao.md": {
+   "origem": "Molderto/revisoes/E0095_caixa_caixao_revisao.md",
+   "tamanho": 3103,
+   "mtimeMs": 1796351861543
+  },
   "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
    "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
    "tamanho": 2750,
@@ -1398,8 +1408,8 @@
   },
   "molderto/site/TRABALHO_DEZEMBRO.md": {
    "origem": "Molderto/site/TRABALHO_DEZEMBRO.md",
-   "tamanho": 117011,
-   "mtimeMs": 1796333041053
+   "tamanho": 120572,
+   "mtimeMs": 1796351859676
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",

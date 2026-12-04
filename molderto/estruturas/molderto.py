@@ -517,6 +517,20 @@ def _secao6_arte(pc, polys, U, r, fails):
 # =====================================================================
 #                              SAIDAS
 # =====================================================================
+def circulo_inscrito(g, tol=0.05):
+    """(04/12, aviso do site) maior circulo inscrito -> (cx, cy, r). Usa shapely.maximum_inscribed_circle (shapely >= 2.1);
+    no shapely 2.0.6 do Pyodide (nao tem a funcao) cai no polo de inacessibilidade (polylabel) + distancia ao contorno.
+    NUNCA usar maximum_inscribed_circle(...).coords[1] direto nos geradores."""
+    import shapely
+    if hasattr(shapely, 'maximum_inscribed_circle'):
+        c = shapely.maximum_inscribed_circle(g, tol)
+        (x0, y0), (x1, y1) = c.coords[0], c.coords[1]
+        return x0, y0, math.hypot(x1 - x0, y1 - y0)
+    from shapely.ops import polylabel
+    p = polylabel(g, tol)
+    return p.x, p.y, g.boundary.distance(p)
+
+
 def _area_logo_auto(safe, up):
     """(28/11, banca arte) maior retangulo deitado (largura/altura 1 a 3, alinhado ao 'para cima') dentro da area segura,
     CENTRADO (centroide da area segura; se cair fora, polo de inacessibilidade)."""
@@ -527,7 +541,7 @@ def _area_logo_auto(safe, up):
     cands = []
     ce = S.centroid
     if S.buffer(-1.0).contains(ce): cands.append((ce.x, ce.y, 1.02))   # centroide tem preferencia (2%)
-    c = shapely.maximum_inscribed_circle(S, 0.05).coords[0]
+    c = circulo_inscrito(S, 0.05)[:2]
     cands.append((c[0], c[1], 1.0))
     best = None
     span = max(S.bounds[2] - S.bounds[0], S.bounds[3] - S.bounds[1])

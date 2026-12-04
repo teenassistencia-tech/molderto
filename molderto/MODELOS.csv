@@ -1,4 +1,4 @@
-﻿codigo_modelo;estrutura;variacao;nome_pt;nome_en;categoria;C;L;A;material_sugerido
+codigo_modelo;estrutura;variacao;nome_pt;nome_en;categoria;C;L;A;material_sugerido
 MD-0001;E0002;padrão;Caixa para batom;Lipstick box;Tampa encaixada;25;25;85;Cartão duplex 300 g
 MD-0002;E0002;padrão;Caixa para esmalte;Nail polish box;Tampa encaixada;35;35;85;Cartão duplex 300 g
 MD-0003;E0002;padrão;Caixa para perfume 30 ml;Perfume box 30 ml;Tampa encaixada;40;30;110;Cartão duplex 300 g
@@ -2509,3 +2509,28 @@ MD-2507;E0071;"tampa=auto; visor=redondo";Caixa coração com visor redondo para
 MD-2508;E0071;"tampa=auto; visor=redondo";Caixa coração com visor redondo para pão de mel;Heart box with round window for honey cakes;Formatos especiais;160;147;45;Cartão duplex 350 g para alimentos + acetato PET 0,2
 MD-2509;E0071;"tampa=total; visor=redondo";Caixa coração com visor redondo tampa total para perfume;Full-lid heart box with round window for perfume;Formatos especiais;130;120;70;Cartão triplex 350 g + acetato PET 0,2
 MD-2510;E0071;"tampa=total; visor=redondo";Caixa coração com visor redondo tampa total para cesta;Full-lid heart box with round window for gift basket;Formatos especiais;250;230;110;Cartão triplex 350 g + acetato PET 0,2
+MD-2511;E0095;"tampa=auto; formato=classico";Caixa caixão para lembrancinha de Halloween;Halloween coffin favor box;Formatos especiais;60;120;30;Cartão duplex 300 g
+MD-2512;E0095;"tampa=auto; formato=classico";Caixa caixão mini para 2 bombons;Mini coffin box for 2 chocolates;Formatos especiais;60;130;30;Cartão duplex 350 g para alimentos
+MD-2513;E0095;"tampa=auto; formato=classico";Caixa caixão para 4 brigadeiros;Coffin box for 4 truffles;Formatos especiais;75;160;35;Cartão duplex 350 g para alimentos
+MD-2514;E0095;"tampa=auto; formato=classico";Caixa caixão para 6 brigadeiros;Coffin box for 6 truffles;Formatos especiais;80;200;35;Cartão duplex 350 g para alimentos
+MD-2515;E0095;"tampa=auto; formato=classico";Caixa caixão para doces de Halloween;Halloween candy coffin box;Formatos especiais;100;200;45;Cartão duplex 350 g para alimentos
+MD-2516;E0095;"tampa=auto; formato=classico";Caixa caixão para barra de chocolate;Coffin box for chocolate bar;Formatos especiais;90;190;25;Cartão duplex 350 g para alimentos
+MD-2517;E0095;"tampa=auto; formato=classico";Caixa caixão para pirulitos;Coffin box for lollipops;Formatos especiais;80;180;30;Cartão duplex 350 g para alimentos
+MD-2518;E0095;"tampa=auto; formato=classico";Caixa caixão para vela aromática;Coffin box for scented candle;Formatos especiais;100;190;60;Cartão triplex 350 g
+MD-2519;E0095;"tampa=auto; formato=classico";Caixa caixão para sabonete artesanal;Coffin box for handmade soap;Formatos especiais;75;150;40;Cartão duplex 300 g
+MD-2520;E0095;"tampa=auto; formato=classico";Caixa caixão para bijuteria;Coffin box for jewelry;Formatos especiais;65;130;30;Cartão duplex 300 g
+MD-2521;E0095;"tampa=auto; formato=classico";Caixa caixão para maquiagem gótica;Coffin box for gothic makeup;Formatos especiais;90;180;40;Cartão triplex 350 g
+MD-2522;E0095;"tampa=auto; formato=classico";Caixa caixão para festa gótica;Gothic party coffin box;Formatos especiais;85;170;40;Cartão duplex 300 g
+MD-2523;E0095;"tampa=auto; formato=classico";Caixa caixão para cookies;Coffin box for cookies;Formatos especiais;110;220;40;Cartão duplex 350 g para alimentos
+MD-2524;E0095;"tampa=auto; formato=classico";Caixa caixão para kit de Halloween;Halloween kit coffin box;Formatos especiais;140;280;60;Cartão triplex 350 g
+MD-2525;E0095;"tampa=auto; formato=classico";Caixa caixão grande para presente;Large coffin gift box;Formatos especiais;150;300;70;Cartão triplex 350 g
+MD-2526;E0095;"tampa=total; formato=classico";Caixa caixão tampa total para presente gótico;Full-lid gothic coffin gift box;Formatos especiais;100;200;50;Cartão triplex 350 g
+MD-2527;E0095;"tampa=total; formato=classico";Caixa caixão tampa total para kit de vinho e taças;Full-lid coffin box for wine kit;Formatos especiais;140;330;90;Cartão triplex 350 g
+MD-2528;E0095;"tampa=total; formato=classico";Caixa caixão tampa total para Dia dos Mortos;Day of the Dead full-lid coffin box;Formatos especiais;110;230;55;Cartão triplex 350 g
+MD-2529;E0095;"tampa=30; formato=classico";Caixa caixão rasa para trufas (tampa 30 mm);Shallow coffin box for truffles (30 mm lid);Formatos especiais;120;240;40;Cartão duplex 350 g para alimentos
+MD-2530;E0095;"tampa=auto; formato=largo";Caixa caixão larga para 6 doces;Wide coffin box for 6 sweets;Formatos especiais;100;170;35;Cartão duplex 350 g para alimentos
+MD-2531;E0095;"tampa=auto; formato=largo";Caixa caixão larga para cupcake;Wide coffin box for cupcake;Formatos especiais;90;150;80;Cartão duplex 350 g para alimentos
+MD-2532;E0095;"tampa=auto; formato=largo";Caixa caixão larga para lembrancinha;Wide coffin favor box;Formatos especiais;70;120;35;Cartão duplex 300 g
+MD-2533;E0095;"tampa=auto; formato=largo";Caixa caixão larga para chocolates sortidos;Wide coffin box for assorted chocolates;Formatos especiais;130;220;40;Cartão duplex 350 g para alimentos
+MD-2534;E0095;"tampa=auto; formato=largo";Caixa caixão larga para bolo no pote;Wide coffin box for cake jar;Formatos especiais;120;200;90;Cartão triplex 350 g
+MD-2535;E0095;"tampa=total; formato=largo";Caixa caixão larga tampa total para presente;Wide full-lid coffin gift box;Formatos especiais;140;240;70;Cartão triplex 350 g
