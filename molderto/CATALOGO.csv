@@ -1,4 +1,4 @@
-codigo;nome_pt;nome_en;categoria;norma;parametros;variacoes;status;data
+﻿codigo;nome_pt;nome_en;categoria;norma;parametros;variacoes;status;data
 E0001;Sacola de papel (fundo quadrado, fole, reforço no topo);Paper bag (square bottom, gusseted);Sacolas;sacola de fundo quadrado com reforço;"C;L;A;t";alca=furos|vazada|sem;aprovado;"25/11/2026 aprovada pelo Paulo; v2 (biblioteca, JSON/3D/arte) aprovada pela banca 26/11/2026"
 E0002;Caixa de tampa encaixada reta;Straight tuck end box;Tampa encaixada;ECMA A20.20.03.01;"C;L;A;t";"visor=nao|retangular|redondo; trava=sim|nao";aprovado;25/11/2026
 E0003;Caixa de tampa encaixada reversa;Reverse tuck end box;Tampa encaixada;ECMA A20.20.01.01;"C;L;A;t";"visor=nao|retangular|redondo; trava=sim|nao";aprovado;25/11/2026
