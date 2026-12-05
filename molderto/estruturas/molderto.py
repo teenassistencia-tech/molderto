@@ -831,6 +831,7 @@ def export_pdf(st, path, tamanho):
             ux, uy = f['para_cima']; b = pg.bounds; ln = min(b[2] - b[0], b[3] - b[1]) * 0.18
             ln = max(4, min(ln, 12))
             sx, sy = cx - ux * (ln + 9), cy - uy * (ln + 9)   # desloca a seta para nao brigar com o nome
+            sx, sy, ln = _seta_fora_furo(f, sx, sy, ux, uy, ln)
             c.setDash(); c.line(*P(sx, sy), *P(sx + ux * ln, sy + uy * ln))
             for sgn in (1, -1):
                 a = math.atan2(uy, ux) + sgn * 2.6
@@ -1030,6 +1031,7 @@ def export_svg(st, path, tamanho):
             o.append('<path id="sangria_%s_%s" stroke-dasharray="none" stroke-width="0.1" d="%s"/>' % (pc.id, f['painel'], d(f['poligono_sangria'], True)))
             pg = Polygon(f['area_segura']); cx, cy = pg.centroid.x, pg.centroid.y; ux, uy = f['para_cima']; b = pg.bounds
             ln = max(4, min(min(b[2] - b[0], b[3] - b[1]) * 0.18, 12)); sx, sy = cx - ux * (ln + 9), cy - uy * (ln + 9)
+            sx, sy, ln = _seta_fora_furo(f, sx, sy, ux, uy, ln)
             ar = [(sx, sy), (sx + ux * ln, sy + uy * ln)]
             for sgn in (1, -1):
                 a_ = math.atan2(uy, ux) + sgn * 2.6
@@ -1092,6 +1094,23 @@ def export_svg(st, path, tamanho):
     o.append('</g></svg>')
     open(path, 'w', encoding='utf-8').write('\n'.join(o))
 
+
+
+def _seta_fora_furo(f, sx, sy, ux, uy, ln):
+    """(05/12 00h17, banca corte/arte E0008/E0010 visor) seta "para cima" que cairia dentro de um furo (visor) vai para a
+    ponta da faixa da logo (area_logo); sem furo no caminho, nada muda."""
+    furos = [Polygon(h_).buffer(2.0) for h_ in f.get('area_segura_furos') or []]
+    if not furos or not f.get('area_logo'): return sx, sy, ln
+    seg = LineString([(sx, sy), (sx + ux * ln, sy + uy * ln)])
+    if not any(h_.intersects(seg) for h_ in furos): return sx, sy, ln
+    al = Polygon(f['area_logo']); px, py = -uy, ux
+    ce = al.centroid
+    # meia largura da faixa na direcao perpendicular ao para_cima, meia altura na direcao do para_cima
+    xs = [(x - ce.x) * px + (y - ce.y) * py for x, y in al.exterior.coords]
+    hs = [(x - ce.x) * ux + (y - ce.y) * uy for x, y in al.exterior.coords]
+    ln2 = max(4.0, min(ln, (max(hs) - min(hs)) - 4.0))
+    off = max(xs) - 6.0
+    return ce.x + px * off - ux * ln2 / 2, ce.y + py * off - uy * ln2 / 2, ln2
 
 def export_all(st, outdir, tamanho, dpi=150):
     os.makedirs(outdir, exist_ok=True)

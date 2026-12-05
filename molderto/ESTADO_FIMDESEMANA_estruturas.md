@@ -914,3 +914,20 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 
 ## Rodada 04/12 06h17 – RESUMO da noite enviado ao Paulo
 - Noite 03–04/12: 2 estruturas novas aprovadas (E0095 caixão tampa e fundo, E0096 caixão com tampa articulada) + 4 variações com janela (E0019 envelope, E0006 gaveta, E0027 gaveta de laterais duplas, E0095 caixão janela/cruz); nenhuma em rascunho. Total 96 estruturas / 2.660 modelos. Sem estrutura nova nesta rodada (só resumo). Próximo código livre: E0097. Próximo modelo: MD-2661.
+
+## Rodada 04/12 23h17 (noite 04–05/12) – 1 VARIAÇÃO APROVADA (E0008 + visor / caixa correio com janela na tampa)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe (TRABALHO_DEZEMBRO_2.md; nada pedido).
+- Escolha: window mailer (variação muito pedida em e-commerce/assinatura; lacuna – E0008 não tinha visor).
+- E0008 + VISOR no topo da Tampa (visor=nao|retangular|redondo; combina com fecho=lingueta|fita) – banca 4/4 em 2 voltas (r1: vinco e corte reprovaram ponte da dobradiça 16,5 transversal à onda em tampa > 200, laterais 19,25 e janela 51–58% da tampa → dobradiça 20+t, laterais ≥ 25, janela ≤ 45%, filme ≥ 5+t da aba TA ±1; arte pediu sangria_entra; nome TAMPA fora da janela). revisoes\E0008_caixa_correio_visor_revisao.md. Modelos MD-2661…MD-2685 (25, testados em t 1,5/1,2). Total 96 estruturas / 2.685 modelos. Prévia: previas\previa_2026-12-04_2317_E0008_visor.png. Anotado no TRABALHO_DEZEMBRO_2.md. visor=nao IDÊNTICO (JSON+SVG). Biblioteca sem mudança. CATALOGO: E0008 variações + visor.
+- Lições: tampa de mailer tem faixas dobradas 180° por baixo (laterais wS, frente wL) → medir o filme da linha onde a aba DESCE (x = wS), não da borda; em tampa > 200 a ponte da dobradiça é transversal à onda → 20 + t; janela ≤ 45% da tampa em caixa de envio.
+- Pendências de BIBLIOTECA novas: seta "para cima" do painel cai dentro do visor (todas as facas com visor). Continuam as anteriores.
+- Fila (investigador): visor com tamanho/posição livres (mantendo travas), formatos oval/hexágono/coração, visor na frente/laterais, DXF.
+- PRÓXIMO (ordem): (1) mailer poligonal flip-top / insertos com trava; (2) berço de bombons na E0071; (3) caixa ímã DOBRÁVEL; (4) E0091 janela paramétrica; (5) berço/divisória E0086–E0089; (6) janela/cruz E0096; (7) visor na E0010 pizza / E0026 / E0018. Próximo código livre: E0097. Próximo modelo: MD-2686.
+
+## Rodada 05/12 00h17 (noite 04–05/12) – 1 VARIAÇÃO APROVADA (E0010 + visor / caixa de pizza e torta com janela)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe (TRABALHO_DEZEMBRO_2.md; nada pedido). Inventor: não rodado nesta noite (prioridade à fila).
+- E0010 + VISOR no topo da tampa (visor=nao|retangular|redondo) – banca 4/4 em 2 voltas (r1: vinco reprovou dobradiça 21,5/janela 45% em tampa 300–350 e cola sem resistência a calor; corte reprovou flecha 0,0104 e seta dentro do visor → dobradiça max(30; 8%) e janela ≤ 40% em tampa ≥ 300, flecha 0,009, seta fora do furo, dupla face acrílica ≥ 90 °C, respiro na montagem). revisoes\E0010_caixa_pizza_visor_revisao.md. Modelos MD-2686…MD-2710 (25, testados t 1,5/1,2). Total 96 estruturas / 2.710 modelos. Prévia: previas\previa_2026-12-05_0017_E0010_visor.png. Anotado no TRABALHO_DEZEMBRO_2.md. visor=nao IDÊNTICO.
+- BIBLIOTECA: molderto.py ganhou _seta_fora_furo (resolve a pendência "seta para cima dentro do visor"; regerar exemplos com visor das outras estruturas quando conveniente).
+- Lições: pizza empilha 5–10 caixas → tampa ≥ 300 com janela pede dobradiça ≥ 30 e janela ≤ 40%; filme em caixa de comida quente: cola resistente a calor (≥ 90 °C) e respiro aberto.
+- Fila (investigador): janela livre; formatos oval/hexágono/fatia; pizza hexagonal/triangular.
+- PRÓXIMO (ordem): (1) mailer poligonal flip-top / insertos com trava; (2) berço de bombons na E0071; (3) caixa ímã DOBRÁVEL; (4) E0091 janela paramétrica; (5) berço/divisória E0086–E0089; (6) janela/cruz E0096; (7) visor na E0026 / E0018; (8) pizza hexagonal/triangular. Próximo código livre: E0097. Próximo modelo: MD-2711.

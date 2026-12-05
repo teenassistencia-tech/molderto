@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-04 18:38",
+ "atualizado": "2026-12-05 00:40",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 29395,
-   "mtimeMs": 1796372747143
+   "tamanho": 29483,
+   "mtimeMs": 1796441135545
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 125286,
-   "mtimeMs": 1796375907380
+   "tamanho": 128916,
+   "mtimeMs": 1796441135860
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -23,8 +23,8 @@
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 428282,
-   "mtimeMs": 1796372747620
+   "tamanho": 439024,
+   "mtimeMs": 1796441136183
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -68,8 +68,8 @@
   },
   "molderto/estruturas/E0008_caixa_correio.py": {
    "origem": "Molderto/estruturas/E0008_caixa_correio.py",
-   "tamanho": 11613,
-   "mtimeMs": 1795977376091
+   "tamanho": 18616,
+   "mtimeMs": 1796437784884
   },
   "molderto/estruturas/E0009_bandeja_parede_dupla.py": {
    "origem": "Molderto/estruturas/E0009_bandeja_parede_dupla.py",
@@ -78,8 +78,8 @@
   },
   "molderto/estruturas/E0010_caixa_pizza.py": {
    "origem": "Molderto/estruturas/E0010_caixa_pizza.py",
-   "tamanho": 2958,
-   "mtimeMs": 1795661110598
+   "tamanho": 11538,
+   "mtimeMs": 1796441136636
   },
   "molderto/estruturas/E0011_caixa_papelao_0201.py": {
    "origem": "Molderto/estruturas/E0011_caixa_papelao_0201.py",
@@ -513,8 +513,8 @@
   },
   "molderto/estruturas/molderto.py": {
    "origem": "Molderto/estruturas/molderto.py",
-   "tamanho": 71025,
-   "mtimeMs": 1796355409428
+   "tamanho": 72157,
+   "mtimeMs": 1796441137100
   },
   "molderto/estruturas/molderto_inclinada.py": {
    "origem": "Molderto/estruturas/molderto_inclinada.py",
@@ -731,6 +731,11 @@
    "tamanho": 3258,
    "mtimeMs": 1795661132697
   },
+  "molderto/revisoes/E0008_caixa_correio_visor_revisao.md": {
+   "origem": "Molderto/revisoes/E0008_caixa_correio_visor_revisao.md",
+   "tamanho": 2878,
+   "mtimeMs": 1796437787202
+  },
   "molderto/revisoes/E0009_bandeja_parede_dupla_revisao.md": {
    "origem": "Molderto/revisoes/E0009_bandeja_parede_dupla_revisao.md",
    "tamanho": 1562,
@@ -740,6 +745,11 @@
    "origem": "Molderto/revisoes/E0010_caixa_pizza_revisao.md",
    "tamanho": 2246,
    "mtimeMs": 1795661133357
+  },
+  "molderto/revisoes/E0010_caixa_pizza_visor_revisao.md": {
+   "origem": "Molderto/revisoes/E0010_caixa_pizza_visor_revisao.md",
+   "tamanho": 3170,
+   "mtimeMs": 1796441156702
   },
   "molderto/revisoes/E0011_caixa_papelao_0201_revisao.md": {
    "origem": "Molderto/revisoes/E0011_caixa_papelao_0201_revisao.md",
@@ -1448,8 +1458,8 @@
   },
   "molderto/site/TRABALHO_DEZEMBRO_2.md": {
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_2.md",
-   "tamanho": 27817,
-   "mtimeMs": 1796419393246
+   "tamanho": 35342,
+   "mtimeMs": 1796441204909
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
