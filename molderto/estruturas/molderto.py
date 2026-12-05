@@ -722,7 +722,8 @@ def to_json(st, tests, tamanho):
         d['pecas'].append({
             'id': pc.id, 'nome_pt': pc.pt, 'nome_en': pc.en,
             'paineis': [{'id': p.id, 'nome_pt': p.pt, 'nome_en': p.en, 'papel': p.role, 'poligono': p.pts,
-                         'pai': p.parent, 'dobra': ({'eixo': p.axis, 'angulo': p.angle} if p.axis else None)}
+                         'pai': p.parent, 'dobra': ({'eixo': p.axis, 'angulo': p.angle} if p.axis else None),
+                         **({'furos': _furos_painel(pc, p.poly)} if _furos_painel(pc, p.poly) else {})}   # (05/12 03h17, banca arte E0097) furo/fenda/respiro/dedo de TODO painel (tambem camadas internas sem arte) para o 3D
                         for p in pc.panels.values()],
             'corte': _corte_json(pc, U),
             'pontes': [{'id': v['id'], 'segmento': v['pts'], 'nota': v.get('nota', '')} for v in pc.vincos_extra if v.get('ponte')],

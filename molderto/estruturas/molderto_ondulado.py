@@ -105,7 +105,7 @@ def caixa_parede_dupla(pc, C, L, A, t, rolar=('E', 'D', 'F'), tampa=True, dedo=F
         pts = fillet([(x1, yi0), (x1, yi1)] + far, {k + 2: v for k, v in rd.items()})
         pc.add(pid + 'I', nm[0] + ' interna', 'Inner ' + nm[1].lower(), 'reforco', pts, 'S' + lado, [(x1, yi0), (x1, yi1)], 90)
         for cc in cs:     # fenda atravessa o vinco Fundo/Lateral
-            a0 = R(xb - sg * 1.0); a1 = R(xb + sg * (wE + t / 2 + 1.0))
+            a0 = R(xb + sg * 1.0); a1 = R(xb - sg * (wE + t / 2 + 1.0))   # (05/12 03h17, banca E0097) fenda 1 mm na parede e wE + t/2 + 1 no FUNDO (antes estava espelhada: a lingueta em x = wE nao entrava)
             slots.append(rrect(min(a0, a1), cc - wt / 2 - 0.75, max(a0, a1), cc + wt / 2 + 0.75, 1.0))
         pe['x%di' % (0 if lado == 'E' else 1)] = (0, R(xb - sg * wE))
         pe['x%de' % (0 if lado == 'E' else 1)] = (0, R(xb - sg * t))
@@ -195,4 +195,23 @@ def caixa_parede_dupla(pc, C, L, A, t, rolar=('E', 'D', 'F'), tampa=True, dedo=F
                   ('fundo vinco a vinco na largura = L + camadas frente/verso x t + 2 folgas', By, L + (nF + 1) * t + 2 * folga, 0.01),
                   ('parede externa = A + t + 0,5', H, A + t + 0.5, 0.01),
                   ('parede interna = parede externa - t - 0,5 (medida do 2o vinco)', Hi, H - t - 0.5, 0.01)]
+    pc.checks.append(confere_linguetas(pc))
     return info
+
+
+def confere_linguetas(pc, ids=('PEI', 'PDI', 'PFI')):
+    """(05/12 03h17, banca E0097) Montagem virtual: cada ponta de lingueta que passa por baixo do fundo (z > 0,1) tem que cair
+    DENTRO de uma fenda (com 0,3 mm de margem). Devolve a check (descricao, medido, esperado, tol) para pc.checks."""
+    from shapely.geometry import Point as _Pt
+    pc.orient_axes()
+    f3 = pc.fold3d()
+    fendas = [Polygon(c['pts']) for c in pc.extra_cuts if 'fenda' in c.get('nome', '')]
+    fora = 0; tot = 0
+    for k in ids:
+        if k not in f3: continue
+        P = f3[k][1]
+        for x, y, z in P:
+            if z > 0.1:
+                tot += 1
+                if not any(g.buffer(-0.3).contains(_Pt(x, y)) for g in fendas): fora += 1
+    return ('linguetas das paredes internas entram nas fendas do fundo (montagem 3D; pontas fora = %d de %d)' % (fora, tot), fora, 0, 0)

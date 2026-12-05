@@ -948,3 +948,35 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 - Achado (pré-existente, fila): E0071 com t 0,6 acusa dentes D16/D17 'sai da base' (falso positivo igual ao que _revisa_dentes corrigiu na E0093); t 0,6 fora do material indicado.
 - Total segue 96 estruturas / 2.735 modelos.
 - PRÓXIMO (ordem): (1) mailer poligonal flip-top / insertos com trava; (2) berço de bombons na E0071; (3) caixa ímã DOBRÁVEL; (4) E0091 janela paramétrica; (5) berço/divisória E0086–E0089; (6) janela/cruz E0096; (7) visor na E0018; (8) pizza hexagonal; (9) _revisa_dentes na E0071/E0092. Próximo código livre: E0097. Próximo modelo: MD-2736.
+
+## Rodada 05/12 03h17 (noite 04–05/12) – 1 APROVADA (E0097 caixa de pizza oitavada) + CORREÇÃO DE BIBLIOTECA (fendas das laterais roladas)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe (TRABALHO_DEZEMBRO_2.md; nada pedido).
+- Escolha: alimentos/delivery + lacuna do Pacdora (eles têm "polygonal/hexagon pizza box" só em catálogo) – "caixa de pizza oitavada" é muito vendida no Brasil.
+- E0097 Caixa de pizza oitavada (construção da E0010: diagonais nascem da Frente/Verso, orelha presa entre as camadas da lateral rolada, fundo e tampa oitavados; respiro|dedo|chanfro=auto(octógono regular)|mm; C/L 150–460) – banca 4/4 em 2 voltas (r1 vinco/corte/arte reprovaram; investigador aprovou). revisoes\E0097_caixa_pizza_oitavada_revisao.md. Modelos MD-2736…MD-2760 (25, por tamanho de pizza 20–45 cm, testados t 1,5/1,2). Total 97 estruturas / 2.760 modelos. Prévia: previas\previa_2026-12-05_0317_E0097_pizza_oitavada.png.
+- ACHADO GRAVE (pré-existente, em produção): molderto_ondulado.caixa_parede_dupla tinha as FENDAS DAS LATERAIS espelhadas (5,25 na parede / 1 no fundo; a lingueta da lateral interna em x = wE não entrava). Corrigido (1 na parede + wE + t/2 + 1 no fundo) + teste novo confere_linguetas (3D: pontas das linguetas dentro das fendas). Afeta E0008/E0009/E0010/E0026/E0027: regressão 220/220 modelos OK, só as fendas mudaram; 61 exemplos regerados. revisoes\fendas_laterais_2026-12-05_revisao.md. Anotado como URGENTE no TRABALHO_DEZEMBRO_2.md.
+- BIBLIOTECA: molderto_ondulado.py (fendas + confere_linguetas); molderto.py (JSON: 'furos' em todo painel, aditivo).
+- Lições: conferir lingueta × fenda em 3D (antes nenhum teste olhava); faixa de vinco duplo estreita (w − chanfro < 2,5) vira trapézio; diagonal sem vinco com o fundo começa t acima da base; camadas internas sem arte também precisam dos furos no JSON.
+- Pendências de BIBLIOTECA: cortes picados no SVG (trechos de 0,5 + 2,5 mm nas pontas das faixas, todas as facas); TSF/TSE/TSD da E0010/E0008 com lado impresso para dentro (deveriam ser 'proibido' em caixa de alimento – E0010).
+- Fila (investigador): E0097 chanfro só na frente, trava extra da tampa, visor; caixa de pizza hexagonal.
+- PRÓXIMO (ordem): (1) TSF/TSE/TSD proibido na E0010 (alimento); (2) mailer poligonal flip-top / insertos com trava; (3) berço de bombons na E0071; (4) caixa ímã DOBRÁVEL; (5) E0091 janela paramétrica; (6) berço/divisória E0086–E0089; (7) janela/cruz E0096; (8) visor na E0018; (9) pizza hexagonal; (10) _revisa_dentes na E0071/E0092. Próximo código livre: E0098. Próximo modelo: MD-2761.
+
+
+## Rodada 05/12 04h17 (noite 04–05/12) – CORREÇÃO (fila item 1): E0010 TSF/TSE/TSD 'proibido' (alimento)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe (TRABALHO_DEZEMBRO_2.md; nada pedido).
+- E0010: após caixa_parede_dupla, as 3 faixas dobradas 180° por baixo da tampa viram 'proibido' (lado impresso para dentro, contato com alimento), igual à E0097. Corte/vinco IGUAIS (SVG conferido: só arte_/sangria_ mudaram). Regressão 47 modelos × t 1,5/1,2 = 94/94 OK. 12 exemplos regerados. Banca não convocada (arte, não estrutural). revisoes\E0010_arte_faixas_tampa_2026-12-05_revisao.md. Anotado no TRABALHO_DEZEMBRO_2.md.
+- Obs.: food=True na molderto_ondulado ainda marca TS* como 'escondido_aceita_sangria' (só a E0010 usa tampa+food hoje? conferir antes de mudar na biblioteca).
+- Total segue 97 estruturas / 2.760 modelos. Noite até agora: E0008+visor, E0010+visor, E0026+visor, E0097 (aprovadas); correções: borda do fundo × filme, fendas laterais, arte E0010.
+- PRÓXIMO (ordem): (1) mailer poligonal flip-top / insertos com trava; (2) berço de bombons na E0071; (3) caixa ímã DOBRÁVEL; (4) E0091 janela paramétrica; (5) berço/divisória E0086–E0089; (6) janela/cruz E0096; (7) visor na E0018; (8) pizza hexagonal; (9) _revisa_dentes na E0071/E0092; (10) food=True → TS* proibido na biblioteca. Próximo código livre: E0098. Próximo modelo: MD-2761.
+
+## Rodada 05/12 05h17 (noite 04–05/12) – 1 VARIAÇÃO APROVADA (E0018 + visor / caixa de papelão tampa e fundo com janela)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe (TRABALHO_DEZEMBRO_2.md; nada pedido).
+- Escolha: fila "visor na E0018" + INCONSISTÊNCIA achada: o CATALOGO já anunciava visor na E0018 mas o gerador não tinha o parâmetro (agora tem).
+- E0018 + VISOR no topo da tampa (visor=nao|retangular|redondo) – banca 4/4 em 2 voltas (r1 todos aprovaram com ressalvas: filme ≥ 3 mm da borda do fundo (era 2), faixa da logo termina 8 mm antes da janela, flecha 0,008/rr, fita dupla face padrão, PET 0,3 se > 250, borracha ≤ 3 mm/bisel central, cortar visor antes do contorno). revisoes\E0018_caixa_papelao_tampa_fundo_0301_visor_revisao.md. Modelos MD-2761…MD-2785 (25, testados t 3/1,5 = 50/50 OK). Total 97 estruturas / 2.785 modelos. Prévia: previas\previa_2026-12-05_0517_E0018_visor.png. Anotado no TRABALHO_DEZEMBRO_2.md. visor=nao IDÊNTICO. Biblioteca sem mudança.
+- Lição: na telescópica de bandejas coladas a borda do fundo por dentro do topo = parede+aba da tampa + folga + parede+aba do fundo; filme ≥ 3 mm além (ondulado tem tolerância de vinco ±1).
+- Pendências de BIBLIOTECA (repetidas pela banca): id/data no SVG do visor e area_logo; furos internos antes do contorno no SVG/trajetos_faca.
+- Fila (investigador): janela na parede da frente; oval/coração; visor no fundo.
+- Noite 04–05/12 (aprovadas): E0008+visor, E0010+visor, E0026+visor, E0097 pizza oitavada, E0018+visor; correções: borda do fundo × filme, fendas laterais (urgente), arte E0010.
+- PRÓXIMO (ordem): (1) mailer poligonal flip-top / insertos com trava; (2) berço de bombons na E0071; (3) caixa ímã DOBRÁVEL; (4) E0091 janela paramétrica; (5) berço/divisória E0086–E0089; (6) janela/cruz E0096; (7) pizza hexagonal; (8) _revisa_dentes na E0071/E0092; (9) food=True → TS* proibido na biblioteca; (10) pendências de SVG (id visor, ordem de corte). Próximo código livre: E0098. Próximo modelo: MD-2786.
+
+## Rodada 05/12 06h17 – RESUMO da noite enviado ao Paulo
+- Noite 04–05/12: 1 estrutura nova aprovada (E0097 caixa de pizza oitavada) + 4 variações com janela (E0008 correio, E0010 pizza/torta, E0026 tampa e fundo sem cola, E0018 papelão tampa e fundo); correções: borda do fundo × filme, fendas das laterais roladas (URGENTE, E0008/E0009/E0010/E0026/E0027), arte E0010 (faixas da tampa 'proibido'). Nenhuma em rascunho. Total 97 estruturas / 2.785 modelos. Sem estrutura nova nesta rodada (só resumo). Próximo código livre: E0098. Próximo modelo: MD-2786.

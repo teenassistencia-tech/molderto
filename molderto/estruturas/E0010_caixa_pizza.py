@@ -29,6 +29,11 @@ def build(C, L, A, t=None, respiro='sim', dedo='sim', visor='nao'):
     pc = Piece('caixa', 'Caixa', 'Box')
     i = caixa_parede_dupla(pc, C, L, A, t, rolar=('E', 'D', 'F'), tampa=True, dedo=(dedo != 'nao'), respiro=(respiro != 'nao'), folga=1.0, food=True)
     Bx, By, H, Hi, Hv = i['Bx'], i['By'], i['H'], i['Hi'], i['Hv']
+    _ts = [pc.panels[k].pts for k in ('TSF', 'TSE', 'TSD')]   # (05/12 04h17, igual a E0097) faixa dobrada 180 por baixo da tampa:
+    for d in pc.no_art:                                        # o lado impresso fica para DENTRO (alimento) -> proibido, sem tinta
+        if any(d['poly'] is q for q in _ts):
+            d['tipo'] = 'proibido'
+            d['motivo'] = 'faixa dobrada por baixo da tampa: lado impresso para dentro da caixa (contato com alimento, sem tinta)'
     pc.cotas_h = [(-H - i['wE'] - Hi, -H - i['wE'], '%g' % Hi), (-H - i['wE'], -H, '%g' % i['wE']), (-H, 0, '%g' % H), (0, Bx, '%g' % Bx), (Bx, Bx + H, '%g' % H), (Bx + H, Bx + H + i['wE'], '%g' % i['wE']), (Bx + H + i['wE'], Bx + H + i['wE'] + Hi, '%g' % Hi)]
     pc.cotas_v = [(-H - i['wF'] - Hi, -H - i['wF'], '%g' % Hi), (-H, 0, '%g' % H), (0, By, '%g' % By), (By, By + Hv, '%g' % Hv),
                   (By + Hv, By + Hv + i['Ty'], '%g' % i['Ty']), (By + Hv + i['Ty'] + i['wL'], By + Hv + i['Ty'] + i['wL'] + i['Hf'], '%g' % i['Hf'])]
