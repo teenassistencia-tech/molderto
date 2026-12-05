@@ -263,7 +263,10 @@ def _visor(st, tp, VI, VTo, info, visor, C, L, t):
     yc = info['yc']
     tb = math.tan(math.radians(info['inclinacao_galho_graus']))
     yb = info['ht'] - yc                                  # pe do 1o andar (em cima do tronco / pe da arvore)
-    m = R(max(10.0, 0.07 * C))                            # moldura uniforme (recuo redondo: nas reentrancias a moldura fica exatamente m, gargalo maior) (acetato 6 + 3 de folga ate o vinco + 1)
+    # (05/12 02h17, regra 'borda do fundo x filme' da E0026) a borda da parede do fundo (parede + aba de emenda = 2t) encosta por dentro do topo
+    # de t/2 ate t/2 + folga + 2t com o fundo deslocado ao maximo -> acetato (janela + 6) >= 2 mm alem dela
+    borda_fundo = 2.5 * t + 1.0
+    m = R(max(10.0, 0.07 * C, 6.0 + 2.0 + borda_fundo))   # moldura uniforme (recuo redondo: nas reentrancias a moldura fica exatamente m, gargalo maior) (acetato 6 + 3 de folga ate o vinco + 1)
     band = R(max(24.0, 0.15 * L))                         # faixa da logo (altura)
     safe = Bp.buffer(-3.0, join_style=2)
     # faixa de logo: retangulo de pe centrado, do pe do 1o andar + 3 ate yb + band (largura limitada pela area segura)
@@ -299,6 +302,7 @@ def _visor(st, tp, VI, VTo, info, visor, C, L, t):
     seg = min(math.dist(pts[k], pts[(k + 1) % len(pts)]) for k in range(len(pts)))
     tp.checks.append(('visor: moldura (janela ate o vinco do topo) = %.2f mm (minimo %g)' % (fr, m), 1.0 if fr >= m - 0.05 else 0.0, 1.0, 0.01))
     tp.checks.append(('visor: acetato (janela + 6) ate o vinco do topo = %.2f mm (minimo 3)' % da, 1.0 if da >= 2.95 else 0.0, 1.0, 0.01))
+    tp.checks.append(('visor: acetato (janela + 6) a >= 2 mm da borda do fundo deslocado ao maximo (medido %.2f mm)' % (da - borda_fundo), 1.0 if da - borda_fundo >= 1.95 else 0.0, 1.0, 0.01))
     tp.checks.append(('visor: janela ate a faixa da logo = %.2f mm (minimo 4)' % dl, 1.0 if dl >= 3.95 else 0.0, 1.0, 0.01))
     tp.checks.append(('visor: menor segmento do corte da janela = %.2f mm (minimo 0,3)' % seg, 1.0 if seg >= 0.3 else 0.0, 1.0, 0.01))
     tp.checks.append(('visor: faixa da logo dentro da area segura (3 mm)', 1.0 if safe.contains(Polygon(alogo)) else 0.0, 1.0, 0.01))

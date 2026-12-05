@@ -16,7 +16,7 @@ E0014;Caixa de tampa encaixada com aba de pendurar;Tuck end box with hang tab (e
 E0015;Caixa de papelão aberta (meia maleta);Half slotted container (open top);Papelão ondulado;FEFCO 0200;"C;L;A;t";fundo=encontro|sobrepostas|centro;aprovado;26/11/2026
 E0016;Caixa de papelão de abas centrais;Center special slotted container (CSSC);Papelão ondulado;FEFCO 0204;"C;L;A;t";—;aprovado;26/11/2026
 E0017;Caixa de abas coladas (tipo cereal);Seal end carton (cereal box);Tampa encaixada;ECMA A40 (seal end);"C;L;A;t";visor=nao|retangular|redondo;aprovado;26/11/2026
-E0018;Caixa de papelão tampa e fundo (telescópica);Telescope box, lid and base (corrugated);Papelão ondulado;FEFCO 0301;"C;L;A;t";tampa=auto|total|altura em mm;aprovado;26/11/2026
+E0018;Caixa de papelão tampa e fundo (telescópica);Telescope box, lid and base (corrugated);Papelão ondulado;FEFCO 0301;"C;L;A;t";"tampa=auto|total|altura em mm; visor=nao|retangular|redondo (visor 05/12)";aprovado;26/11/2026
 E0019;Envelope de bolso (aba reta ou bico);Pocket envelope (straight or pointed flap);Envelopes;envelope de bolso (abas laterais + aba de baixo colada);"C (cartão);L (espessura);A (cartão);t";"aba=reta|bico; visor=nao|endereco|retangular|redondo";aprovado;26/11/2026
 E0020;Caixa cofrinho (fenda de moeda ou nota);Money box (coin or note slot);Formatos especiais;ECMA A20 (tampa encaixada) + fenda;"C;L;A;t";"fenda=moeda|nota; trava=sim|nao";aprovado;26/11/2026
 E0021;Caixa de doces com tampa articulada;Hinged lid treat box (tray + tuck lid);Alimentos;bandeja colada (ECMA B) + tampa articulada com lingueta;"C;L;A;t";"visor=nao|retangular|redondo; dedo=sim|nao";aprovado;26/11/2026
@@ -24,7 +24,7 @@ E0022;Berço com furos para doces (calço sem cola);Treat insert with holes (glu
 E0023;Pasta com bolso (folder);Presentation folder with pocket;Envelopes;pasta / folder com bolso colado;"C (documento);L (lombada);A (documento);t";"bolso=um|dois; cartao=sim|nao";aprovado;26/11/2026
 E0024;Tag de pendurar (simples ou dobrada);Hang tag (single or folded);Formatos especiais;tag / etiqueta de pendurar;"C;A;t (L=0)";"formato=chanfrado|arredondado|reto; dobra=nao|sim; furo=5|ilhos";aprovado;26/11/2026
 E0025;Divisória em grade (colmeia) sem cola;Interlocking grid partition (glueless);Formatos especiais;divisória de tiras encaixadas (partition);"C;L;A;t";grade=auto|NxM;aprovado;26/11/2026
-E0026;Caixa tampa e fundo sem cola (laterais duplas);Glueless lid and base box (double side walls);Tampa encaixada;FEFCO 0422 (fundo) + tampa 0422 telescópica;"C;L;A;t";tampa=auto|total|altura em mm;aprovado;26/11/2026
+E0026;Caixa tampa e fundo sem cola (laterais duplas);Glueless lid and base box (double side walls);Tampa encaixada;FEFCO 0422 (fundo) + tampa 0422 telescópica;"C;L;A;t";"tampa=auto|total|altura em mm; visor=nao|retangular|redondo (visor 05/12)";aprovado;26/11/2026
 E0027;Caixa gaveta de laterais duplas (gaveta sem cola + luva);Drawer box with double-wall glueless tray and sleeve;Gaveta;gaveta FEFCO 0422 (frente dupla) + luva colada;"C;L;A;t";"recorte=frente|ambas|nao; dedo=sim|nao; visor=nao|retangular|redondo";aprovado;26/11/2026
 E0028;Caixa explosão (caixa surpresa);Explosion box (surprise box);Caixa surpresa;cruz de 5 painéis sem cola + tampa ECMA B;"C;L;A;t";"camadas=1|2|3; tampa=auto|altura em mm";aprovado;26/11/2026
 E0029;Cachepô / caixa aberta de fundo automático;Open top crash lock box (planter sleeve / gift basket);Formatos especiais;ECMA A60 (fundo automático), topo aberto;"C;L;A;t";borda=nao|dobrada;aprovado;26/11/2026

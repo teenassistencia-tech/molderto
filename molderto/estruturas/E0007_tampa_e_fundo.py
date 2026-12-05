@@ -52,7 +52,10 @@ def build(C, L, A, t=0.4, tampa='auto', visor='nao'):
         # (28/11 19h17) janela no TOPO da tampa (mesma regra da E0061): faixa da logo junto da frente, visor nunca come a logo
         b = tp.panels['B'].poly.bounds
         bx, by = b[2] - b[0], b[3] - b[1]
-        m = R(max(10.0, 0.12 * min(bx, by)))
+        # (05/12 02h17, regra 'borda do fundo x filme' da E0026) a borda das paredes do fundo (parede + aba colada = 2t) encosta por dentro do topo
+        # de 1,5t (parede + aba da tampa) ate 1,5t + folga + 2t com o fundo deslocado ao maximo -> filme (janela + 6) >= 2 mm alem dela
+        borda = 3.5 * t + folga
+        m = R(max(10.0, 0.12 * min(bx, by), 6.0 + 2.0 + borda))
         band = R(max(20.0, 0.30 * by))
         x0, x1, y0, y1 = b[0] + m, b[2] - m, b[1] + band + 3.0, b[3] - m
         assert x1 - x0 >= 30 and y1 - y0 >= 25, 'visor: tampa pequena demais (janela %.0f x %.0f; minimo 30 x 25 mm)' % (x1 - x0, y1 - y0)
@@ -62,6 +65,8 @@ def build(C, L, A, t=0.4, tampa='auto', visor='nao'):
         else:
             pts = rrect(x0, y0, x1, y1, 4.0); jan = (R(x1 - x0), R(y1 - y0))
         tp.extra_cuts.append({'pts': pts, 'closed': True, 'nome': 'visor'})
+        dbf = R(m - 6.0 - borda)
+        tp.checks.append(('visor: filme (janela + 6) a >= 2 mm da borda do fundo deslocado ao maximo (medido %.2f mm)' % dbf, 1.0 if dbf >= 1.99 else 0.0, 1.0, 0.01))
         tp.no_art.append({'poly': pts, 'motivo': 'visor (abertura; recebe acetato colado por dentro)', 'tipo': 'proibido'})
         for a in tp.art:
             if a['panel'] == 'B':

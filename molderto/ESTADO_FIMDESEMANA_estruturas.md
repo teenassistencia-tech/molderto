@@ -931,3 +931,20 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 - Lições: pizza empilha 5–10 caixas → tampa ≥ 300 com janela pede dobradiça ≥ 30 e janela ≤ 40%; filme em caixa de comida quente: cola resistente a calor (≥ 90 °C) e respiro aberto.
 - Fila (investigador): janela livre; formatos oval/hexágono/fatia; pizza hexagonal/triangular.
 - PRÓXIMO (ordem): (1) mailer poligonal flip-top / insertos com trava; (2) berço de bombons na E0071; (3) caixa ímã DOBRÁVEL; (4) E0091 janela paramétrica; (5) berço/divisória E0086–E0089; (6) janela/cruz E0096; (7) visor na E0026 / E0018; (8) pizza hexagonal/triangular. Próximo código livre: E0097. Próximo modelo: MD-2711.
+
+## Rodada 05/12 01h17 (noite 04–05/12) – 1 VARIAÇÃO APROVADA (E0026 + visor / caixa tampa e fundo sem cola com janela)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe (TRABALHO_DEZEMBRO_2.md; nada pedido).
+- Escolha: fila (7) visor na E0026 (lacuna: Pacdora não tem tampa e fundo com janela).
+- E0026 + VISOR no topo da tampa (visor=nao|retangular|redondo) – banca 4/4 em 2 voltas (r1: vinco reprovou borda do fundo apoiando no filme (150 ret), janela 48% em ondulado e tira do Verso fina → Mx inclui borda do fundo deslocado + 2 + 8, 45% sempre no ondulado, Verso ≥ largura/10; corte pediu emenda em reta; arte pediu notas). revisoes\E0026_tampa_fundo_sem_cola_visor_revisao.md. Modelos MD-2711…MD-2735 (25, testados t 1,5/0,6). Total 96 estruturas / 2.735 modelos. Prévia: previas\previa_2026-12-05_0117_E0026_visor.png. Anotado no TRABALHO_DEZEMBRO_2.md. visor=nao IDÊNTICO. Biblioteca sem mudança.
+- Lições: em TAMPA QUE VESTE o fundo, a borda das paredes do fundo encosta por dentro do topo → o filme do visor tem de ficar além dela com o fundo deslocado ao máximo (+2 mm); ondulado: janela ≤ 45% sempre; tira do Verso ≥ largura da janela/10. Vale conferir E0007/E0061/E0071/E0092/E0093/E0095 com visor (tampa e fundo) por essa regra.
+- Pendências de BIBLIOTECA novas: ordem de corte (internos antes do contorno) no SVG/trajetos_faca. Continuam as anteriores (id do visor no SVG etc.).
+- Fila (investigador): meia-lua no fundo da E0026; janela na lateral/frente; oval/quadrado.
+- PRÓXIMO (ordem): (1) conferir regra "borda do fundo × filme" nas tampas e fundos com visor (E0007, E0061, E0071, E0092, E0093, E0095); (2) mailer poligonal flip-top / insertos com trava; (3) berço de bombons na E0071; (4) caixa ímã DOBRÁVEL; (5) E0091 janela paramétrica; (6) berço/divisória E0086–E0089; (7) janela/cruz E0096; (8) visor na E0018; (9) pizza hexagonal. Próximo código livre: E0097. Próximo modelo: MD-2736.
+
+## Rodada 05/12 02h17 (noite 04–05/12) – CORREÇÃO (fila item 1): regra "borda do fundo × filme" nas tampas e fundos com visor
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe (TRABALHO_DEZEMBRO_2.md; nada pedido).
+- E0007/E0061: m = max(10; 0,12·menor; 8 + 3,5t + folga) (borda do fundo = parede + aba = 2t, até 1,5t + folga + 2t do vinco; filme janela+6). E0071/E0092/E0093/E0095: m = max(10|11; 0,07C; 8 + 2,5t + folga) (parede + emenda; acetato janela+6). Teste novo nos 6 (tol 0,05 nos poligonais).
+- Regressão 116 modelos com visor: 116 OK; corte igual em 111; mudou em 5 (MD-1414, 1415, 1419, 1619, 1621: janela −0,4 mm/lado). Exemplos regerados: E0061 80x80x35 visor ret/red. Banca não convocada (folga, não estrutural). revisoes\visor_borda_fundo_2026-12-05_revisao.md. Anotado no TRABALHO_DEZEMBRO_2.md.
+- Achado (pré-existente, fila): E0071 com t 0,6 acusa dentes D16/D17 'sai da base' (falso positivo igual ao que _revisa_dentes corrigiu na E0093); t 0,6 fora do material indicado.
+- Total segue 96 estruturas / 2.735 modelos.
+- PRÓXIMO (ordem): (1) mailer poligonal flip-top / insertos com trava; (2) berço de bombons na E0071; (3) caixa ímã DOBRÁVEL; (4) E0091 janela paramétrica; (5) berço/divisória E0086–E0089; (6) janela/cruz E0096; (7) visor na E0018; (8) pizza hexagonal; (9) _revisa_dentes na E0071/E0092. Próximo código livre: E0097. Próximo modelo: MD-2736.

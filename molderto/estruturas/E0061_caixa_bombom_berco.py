@@ -40,7 +40,10 @@ def build(C, L, A, t=0.4, tampa='auto', furo='redondo', grade='auto', d='auto', 
         tp = st.pieces[0]
         b = tp.panels['B'].poly.bounds
         Bx, By = b[2] - b[0], b[3] - b[1]
-        m = R(max(10.0, 0.12 * min(Bx, By)))
+        # (05/12 02h17, regra 'borda do fundo x filme' da E0026; mesma conta da E0007) filme (janela + 6) >= 2 mm alem da borda do fundo deslocado ao maximo
+        folga = 1.0 if C <= 200 else 1.5
+        borda = 3.5 * t + folga
+        m = R(max(10.0, 0.12 * min(Bx, By), 6.0 + 2.0 + borda))
         band = R(max(20.0, 0.30 * By))
         x0, x1, y0, y1 = b[0] + m, b[2] - m, b[1] + band + 3.0, b[3] - m
         assert x1 - x0 >= 30 and y1 - y0 >= 25, 'visor: tampa pequena demais (janela %.0f x %.0f; minimo 30 x 25 mm)' % (x1 - x0, y1 - y0)
@@ -52,6 +55,8 @@ def build(C, L, A, t=0.4, tampa='auto', furo='redondo', grade='auto', d='auto', 
             pts = rrect(x0, y0, x1, y1, 4.0)
             jan = (R(x1 - x0), R(y1 - y0))
         tp.extra_cuts.append({'pts': pts, 'closed': True, 'nome': 'visor'})
+        dbf = R(m - 6.0 - borda)
+        tp.checks.append(('visor: filme (janela + 6) a >= 2 mm da borda do fundo deslocado ao maximo (medido %.2f mm)' % dbf, 1.0 if dbf >= 1.99 else 0.0, 1.0, 0.01))
         tp.no_art.append({'poly': pts, 'motivo': 'visor (abertura; recebe acetato colado por dentro)', 'tipo': 'proibido'})
         for a in tp.art:
             if a['panel'] == 'B':
