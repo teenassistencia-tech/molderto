@@ -980,3 +980,6 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 
 ## Rodada 05/12 06h17 – RESUMO da noite enviado ao Paulo
 - Noite 04–05/12: 1 estrutura nova aprovada (E0097 caixa de pizza oitavada) + 4 variações com janela (E0008 correio, E0010 pizza/torta, E0026 tampa e fundo sem cola, E0018 papelão tampa e fundo); correções: borda do fundo × filme, fendas das laterais roladas (URGENTE, E0008/E0009/E0010/E0026/E0027), arte E0010 (faixas da tampa 'proibido'). Nenhuma em rascunho. Total 97 estruturas / 2.785 modelos. Sem estrutura nova nesta rodada (só resumo). Próximo código livre: E0098. Próximo modelo: MD-2786.
+
+## Rodada 07/12 06h17 (disparou atrasada, 09h30) – RESUMO da noite 06–07/12 enviado ao Paulo
+- Nenhuma rodada da noite 05–06/12 nem 06–07/12 deixou registro (último arquivo gravado: 05/12 06h18). PC acessível agora. Sem estrutura nova; nada em rascunho. Total segue 97 estruturas / 2.785 modelos. Fila PRÓXIMO inalterada (1: mailer poligonal flip-top / insertos com trava). Próximo código livre: E0098. Próximo modelo: MD-2786.
