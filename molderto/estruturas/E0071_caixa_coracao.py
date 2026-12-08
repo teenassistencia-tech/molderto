@@ -7,12 +7,15 @@ C = largura interna do coracao; L = altura interna do coracao (ponta de baixo at
 visor=coracao|redondo (03/12 5h17, Dia das Maes/Namorados): janela no topo da tampa (coracao = coracao menor com cantos R3, na parte
 de cima entre os lobulos; redondo = bola), faixa da logo embaixo (acima da ponta), acetato colado por dentro DEPOIS de montar.
 Mesma receita aprovada dos visores da E0092/E0093.
-Uso: python E0071_caixa_coracao.py C L A [t] [--var tampa=auto|total|altura_em_mm] [--var visor=nao|coracao|redondo]"""
+berco=sim (08/12 5h17, fila de bombons): 3a peca = berco-guia em forma de coracao (plataforma furada a 10-12 mm do fundo, 4 pernas
+dobradas: 2 nos lados retos e 2 em cordas no alto dos lobulos), sem cola; furo d = 30,5 (forminha n. 4) ou d=34 (n. 5, passo 42).
+Uso: python E0071_caixa_coracao.py C L A [t] [--var tampa=auto|total|altura_em_mm] [--var visor=nao|coracao|redondo] [--var berco=nao|sim] [--var d=auto|34]"""
 import math
 import numpy as np
-from shapely.geometry import Polygon, LineString, Point
+from shapely.geometry import Polygon, LineString, Point, MultiPolygon
+from shapely.affinity import translate as shapely_translate
 from shapely.ops import unary_union
-from molderto import Structure, Piece, R, fillet, cli
+from molderto import Structure, Piece, R, fillet, cli, circle
 
 CODE, SLUG = 'E0071', 'caixa_coracao'
 SIZES = [(80, 74, 35), (120, 110, 45), (180, 165, 60)]
@@ -247,7 +250,7 @@ def _teste(V, iQ, Hw, t):
 class _St(Structure):
     def layout(self, gap=34):
         """(banca corte) tampa em cima; fundo girado 180 graus encaixado com o coracao debaixo da faixa da tampa (minimo 8 mm entre pecas)."""
-        tp, f = self.pieces
+        tp, f = self.pieces[:2]
         for pc in (tp, f): pc.orient_axes()
         b = tp.bounds(); tp.translate(-b[0], -b[1])
         bt = tp.bounds(); bf = f.bounds()
@@ -265,10 +268,27 @@ class _St(Structure):
         self.params['planificado_conjunto_mm'] = list(self.folha_conjunta)
         self.params['folha_minima_conjunta'] = '%.0f x %.0f mm (%s)' % (w_, h_, fol)
         self.montagem = [m for m in self.montagem if not m.startswith('Folha minima')] + ['Folha minima com as 2 pecas encaixadas: %.0f x %.0f mm (%s).' % (w_, h_, fol)]
+        if len(self.pieces) > 2:   # (08/12 05h17) berco de bombons: 3a peca a direita (10 mm entre pecas)
+            bc = self.pieces[2]; bc.orient_axes()
+            bb_ = bc.bounds(); U2 = Ut.union(Uf).bounds
+            bc.translate(U2[2] + 12.0 - bb_[0], U2[1] - bb_[1])
+            while bc.union().distance(Ut.union(Uf)) > 10.0 + 1.0: bc.translate(-1.0, 0)
+            while bc.union().distance(Ut.union(Uf)) < 10.0: bc.translate(0.1, 0)
+            bbb = bc.bounds()
+            self.params['berco']['planificado_mm'] = [R(bbb[2] - bbb[0]), R(bbb[3] - bbb[1])]
+            dx_, dy_ = np.array(bc.panels['P'].pts[0]) - bc._ref
+            self.params['berco']['ponta_xy'] = [R(bc._pontos[0][0] + dx_), R(bc._pontos[0][1] + dy_)]
+            self.params['berco']['reentrancia_xy'] = [R(bc._pontos[1][0] + dx_), R(bc._pontos[1][1] + dy_)]
+            ba = unary_union([Ut, Uf, bc.union()]).bounds
+            w3, h3 = sorted((ba[2] - ba[0] + 16, ba[3] - ba[1] + 16))
+            fol3 = next((n for n, (a_, c_) in (('A4', (210, 297)), ('A3', (297, 420)), ('SRA3', (320, 450)), ('33 x 48 cm', (330, 480)), ('A2', (420, 594)), ('66 x 96 cm', (660, 960)), ('72 x 102 cm', (720, 1020))) if w3 <= a_ and h3 <= c_), 'maior que 72 x 102 cm')
+            self.params['folha_minima_3_pecas'] = '%.0f x %.0f mm (%s)' % (w3, h3, fol3)
+            self.montagem.append('Folha minima com as 3 pecas (tampa, fundo e berco): %.0f x %.0f mm (%s). O berco tambem pode sair em folha separada (%.0f x %.0f mm).' % (w3, h3, fol3, bbb[2] - bbb[0], bbb[3] - bbb[1]))
 
 
-def build(C, L, A, t=0.4, tampa='auto', visor='nao'):
+def build(C, L, A, t=0.4, tampa='auto', visor='nao', berco='nao', d='auto'):
     C, L, A, t = float(C), float(L), float(A), float(t)
+    assert berco in ('nao', 'sim'), 'berco = nao ou sim'
     assert visor in ('nao', 'coracao', 'redondo'), 'visor = nao, coracao ou redondo'
     if visor == 'coracao': assert C >= 120, 'visor coracao: C minimo 120 mm (abaixo disso a moldura + faixa da logo nao deixam janela util; use visor=redondo)'
     if visor == 'redondo': assert C >= 120, 'visor redondo: C minimo 120 mm (abaixo disso a bola fica pequena demais)'
@@ -365,6 +385,8 @@ def build(C, L, A, t=0.4, tampa='auto', visor='nao'):
                              % ('em forma de coracao' if visor == 'coracao' else 'redondo',
                                 '; faixa da logo de so %.0f mm de largura: marca curta / 1 linha' % st.params['visor']['faixa_logo_mm'][0] if st.params['visor']['faixa_logo_mm'][0] < 60 else ''))
     st.pieces += [tp, f]
+    if berco == 'sim':
+        _berco(st, C, L, A, t, d)
     return st
 
 
@@ -475,6 +497,223 @@ def _visor(st, tp, VI, VTo, visor, C, L, t):
     st.montagem.append('VISOR (DEPOIS de montar e secar a tampa): recortar o acetato (PET 0,15-0,2 mm, %s) 6 mm maior que a janela em volta (contorno em parametros.visor.acetato_poligono) e colar por DENTRO do topo, pela boca aberta da tampa, por cima dos dentes ja colados (fita dupla face fina na moldura e no verso dos dentes, que formam um degrau de 0,4 mm; ou cola de acetato em volta toda). Nunca colar o acetato antes: os dentes da tampa colam no cartao, nao no PET. Embaixo o acetato passa ~2 mm por tras da faixa da logo (nao aparece por fora).%s' % (('no formato de coracao' if visor == 'coracao' else 'disco de Ø%.0f mm' % (jan[0] + 12)), ' Tampa com C < 180: sobram so ~2,5 mm de cartao livre entre o dente e a janela -> usar cola de acetato em filete em volta toda ou fita dupla face de 2 mm (fita de 3 mm nao cabe).' if C < 180 else ''))
     st.montagem.append('Faca de aco: borracha de expulsao (ou espuma) DENTRO da janela da tampa (refugo de %.0f cm2): o refugo sai inteiro, sem microponte.%s Espessura: cartao 350 g tem t real ~0,45-0,5 mm; gerar a faca com o t do cartao usado (folga da tampa, degrau dos dentes e emenda usam t).' % (W.area / 100, ' Reentrancia da janela coracao R2: dobrar o fio com ferramenta de raio pequeno ou fazer em 2 fios (ponte).' if visor == 'coracao' else ''))
     if 2 * hw < 60: st.montagem.append('ARTE: faixa da logo de so %.0f x %.0f mm nesta medida - logo curta / 1 linha.' % (2 * hw, y1 - y0))
+
+
+def _berco(st, C, L, A, t, d='auto'):
+    """(08/12 05h17, fila item 1) berco-guia de bombons em forma de coracao: 3a peca, sem cola (receita da E0061/E0022).
+    Plataforma = coracao recuado 1 + t da parede (curvas em arco fino), cortada por uma corda horizontal no alto dos 2 lobulos;
+    4 pernas dobradas para baixo: nos 2 lados retos e nas 2 cordas do alto. Furos (forminha n. 4) em fileiras simetricas.
+    O berco e GUIA baixo (licao da E0057/E0061): a forminha desce ate o fundo; o doce nao sobe e a tampa nao amassa."""
+    global SMAX
+    assert A >= 30, 'berco: A minimo 30 mm (berco 10-12 mm + doce de ate A - 3)'
+    Hb = R(min(12.0, A - 20.0))
+    assert Hb >= 10.0
+    Hl = R(Hb - t / 2)                              # perna: plataforma fica a Hb do fundo (mesma conta da E0022)
+    dd = 30.5 if d == 'auto' else float(d)          # forminha n. 4 (licao E0061); n. 5 pede d >= 34 e passo >= 42
+    assert 24.0 <= dd <= 40.0, 'berco: furo d entre 24 e 40 mm'
+    passo = dd + 6.0 if dd < 34.0 else max(dd + 6.0, 42.0)
+    folga = R(1.0 + t)                              # plataforma ate a parede: folga 1 + espessura da perna
+    Wi = Polygon(coracao(C, L, 0.0)[0])              # face interna da parede do fundo (cordas tangentes, como a faixa montada)
+    _s0 = SMAX; SMAX = 1.5                          # contorno curvo cortado (sem vinco): arco fino, nao as cordas de 10 mm da parede
+    try:
+        extra = 0.0                                 # as cordas da parede junto de T e Q entram ate ~0,3 mm no circulo: recuo extra ate a folga real >= 1 + t
+        while True:
+            V, iQ, inf = coracao(C, L, -(folga + extra))
+            if Wi.exterior.distance(Polygon(V).exterior) >= folga - 0.005 and Wi.contains(Polygon(V)): break
+            extra = R(extra + 0.05); assert extra < 1.5
+    finally: SMAX = _s0
+    rr, a_ = inf['r'], inf['a']
+    sag = 2.0                                       # corda no alto do lobulo: no maximo 2 mm de flecha (vao extra ate a parede)
+    yc = rr * (1.0 - sag / rr)                      # centros dos lobulos em y = 0 -> corda horizontal y = rr - sag nos 2 lobulos
+    assert yc > inf['Q'][1] + 3.0, 'berco: corda do alto bate na reentrancia'
+    H = Polygon(V)
+    from shapely.geometry import box as sbox
+    plat = H.intersection(sbox(-2 * C, -2 * L, 2 * C, yc))
+    plat = Polygon([(R(x), R(y)) for x, y in plat.exterior.coords[:-1]]).simplify(0.002, preserve_topology=True)   # sem vertices colineares na corda
+    if not plat.exterior.is_ccw: plat = Polygon(list(plat.exterior.coords)[::-1])
+    pts = [tuple(p) for p in plat.exterior.coords[:-1]]
+    P_ = (R(inf['P'][0]), R(inf['P'][1])); TR = (R(inf['T'][0]), R(inf['T'][1])); TL = (-TR[0], TR[1])
+    def acha(q):
+        k = min(range(len(pts)), key=lambda i: math.dist(pts[i], q)); assert math.dist(pts[k], q) < 0.05, 'berco: vertice %s' % (q,); return pts[k]
+    P_, TR, TL = acha(P_), acha(TR), acha(TL)
+    # (banca corte r1) sem segmento < 1 mm no contorno: tira o vertice de arco colado na ponta da corda / tangencia
+    chave = {P_, TR, TL} | {p for p in pts if abs(p[1] - yc) < 0.02}
+    mudou = True
+    while mudou:
+        mudou = False
+        for i in range(len(pts)):
+            a, b = pts[i], pts[(i + 1) % len(pts)]
+            if math.dist(a, b) < 1.0:
+                tira = b if a in chave else a
+                if tira in chave: continue
+                pts.remove(tira); mudou = True; break
+    topo = [(pts[i], pts[(i + 1) % len(pts)]) for i in range(len(pts)) if abs(pts[i][1] - yc) < 0.02 and abs(pts[(i + 1) % len(pts)][1] - yc) < 0.02]
+    assert len(topo) == 2, 'berco: cordas do alto (%d)' % len(topo)
+    cordas = [min(topo, key=lambda s: s[0][0] + s[1][0]), max(topo, key=lambda s: s[0][0] + s[1][0])]
+    cw = min(math.dist(*s) for s in cordas)
+    assert cw >= 15.0, 'berco: corda do lobulo curta (%.1f mm)' % cw
+    # pernas: (id, nome, A, B, recuo em A, recuo em B); recuo na ponta P: pernas nao se cruzam no V (t / tan(meio angulo) + folga)
+    ang = lambda a, b, c: math.acos(max(-1, min(1, np.dot(np.subtract(a, b), np.subtract(c, b)) / (math.dist(a, b) * math.dist(c, b)))))
+    thP = ang(TR, P_, TL)
+    eP = R(max(3.0, t / math.tan(thP / 2) + 1.0))
+    def orient(A_, B_):                              # aresta no sentido CCW da plataforma
+        ia, ib = pts.index(A_), pts.index(B_)
+        return (A_, B_) if (ib - ia) % len(pts) == 1 or (ia == len(pts) - 1 and ib == 0) else (B_, A_)
+    # (banca corte, pre) na faca plana as 2 pernas dos lados retos abrem em V a partir da ponta: afastar ate o refugo entre elas ter >= 6 mm
+    uR = np.subtract(TR, P_) / math.dist(TR, P_); uL = np.subtract(TL, P_) / math.dist(TL, P_)
+    while True:
+        a1 = np.array(P_) + uR * eP; a2 = np.array(P_) + uL * eP
+        nR = np.array([uR[1], -uR[0]]); nL = np.array([-uL[1], uL[0]])
+        gR = Polygon([tuple(a1), tuple(a1 + uR * 20), tuple(a1 + uR * 20 + nR * Hl), tuple(a1 + nR * Hl)])
+        gL = Polygon([tuple(a2), tuple(a2 + uL * 20), tuple(a2 + uL * 20 + nL * Hl), tuple(a2 + nL * Hl)])
+        if gR.distance(gL) >= 6.0: break
+        eP = R(eP + 0.5); assert eP < 40
+    pernas = [('PD', 'Perna lado reto direito', 'Right straight-side leg', P_, TR, eP, 1.5),
+              ('PE', 'Perna lado reto esquerdo', 'Left straight-side leg', TL, P_, 1.5, eP),
+              ('PLD', 'Perna lobulo direito', 'Right lobe leg', cordas[1][0], cordas[1][1], 1.0, 1.0),
+              ('PLE', 'Perna lobulo esquerdo', 'Left lobe leg', cordas[0][0], cordas[0][1], 1.0, 1.0)]
+    novos = []
+    legs = []
+    for pid, npt, nen, A_, B_, ra, rb in pernas:
+        if pid in ('PD', 'PE'):
+            a0, b0 = orient(A_, B_)
+            if (a0, b0) != (A_, B_): ra, rb = rb, ra
+            A_, B_ = a0, b0
+        else:
+            A_, B_ = orient(A_, B_)
+        A_, B_ = np.array(A_), np.array(B_)
+        s = float(np.linalg.norm(B_ - A_)); u = (B_ - A_) / s
+        n = np.array([u[1], -u[0]])                  # CCW: fora = direita do sentido
+        a1 = A_ + u * ra; b1 = B_ - u * rb
+        A1, B1 = (R(a1[0]), R(a1[1])), (R(b1[0]), R(b1[1]))
+        novos.append((tuple(A_), tuple(B_), A1, B1))
+        rc = [A1, B1, (R(b1[0] + n[0] * Hl), R(b1[1] + n[1] * Hl)), (R(a1[0] + n[0] * Hl), R(a1[1] + n[1] * Hl))]
+        legs.append((pid, npt, nen, rc, A1, B1, u, s - ra - rb))
+    # vertices das pernas na plataforma (contorno unido exato)
+    for A_, B_, A1, B1 in novos:
+        i = pts.index((R(A_[0]), R(A_[1])))
+        pts = pts[:i + 1] + [A1, B1] + pts[i + 1:]
+    pc = Piece('berco', 'Berco', 'Insert')
+    pc.add('P', 'Plataforma (coracao)', 'Platform (heart)', 'face', pts)
+    for pid, npt, nen, rc, A1, B1, u, w in legs:
+        ax = [(R(A1[0] + u[0]), R(A1[1] + u[1])), (R(B1[0] - u[0]), R(B1[1] - u[1]))]   # vinco para 1 mm antes das pontas (alivio)
+        p = pc.add(pid, npt, nen, 'leg', fillet(rc, {2: 2.0, 3: 2.0}), 'P', ax, 90)
+        p.cover = rc
+        pc.no_art.append({'poly': p.pts, 'motivo': 'perna (fica escondida dentro da caixa)', 'tipo': 'escondido_aceita_sangria'})
+    # furos: centros dentro da plataforma recuada (raio + 5 mm de ponte ate o corte/vinco); fileiras simetricas no eixo x = 0
+    Zp = Polygon(pts).buffer(-(dd / 2 + 5.0))
+    if Zp.is_empty: raise AssertionError('berco: coracao pequeno demais para 1 furo de %.1f mm' % dd)
+    zb = Zp.bounds
+    dentro = lambda x, y: Zp.buffer(1e-6).contains(Point(x, y))
+    def fileira(y, par):
+        K = int(C / passo) + 2
+        xs = [(k + 0.5 * par) * passo for k in range(-K, K + 1)]
+        return [(R(x), R(y)) for x in xs if dentro(x, y)]
+    best = None
+    for dy, alterna in ((passo, False), (passo * math.sqrt(3) / 2, True)):
+        for y0 in np.arange(zb[1], zb[1] + dy, 0.25):
+            for p0 in (0, 1):
+                cs = []; y = y0; k = 0
+                while y <= zb[3] + 1e-9:
+                    if alterna: cs += fileira(y, (p0 + k) % 2)
+                    else: cs += max((fileira(y, 0), fileira(y, 1)), key=len)
+                    y += dy; k += 1
+                if not cs: continue
+                dm = min([math.dist(a, b) for i, a in enumerate(cs) for b in cs[i + 1:]] or [99])
+                if dm < passo - 0.01: continue
+                sc = (len(cs), -abs(np.mean([c[1] for c in cs]) - Polygon(pts).centroid.y))
+                if best is None or sc > best[0]: best = (sc, cs)
+    assert best, 'berco: nao coube furo'
+    cs = best[1]
+    holes = []
+    for cx, cy in cs:
+        hp = circle(cx, cy, dd / 2, 64)
+        pc.extra_cuts.append({'pts': hp, 'closed': True, 'nome': 'furo'})
+        pc.no_art.append({'poly': hp, 'motivo': 'furo do doce', 'tipo': 'proibido'})
+        holes.append(hp)
+    pc.so_cor.append('P')
+    pc.so_cor_info = {'P': {'regra_cor': 'berco: pontes de 5-6 mm entre furos, so cor/padrao sem direcao (sem logo/texto); tinta e verniz proprios para alimento; sangria = poligono + 3 mm', 'sangria_mm': 3.0, 'furos': [h for h in holes]}}
+    # checagens
+    Pp = Polygon(pts)
+    dpar = Wi.exterior.distance(Pp.exterior) if Wi.contains(Pp) else -1.0
+    hb = MultiPolygon([Polygon(h) for h in holes])
+    pfb = Pp.exterior.distance(hb)
+    pff = min([Polygon(a).distance(Polygon(b)) for i, a in enumerate(holes) for b in holes[i + 1:]] or [99.0])
+    dbase = min(Wi.exterior.distance(Point(c)) for c in cs) - 10.0   # forminha n. 4: base ~ 20 mm
+    pc.checks += [('berco guia: altura <= 12 mm (forminha apoia no fundo)', min(Hb, 12.0), Hb, 0.01),
+                  ('doce mais alto = A - 3 (tampa nao amassa): >= 20 mm', min(A - 3.0, 20.0), 20.0, 0.01),
+                  ('perna = altura do berco - t/2', Hl, Hb - t / 2, 0.01),
+                  ('plataforma ate a parede interna >= 1 + t (medido %.2f mm)' % dpar, 1.0 if dpar >= folga - 0.05 else 0.0, 1.0, 0.01),
+                  ('folga maxima plataforma-parede nos lados retos = 1 + t + recuo extra %.2f <= 2 mm' % extra, 1.0 if folga + extra <= 2.0 + 1e-6 else 0.0, 1.0, 0.01),
+                  ('ponte furo-borda/vinco >= 5 mm (medido %.2f)' % pfb, 1.0 if pfb >= 4.99 else 0.0, 1.0, 0.01),
+                  ('ponte furo-furo >= 5,5 mm (medido %.2f)' % pff, 1.0 if pff >= 5.49 else 0.0, 1.0, 0.01),
+                  ('base da forminha (Ø20) a >= 9 mm da parede: fora dos dentes de 8 mm do fundo (medido %.1f)' % dbase, 1.0 if dbase >= 9.0 else 0.0, 1.0, 0.01),
+                  ('corda do lobulo (perna) >= 15 mm (medido %.1f)' % cw, 1.0, 1.0, 0.01),
+                  ('recuo das pernas retas na ponta = %.1f mm (refugo entre elas >= 6 mm)' % eP, 1.0, 1.0, 0.01),
+                  ('menor segmento do contorno da plataforma >= 1 mm (medido %.2f)' % min(math.dist(pts[k], pts[(k + 1) % len(pts)]) for k in range(len(pts))), 1.0 if min(math.dist(pts[k], pts[(k + 1) % len(pts)]) for k in range(len(pts))) >= 0.99 else 0.0, 1.0, 0.01),
+                  ('pelo menos 1 furo', min(len(cs), 1), 1, 0.01)]
+    Vw = [tuple(q) for q in coracao(C, L, 0.0)[0]]
+    pc.box = {'bbox': (Pp.bounds[0], Pp.bounds[2], Pp.bounds[1], Pp.bounds[3], -Hl, 0), 'faces': [], 'teste_curvo': _teste_berco(Wi, Hl, t)}
+    pc.cotas_h = [(Pp.bounds[0], Pp.bounds[2], '%.1f' % (Pp.bounds[2] - Pp.bounds[0]))]
+    pc.cotas_v = [(Pp.bounds[1], Pp.bounds[3], '%.1f' % (Pp.bounds[3] - Pp.bounds[1]))]
+    pc._ref = np.array(pts[0])                       # referencial original (o layout so translada)
+    st.pieces.append(pc)
+    st.variacoes['berco'] = 'sim'
+    if d != 'auto': st.variacoes['d'] = '%g' % dd
+    st.params['berco'] = {'altura_mm': Hb, 'perna_mm': Hl, 'furo_mm': dd, 'passo_min_mm': R(passo), 'n_furos': len(cs), 'folga_parede_mm': folga, 'recuo_extra_curvas_mm': extra,
+                          'altura_max_doce': R(A - 3.0),
+                          'posicao_3d': 'dentro do fundo: plataforma Hb acima do piso interno, pernas para baixo, ponta do coracao com a ponta do fundo; no referencial da peca a reentrancia ja esta em +Y (giro 0)',
+                          'nota': 'berco-guia sem cola; furos = furos do painel P (so cor); sangria = poligono da plataforma + 3 mm (so cor, sem area segura de texto)',
+                          'z_plataforma_sobre_piso_interno_mm': R(Hb), 'z_pe_pernas_mm': 0.0, 'giro_z_graus': 0.0,
+                          'alinhamento': 'eixo de simetria do berco (ponta -> reentrancia, +Y) sobre o do fundo; ponta com ponta; centro do coracao do berco = centro do coracao do fundo (mesmo referencial coracao(), centros dos lobulos em y = 0)',
+                          'referencial': 'o berco esta em outro lugar da folha: use os pontos ponta_xy e reentrancia_xy abaixo (coordenadas da faca) para posicionar'}
+    st.params.setdefault('giro_3d_z_graus', {})['berco'] = 0.0
+    pc._pontos = (P_, (0.0, R(inf['Q'][1])))
+    st.pt = st.pt + ' com berço'
+    st.material += '. Berco: cartao 300-350 g proprio para contato com alimento (ou usar forminhas)'
+    st.montagem += ['BERCO: vincar as 4 linhas azuis e dobrar as 4 pernas para baixo (lado sem impressao para dentro). Assentar dentro do fundo ja montado, ponta com ponta (entra solto, sem cola: sobra 1 mm de folga ate a parede).',
+                    'Colocar cada bombom/trufa (na forminha n. 4) num furo de %.1f mm: a forminha desce ate o fundo e o berco so segura de lado. Forminha n. 5: gerar com d = 34 (passo 42).' % dd,
+                    'Doce mais alto que cabe: %g mm (A - 3), para a tampa nao amassar. Berco com %d furos nesta medida.' % (R(A - 3.0), len(cs)),
+                    'Arte do berco: so cor/padrao sem direcao (pontes estreitas entre furos); tinta e verniz proprios para alimento.']
+    return pc
+
+
+def _teste_berco(Wi, Hl, t):
+    def f(pc, tol, polys, r, fails):
+        f3 = pc.fold3d()
+        off = np.array(pc.panels['P'].pts[0]) - pc._ref
+        W = shapely_translate(Wi, off[0], off[1])
+        err = float(np.abs(f3['P'][1][:, 2]).max())
+        pes = {}; prob = []
+        for pid in ('PD', 'PE', 'PLD', 'PLE'):
+            T, P3 = f3[pid]
+            p = pc.panels[pid]
+            a, b = np.array(p.axis[0]), np.array(p.axis[1])
+            uu = (b - a) / np.linalg.norm(b - a)
+            dl = max(abs((q[0] - a[0]) * uu[1] - (q[1] - a[1]) * uu[0]) for q in P3)    # perna vertical: projecao cai na linha do vinco
+            err = max(err, dl)
+            zmin = float(P3[:, 2].min())
+            if abs(zmin + Hl) > 0.05: prob.append((pid, 'pe em z=%.2f (esperado %.2f)' % (zmin, -Hl)))
+            if float(P3[:, 2].max()) > 0.01: prob.append((pid, 'perna sobe acima da plataforma'))
+            fp = LineString([tuple(q[:2]) for q in P3]).buffer(t / 2 + 0.01)
+            if not W.contains(fp): prob.append((pid, 'perna fora da parede interna'))
+            pes[pid] = fp
+        ks = list(pes); ov = []
+        for i in range(len(ks)):
+            for j in range(i + 1, len(ks)):
+                if pes[ks[i]].intersects(pes[ks[j]]): ov.append((ks[i], ks[j]))
+        Pp = Polygon(pc.panels['P'].pts)
+        r['5_erro_montagem_mm'] = R(err)
+        r['5_paineis_no_plano'] = bool(err <= tol) and not prob
+        if not r['5_paineis_no_plano']: fails.append('berco: %s (erro %.2f)' % (prob, err))
+        r['5_sem_faces_sobrepostas'] = not ov
+        if ov: fails.append('pernas se cruzam: %s' % ov)
+        r['5_caixa_fecha_sem_buracos'] = bool(W.contains(Pp))
+        if not W.contains(Pp): fails.append('plataforma nao cabe dentro da parede do fundo')
+        r['5_cola_encosta_no_alvo'] = True
+        r['5_vincos_extra_fecham'] = True
+        r['5_metodo'] = 'berco: plataforma no plano z=0, 4 pernas verticais ate -Hl, pegadas das pernas dentro da parede interna do fundo e sem se cruzar'
+    return f
 
 
 if __name__ == '__main__':

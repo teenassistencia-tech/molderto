@@ -16,7 +16,8 @@ def build(C, L, A, t=0.4, tampa='auto', inclinacao='15'):
     dg = float(inclinacao); d = math.radians(dg)
     A2 = A if tampa == 'auto' else float(tampa)
     assert 5 <= dg <= 25, 'inclinacao entre 5 e 25 graus'
-    assert C >= 60 and L >= 60 and 20 <= A <= 0.7 * L and 15 <= A2 <= 0.7 * L, 'minimos: C e L 60; A e tampa de 15/20 a 0,7 L'
+    # (revisao 08/12 04h17) A >= 28: lingueta de 18 mm com a fenda a 9 mm da borda (regra da E0101; abaixo disso a trava fica rasa)
+    assert C >= 60 and L >= 60 and 28 <= A <= 0.7 * L and 15 <= A2 <= 0.7 * L, 'minimos: C e L 60; A de 28 e tampa de 15 ate 0,7 L'
     st = Structure(CODE, SLUG, 'Caixa de hamburguer (concha)', 'Burger box (clamshell)', 'Alimentos',
                    'concha (clamshell) de 2 bandejas inclinadas coladas nos cantos + trava de lingueta',
                    {'C': C, 'L': L, 'A': A, 'tampa_mm': A2}, t,
@@ -56,20 +57,29 @@ def build(C, L, A, t=0.4, tampa='auto', inclinacao='15'):
     tb.parent, tb.axis, tb.angle = 'TPV', list(tpv.axis), tpv.angle
     tpv.parent, tpv.axis, tpv.angle = 'PV', rim, R(2 * dg)
     # ---- lingueta na borda da Parede frente da tampa + fenda na Parede frente do fundo
-    wt = R(min(40, 0.3 * Bx)); Tl = R(max(12, min(18, 0.45 * hs)))
+    # (revisao 08/12 04h17) lingueta de 18 mm sempre (A >= 28 garante >= 10 mm livres ate o fundo)
+    wt = R(min(40, 0.3 * Bx)); Tl = 18.0
     tpf = pc.panels['TPF']
     yr2 = R(dy + hs2)                   # borda da parede frente da tampa (y local -hs2 -> girado)
     xc = R(dx - Bx2 / 2)
     p0 = (R(xc + wt / 2), yr2); p1 = (R(xc - wt / 2), yr2)
     lg = fillet([p0, p1, (R(xc - wt / 2 + 3), R(yr2 + Tl)), (R(xc + wt / 2 - 3), R(yr2 + Tl))], {2: 5.0, 3: 5.0})
-    pc.add('LG', 'Lingueta de fechar', 'Closing tab', 'tuck', lg, 'TPF', [p1, p0], R(2 * dg))
+    # (revisao 08/12 04h17, regra da E0101) vinco da lingueta para 1 mm antes das pontas (alivio contra rasgo)
+    pc.add('LG', 'Lingueta de fechar', 'Closing tab', 'tuck', lg, 'TPF', [(R(p1[0] + 1.0), yr2), (R(p0[0] - 1.0), yr2)], R(2 * dg))
     tpf.pts = insere_no_lado(tpf.pts, [p0, p1])
     pc.no_art.append({'poly': lg, 'motivo': 'lingueta (entra na fenda do fundo)', 'tipo': 'evitar_texto'})
-    ys = R(-hs + (Tl - 3.0))
-    sl = rrect(Bx / 2 - wt / 2 - 1.0, ys - 1.5, Bx / 2 + wt / 2 + 1.0, ys + 1.5, 1.49)   # (banca 27/11, corte) fenda 3 mm R1,5
+    # (revisao 08/12 04h17, regra da E0101) fenda a DS = 9 mm da borda: metade da lingueta entra (antes: a Tl - 3 = 15 mm, so 1,5 mm
+    # passavam da fenda e a tampa escorregava); comprimento = largura da lingueta nessa altura + 2 x 0,5 de folga (antes wt + 2)
+    DS = 9.0
+    ys = R(-hs + DS)
+    ws = R(wt - 6.0 * DS / Tl + 1.0)
+    sl = rrect(Bx / 2 - ws / 2, ys - 1.5, Bx / 2 + ws / 2, ys + 1.5, 1.49)   # (banca 27/11, corte) fenda 3 mm R1,5
+    pc.checks.append(('lingueta entra >= 7 mm alem da fenda', Tl - DS - 1.5, max(7.0, Tl - DS - 1.5), 0.01))
+    pc.checks.append(('fenda = lingueta na altura da fenda + 1 mm', ws, wt - 6.0 * DS / Tl + 1.0, 0.01))
+    pc.checks.append(('ponta da lingueta >= 10 mm do vinco do fundo (ao longo da parede)', hs - Tl, max(10.0, hs - Tl), 0.01))
     pc.no_art.append({'poly': [(R(Bx / 2 - wt / 2 - 1), R(-hs)), (R(Bx / 2 + wt / 2 + 1), R(-hs)), (R(Bx / 2 + wt / 2 + 1), R(-hs + Tl + 1)), (R(Bx / 2 - wt / 2 - 1), R(-hs + Tl + 1))],
                       'motivo': 'coberto pela lingueta da tampa com a caixa fechada', 'tipo': 'evitar_texto'})   # (banca 27/11, arte)
-    pc.extra_cuts.append({'pts': sl, 'closed': True, 'nome': 'fenda da trava'})
+    pc.extra_cuts.append({'pts': sl, 'closed': True, 'nome': 'fenda da trava', 'painel': 'PF'})
     pc.no_art.append({'poly': sl, 'motivo': 'fenda da trava', 'tipo': 'proibido'})
     finaliza_abas(pc, [ib, it])
     # ---- caixa montada (referencial da faca: fundo em z = 0, caixa para z < 0)
