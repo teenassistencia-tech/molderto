@@ -52,7 +52,7 @@ def _halfplane_local(P, i, j, off):
     return Polygon([tuple(x) for x in c])
 
 
-def prisma(pc, Pin, A, t, k0, hinge, tuck, fecho='reta', nomes=None, principal=None, Tk=None, Dmax=None):
+def prisma(pc, Pin, A, t, k0, hinge, tuck, fecho='reta', nomes=None, principal=None, Tk=None, Dmax=None, Amin=300.0):
     """Monta a peca. hinge/tuck = indice da aresta da tampa (vinco) e da parede onde entra a lingueta (topo).
     fecho='reta' (tampa de baixo na mesma parede) | 'reversa' (tampa de baixo na parede da lingueta de cima)."""
     N = len(Pin)
@@ -98,7 +98,7 @@ def prisma(pc, Pin, A, t, k0, hinge, tuck, fecho='reta', nomes=None, principal=N
     for end, (h, k) in (('C', (hinge, tuck)), ('B', (bh, bt))):
         dr = 1 if end == 'C' else -1
         yL = H if end == 'C' else 0.0
-        _fecho(pc, P, X, ids, nm, h, k, yL, dr, t, e, Tk, end, Dmax, k0)
+        _fecho(pc, P, X, ids, nm, h, k, yL, dr, t, e, Tk, end, Dmax, k0, Amin)   # (08/12 02h17, banca E0100) Amin opcional
     # ---- caixa montada (referencial da faca: 1a parede em z = 0, caixa atras, z < 0)
     a0, u0, w0 = _frame(P, first)
     to3 = lambda Q, y: (R((Q - a0) @ u0), y, R(-((Q - a0) @ w0)))
