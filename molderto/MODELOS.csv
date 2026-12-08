@@ -2784,3 +2784,53 @@ MD-2782;E0018;"tampa=auto; visor=redondo";Caixa com visor redondo para kit sabon
 MD-2783;E0018;"tampa=auto; visor=redondo";Caixa com visor redondo para cesta de Natal;Round-window box for Christmas hamper;Papelão ondulado;400;300;150;Papelão ondulado onda B (3 mm) + filme PET 0,25–0,3 mm (visor)
 MD-2784;E0018;"tampa=auto; visor=redondo";Caixa com visor redondo para chocotone;Round-window box for chocotone;Papelão ondulado;200;200;140;Micro-ondulado onda E (1,5 mm) + filme PET 0,25 mm (visor)
 MD-2785;E0018;"tampa=auto; visor=redondo";Caixa com visor redondo para kit bebê;Round-window box for baby kit;Papelão ondulado;300;220;100;Papelão ondulado onda B (3 mm) + filme PET 0,25–0,3 mm (visor)
+MD-2786;E0098;"arco=alto; facetas=auto";Caixa baú mini para lembrancinha;Mini treasure chest favor box;Formatos especiais;60;50;40;Cartão duplex/triplex 300 g
+MD-2787;E0098;"arco=alto; facetas=auto";Caixa baú pirata para lembrancinha;Pirate chest favor box;Formatos especiais;80;50;50;Cartão duplex/triplex 300 g
+MD-2788;E0098;"arco=alto; facetas=auto";Caixa baú para 6 brigadeiros;Chest box for 6 brigadeiros;Formatos especiais;110;75;40;Cartão duplex/triplex 300 g
+MD-2789;E0098;"arco=alto; facetas=auto";Caixa baú do tesouro para festa infantil;Treasure chest box for kids party;Formatos especiais;120;80;60;Cartão duplex/triplex 300 g
+MD-2790;E0098;"arco=alto; facetas=auto";Caixa baú para chocolates;Chest box for chocolates;Formatos especiais;150;100;60;Cartão duplex/triplex 300 g
+MD-2791;E0098;"arco=alto; facetas=auto";Caixa baú de presente;Gift chest box;Formatos especiais;200;120;80;Cartão triplex 350 a 400 g
+MD-2792;E0098;"arco=alto; facetas=auto";Caixa baú para kit presente;Chest box for gift kit;Formatos especiais;250;150;100;Cartão triplex 350 a 400 g
+MD-2793;E0098;"arco=alto; facetas=auto";Caixa baú grande para presente de Natal;Large Christmas gift chest box;Formatos especiais;280;170;100;Cartão triplex 350 a 400 g
+MD-2794;E0098;"arco=alto; facetas=auto";Caixa baú de Páscoa;Easter chest box;Formatos especiais;160;110;70;Cartão duplex/triplex 300 g
+MD-2795;E0098;"arco=baixo; facetas=auto";Caixa baú para padrinhos e madrinhas;Chest box for godparents;Formatos especiais;100;70;50;Cartão duplex/triplex 300 g
+MD-2796;E0098;"arco=baixo; facetas=auto";Caixa baú para doces finos;Chest box for fine sweets;Formatos especiais;140;90;60;Cartão duplex/triplex 300 g
+MD-2797;E0098;"arco=baixo; facetas=auto";Caixa baú para Dia dos Namorados;Valentine chest box;Formatos especiais;180;120;70;Cartão duplex/triplex 300 g
+MD-2798;E0098;"arco=baixo; facetas=auto";Caixa baú para cosméticos;Chest box for cosmetics;Formatos especiais;220;150;80;Cartão triplex 350 a 400 g
+MD-2799;E0098;"arco=baixo; facetas=auto";Caixa baú para enxoval de bebê;Chest box for baby layette;Formatos especiais;300;200;120;Cartão triplex 350 a 400 g
+MD-2800;E0098;"arco=alto; facetas=auto";Caixa baú para 4 bombons;Chest box for 4 bonbons;Formatos especiais;90;60;45;Cartão duplex/triplex 300 g
+MD-2801;E0098;"arco=alto; facetas=auto";Caixa baú da princesa;Princess chest box;Formatos especiais;130;90;60;Cartão duplex/triplex 300 g
+MD-2802;E0098;"arco=baixo; facetas=auto";Caixa baú fazendinha;Farm party chest box;Formatos especiais;130;90;60;Cartão duplex/triplex 300 g
+MD-2803;E0098;"arco=alto; facetas=auto";Caixa baú para joia e bijuteria;Chest box for jewelry;Formatos especiais;70;70;50;Cartão duplex/triplex 300 g
+MD-2804;E0098;"arco=alto; facetas=auto";Caixa baú para 1 cupcake;Chest box for 1 cupcake;Formatos especiais;90;90;75;Cartão duplex/triplex 300 g
+MD-2805;E0098;"arco=alto; facetas=auto";Caixa baú para kit de festa;Chest box for party kit;Formatos especiais;240;160;90;Cartão triplex 350 a 400 g
+MD-2806;E0098;"arco=alto; facetas=auto";Caixa baú para Dia das Mães;Mother's Day chest box;Formatos especiais;180;120;80;Cartão duplex/triplex 300 g
+MD-2807;E0098;"arco=baixo; facetas=auto";Caixa baú para cookies;Chest box for cookies;Formatos especiais;200;140;60;Cartão triplex 350 a 400 g
+MD-2808;E0098;"arco=baixo; facetas=auto";Caixa baú para sabonetes artesanais;Chest box for handmade soaps;Formatos especiais;120;80;60;Cartão duplex/triplex 300 g
+MD-2809;E0098;"arco=alto; facetas=auto";Caixa baú para panetone pequeno;Chest box for small panettone;Formatos especiais;110;110;85;Cartão duplex/triplex 300 g
+MD-2810;E0098;"arco=alto; facetas=auto";Caixa baú de presente corporativo;Corporate gift chest box;Formatos especiais;260;180;100;Cartão triplex 350 a 400 g
+MD-2811;E0098;"arco=alto; facetas=auto; alca=furo; fecho=lingueta";Caixa baú com alça para lembrancinha;Treasure chest favor box with handles;Formatos especiais;120;80;60;Cartão duplex/triplex 300 g
+MD-2812;E0098;"arco=alto; facetas=auto; alca=nao; fecho=cadeado";Caixa baú do tesouro com cadeado;Treasure chest box with padlock closure;Formatos especiais;120;80;60;Cartão duplex/triplex 300 g
+MD-2813;E0098;"arco=alto; facetas=auto; alca=furo; fecho=cadeado";Caixa baú pirata com alça e cadeado;Pirate chest box with handles and padlock;Formatos especiais;150;100;70;Cartão duplex/triplex 300 g
+MD-2814;E0098;"arco=alto; facetas=auto; alca=nao; fecho=cadeado";Caixa baú com cadeado para 6 brigadeiros;Padlock chest box for 6 brigadeiros;Formatos especiais;130;90;65;Cartão duplex/triplex 300 g
+MD-2815;E0098;"arco=alto; facetas=auto; alca=furo; fecho=cadeado";Caixa baú com cadeado para Dia das Crianças;Children's Day padlock chest box;Formatos especiais;160;110;75;Cartão duplex/triplex 300 g
+MD-2816;E0098;"arco=alto; facetas=auto; alca=nao; fecho=cadeado";Caixa baú com cadeado para Dia dos Namorados;Valentine padlock chest box;Formatos especiais;160;110;70;Cartão duplex/triplex 300 g
+MD-2817;E0098;"arco=alto; facetas=auto; alca=furo; fecho=lingueta";Caixa baú com alça para kit presente;Gift kit chest box with handles;Formatos especiais;250;150;100;Cartão triplex 350 a 400 g
+MD-2818;E0098;"arco=alto; facetas=auto; alca=furo; fecho=cadeado";Caixa baú grande com alça e cadeado para presente de Natal;Large Christmas chest box with handles and padlock;Formatos especiais;280;170;100;Cartão triplex 350 a 400 g
+MD-2819;E0098;"arco=alto; facetas=auto; alca=furo; fecho=lingueta";Caixa baú com alça para chocolates;Chocolate chest box with handles;Formatos especiais;150;100;60;Cartão duplex/triplex 300 g
+MD-2820;E0098;"arco=alto; facetas=auto; alca=nao; fecho=cadeado";Caixa baú com cadeado para joias;Padlock jewelry chest box;Formatos especiais;110;80;60;Cartão duplex/triplex 300 g
+MD-2821;E0098;"arco=baixo; facetas=auto; alca=furo; fecho=lingueta";Caixa baú com alça para cosméticos;Cosmetics chest box with handles;Formatos especiais;220;150;80;Cartão triplex 350 a 400 g
+MD-2822;E0098;"arco=baixo; facetas=auto; alca=furo; fecho=cadeado";Caixa baú com alça e cadeado para enxoval de bebê;Baby layette chest box with handles and padlock;Formatos especiais;300;200;120;Cartão triplex 350 a 400 g
+MD-2823;E0098;"arco=baixo; facetas=auto; alca=nao; fecho=cadeado";Caixa baú com cadeado para doces finos;Padlock chest box for fine sweets;Formatos especiais;140;90;70;Cartão duplex/triplex 300 g
+MD-2824;E0098;"arco=alto; facetas=auto; alca=nao; fecho=cadeado";Caixa baú de Páscoa com cadeado;Easter padlock chest box;Formatos especiais;160;110;70;Cartão duplex/triplex 300 g
+MD-2825;E0098;"arco=alto; facetas=auto; alca=furo; fecho=lingueta";Caixa baú com alça para festa fazendinha;Farm party chest box with handles;Formatos especiais;130;90;65;Cartão duplex/triplex 300 g
+MD-2826;E0098;"arco=alto; facetas=auto; alca=furo; fecho=cadeado";Caixa baú da princesa com alça e cadeado;Princess chest box with handles and padlock;Formatos especiais;150;100;70;Cartão duplex/triplex 300 g
+MD-2827;E0098;"arco=alto; facetas=auto; alca=nao; fecho=cadeado";Caixa baú com cadeado para Dia das Mães;Mother's Day padlock chest box;Formatos especiais;180;120;80;Cartão duplex/triplex 300 g
+MD-2828;E0098;"arco=baixo; facetas=auto; alca=furo; fecho=lingueta";Caixa baú com alça para cookies;Cookie chest box with handles;Formatos especiais;200;140;65;Cartão triplex 350 a 400 g
+MD-2829;E0098;"arco=alto; facetas=auto; alca=furo; fecho=cadeado";Caixa baú com alça e cadeado para kit de festa;Party kit chest box with handles and padlock;Formatos especiais;240;160;90;Cartão triplex 350 a 400 g
+MD-2830;E0098;"arco=baixo; facetas=auto; alca=furo; fecho=lingueta";Caixa baú com alça para sabonetes artesanais;Handmade soap chest box with handles;Formatos especiais;140;90;60;Cartão duplex/triplex 300 g
+MD-2831;E0098;"arco=alto; facetas=auto; alca=nao; fecho=cadeado";Caixa baú com cadeado para presente corporativo;Corporate gift padlock chest box;Formatos especiais;260;180;100;Cartão triplex 350 a 400 g
+MD-2832;E0098;"arco=alto; facetas=auto; alca=furo; fecho=cadeado";Caixa baú com alça e cadeado para brinquedos;Toy chest box with handles and padlock;Formatos especiais;220;150;100;Cartão triplex 350 a 400 g
+MD-2833;E0098;"arco=alto; facetas=auto; alca=nao; fecho=cadeado";Caixa baú com cadeado para 4 bombons;Padlock chest box for 4 bonbons;Formatos especiais;100;70;60;Cartão duplex/triplex 300 g
+MD-2834;E0098;"arco=baixo; facetas=auto; alca=furo; fecho=cadeado";Caixa baú com alça e cadeado para padrinhos;Godparents chest box with handles and padlock;Formatos especiais;180;120;80;Cartão duplex/triplex 300 g
+MD-2835;E0098;"arco=alto; facetas=auto; alca=furo; fecho=lingueta";Caixa baú com alça para Halloween;Halloween chest box with handles;Formatos especiais;160;110;75;Cartão duplex/triplex 300 g
