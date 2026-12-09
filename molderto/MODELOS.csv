@@ -2961,3 +2961,53 @@ MD-2959;E0099;"fecho=encaixado; ziper=auto; pendurar=euro";Caixa blind box encai
 MD-2960;E0099;"fecho=encaixado; ziper=auto; pendurar=redondo";Caixa surpresa encaixada com furo redondo de pendurar;Tuck end surprise box with round hang hole;Caixa surpresa;60;40;90;Cartão duplex/triplex 300 a 350 g (fibra na horizontal)
 MD-2961;E0099;"fecho=encaixado; ziper=auto; pendurar=redondo";Caixa blind box encaixada (furo redondo) para bijuteria;Tuck end blind box (round hole) for jewelry;Caixa surpresa;50;40;70;Cartão duplex/triplex 300 a 350 g (fibra na horizontal)
 MD-2962;E0099;"fecho=encaixado; ziper=auto; pendurar=redondo";Caixa surpresa encaixada (furo redondo) de Páscoa;Tuck end Easter surprise box (round hole);Caixa surpresa;70;50;100;Cartão duplex/triplex 300 a 350 g (fibra na horizontal)
+MD-2963;E0102;"furo=redondo; dedo=sim";Caixa arquivo morto ofício;Archive box (legal size);Papelão ondulado;350;135;245;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2964;E0102;"furo=redondo; dedo=sim";Caixa arquivo morto A4;Archive box (A4);Papelão ondulado;310;120;230;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2965;E0102;"furo=redondo; dedo=sim";Caixa arquivo morto grande;Large archive box;Papelão ondulado;390;170;290;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2966;E0102;"furo=oval; dedo=sim";Caixa arquivo morto ofício com pega oval;Archive box (legal size) with oval hand hole;Papelão ondulado;350;135;245;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2967;E0102;"furo=oval; dedo=sim";Caixa arquivo morto A4 com pega oval;Archive box (A4) with oval hand hole;Papelão ondulado;310;120;230;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2968;E0102;"furo=oval; dedo=sim";Caixa arquivo morto grande com pega oval;Large archive box with oval hand hole;Papelão ondulado;390;170;290;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2969;E0102;"furo=nao; dedo=sim";Caixa arquivo morto ofício sem furo (etiqueta grande);Archive box (legal size), no hand hole;Papelão ondulado;350;135;245;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2970;E0102;"furo=nao; dedo=sim";Caixa arquivo morto A4 sem furo;Archive box (A4), no hand hole;Papelão ondulado;310;120;230;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2971;E0102;"furo=redondo; dedo=sim";Caixa arquivo morto ofício estreita;Slim archive box (legal size);Papelão ondulado;350;100;245;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2972;E0102;"furo=redondo; dedo=sim";Caixa arquivo morto ofício larga (2 lombadas de pasta);Wide archive box (legal size);Papelão ondulado;350;180;245;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2973;E0102;"furo=oval; dedo=sim";Caixa arquivo para pastas suspensas;Archive box for hanging files;Papelão ondulado;400;180;280;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2974;E0102;"furo=redondo; dedo=sim";Caixa arquivo para documentos A4 em pé;Upright A4 document storage box;Papelão ondulado;320;110;235;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2975;E0102;"furo=redondo; dedo=sim";Caixa arquivo para notas fiscais;Storage box for invoices and receipts;Papelão ondulado;260;110;180;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2976;E0102;"furo=nao; dedo=sim";Caixa arquivo para fichas e cartões;Storage box for index cards;Papelão ondulado;250;100;160;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2977;E0102;"furo=redondo; dedo=sim";Caixa arquivo para documentos de contabilidade;Accounting records archive box;Papelão ondulado;350;150;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2978;E0102;"furo=oval; dedo=sim";Caixa arquivo para processos (escritório de advocacia);Archive box for legal case files;Papelão ondulado;360;150;260;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2979;E0102;"furo=redondo; dedo=sim";Caixa arquivo para prontuários;Archive box for medical records;Papelão ondulado;330;130;240;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2980;E0102;"furo=redondo; dedo=sim";Caixa arquivo escolar para trabalhos e provas;School archive box for papers and tests;Papelão ondulado;320;130;235;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2981;E0102;"furo=oval; dedo=sim";Caixa arquivo para revistas e catálogos;Archive box for magazines and catalogs;Papelão ondulado;320;150;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2982;E0102;"furo=nao; dedo=nao";Caixa arquivo ofício lisa (sem furo e sem recorte);Plain archive box (legal size);Papelão ondulado;350;135;245;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2983;E0102;"furo=redondo; dedo=nao";Caixa arquivo A4 sem recorte na tampa;Archive box (A4), no lid thumb notch;Papelão ondulado;310;120;230;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2984;E0102;"furo=oval; dedo=sim";Caixa arquivo para plantas e projetos dobrados A3;Archive box for folded A3 drawings;Papelão ondulado;440;170;320;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2985;E0102;"furo=redondo; dedo=sim";Caixa arquivo para fotos e recordações;Archive box for photos and keepsakes;Papelão ondulado;300;130;220;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2986;E0102;"furo=redondo; dedo=sim";Caixa arquivo para documentos pessoais (casa);Home document storage box;Papelão ondulado;330;120;240;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2987;E0102;"furo=oval; dedo=sim";Caixa arquivo para arquivo permanente (empresa);Archive box for permanent business records;Papelão ondulado;370;150;260;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-2988;E0103;"frente=35; furo=oval";Porta-revista de papelão A4;A4 cardboard magazine file;Papelão ondulado;75;240;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-2989;E0103;"frente=35; furo=oval";Porta-arquivo A4 para documentos;A4 document file holder;Papelão ondulado;100;250;320;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-2990;E0103;"frente=35; furo=oval";Porta-revista ofício;Legal-size magazine file;Papelão ondulado;100;250;340;Papelão ondulado onda B (3 mm) branco ou kraft
+MD-2991;E0103;"frente=35; furo=oval";Porta-revista para revistas;Magazine holder for magazines;Papelão ondulado;80;220;290;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-2992;E0103;"frente=25; furo=oval";Porta-revista estreito de escritório;Slim office magazine file;Papelão ondulado;70;240;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-2993;E0103;"frente=50; furo=oval";Organizador de documentos de mesa A4;A4 desk document organizer;Papelão ondulado;100;250;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-2994;E0103;"frente=35; furo=oval";Porta-catálogo de lombada larga;Wide catalog holder;Papelão ondulado;120;260;320;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-2995;E0103;"frente=35; furo=redondo";Porta-gibi / porta-mangá;Comic book / manga holder;Papelão ondulado;80;160;215;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-2996;E0103;"frente=50; furo=redondo";Porta-gibi infantil de frente alta;Kids comic holder (high front);Papelão ondulado;90;160;200;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-2997;E0103;"frente=35; furo=oval";Porta-revista para National Geographic;Holder for small-format magazines;Papelão ondulado;90;200;260;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-2998;E0103;"frente=35; furo=oval";Porta-cadernos escolares;School notebook holder;Papelão ondulado;80;220;290;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-2999;E0103;"frente=50; furo=oval";Organizador de cadernos e apostilas;Notebook and handout organizer;Papelão ondulado;110;250;300;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3000;E0103;"frente=35; furo=nao";Porta-revista sem furo (organizador simples);Plain magazine file (no hole);Papelão ondulado;80;240;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3001;E0103;"frente=25; furo=oval";Porta-pastas para pastas catálogo;Ring binder / catalog file holder;Papelão ondulado;90;250;320;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3002;E0103;"frente=35; furo=oval";Porta-partituras;Sheet music holder;Papelão ondulado;80;240;320;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3003;E0103;"frente=35; furo=redondo";Porta-receitas de cozinha;Recipe book holder;Papelão ondulado;70;180;240;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3004;E0103;"frente=50; furo=oval";Organizador de envelopes e contas;Bills and envelopes organizer;Papelão ondulado;90;240;200;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3005;E0103;"frente=35; furo=oval";Porta-revista de sala de espera;Waiting room magazine holder;Papelão ondulado;85;230;300;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3006;E0103;"frente=35; furo=redondo";Porta-folhetos de balcão A4;A4 counter brochure holder;Papelão ondulado;60;230;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3007;E0103;"frente=25; furo=oval";Porta-revista personalizado para brinde corporativo;Custom corporate gift magazine file;Papelão ondulado;80;240;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3008;E0103;"frente=35; furo=oval";Porta-arquivo para notas fiscais;Invoice file holder;Papelão ondulado;100;240;240;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3009;E0103;"frente=35; furo=redondo";Porta-livros infantis;Children's book holder;Papelão ondulado;120;200;230;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3010;E0103;"frente=50; furo=redondo";Organizador de tablets e cadernos;Tablet and notebook organizer;Papelão ondulado;80;220;230;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3011;E0103;"frente=35; furo=oval";Porta-revista G para jornais dobrados;Large holder for folded newspapers;Papelão ondulado;120;300;330;Papelão ondulado onda B (3 mm) branco ou kraft
+MD-3012;E0103;"frente=35; furo=oval";Porta-arquivo de escritório kraft;Kraft office file holder;Papelão ondulado;100;250;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft

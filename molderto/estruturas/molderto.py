@@ -149,6 +149,7 @@ class Piece:
         for a in self.art:
             if a.get('visivel'): a['visivel'] = mv(a['visivel'])
             if a.get('area_logo'): a['area_logo'] = mv(a['area_logo'])   # (rodada 8)
+            if a.get('area_etiqueta'): a['area_etiqueta'] = mv(a['area_etiqueta'])   # (09/12 02h17, banca arte E0102) campo de etiqueta da lombada
             if a.get('poligono'): a['poligono'] = mv(a['poligono'])
         self.cotas_h = [(a + dx, b + dx, t) for a, b, t in self.cotas_h]
         self.cotas_v = [(a + dy, b + dy, t) for a, b, t in self.cotas_v]
@@ -630,7 +631,7 @@ def _art_faces(pc):
                     'lado': a.get('lado', 'frente'),
                     'visivel': a.get('visivel'), 'paineis': a.get('paineis'),
                     **({'posicao_relogio_h': a['posicao_relogio_h']} if 'posicao_relogio_h' in a else {}),
-                    **{k_: a[k_] for k_ in ('sai_ao_abrir', 'altura_util_mm') if k_ in a},   # (08/12 01h17, banca arte E0099) face que sai ao abrir (rasgar a fita) / altura util curta   # (03/12 0h17, banca arte E0092) posicao da parede na caixa montada (12 h = atras, 6 h = frente)
+                    **{k_: a[k_] for k_ in ('sai_ao_abrir', 'altura_util_mm', 'area_etiqueta') if k_ in a},   # (08/12 01h17, banca arte E0099) face que sai ao abrir (rasgar a fita) / altura util curta   # (03/12 0h17, banca arte E0092) posicao da parede na caixa montada (12 h = atras, 6 h = frente)
                     'furos_painel': _furos_painel(pc, pg)})   # (29/11 10h17, banca arte E0078) corte fechado que atravessa o vinco (fenda no vinco) recortado por painel, para o 3D furar cada face   # (29/11 1h17, E0073) face de arte que cobre varios paineis sem vinco (faixa da parede redonda)   # (28/11 21h17, banca arte E0071) faixa visivel estruturada (ex.: parede do fundo sob a tampa) para o 3D/editor   # (rodada 6) 'verso' = lado sem impressao padrao (pede impressao frente e verso; no verso a imagem sai espelhada em X na faca)
     return out
 

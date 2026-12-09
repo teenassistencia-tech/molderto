@@ -3,7 +3,7 @@
 Tampa do topo sai da Frente (passa por baixo da aba); fundo encaixado sai do Verso. A aba de pendurar e o Verso
 prolongado, dobrado 180 graus sobre si mesmo (camada dupla colada) com furo euro nas 2 camadas.
 Uso: python E0014_tampa_encaixada_pendurar.py C L A [t] [--var furo=euro|redondo] [--var visor=nao|retangular|redondo]"""
-from shapely.geometry import Polygon, Point, box as sbox
+from shapely.geometry import Polygon, Point, LineString, box as sbox
 from shapely.ops import unary_union
 from molderto import Structure, Piece, R, rect, rrect, cli
 from molderto_pecas import corpo_tubo, fecho_tampa, visor as add_visor
@@ -43,6 +43,18 @@ def build(C, L, A, t=0.4, furo='euro', visor='nao', trava='sim'):
     f = fecho_tampa(pc, xs, Wc, Wl, C, L, t, 'F', Hh, +1, '1', tr, ('Tampa', 'Lid'), (0, 0, 1))
     fecho_tampa(pc, xs, Wc, Wl, C, L, t, 'V', 0.0, -1, '2', tr, ('Fundo', 'Bottom'), (0, 0, -1))
     assert f['Tk'] + 4 <= A, 'altura pequena demais para a lingueta'
+    # (09/12 revisao, igual E0099 aprovada) aba de po do topo da Lat. esq. encosta no Verso prolongado: canal >= 3 mm
+    # (chanfro 45 graus a partir do ombro + vertical) - sem cunha de refugo estreita entre as duas facas
+    ap = pc.panels['AP1LE']; a_ = xs[1]
+    ys = max(y for x, y in ap.pts if abs(x - a_) < 1e-6)
+    cut = Polygon([(a_ - 1, ys - 1), (a_ + 3, ys + 3), (a_ + 3, ys + 400), (a_ - 1, ys + 400)])
+    novo = Polygon(ap.pts).difference(cut)
+    novo = max(getattr(novo, 'geoms', [novo]), key=lambda g: g.area).simplify(0.01)
+    old = ap.pts
+    ap.pts = [(R(x), R(y)) for x, y in novo.exterior.coords[:-1]]
+    for n in pc.no_art:
+        if n['poly'] == old: n['poly'] = ap.pts
+    CANAL = (a_, ys)
     # Verso prolongado (1a camada da aba) + 2a camada dobrada 180 graus
     pc.panels['V'].pts = rect(0, 0, Wc, Hh + Hd)
     pc.panels['V'].cover = rect(0, 0, Wc, Hh)
@@ -72,6 +84,8 @@ def build(C, L, A, t=0.4, furo='euro', visor='nao', trava='sim'):
     pc.checks += [('altura vinco a vinco (Verso/Frente) = A + 3t', Hh, A + 3 * t, 0.01),
                   ('aba de pendurar: 2 camadas, a 2a 2 mm mais curta', Hd - Hd2, 2.0, 0.01),
                   ('ponte entre o furo e a dobra >= 7 mm', min(7.0, yF - max(y for x, y in h1)), 7.0, 0.01),
+                  ('canal >= 3 mm entre a aba de po (Lat. esq.) e o Verso prolongado (acima do chanfro de 45 graus)',
+                   min(3.0, R(LineString([(CANAL[0], CANAL[1] + 6), (CANAL[0], yF)]).distance(Polygon(pc.panels['AP1LE'].pts)))), 3.0, 0.01),
                   ('furo das 2 camadas coincide (espelho no vinco)', Polygon(h1).symmetric_difference(Polygon([(x, 2 * yF - y) for x, y in h2])).area, 0.0, 0.01)]
     pc.cotas_h = [(-G, 0, '%g' % G), (0, xs[1], '%g' % Wc), (xs[1], xs[2], '%g' % Wl), (xs[2], xs[3], '%g' % Wc), (xs[3], xs[4], '%g' % (xs[4] - xs[3]))]
     pc.cotas_v = [(-f['Dl'] - f['Tk'], -f['Dl'], '%g' % f['Tk']), (-f['Dl'], 0, '%g' % f['Dl']), (0, Hh, '%g' % Hh), (Hh, yF, '%g' % Hd), (yF, yF + Hd2, '%g' % Hd2)]
