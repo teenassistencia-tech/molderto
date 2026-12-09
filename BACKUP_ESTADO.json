@@ -1,15 +1,15 @@
 {
-  "atualizado": "2026-12-08 18:40",
+  "atualizado": "2026-12-09 00:40",
   "arquivos": {
     "molderto/CATALOGO.csv": {
-      "mtimeMs": 1796718588481,
+      "mtimeMs": 1796786850524,
       "origem": "Molderto/CATALOGO.csv",
-      "tamanho": 32392
+      "tamanho": 32518
     },
     "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
-      "mtimeMs": 1796721493235,
+      "mtimeMs": 1796786921350,
       "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-      "tamanho": 154521
+      "tamanho": 158597
     },
     "molderto/INVENCOES.csv": {
       "origem": "Molderto/INVENCOES.csv",
@@ -22,9 +22,9 @@
       "tamanho": 51429
     },
     "molderto/MODELOS.csv": {
-      "mtimeMs": 1796718589939,
+      "mtimeMs": 1796786850817,
       "origem": "Molderto/MODELOS.csv",
-      "tamanho": 485001
+      "tamanho": 490741
     },
     "molderto/estruturas/E0001_sacola_papel.py": {
       "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -382,9 +382,9 @@
       "mtimeMs": 1795905584603
     },
     "molderto/estruturas/E0071_caixa_coracao.py": {
-      "mtimeMs": 1796718588180,
+      "mtimeMs": 1796785615983,
       "origem": "Molderto/estruturas/E0071_caixa_coracao.py",
-      "tamanho": 52796
+      "tamanho": 53818
     },
     "molderto/estruturas/E0072_envelope_livro.py": {
       "origem": "Molderto/estruturas/E0072_envelope_livro.py",
@@ -522,9 +522,9 @@
       "tamanho": 25200
     },
     "molderto/estruturas/E0099_blind_box_ziper.py": {
-      "mtimeMs": 1796704277755,
+      "mtimeMs": 1796786849240,
       "origem": "Molderto/estruturas/E0099_blind_box_ziper.py",
-      "tamanho": 14568
+      "tamanho": 23053
     },
     "molderto/estruturas/E0100_caixa_prisma_triangular.py": {
       "mtimeMs": 1796707829938,
@@ -1121,6 +1121,11 @@
       "tamanho": 2923,
       "mtimeMs": 1795905584915
     },
+    "molderto/revisoes/E0071_caixa_coracao_berco_cordas_revisao.md": {
+      "mtimeMs": 1796785616276,
+      "origem": "Molderto/revisoes/E0071_caixa_coracao_berco_cordas_revisao.md",
+      "tamanho": 2002
+    },
     "molderto/revisoes/E0071_caixa_coracao_berco_revisao.md": {
       "mtimeMs": 1796718591301,
       "origem": "Molderto/revisoes/E0071_caixa_coracao_berco_revisao.md",
@@ -1300,6 +1305,11 @@
       "mtimeMs": 1796697440516,
       "origem": "Molderto/revisoes/E0098_caixa_bau_revisao.md",
       "tamanho": 3362
+    },
+    "molderto/revisoes/E0099_blind_box_ziper_pendurar_revisao.md": {
+      "mtimeMs": 1796786849547,
+      "origem": "Molderto/revisoes/E0099_blind_box_ziper_pendurar_revisao.md",
+      "tamanho": 2364
     },
     "molderto/revisoes/E0099_blind_box_ziper_revisao.md": {
       "mtimeMs": 1796704284522,
@@ -1547,9 +1557,9 @@
       "mtimeMs": 1796412252509
     },
     "molderto/site/TRABALHO_DEZEMBRO_2.md": {
+      "mtimeMs": 1796786971927,
       "origem": "Molderto/site/TRABALHO_DEZEMBRO_2.md",
-      "tamanho": 99545,
-      "mtimeMs": 1796757895073
+      "tamanho": 110604
     },
     "molderto/site/TRABALHO_FIMDESEMANA.md": {
       "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",

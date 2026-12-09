@@ -548,6 +548,20 @@ def _berco(st, C, L, A, t, d='auto'):
                 if tira in chave: continue
                 pts.remove(tira); mudou = True; break
     topo = [(pts[i], pts[(i + 1) % len(pts)]) for i in range(len(pts)) if abs(pts[i][1] - yc) < 0.02 and abs(pts[(i + 1) % len(pts)][1] - yc) < 0.02]
+    if len(topo) != 2:
+        # (09/12 23h17, pedido do site) vertice de arco a < 0,02 mm da corda (ponto flutuante) deixava um pedacinho de 0,04 mm 'na corda'
+        # -> 'cordas do alto (3/4)' em 100x85, 190x162, 190x175. Conserto so quando falha (medidas que ja passavam ficam byte a byte iguais):
+        # encosta na corda os vertices a < 0,02 mm dela e junta os colineares (cada corda fica so com as 2 pontas).
+        ycR = R(yc)
+        pts = [(x, ycR) if abs(y - ycR) < 0.02 else (x, y) for x, y in pts]
+        pts = [q for i, q in enumerate(pts) if q != pts[i - 1]]
+        k = 0
+        while k < len(pts) and len(pts) > 3:
+            a, b, c = pts[k - 1], pts[k], pts[(k + 1) % len(pts)]
+            if a[1] == ycR and b[1] == ycR and c[1] == ycR and (a[0] - b[0]) * (b[0] - c[0]) > 0: pts.pop(k)
+            else: k += 1
+        P_, TR, TL = acha(P_), acha(TR), acha(TL)
+        topo = [(pts[i], pts[(i + 1) % len(pts)]) for i in range(len(pts)) if pts[i][1] == ycR and pts[(i + 1) % len(pts)][1] == ycR]
     assert len(topo) == 2, 'berco: cordas do alto (%d)' % len(topo)
     cordas = [min(topo, key=lambda s: s[0][0] + s[1][0]), max(topo, key=lambda s: s[0][0] + s[1][0])]
     cw = min(math.dist(*s) for s in cordas)
