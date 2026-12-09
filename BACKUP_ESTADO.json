@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09 12:40",
+ "atualizado": "2026-12-09 18:35",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "mtimeMs": 1796804904165,
@@ -1602,9 +1602,9 @@
    "mtimeMs": 1796412252509
   },
   "molderto/site/TRABALHO_DEZEMBRO_2.md": {
-   "mtimeMs": 1796830061047,
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_2.md",
-   "tamanho": 133872
+   "tamanho": 138772,
+   "mtimeMs": 1796851428802
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
