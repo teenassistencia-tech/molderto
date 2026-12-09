@@ -3011,3 +3011,51 @@ MD-3009;E0103;"frente=35; furo=redondo";Porta-livros infantis;Children's book ho
 MD-3010;E0103;"frente=50; furo=redondo";Organizador de tablets e cadernos;Tablet and notebook organizer;Papelão ondulado;80;220;230;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
 MD-3011;E0103;"frente=35; furo=oval";Porta-revista G para jornais dobrados;Large holder for folded newspapers;Papelão ondulado;120;300;330;Papelão ondulado onda B (3 mm) branco ou kraft
 MD-3012;E0103;"frente=35; furo=oval";Porta-arquivo de escritório kraft;Kraft office file holder;Papelão ondulado;100;250;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3013;E0104;"alca=oval; tampa=auto";Caixa arquivo morto com alça 38x30x25;Banker box with handles 38x30x25;Papelão ondulado;380;300;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3014;E0104;"alca=oval; tampa=auto";Caixa de mudança com alça 40x30x25;Moving box with handles 40x30x25;Papelão ondulado;400;300;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3015;E0104;"alca=oval; tampa=auto";Caixa de mudança grande com alça 46x33x25;Large moving box with handles 46x33x25;Papelão ondulado;460;330;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3016;E0104;"alca=oval; tampa=auto";Caixa de mudança alta com alça 30x25x30;Tall moving box with handles 30x25x30;Papelão ondulado;300;250;300;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3017;E0104;"alca=oval; tampa=auto";Caixa de mudança pequena com alça 35x25x25;Small moving box with handles 35x25x25;Papelão ondulado;350;250;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3018;E0104;"alca=oval; tampa=auto";Caixa para documentos A4 com alça;A4 document box with handles;Papelão ondulado;330;240;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3019;E0104;"alca=oval; tampa=auto";Caixa para pastas suspensas com alça;Hanging file box with handles;Papelão ondulado;400;280;270;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3020;E0104;"alca=oval; tampa=auto";Caixa arquivo ofício com alça;Legal file storage box with handles;Papelão ondulado;380;260;240;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3021;E0104;"alca=oval; tampa=auto";Caixa de estoque com alça 40x30x20;Stock box with handles 40x30x20;Papelão ondulado;400;300;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3022;E0104;"alca=oval; tampa=auto";Caixa organizadora com tampa 35x25x20;Storage box with lid 35x25x20;Papelão ondulado;350;250;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3023;E0104;"alca=oval; tampa=auto";Caixa para brinquedos com alça;Toy storage box with handles;Papelão ondulado;450;320;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3024;E0104;"alca=oval; tampa=auto";Caixa para roupas com tampa;Clothes storage box with lid;Papelão ondulado;480;330;220;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3025;E0104;"alca=oval; tampa=auto";Caixa para enxoval com tampa;Linen storage box with lid;Papelão ondulado;500;350;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3026;E0104;"alca=oval; tampa=auto";Caixa para enfeites de Natal com alça;Christmas decoration storage box;Papelão ondulado;450;300;220;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3027;E0104;"alca=oval; tampa=auto";Caixa para louças com alça;Dishware storage box with handles;Papelão ondulado;400;300;220;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3028;E0104;"alca=oval; tampa=auto";Caixa para livros com alça;Book box with handles;Papelão ondulado;320;240;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3029;E0104;"alca=oval; tampa=auto";Caixa para material de escritório;Office supplies storage box;Papelão ondulado;320;240;180;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3030;E0104;"alca=oval; tampa=auto";Caixa para ferramentas e peças com alça;Parts box with handles;Papelão ondulado;300;200;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3031;E0104;"alca=oval; tampa=auto";Caixa para kit presente com alça;Gift kit box with handles and lid;Papelão ondulado;300;220;160;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3032;E0104;"alca=nao; tampa=auto";Caixa organizadora de sapatos;Shoe storage box with lid;Papelão ondulado;350;220;150;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3033;E0104;"alca=nao; tampa=auto";Caixa para notas fiscais;Receipt archive box with lid;Papelão ondulado;300;200;150;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3034;E0104;"alca=nao; tampa=auto";Caixa para fotos e lembranças;Photo keepsake box with lid;Papelão ondulado;300;220;150;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3035;E0104;"alca=oval; tampa=40";Caixa arquivo com tampa rasa 38x30x25;Archive box with shallow lid 38x30x25;Papelão ondulado;380;300;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3036;E0104;"alca=oval; tampa=80";Caixa organizadora com tampa alta 40x30x20;Storage box with deep lid 40x30x20;Papelão ondulado;400;300;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3037;E0105;"grade=4x3; alca=oval; tampa=auto";Caixa organizadora com divisórias 39x30x26 (12 nichos);Storage box with dividers 39x30x26 (12 cells);Papelão ondulado;390;300;260;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3038;E0105;"grade=3x2; alca=oval; tampa=auto";Caixa organizadora com 6 divisórias 39x30x26;Storage box with 6 compartments 39x30x26;Papelão ondulado;390;300;260;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3039;E0105;"grade=2x2; alca=oval; tampa=auto";Caixa organizadora com 4 divisórias 30x22x18;Storage box with 4 compartments 30x22x18;Papelão ondulado;300;220;180;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3040;E0105;"grade=3x2; alca=oval; tampa=auto";Caixa organizadora com 6 divisórias 30x22x18;Storage box with 6 compartments 30x22x18;Papelão ondulado;300;220;180;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3041;E0105;"grade=4x3; alca=oval; tampa=auto";Caixa para 12 garrafas de vinho com colmeia;12 wine bottle box with dividers;Papelão ondulado;330;250;330;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3042;E0105;"grade=3x2; alca=oval; tampa=auto";Caixa para 6 garrafas de vinho com colmeia;6 wine bottle box with dividers;Papelão ondulado;270;180;330;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3043;E0105;"grade=4x3; alca=nao; tampa=auto";Caixa para 12 garrafas long neck com divisórias;12 long neck bottle box with dividers;Papelão ondulado;280;210;230;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3044;E0105;"grade=3x2; alca=nao; tampa=auto";Caixa para 6 garrafas long neck com divisórias;6 long neck bottle box with dividers;Papelão ondulado;250;180;230;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3045;E0105;"grade=4x3; alca=oval; tampa=auto";Caixa para 12 potes de vidro com divisórias;12 glass jar box with dividers;Papelão ondulado;330;250;180;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3046;E0105;"grade=3x2; alca=oval; tampa=auto";Caixa para 6 potes de conserva com divisórias;6 preserve jar box with dividers;Papelão ondulado;300;200;180;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3047;E0105;"grade=4x2; alca=nao; tampa=auto";Caixa organizadora de meias e roupas íntimas;Sock and underwear organizer box;Papelão ondulado;400;250;160;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3048;E0105;"grade=3x2; alca=oval; tampa=auto";Caixa organizadora de brinquedos com divisórias;Toy organizer box with dividers;Papelão ondulado;450;330;260;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3049;E0105;"grade=4x3; alca=oval; tampa=auto";Caixa organizadora de ferramentas e parafusos;Tool and hardware organizer box;Papelão ondulado;400;300;180;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3050;E0105;"grade=3x2; alca=oval; tampa=auto";Caixa organizadora de artesanato com divisórias;Craft supplies organizer box;Papelão ondulado;400;300;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3051;E0105;"grade=4x3; alca=oval; tampa=auto";Caixa organizadora de linhas e lãs;Yarn organizer box with dividers;Papelão ondulado;460;330;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3052;E0105;"grade=3x2; alca=oval; tampa=auto";Caixa de mudança com divisórias para copos e louças;Moving box with dividers for glasses and dishes;Papelão ondulado;400;300;300;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3053;E0105;"grade=4x3; alca=nao; tampa=auto";Caixa para 12 velas aromáticas com divisórias;12 scented candle box with dividers;Papelão ondulado;340;250;150;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3054;E0105;"grade=3x2; alca=nao; tampa=auto";Caixa para 6 vasos de suculentas com divisórias;6 succulent pot box with dividers;Papelão ondulado;330;220;160;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3055;E0105;"grade=4x3; alca=oval; tampa=auto";Caixa organizadora de cabos e eletrônicos;Cable and electronics organizer box;Papelão ondulado;400;300;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3056;E0105;"grade=4x2; alca=nao; tampa=auto";Caixa organizadora de maquiagem e cosméticos;Makeup and cosmetics organizer box;Papelão ondulado;350;220;160;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3057;E0105;"grade=3x2; alca=nao; tampa=auto";Caixa organizadora com divisórias sem alça 40x30x20;Storage box with dividers, no handles 40x30x20;Papelão ondulado;400;300;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3058;E0105;"grade=4x3; alca=oval; tampa=80";Caixa organizadora com divisórias e tampa alta 40x30x25;Storage box with dividers and deep lid 40x30x25;Papelão ondulado;400;300;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3059;E0105;"grade=2x2; alca=oval; tampa=auto";Caixa para 4 garrafas de vinho com colmeia;4 wine bottle box with dividers;Papelão ondulado;250;250;330;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3060;E0105;"grade=6x4; alca=nao; tampa=auto";Caixa para 24 garrafinhas e frascos com divisórias;24 small bottle and vial box with dividers;Papelão ondulado;360;260;170;Papelão ondulado onda B (3 mm) kraft ou branco

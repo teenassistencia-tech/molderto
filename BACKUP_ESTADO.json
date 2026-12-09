@@ -1,15 +1,15 @@
 {
-  "atualizado": "2026-12-09 03:35",
+  "atualizado": "2026-12-09 07:41",
   "arquivos": {
     "molderto/CATALOGO.csv": {
-      "mtimeMs": 1796797640925,
+      "mtimeMs": 1796804904165,
       "origem": "Molderto/CATALOGO.csv",
-      "tamanho": 33860
+      "tamanho": 35222
     },
     "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
-      "mtimeMs": 1796797651515,
+      "mtimeMs": 1796807875593,
       "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-      "tamanho": 165276
+      "tamanho": 171216
     },
     "molderto/INVENCOES.csv": {
       "origem": "Molderto/INVENCOES.csv",
@@ -22,9 +22,9 @@
       "tamanho": 51429
     },
     "molderto/MODELOS.csv": {
-      "mtimeMs": 1796797651939,
+      "mtimeMs": 1796804904759,
       "origem": "Molderto/MODELOS.csv",
-      "tamanho": 500023
+      "tamanho": 509475
     },
     "molderto/estruturas/E0001_sacola_papel.py": {
       "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -545,6 +545,16 @@
       "mtimeMs": 1796797641215,
       "origem": "Molderto/estruturas/E0103_porta_revista.py",
       "tamanho": 11092
+    },
+    "molderto/estruturas/E0104_caixa_organizadora_alcas.py": {
+      "mtimeMs": 1796801473694,
+      "origem": "Molderto/estruturas/E0104_caixa_organizadora_alcas.py",
+      "tamanho": 14657
+    },
+    "molderto/estruturas/E0105_caixa_organizadora_divisorias.py": {
+      "mtimeMs": 1796804900376,
+      "origem": "Molderto/estruturas/E0105_caixa_organizadora_divisorias.py",
+      "tamanho": 7352
     },
     "molderto/estruturas/molderto.py": {
       "mtimeMs": 1796794683631,
@@ -1351,6 +1361,16 @@
       "origem": "Molderto/revisoes/E0103_porta_revista_revisao.md",
       "tamanho": 2914
     },
+    "molderto/revisoes/E0104_caixa_organizadora_alcas_revisao.md": {
+      "mtimeMs": 1796801476459,
+      "origem": "Molderto/revisoes/E0104_caixa_organizadora_alcas_revisao.md",
+      "tamanho": 2983
+    },
+    "molderto/revisoes/E0105_caixa_organizadora_divisorias_revisao.md": {
+      "mtimeMs": 1796804904014,
+      "origem": "Molderto/revisoes/E0105_caixa_organizadora_divisorias_revisao.md",
+      "tamanho": 2642
+    },
     "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
       "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
       "tamanho": 2750,
@@ -1582,9 +1602,9 @@
       "mtimeMs": 1796412252509
     },
     "molderto/site/TRABALHO_DEZEMBRO_2.md": {
-      "mtimeMs": 1796797652235,
+      "mtimeMs": 1796808431773,
       "origem": "Molderto/site/TRABALHO_DEZEMBRO_2.md",
-      "tamanho": 117270
+      "tamanho": 125292
     },
     "molderto/site/TRABALHO_FIMDESEMANA.md": {
       "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
@@ -1831,6 +1851,11 @@
       "tamanho": 46722,
       "mtimeMs": 1795784273307
     },
+    "molderto/site/tools/checa_deps.py": {
+      "mtimeMs": 1796801279753,
+      "origem": "Molderto/site/tools/checa_deps.py",
+      "tamanho": 717
+    },
     "molderto/site/tools/compara_python.py": {
       "origem": "Molderto/site/tools/compara_python.py",
       "tamanho": 694,
@@ -1945,6 +1970,11 @@
       "origem": "Molderto/site/tools/vitrine_cards.py",
       "tamanho": 5934,
       "mtimeMs": 1795782827269
+    },
+    "molderto/site/tools/worker_v100b.js": {
+      "mtimeMs": 1796801279485,
+      "origem": "Molderto/site/tools/worker_v100b.js",
+      "tamanho": 4174
     },
     "teen/bomdia/HISTORICO.txt": {
       "origem": "Videos Teen Bom Dia/HISTORICO.txt",
