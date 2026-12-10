@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10 10:49",
+ "atualizado": "2026-12-10 12:36",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "mtimeMs": 1796804904165,
@@ -7,9 +7,9 @@
    "tamanho": 35222
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
-   "mtimeMs": 1796807875593,
+   "mtimeMs": 1796910395049,
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 171216
+   "tamanho": 171651
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -1602,9 +1602,9 @@
    "mtimeMs": 1796412252509
   },
   "molderto/site/TRABALHO_DEZEMBRO_2.md": {
+   "mtimeMs": 1796916001273,
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_2.md",
-   "tamanho": 140908,
-   "mtimeMs": 1796858443525
+   "tamanho": 145062
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",

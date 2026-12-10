@@ -1112,3 +1112,7 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 
 ## Rodada 09/12 06h17 (noite 08–09/12) – RESUMO da noite enviado ao Paulo
 - Novas aprovadas: E0102, E0103, E0104, E0105. Variações/correções: E0099 pendurar, E0014 canal, E0071 cordas. Sem rascunhos. Total 105 estruturas / 3.060 modelos. Próximo código livre: E0106. Próximo modelo: MD-3061. Próxima noite: seguir a lista PRÓXIMO da rodada 05h17.
+
+## Rodada 10/12 06h17 (noite 09–10/12; disparou atrasada às 10h46) – RESUMO enviado ao Paulo
+- Nenhuma rodada da noite 09–10/12 registrada (nada novo em revisoes\, CATALOGO e MODELOS sem mudança desde 09/12 05h28). PC acessível às 10h46.
+- Novas aprovadas: nenhuma. Total 105 estruturas / 3.060 modelos. Próximo código livre: E0106. Próximo modelo: MD-3061. Próxima noite: seguir a lista PRÓXIMO da rodada 09/12 05h17.
