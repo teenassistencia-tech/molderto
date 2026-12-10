@@ -482,3 +482,13 @@
 - Conferido: Python 3.12 + gx da v105 pelo shim do worker – MD-3013, MD-3037, MD-2963, MD-2988, MD-2736 devolvem o aviso certo; MD-0001 sem aviso (nada muda); áreas continuam. node: mtAvT pt/en/es/hi dos 4 + 'Faca do corpo' (regressão) OK. Playwright 390 (MD-3013, home, catálogo) 200, 0 erro JS, VERSAO v106. (Pyodide real só na prévia: CDN bloqueado na nuvem.)
 - Gravado: `site\_deploy\v106\k_00…k_17`, `site\_fonte_site_v106_aviso_gerador.zip` (tools106/LEIA-ME_v106.txt + testes).
 - PRÓXIMO: 14h15 (só fonte) – fila: thumb E0014 (borrado), juntar marcas fictícias; conferir biblioteca. 16h15 PUBLICAR v106: conferir molderto.com.br/config.js = v105 → PRÉVIA com Pyodide real: MD-3013 (aviso 12 kg em pt; /en em inglês), MD-2963 (8 kg), MD-2988, MD-2736 (pizza Ø), MD-0001 (sem aviso) → PRODUÇÃO. Rollback = v105.
+
+## Rodada – qui 10/12 14h15–14h35 (só fonte; fila pequena) – CONCLUÍDA (nada montado, nada publicado)
+- Biblioteca: sem estrutura nova (última E0105, 09/12 05h28). Gmail: nada do Paddle nos últimos 3 dias (FUNÇÃO D segue esperando a verificação/variáveis).
+- Conferido: `_deploy\v106` remontado na nuvem – SHA-256 32e15115…e0 OK (pronta p/ 16h15).
+- Item "thumb E0014 (borrado)": FECHADO sem mudança – o thumb é JPEG 321×360 desfocado de propósito (proteção); o canal de 3 mm da aba de pó não aparece nessa escala. As páginas MD-0277…0298 não têm faca estática (gerada ao vivo pelo gx já novo). Nada a refazer.
+- Fila restante: juntar marcas fictícias arte.js × arte3d.js (só estética, exige refazer ~3000 mockups – deixar para quando houver rodada livre longa); FUNÇÃO D espera Paddle.
+- OBS: registro em ~146 KB – a próxima rodada começa TRABALHO_DEZEMBRO_3.md com o topo (ESTADO).
+- PRÓXIMO: 16h15 PUBLICAR v106: conferir molderto.com.br/config.js = v105 → PRÉVIA com Pyodide real: MD-3013 (aviso 12 kg pt; /en inglês), MD-2963 (8 kg), MD-2988, MD-2736 (pizza Ø), MD-0001 (sem aviso) → PRODUÇÃO. Rollback = v105.
+
+## 10/12 16h45 – registro continua em TRABALHO_DEZEMBRO_3.md (v106 publicada).
