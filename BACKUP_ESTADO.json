@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11 12:40",
+ "atualizado": "2026-12-11 18:35",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "mtimeMs": 1796977697527,
@@ -580,6 +580,11 @@
    "mtimeMs": 1796970627341,
    "origem": "Molderto/estruturas/E0110_caixa_laco.py",
    "tamanho": 23873
+  },
+  "molderto/estruturas/E0111_caixa_bolsinha.py": {
+   "mtimeMs": 1796974274699,
+   "origem": "Molderto/estruturas/E0111_caixa_bolsinha.py",
+   "tamanho": 22042
   },
   "molderto/estruturas/molderto.py": {
    "mtimeMs": 1796794683631,
@@ -1406,6 +1411,11 @@
    "origem": "Molderto/revisoes/E0107_caixa_pipoca_revisao.md",
    "tamanho": 3020
   },
+  "molderto/revisoes/E0108_caixa_6_cantos_tampa_fecho_lingueta_revisao.md": {
+   "mtimeMs": 1796977696984,
+   "origem": "Molderto/revisoes/E0108_caixa_6_cantos_tampa_fecho_lingueta_revisao.md",
+   "tamanho": 3613
+  },
   "molderto/revisoes/E0108_caixa_6_cantos_tampa_revisao.md": {
    "mtimeMs": 1796963348947,
    "origem": "Molderto/revisoes/E0108_caixa_6_cantos_tampa_revisao.md",
@@ -1420,6 +1430,11 @@
    "mtimeMs": 1796970629043,
    "origem": "Molderto/revisoes/E0110_caixa_laco_revisao.md",
    "tamanho": 2681
+  },
+  "molderto/revisoes/E0111_caixa_bolsinha_revisao.md": {
+   "mtimeMs": 1796974275024,
+   "origem": "Molderto/revisoes/E0111_caixa_bolsinha_revisao.md",
+   "tamanho": 3873
   },
   "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
    "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
@@ -1657,9 +1672,9 @@
    "tamanho": 146319
   },
   "molderto/site/TRABALHO_DEZEMBRO_3.md": {
-   "mtimeMs": 1797002313593,
+   "mtimeMs": 1797023764369,
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_3.md",
-   "tamanho": 24164
+   "tamanho": 27120
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
@@ -2055,21 +2070,6 @@
    "origem": "Teen Quadros Online/02 Mesversario Aurora Borboletas/base/gera.py",
    "tamanho": 7819,
    "mtimeMs": 1796731482160
-  },
-  "molderto/estruturas/E0111_caixa_bolsinha.py": {
-   "mtimeMs": 1796974274699,
-   "origem": "Molderto/estruturas/E0111_caixa_bolsinha.py",
-   "tamanho": 22042
-  },
-  "molderto/revisoes/E0108_caixa_6_cantos_tampa_fecho_lingueta_revisao.md": {
-   "mtimeMs": 1796977696984,
-   "origem": "Molderto/revisoes/E0108_caixa_6_cantos_tampa_fecho_lingueta_revisao.md",
-   "tamanho": 3613
-  },
-  "molderto/revisoes/E0111_caixa_bolsinha_revisao.md": {
-   "mtimeMs": 1796974275024,
-   "origem": "Molderto/revisoes/E0111_caixa_bolsinha_revisao.md",
-   "tamanho": 3873
   }
  }
 }

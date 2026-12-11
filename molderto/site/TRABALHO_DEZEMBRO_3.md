@@ -1,5 +1,5 @@
 >>> REGISTRO CONTINUA AQUI (TRABALHO_DEZEMBRO_3.md, aberto 10/12 16h45). Histórico anterior: TRABALHO_DEZEMBRO_2.md, TRABALHO_DEZEMBRO.md, TRABALHO_FIMDESEMANA.md (ordens do Paulo, FUNÇÕES C/D, HINDI, DOMÍNIOS estão lá).
->>> ESTADO 11/12 12h30: PRODUÇÃO = **v110** (VERSAO 2026-12-11v110; 111 / 3235; SHA-256 50756d88…4cb3; `_deploy\v110`). Rollback = v109 (`_deploy\v109`, SHA ed7754a8…056e). **v111 MONTADA** (`_deploy\v111\k_00…k_18`, SHA-256 a164a26a…daca; patch dedo E0108) = base da próxima montagem. Próxima publicação: ≥ 16h15 (v111).
+>>> ESTADO 11/12 16h25: PRODUÇÃO = **v111** (VERSAO 2026-12-11v111; 111 / 3235; SHA-256 a164a26a…daca; `_deploy\v111`). Rollback = v110 (`_deploy\v110`, SHA 50756d88…4cb3). Próxima publicação: ≥ 22h15 (3 rodadas de trabalho depois), só se houver etapa nova pronta.
 >>> MÉTODO PUBLICAÇÃO (resumo): device_stage_files das partes → sha256sum na nuvem → Chrome perfil Teen, Pages molderto → Create deployment (JS) → input auxiliar + file_upload 1 parte por chamada (caminho /mnt/user-data/uploads/…) → Blob + SHA no navegador → Preview + previewName 'previa' (setter nativo) → DataTransfer no input .zip → Save and deploy → Continue to project → Create deployment → Production → mesmo zip. NOVO: esperar ~1–2 min depois da Produção antes de abrir páginas de modelo (ver OBS 10/12 16h15).
 
 ## Rodada – qui 10/12 16h15–16h45 (PUBLICAÇÃO v106) – CONCLUÍDA
@@ -100,3 +100,25 @@
 - FEITO v111 sobre `_deploy\v110` (SHA 50756d88… conferido): patch_dedo_e0108.py aplicado em assets/modelo.js (resultado idêntico ao modelo.js de conferência do patch; node --check OK); VERSAO/?v= 2026-12-11v110 → v111 (10102 arquivos, 0 restos). Mesma lista de 17213 arquivos, mesma ordem. Partes `_deploy\v111\k_00…k_18`, SHA-256 a164a26a…daca.
 - Conferido (Playwright local): MD-3214 (fecho lingueta) → "Recorte de dedo" oculto/nao; MD-3112 (sem trava) → visível/sim; home pt/en/hi 390, catálogo 1280, MD-3112 390 → 200, VERSAO v111, 0 erro JS, sem rolagem lateral.
 - PRÓXIMO: 14h15 (só fonte) – conferir biblioteca; fila: marcas fictícias arte.js × arte3d.js. **16h15 PUBLICAR v111** (conferir molderto.com.br/config.js = v110 → PRÉVIA: MD-3214 seletor dedo some, MD-3230, MD-3112, /en MD-3161 com Pyodide → PRODUÇÃO, esperar 1–2 min). Rollback = v110.
+
+## Rodada – sex 11/12 14h15–14h30 (só fonte / conferência) – CONCLUÍDA
+- Biblioteca: sem estrutura nova (última E0111).
+- Produção conferida no Chrome (molderto.com.br): VERSAO v110; 12 URLs = 200 (home pt/en/es/hi, config, catálogo, preços, assinar, conta, catalogo.json, sitemap, /api/eu).
+- v111 reconferida na nuvem: partes `_deploy\v111\k_00…k_18` → SHA-256 a164a26a…daca OK.
+- Fila "thumb E0014 borrado": VISTO – todos os thumbs/*.svg (E0003, E0013, E0111…) são o mesmo JPEG pequeno/borrado e só aparecem quando o mockup falha (onerror). Não é defeito da E0014 → TIRADO da fila.
+- Fila "juntar marcas fictícias arte.js × arte3d.js": continua adiada (só estética; refaria ~3000 mockups).
+- PRÓXIMO: **16h15 PUBLICAR v111** (conferir molderto.com.br/config.js = v110 → PRÉVIA: MD-3214 seletor dedo some, MD-3230, MD-3112, /en MD-3161 com Pyodide → PRODUÇÃO, esperar 1–2 min). Rollback = v110.
+
+## Rodada – sex 11/12 16h15–16h25 (PUBLICAÇÃO v111) – CONCLUÍDA
+- Biblioteca: sem estrutura nova (última E0111).
+- Conferido antes: molderto.com.br/config.js = v110. Partes `_deploy\v111\k_00…k_18`: SHA-256 a164a26a…daca conferido na nuvem e no navegador; 17213/17213 arquivos nas 2 implantações (zip reaproveitado na memória da aba).
+- OBS método: o file_upload aceita no máximo ~10,4 MB por chamada TAMBÉM dentro de browser_batch (soma do lote) → mandar 1 parte por chamada, fora do batch. URL direta funciona: dash.cloudflare.com/1d3505d45e79c0c2184b53d3e9184189/pages/view/molderto/deployments/new.
+- PRÉVIA (previa.molderto.pages.dev): VERSAO v111; 17 URLs = 200 (home pt/en/es/hi, catálogo, preços, assinar, conta, termos, catalogo.json, /hi/catalog, /api/eu, facas/bandejas, faca md-3112/3161/3214/3230). Pyodide real MD-3214: "Recorte de dedo" OCULTO (= Sem recorte) com Fecho "Lingueta na frente"; 3D e faca desenham; 0 erro no console.
+- PRODUÇÃO publicada; esperei ~2 min. molderto.com.br: VERSAO v111; 16 URLs = 200; /api/pix?id=x 400 (normal); molderto.com/config.js = v111. MD-3230 com Pyodide: dedo oculto com lingueta (corrige o achado das 06h15).
+- PRÓXIMO: 18h15 (só fonte) – conferir biblioteca; fila: marcas fictícias arte.js × arte3d.js (longo); FUNÇÃO D espera Paddle. Próxima publicação ≥ 22h15. Rollback = v110.
+
+## Rodada – sex 11/12 18h15–18h25 (só conferência) – CONCLUÍDA
+- Biblioteca: sem estrutura nova (última E0111; nenhum arquivo alterado depois das 05h17).
+- Produção conferida no Chrome (molderto.com.br): VERSAO v111; 13 URLs = 200 (home pt/en/es/hi, config, catálogo, preços, assinar, conta, catalogo.json, sitemap, /api/eu, molderto.com/config.js = v111).
+- Nada a corrigir. Marcas fictícias arte.js × arte3d.js continua adiada (só estética, refaz ~3000 mockups). FUNÇÃO D espera Paddle.
+- PRÓXIMO: 20h15 (só fonte) – conferir biblioteca; se não houver estrutura nova nem item pronto, a publicação das 22h15 fica dispensada (nada novo depois da v111). Rollback = v110.
