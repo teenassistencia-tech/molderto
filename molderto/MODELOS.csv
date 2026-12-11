@@ -3109,3 +3109,78 @@ MD-3107;E0107;boca=reta;Caixa de pipoca reta P;Straight rim popcorn box S;Alimen
 MD-3108;E0107;boca=reta;Caixa de pipoca reta G;Straight rim popcorn box L;Alimentos;100;70;170;Cartão triplex 350 g para alimentos
 MD-3109;E0107;boca=reta;Caixa para batata frita e chips (reta);French fries and chips box;Alimentos;80;50;120;Cartão duplex 350 g para alimentos com barreira (PE)
 MD-3110;E0107;boca=reta;Caixa para churros e palitos;Churros and sticks box;Alimentos;70;45;160;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-3111;E0108;visor=nao;Caixa para 4 brigadeiros com tampa;Box for 4 brigadeiros with hinged lid;Alimentos;85;85;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3112;E0108;visor=nao;Caixa para 6 brigadeiros com tampa;Box for 6 brigadeiros with hinged lid;Alimentos;125;85;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3113;E0108;visor=nao;Caixa para 9 doces com tampa;Box for 9 sweets with hinged lid;Alimentos;125;125;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3114;E0108;visor=nao;Caixa para 12 doces com tampa;Box for 12 sweets with hinged lid;Alimentos;165;125;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3115;E0108;visor=retangular;Caixa para 6 doces finos com visor;Box for 6 fine sweets with window;Alimentos;125;85;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3116;E0108;visor=retangular;Caixa para 12 doces finos com visor;Box for 12 fine sweets with window;Alimentos;165;125;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3117;E0108;visor=retangular;Caixa para 20 doces com visor;Box for 20 sweets with window;Alimentos;205;165;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3118;E0108;visor=redondo;Caixa para 4 bem-casados com visor redondo;Box for 4 bem-casados round window;Alimentos;115;115;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3119;E0108;visor=nao;Caixa para fatia de bolo com tampa;Cake slice box with hinged lid;Alimentos;130;90;75;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3120;E0108;visor=retangular;Caixa de brownie com tampa e visor;Brownie box with lid and window;Alimentos;90;90;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3121;E0108;visor=retangular;Caixa para 4 brownies com visor;Box for 4 brownies with window;Alimentos;170;170;45;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3122;E0108;visor=nao;Caixa para 6 cookies com tampa;Box for 6 cookies with hinged lid;Alimentos;95;95;60;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3123;E0108;visor=retangular;Caixa para 2 pães de mel com visor;Box for 2 honey cakes with window;Alimentos;130;70;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3124;E0108;visor=redondo;Caixa para 1 cupcake com visor redondo;Single cupcake box round window;Alimentos;90;90;90;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3125;E0108;visor=nao;Caixa de bolo 20 x 20 com tampa;8 x 8 in cake box with hinged lid;Alimentos;205;205;130;Micro-ondulado E (1,5 mm)
+MD-3126;E0108;visor=retangular;Caixa de bolo 25 x 25 com visor;10 x 10 in cake box with window;Alimentos;255;255;130;Micro-ondulado E (1,5 mm)
+MD-3127;E0108;visor=nao;Caixa para 9 macarons com tampa;Box for 9 macarons with hinged lid;Alimentos;150;150;30;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3128;E0108;tampa=total;Caixa de bombons tampa inteira (6);Chocolate box full-depth lid (6);Alimentos;125;85;30;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3129;E0108;tampa=total;Caixa de bombons tampa inteira (12);Chocolate box full-depth lid (12);Alimentos;165;125;30;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3130;E0108;visor=nao;Caixa para bijuteria com tampa presa;Jewelry box with hinged lid;Bandejas;90;90;30;Cartão triplex 350 g
+MD-3131;E0108;visor=retangular;Caixa para kit de cosméticos com visor;Cosmetics kit box with window;Bandejas;200;140;50;Cartão triplex 350 g
+MD-3132;E0108;visor=nao;Caixa para lembrancinha com tampa articulada;Party favor box with hinged lid;Bandejas;100;100;50;Cartão triplex 350 g
+MD-3133;E0108;visor=nao;Caixa para kit presente com tampa;Gift kit box with hinged lid;Bandejas;260;180;70;Micro-ondulado E (1,5 mm)
+MD-3134;E0108;visor=retangular;Caixa para sabonetes artesanais com visor;Handmade soap box with window;Bandejas;150;95;40;Cartão triplex 350 g
+MD-3135;E0108;visor=nao;Caixa para camiseta com tampa presa;T-shirt box with hinged lid;Bandejas;300;230;50;Micro-ondulado E (1,5 mm)
+MD-3136;E0109;"frente=35; furo=oval";Porta-revista A4 sem cola;Glueless A4 magazine file;Papelão ondulado;95;250;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3137;E0109;"frente=35; furo=oval";Porta-arquivo A4 de papelão sem cola;Glueless A4 cardboard file holder;Papelão ondulado;100;250;320;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3138;E0109;"frente=35; furo=oval";Porta-arquivo ofício sem cola;Glueless legal-size file holder;Papelão ondulado;100;250;345;Papelão ondulado onda B (3 mm) branco ou kraft
+MD-3139;E0109;"frente=35; furo=oval";Porta-revista de lombada dupla para revistas;Double-spine magazine holder;Papelão ondulado;80;225;290;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3140;E0109;"frente=25; furo=oval";Porta-revista estreito sem cola;Slim glueless magazine file;Papelão ondulado;75;240;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3141;E0109;"frente=50; furo=oval";Organizador de documentos de mesa sem cola;Glueless desk document organizer;Papelão ondulado;105;250;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3142;E0109;"frente=35; furo=oval";Porta-catálogo largo sem cola;Wide glueless catalog holder;Papelão ondulado;125;260;320;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3143;E0109;"frente=35; furo=redondo";Porta-gibi / porta-mangá sem cola;Glueless comic / manga holder;Papelão ondulado;85;165;215;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3144;E0109;"frente=50; furo=redondo";Porta-gibi infantil sem cola;Glueless kids comic holder;Papelão ondulado;95;165;200;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3145;E0109;"frente=35; furo=oval";Porta-revista para revistas pequenas sem cola;Glueless small-format magazine holder;Papelão ondulado;90;205;260;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3146;E0109;"frente=35; furo=oval";Porta-cadernos escolares sem cola;Glueless school notebook holder;Papelão ondulado;85;220;290;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3147;E0109;"frente=50; furo=oval";Organizador de apostilas sem cola;Glueless handout organizer;Papelão ondulado;110;250;300;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3148;E0109;"frente=35; furo=nao";Porta-revista simples sem furo e sem cola;Plain glueless magazine file (no hole);Papelão ondulado;85;240;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3149;E0109;"frente=25; furo=oval";Porta-pastas catálogo sem cola;Glueless binder / catalog holder;Papelão ondulado;95;255;320;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3150;E0109;"frente=35; furo=oval";Porta-partituras sem cola;Glueless sheet music holder;Papelão ondulado;85;240;325;Papelão ondulado onda B (3 mm) branco ou kraft
+MD-3151;E0109;"frente=35; furo=redondo";Porta-receitas de cozinha sem cola;Glueless recipe book holder;Papelão ondulado;75;180;240;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3152;E0109;"frente=50; furo=oval";Organizador de contas e envelopes sem cola;Glueless bills organizer;Papelão ondulado;90;240;200;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3153;E0109;"frente=35; furo=oval";Porta-revista de sala de espera sem cola;Glueless waiting room magazine holder;Papelão ondulado;90;230;300;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3154;E0109;"frente=35; furo=redondo";Porta-folhetos A4 de balcão sem cola;Glueless A4 counter brochure holder;Papelão ondulado;75;230;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3155;E0109;"frente=25; furo=oval";Porta-revista para brinde corporativo (sem cola);Glueless corporate gift magazine file;Papelão ondulado;80;240;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3156;E0109;"frente=35; furo=oval";Porta-arquivo para notas fiscais sem cola;Glueless invoice file holder;Papelão ondulado;100;240;245;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3157;E0109;"frente=35; furo=redondo";Porta-livros infantis sem cola;Glueless children book holder;Papelão ondulado;120;200;230;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3158;E0109;"frente=50; furo=redondo";Organizador de tablets e cadernos sem cola;Glueless tablet and notebook organizer;Papelão ondulado;85;220;230;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3159;E0109;"frente=35; furo=oval";Porta-revista G para jornais dobrados (sem cola);Large glueless holder for folded newspapers;Papelão ondulado;120;300;340;Papelão ondulado onda B (3 mm) branco ou kraft
+MD-3160;E0109;"frente=35; furo=oval";Porta-arquivo kraft de escritório sem cola;Glueless kraft office file holder;Papelão ondulado;100;255;310;Papelão micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3161;E0110;fundo=encaixado;Caixa laço P (lembrancinha);Bow top box S (party favor);Formatos especiais;60;50;60;Cartão duplex 300 g
+MD-3162;E0110;fundo=encaixado;Caixa laço M;Bow top box M;Formatos especiais;90;70;90;Cartão triplex 350 g
+MD-3163;E0110;fundo=automatico;Caixa laço G;Bow top box L;Formatos especiais;140;90;120;Cartão triplex 350 g
+MD-3164;E0110;fundo=encaixado;Caixa laço para 4 brigadeiros;Bow box for 4 brigadeiros;Formatos especiais;80;80;40;Cartão duplex 300 g
+MD-3165;E0110;fundo=encaixado;Caixa laço para 9 brigadeiros;Bow box for 9 bonbons;Formatos especiais;115;115;40;Cartão triplex 350 g
+MD-3166;E0110;fundo=encaixado;Caixa laço lembrancinha de aniversário;Birthday party favor bow box;Formatos especiais;70;70;70;Cartão duplex 300 g
+MD-3167;E0110;fundo=encaixado;Caixa laço lembrancinha de chá de bebê;Baby shower favor bow box;Formatos especiais;65;65;65;Cartão duplex 300 g
+MD-3168;E0110;fundo=encaixado;Caixa laço para bem-casado;Wedding favor bow box;Formatos especiais;70;60;50;Cartão duplex 300 g
+MD-3169;E0110;fundo=encaixado;Caixa laço para sabonete artesanal;Handmade soap bow box;Formatos especiais;90;60;40;Cartão triplex 350 g
+MD-3170;E0110;fundo=encaixado;Caixa laço para vela aromática;Scented candle bow box;Formatos especiais;80;80;90;Cartão triplex 350 g
+MD-3171;E0110;fundo=automatico;Caixa laço para caneca;Mug gift bow box;Formatos especiais;120;95;100;Cartão triplex 350 g
+MD-3172;E0110;fundo=encaixado;Caixa laço para bijuteria;Jewelry bow box;Formatos especiais;70;50;40;Cartão duplex 300 g
+MD-3173;E0110;fundo=encaixado;Caixa laço para cookies;Cookie bow box;Formatos especiais;100;100;50;Cartão triplex 350 g
+MD-3174;E0110;fundo=encaixado;Caixa laço para macarons (6);Macaron bow box (6);Formatos especiais;140;50;50;Cartão triplex 350 g
+MD-3175;E0110;fundo=123;Caixa laço para chocolate de Páscoa;Easter chocolate bow box;Formatos especiais;100;70;90;Cartão triplex 350 g
+MD-3176;E0110;fundo=encaixado;Caixa laço de Natal;Christmas bow box;Formatos especiais;90;90;90;Cartão triplex 350 g
+MD-3177;E0110;fundo=encaixado;Caixa laço Dia das Mães;Mother's Day bow box;Formatos especiais;100;70;80;Cartão triplex 350 g
+MD-3178;E0110;fundo=encaixado;Caixa laço Dia dos Namorados;Valentine's bow box;Formatos especiais;80;70;70;Cartão triplex 350 g
+MD-3179;E0110;visor=retangular;Caixa laço com visor para doces;Bow box with window for sweets;Formatos especiais;90;70;90;Cartão triplex 350 g + acetato
+MD-3180;E0110;visor=retangular;Caixa laço com visor para brinquedo;Bow box with window for toys;Formatos especiais;120;70;120;Cartão triplex 350 g + acetato
+MD-3181;E0110;fundo=automatico;Caixa laço para perfume;Perfume bow box;Formatos especiais;70;60;120;Cartão triplex 350 g
+MD-3182;E0110;fundo=encaixado;Caixa laço para cosméticos;Cosmetics bow box;Formatos especiais;100;60;110;Cartão triplex 350 g
+MD-3183;E0110;fundo=encaixado;Caixa laço mini (bala e confeito);Mini bow box (candy);Formatos especiais;50;40;50;Cartão duplex 300 g
+MD-3184;E0110;fundo=123;Caixa laço para lembrancinha de batizado;Christening favor bow box;Formatos especiais;75;75;75;Cartão duplex 300 g
+MD-3185;E0110;fundo=automatico;Caixa laço para kit presente;Gift kit bow box;Formatos especiais;160;100;110;Cartão triplex 350 g
