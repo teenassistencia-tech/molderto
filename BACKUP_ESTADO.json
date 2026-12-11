@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-10 18:40",
+ "atualizado": "2026-12-11 00:40",
  "arquivos": {
   "molderto/CATALOGO.csv": {
-   "mtimeMs": 1796804904165,
+   "mtimeMs": 1796959722510,
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 35222
+   "tamanho": 36564
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
-   "mtimeMs": 1796910395049,
+   "mtimeMs": 1796959722840,
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 171651
+   "tamanho": 176368
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -22,9 +22,9 @@
    "tamanho": 51429
   },
   "molderto/MODELOS.csv": {
-   "mtimeMs": 1796804904759,
+   "mtimeMs": 1796959722835,
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 509475
+   "tamanho": 516824
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -555,6 +555,16 @@
    "mtimeMs": 1796804900376,
    "origem": "Molderto/estruturas/E0105_caixa_organizadora_divisorias.py",
    "tamanho": 7352
+  },
+  "molderto/estruturas/E0106_envelope_losango.py": {
+   "mtimeMs": 1796956129630,
+   "origem": "Molderto/estruturas/E0106_envelope_losango.py",
+   "tamanho": 10589
+  },
+  "molderto/estruturas/E0107_caixa_pipoca.py": {
+   "mtimeMs": 1796959717467,
+   "origem": "Molderto/estruturas/E0107_caixa_pipoca.py",
+   "tamanho": 9228
   },
   "molderto/estruturas/molderto.py": {
    "mtimeMs": 1796794683631,
@@ -1371,6 +1381,16 @@
    "origem": "Molderto/revisoes/E0105_caixa_organizadora_divisorias_revisao.md",
    "tamanho": 2642
   },
+  "molderto/revisoes/E0106_envelope_losango_revisao.md": {
+   "mtimeMs": 1796956130114,
+   "origem": "Molderto/revisoes/E0106_envelope_losango_revisao.md",
+   "tamanho": 2997
+  },
+  "molderto/revisoes/E0107_caixa_pipoca_revisao.md": {
+   "mtimeMs": 1796959717580,
+   "origem": "Molderto/revisoes/E0107_caixa_pipoca_revisao.md",
+   "tamanho": 3020
+  },
   "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
    "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
    "tamanho": 2750,
@@ -1607,9 +1627,9 @@
    "tamanho": 146319
   },
   "molderto/site/TRABALHO_DEZEMBRO_3.md": {
-   "mtimeMs": 1796937483114,
+   "mtimeMs": 1796959722842,
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_3.md",
-   "tamanho": 4619
+   "tamanho": 10391
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
