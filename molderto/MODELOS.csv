@@ -3184,3 +3184,53 @@ MD-3182;E0110;fundo=encaixado;Caixa laço para cosméticos;Cosmetics bow box;For
 MD-3183;E0110;fundo=encaixado;Caixa laço mini (bala e confeito);Mini bow box (candy);Formatos especiais;50;40;50;Cartão duplex 300 g
 MD-3184;E0110;fundo=123;Caixa laço para lembrancinha de batizado;Christening favor bow box;Formatos especiais;75;75;75;Cartão duplex 300 g
 MD-3185;E0110;fundo=automatico;Caixa laço para kit presente;Gift kit bow box;Formatos especiais;160;100;110;Cartão triplex 350 g
+MD-3186;E0111;topo=70;Caixa bolsinha P (lembrancinha);Handbag box S (party favor);Formatos especiais;90;45;80;Cartão duplex 300 g
+MD-3187;E0111;topo=70;Caixa bolsinha M;Handbag box M;Formatos especiais;130;60;110;Cartão triplex 350 g
+MD-3188;E0111;topo=70;Caixa bolsinha G (kit presente);Handbag box L (gift kit);Formatos especiais;180;80;150;Cartão triplex 350 g
+MD-3189;E0111;topo=70;Caixa bolsinha mini para bombom;Mini handbag box for chocolate;Formatos especiais;80;40;70;Cartão duplex 300 g
+MD-3190;E0111;topo=70;Caixa bolsinha para 4 brigadeiros;Handbag box for 4 brigadeiros;Formatos especiais;100;50;50;Cartão duplex 300 g
+MD-3191;E0111;topo=70;Caixa bolsinha lembrancinha festa infantil;Kids party favor handbag box;Formatos especiais;100;50;90;Cartão duplex 300 g
+MD-3192;E0111;visor=retangular;Caixa bolsinha com visor para doces;Handbag box with window for sweets;Formatos especiais;120;55;110;Cartão duplex 300 g + acetato PET 0,2 mm
+MD-3193;E0111;topo=70;Caixa bolsinha chá de bebê;Baby shower handbag box;Formatos especiais;95;50;85;Cartão duplex 300 g
+MD-3194;E0111;topo=80;Caixa bolsinha maternidade;Maternity favor handbag box;Formatos especiais;110;55;100;Cartão duplex 300 g
+MD-3195;E0111;topo=70;Caixa bolsinha Dia das Mães;Mother's Day handbag box;Formatos especiais;140;65;120;Cartão triplex 350 g
+MD-3196;E0111;fundo=123;Caixa bolsinha para sabonete artesanal;Handbag box for handmade soap;Formatos especiais;100;50;80;Kraft 300 g
+MD-3197;E0111;topo=60;Caixa bolsinha para cosmético;Handbag box for cosmetics;Formatos especiais;130;55;130;Cartão triplex 350 g
+MD-3198;E0111;topo=70;Maletinha de papel para brinde corporativo;Paper handbag box for corporate gift;Formatos especiais;160;70;140;Cartão triplex 350 g
+MD-3199;E0111;visor=retangular;Caixa bolsinha com visor para lembrancinha;Party favor handbag box with window;Formatos especiais;110;50;100;Cartão duplex 300 g + acetato PET 0,2 mm
+MD-3200;E0111;topo=70;Caixa bolsinha para trufas (6);Handbag box for 6 truffles;Formatos especiais;120;40;50;Cartão duplex 300 g
+MD-3201;E0111;topo=70;Caixa bolsinha para pão de mel;Handbag box for honey cake;Formatos especiais;110;60;60;Cartão duplex 300 g (próprio para alimentos)
+MD-3202;E0111;fundo=123;Caixa bolsinha para vela aromática;Handbag box for scented candle;Formatos especiais;100;90;110;Kraft 300 g
+MD-3203;E0111;topo=80;Caixa bolsinha para bijuteria;Handbag box for jewelry;Formatos especiais;90;40;70;Cartão duplex 300 g
+MD-3204;E0111;topo=70;Caixa bolsinha de Natal;Christmas handbag box;Formatos especiais;125;60;115;Cartão triplex 350 g
+MD-3205;E0111;topo=70;Caixa bolsinha de Páscoa;Easter handbag box;Formatos especiais;120;70;120;Cartão triplex 350 g
+MD-3206;E0111;topo=70;Caixa bolsinha para lembrancinha de aniversário;Birthday favor handbag box;Formatos especiais;85;45;75;Cartão duplex 300 g
+MD-3207;E0111;visor=retangular;Caixa bolsinha com visor para cookies;Handbag box with window for cookies;Formatos especiais;150;60;130;Cartão triplex 350 g + acetato PET 0,2 mm
+MD-3208;E0111;fundo=123;Caixa bolsinha para perfume;Handbag box for perfume;Formatos especiais;100;60;140;Cartão triplex 350 g
+MD-3209;E0111;topo=70;Caixa bolsinha para lembrancinha de casamento;Wedding favor handbag box;Formatos especiais;75;40;65;Cartão duplex 300 g
+MD-3210;E0111;topo=60;Caixa bolsinha alta para kit spa;Tall handbag box for spa kit;Formatos especiais;180;80;180;Cartão triplex 350 g
+MD-3211;E0108;fecho=lingueta;Caixa para 4 brigadeiros com tampa e trava;Box for 4 brigadeiros with lid and lock tab;Alimentos;85;85;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3212;E0108;fecho=lingueta;Caixa para 6 brigadeiros com tampa e trava;Box for 6 brigadeiros with lid and lock tab;Alimentos;125;85;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3213;E0108;fecho=lingueta;Caixa para 12 doces com tampa e trava;Box for 12 sweets with lid and lock tab;Alimentos;165;125;35;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3214;E0108;fecho=lingueta, visor=retangular;Caixa para 6 doces finos com visor e trava;Box for 6 fine sweets with window and lock tab;Alimentos;125;85;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3215;E0108;fecho=lingueta, visor=retangular;Caixa para 12 doces finos com visor e trava;Box for 12 fine sweets with window and lock tab;Alimentos;165;125;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3216;E0108;fecho=lingueta, visor=redondo;Caixa para 4 bem-casados com visor redondo e trava;Box for 4 bem-casados with round window and lock tab;Alimentos;115;115;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3217;E0108;fecho=lingueta;Caixa para fatia de bolo com tampa travada;Cake slice box with locking lid;Alimentos;130;90;75;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3218;E0108;fecho=lingueta, visor=retangular;Caixa de brownie com visor e trava;Brownie box with window and lock tab;Alimentos;90;90;40;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3219;E0108;fecho=lingueta;Caixa para 6 cookies com tampa e trava;Box for 6 cookies with lid and lock tab;Alimentos;95;95;60;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3220;E0108;fecho=lingueta;Caixa para 9 macarons com tampa e trava;Box for 9 macarons with lid and lock tab;Alimentos;150;150;30;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3221;E0108;fecho=lingueta;Caixa de bolo 20 x 20 com tampa travada;8 x 8 in cake box with locking lid;Alimentos;205;205;130;Micro-ondulado E (1,5 mm)
+MD-3222;E0108;fecho=lingueta, visor=retangular;Caixa de bolo 25 x 25 com visor e trava;10 x 10 in cake box with window and lock tab;Alimentos;255;255;130;Micro-ondulado E (1,5 mm)
+MD-3223;E0108;fecho=lingueta;Caixa para 4 donuts com tampa e trava;Box for 4 donuts with lid and lock tab;Alimentos;190;190;50;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3224;E0108;fecho=lingueta, visor=retangular;Caixa para salgados de festa com visor e trava;Party snack box with window and lock tab;Alimentos;200;140;50;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3225;E0108;fecho=lingueta;Caixa para 2 fatias de torta com trava;Box for 2 pie slices with lock tab;Alimentos;180;110;70;Cartão duplex 350 g (contato com alimento: forminha)
+MD-3226;E0108;fecho=lingueta;Caixa para bijuteria com tampa travada;Jewelry box with locking lid;Bandejas;90;90;30;Cartão triplex 350 g
+MD-3227;E0108;fecho=lingueta, visor=retangular;Caixa para kit de cosméticos com visor e trava;Cosmetics kit box with window and lock tab;Bandejas;210;140;50;Cartão triplex 350 g
+MD-3228;E0108;fecho=lingueta;Caixa para lembrancinha com tampa e trava;Party favor box with lid and lock tab;Bandejas;100;100;50;Cartão triplex 350 g
+MD-3229;E0108;fecho=lingueta;Caixa para kit presente com tampa e trava;Gift kit box with locking lid;Bandejas;260;180;70;Micro-ondulado E (1,5 mm)
+MD-3230;E0108;fecho=lingueta, visor=retangular;Caixa para sabonetes artesanais com visor e trava;Handmade soap box with window and lock tab;Bandejas;150;95;40;Cartão triplex 350 g
+MD-3231;E0108;fecho=lingueta;Caixa para camiseta com tampa travada;T-shirt box with locking lid;Bandejas;300;230;50;Micro-ondulado E (1,5 mm)
+MD-3232;E0108;fecho=lingueta;Caixa para óculos com tampa e trava;Eyewear box with lid and lock tab;Bandejas;165;70;50;Cartão triplex 350 g
+MD-3233;E0108;fecho=lingueta;Caixa para relógio com tampa e trava;Watch box with lid and lock tab;Bandejas;110;90;60;Cartão triplex 350 g
+MD-3234;E0108;fecho=lingueta;Caixa para 2 velas aromáticas com tampa e trava;Box for 2 scented candles with lid and lock tab;Bandejas;180;95;90;Cartão triplex 350 g
+MD-3235;E0108;fecho=lingueta;Caixa para meias com tampa e trava;Socks box with lid and lock tab;Bandejas;220;110;40;Cartão triplex 350 g

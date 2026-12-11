@@ -3,7 +3,7 @@
 Bandeja colada de 4 cantos (ECMA B, base E0012/E0021) + tampa presa no topo da parede de tras com SAIA de 3 lados
 (frente + 2 laterais) colada nos 2 cantos da frente (cantos 5 e 6): a tampa veste a caixa por fora, como tampa e fundo,
 mas sem soltar. Uso: doces, bombons, cookies, kits, presentes, bijuteria, cosmeticos. C x L x A = medida interna da bandeja.
-Uso: python E0108_caixa_6_cantos_tampa.py C L A [t] [--var tampa=auto|total|mm] [--var visor=nao|retangular|redondo] [--var dedo=sim|nao]"""
+Uso: python E0108_caixa_6_cantos_tampa.py C L A [t] [--var tampa=auto|total|mm] [--var visor=nao|retangular|redondo] [--var dedo=sim|nao] [--var fecho=nao|lingueta]"""
 import math
 from molderto import Structure, Piece, R, rect, rrect, circle, fillet, cli
 from molderto_pecas import bandeja, recorte_meia_lua, cola_recuada
@@ -12,11 +12,13 @@ CODE, SLUG = 'E0108', 'caixa_6_cantos_tampa'
 SIZES = [(100, 100, 40), (150, 120, 50), (220, 180, 70)]
 
 
-def build(C, L, A, t=0.4, tampa='auto', visor='nao', dedo='sim'):
+def build(C, L, A, t=0.4, tampa='auto', visor='nao', dedo='sim', fecho='nao'):
     C, L, A, t = float(C), float(L), float(A), float(t)
     assert C >= 50 and L >= 50 and A >= 20, 'minimos: C 50, L 50, A 20 mm'
     assert C <= 400 and L <= 400 and A <= 200, 'maximos: C 400, L 400, A 200 mm (cartao)'
-    assert visor in ('nao', 'retangular', 'redondo') and dedo in ('sim', 'nao')
+    assert visor in ('nao', 'retangular', 'redondo') and dedo in ('sim', 'nao') and fecho in ('nao', 'lingueta')
+    if fecho == 'lingueta':
+        dedo = 'nao'                   # (11/12 05h17) a lingueta ocupa o centro da borda da saia da frente: sem meia-lua
     assert 0.25 <= t <= 1.6, 'espessura 0,25 a 1,6 mm (cartao ou micro-ondulado)'
     f = 1.0 if t < 1 else 2.0          # folga por lado da saia da tampa sobre a caixa (cartao 1 mm; micro-ondulado 2 mm)
     pc = Piece('caixa', 'Caixa', 'Box')
@@ -29,7 +31,9 @@ def build(C, L, A, t=0.4, tampa='auto', visor='nao', dedo='sim'):
     else:
         h = R(float(tampa))
     h = R(min(h, Hw - 1.0))
-    assert h >= 12, 'saia da tampa: minimo 12 mm (A >= 12 mm com tampa=total)'
+    if fecho == 'lingueta' and tampa == 'auto':
+        h = R(min(h, Hw - 12.0))       # (11/12 05h17) a fenda precisa de parede livre abaixo da saia
+    assert h >= 12, 'saia da tampa: minimo 12 mm (A >= 12 mm com tampa=total; A >= 24 com fecho=lingueta)'
     yH = R(By + Hw)
     # abas de cola da parede de tras param 3 mm abaixo da dobradica (banca r1 corte: 1,5 mm paralelo ao corte da base da saia lateral
     # deixa ~0,8 mm de madeira entre as facas de aco; 3 mm = faixa de refugo que sai com borracha)
@@ -82,6 +86,37 @@ def build(C, L, A, t=0.4, tampa='auto', visor='nao', dedo='sim'):
         pc.no_art.append({'poly': [(R(cx + (rd + 0.5) * math.cos(k * math.pi / 20)), R(yT + h - (rd + 0.5) * math.sin(k * math.pi / 20))) for k in range(21)],
                           'motivo': 'recorte de dedo', 'tipo': 'proibido'})
         pc.checks.append(('recorte de dedo <= 45% da saia', rd, min(rd, 0.45 * h), 0.01))
+    # (11/12 05h17) fecho por lingueta: lingueta na borda da saia da frente dobra 90 graus para DENTRO e entra numa fenda
+    # horizontal da parede da frente (na altura da borda da saia). Sem cola, reabre puxando a saia para fora.
+    if fecho == 'lingueta':
+        assert h <= Hw - 12.0, 'fecho=lingueta: a saia precisa terminar >= 12 mm acima da mesa (use tampa=auto ou mm)'
+        cx = R((xL + xR) / 2)
+        wt = R(min(max(20.0, min(50.0, 0.35 * WT)), Bx - 2 * (g + 6.0)))   # largura da lingueta na dobra (passa entre as abas de canto)
+        assert wt >= 16.0, 'caixa estreita demais para a lingueta (minimo 16 mm entre as abas de canto)'
+        Lt = 12.0 if t < 1 else R(max(15.0, 10.0 + 3 * t))       # comprimento (entra ~ Lt - f - 2t dentro da caixa)
+        ch = 2.0                                                 # chanfro de entrada de cada lado
+        yb = R(yT + h)
+        # (banca corte r1) ombros R1 concavos na raiz (sem canto vivo de rasgo); a raiz mais larga (wt + 2) fica no vao f + t/2 antes da parede
+        body = fillet([(R(cx - wt / 2), R(yb + 1.0)), (R(cx + wt / 2), R(yb + 1.0)), (R(cx + wt / 2 - ch), R(yb + Lt)), (R(cx - wt / 2 + ch), R(yb + Lt))], {2: 4.0, 3: 4.0})
+        arcL = [(R(cx - wt / 2 - 1.0 + math.sin(a_) * 1.0), R(yb + 1.0 - math.cos(a_) * 1.0)) for a_ in [i_ * math.pi / 12 for i_ in range(7)]]   # (xL-1, yb) -> (xL, yb+1)
+        arcR = [(R(2 * cx - px), py) for px, py in reversed(arcL)]                                                                               # (xR, yb+1) -> (xR+1, yb)
+        assert body[0] == (R(cx - wt / 2), R(yb + 1.0)) and body[1] == (R(cx + wt / 2), R(yb + 1.0))
+        tab = list(reversed(arcR)) + body[2:] + list(reversed(arcL))      # (xR+1, yb) -> ombro dir. -> topo -> ombro esq. -> (xL-1, yb); fecha pela base (vinco)
+        pc.add('LT', 'Lingueta da trava', 'Lock tab', 'tuck', tab, 'SF', [(R(cx - wt / 2 - 1.0), yb), (R(cx + wt / 2 + 1.0), yb)], 90)
+        pc.no_art.append({'poly': tab, 'motivo': 'lingueta da trava (fica dentro da caixa: so cor)', 'tipo': 'evitar_texto'})
+        pc.so_cor.append('LT')
+        pc.so_cor_info = dict(getattr(pc, 'so_cor_info', {}), LT={'cor_de': 'SF', 'regra_cor': 'mesma cor de fundo da saia da frente, solida ate o corte da lingueta (entra na caixa)', 'poligono_sangria': [(R(x_), R(y_)) for x_, y_ in _P(tab).buffer(3.0, join_style=2).exterior.coords[:-1]]})
+        hs = R(max(3.5, t + 2.0))                                # altura da fenda (banca corte r1: 3,5 -> faixa de refugo > 3 mm; pontas R hs/2)
+        ysc = R(-Hw + h)                                         # centro da fenda na faca: na altura da borda da saia (h abaixo do topo)
+        sl = rrect(R(cx - wt / 2 - 1.0), R(ysc - hs / 2), R(cx + wt / 2 + 1.0), R(ysc + hs / 2), R(hs / 2 - 0.01))
+        pc.extra_cuts.append({'pts': sl, 'closed': True, 'nome': 'fenda da trava'})
+        pc.no_art.append({'poly': sl, 'motivo': 'fenda da trava (sem texto a 3 mm; a cor de fundo da parede passa direto por cima do furo = sangria)', 'tipo': 'proibido'})
+        pc.fenda_lt = (sl, ysc, hs)
+        pc.checks.append(('fenda 1 mm mais larga que a lingueta de cada lado', R((wt + 2.0) - wt), 2.0, 0.01))
+        pc.checks.append(('ponte da fenda ate o topo da parede da frente >= 10 mm', R(h - hs / 2), max(10.0, R(h - hs / 2)), 0.01))
+        pc.checks.append(('ponte da fenda ate o vinco da base >= 8 mm', R(Hw - h - hs / 2), max(8.0, R(Hw - h - hs / 2)), 0.01))
+        pc.checks.append(('lingueta entra >= 8 mm na caixa (Lt - folga - parede)', R(Lt - f - 2 * t), max(8.0, R(Lt - f - 2 * t)), 0.01))
+        pc.checks.append(('lingueta passa entre as abas de canto (folga >= 6 por lado)', R((Bx - wt) / 2 - g), max(6.0, R((Bx - wt) / 2 - g)), 0.01))
     # visor
     if visor != 'nao':
         m = R(max(21.0, 0.2 * min(WT, Dl)))
@@ -93,8 +128,10 @@ def build(C, L, A, t=0.4, tampa='auto', visor='nao', dedo='sim'):
     # ---- 3D: corpo = bandeja; tampa e saias ficam por fora (planos proprios)
     pc.box['bbox'] = (0, Bx, 0, By, -Hw, 0)
     pc.box['faces'] = ['z0', 'z1', 'x0', 'x1', 'y0', 'y1']
-    pc.box['fora_ok'] = ('T', 'SF', 'SE', 'SD', 'CSE', 'CSD')
+    pc.box['fora_ok'] = ('T', 'SF', 'SE', 'SD', 'CSE', 'CSD', 'LT')
     pc.box['planos_extra'] = {'saia_x0': (0, xL), 'saia_x1': (0, xR), 'saia_y0': (1, R(-(t + f)))}
+    if fecho == 'lingueta':
+        pc.box['planos_extra']['lingueta'] = (2, R(-Hw + h))   # o modelo 3D monta de cabeca para baixo (base em z 0, topo em -Hw)
     pc.art[0]['nota'] = 'face de BAIXO (externa)'
     for a in pc.art:
         if a['panel'] in ('PF', 'PE', 'PD'):
@@ -124,13 +161,14 @@ def build(C, L, A, t=0.4, tampa='auto', visor='nao', dedo='sim'):
                    'bandeja de 6 cantos (six-corner tray, familia ECMA B): bandeja colada de 4 cantos + tampa articulada na parede de tras com saia de 3 lados colada nos 2 cantos da frente, vestindo por fora',
                    {'C': C, 'L': L, 'A': A, 'saia': h, 'folga_saia': f}, t,
                    'Cartao duplex/triplex 300 a 400 g (t 0,4 a 0,6); micro-ondulado E (t 1,5) acima de 250 mm; alimento: cartao proprio para contato',
-                   {'tampa': tampa, 'visor': visor, 'dedo': dedo},
+                   {'tampa': tampa, 'visor': visor, 'dedo': dedo, 'fecho': fecho},
                    ['Vincar todas as linhas azuis.'] +
                    (['Visor: colar o acetato (janela + 8 mm de sobra em volta) por DENTRO da tampa antes de montar.'] if visor != 'nao' else []) +
                    ['Caixa: levantar as 4 paredes; passar cola no lado impresso das 4 abas de canto e grudar cada uma por dentro da parede esquerda/direita. Segurar 30 s cada canto.',
                     'Tampa: dobrar para baixo a saia da frente e as 2 saias laterais; colar as 2 abas da saia da frente por dentro das saias laterais (cantos 5 e 6). Segurar 30 s.',
                     'Colocar o produto e fechar: a tampa (presa no topo da parede de tras) desce e a saia veste a caixa por fora (%s, folga %g mm por lado).' % (tampa_txt, f),
-                    'Para abrir: levantar pela borda da saia da frente' + (' (recorte de dedo).' if dedo == 'sim' else '.')] +
+                    ('Fechar: a tampa desce, dobrar a lingueta da saia da frente para dentro e enfiar na fenda da parede da frente. Para abrir: puxar a saia da frente para fora (a lingueta sai da fenda). Deixe ~12 mm livres atras da fenda (a lingueta entra na caixa).' if fecho == 'lingueta' else
+                     'Para abrir: levantar pela borda da saia da frente' + (' (recorte de dedo).' if dedo == 'sim' else '.'))] +
                    (['Caixa acima de 250 mm em cartao: prefira micro-ondulado E (t 1,5).'] if (max(C, L) > 250 and t < 1) else []))
     st.pieces.append(pc)
     return st
