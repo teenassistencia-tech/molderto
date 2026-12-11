@@ -1,5 +1,5 @@
 >>> REGISTRO CONTINUA AQUI (TRABALHO_DEZEMBRO_3.md, aberto 10/12 16h45). Histórico anterior: TRABALHO_DEZEMBRO_2.md, TRABALHO_DEZEMBRO.md, TRABALHO_FIMDESEMANA.md (ordens do Paulo, FUNÇÕES C/D, HINDI, DOMÍNIOS estão lá).
->>> ESTADO 11/12 06h40: PRODUÇÃO = **v109** (VERSAO 2026-12-11v109; 108 / 3135; SHA-256 ed7754a8…056e; `_deploy\v109`) – publicada na rodada das 04h15 (essa rodada NÃO ficou registrada aqui; conferido às 06h15 em molderto.com.br/config.js). PRONTA p/ publicar (próxima rodada de publicação, ≥ 10h15): **v110** = v109 + E0109 porta-revista sem cola + E0110 caixa laço + E0111 caixa bolsinha + E0108 variação fecho=lingueta (111 estruturas / 3235 modelos; SHA-256 50756d88c00aeadf0f73ce2abc038eb89dd54a5dd5864929f64a031f491d4cb3; partes `_deploy\v110\k_00…k_18`, 17213 arquivos; VERSAO 2026-12-11v110). Rollback = v109 (se a v109 der problema: v107). Base da próxima montagem = `_deploy\v110` (v111 em pasta NOVA).
+>>> ESTADO 11/12 12h30: PRODUÇÃO = **v110** (VERSAO 2026-12-11v110; 111 / 3235; SHA-256 50756d88…4cb3; `_deploy\v110`). Rollback = v109 (`_deploy\v109`, SHA ed7754a8…056e). **v111 MONTADA** (`_deploy\v111\k_00…k_18`, SHA-256 a164a26a…daca; patch dedo E0108) = base da próxima montagem. Próxima publicação: ≥ 16h15 (v111).
 >>> MÉTODO PUBLICAÇÃO (resumo): device_stage_files das partes → sha256sum na nuvem → Chrome perfil Teen, Pages molderto → Create deployment (JS) → input auxiliar + file_upload 1 parte por chamada (caminho /mnt/user-data/uploads/…) → Blob + SHA no navegador → Preview + previewName 'previa' (setter nativo) → DataTransfer no input .zip → Save and deploy → Continue to project → Create deployment → Production → mesmo zip. NOVO: esperar ~1–2 min depois da Produção antes de abrir páginas de modelo (ver OBS 10/12 16h15).
 
 ## Rodada – qui 10/12 16h15–16h45 (PUBLICAÇÃO v106) – CONCLUÍDA
@@ -79,3 +79,24 @@
 - ACHADOS p/ biblioteca: E0111 fundo=123 com t 0,5 dá teste_ok=False (MD-3196/3202/3208; t padrão 0,4 OK). Com fecho=lingueta a E0108 tira o recorte de dedo, mas o seletor continua mostrando "Com recorte de dedo" (só estética). Rótulo do topo da E0111 sai "70% do C (base)" (rótulo genérico).
 - Gravado: `site\_deploy\v110\k_00…k_18`, `site\_fonte_site_v110_e0109_e0111.zip` (tools110/LEIA-ME_v110.txt + scripts + nomes + folhas + g3d110.jpg + assets/gx/thumbs/catalogo).
 - PRÓXIMO: 08h15 (só fonte) – conferir biblioteca (E0112?); fila: marcas fictícias arte.js × arte3d.js. Publicar v110 na rodada das **10h15** (3 rodadas de trabalho depois da publicação das 04h15): conferir molderto.com.br/config.js = v109 → PRÉVIA com Pyodide real: MD-3136 (E0109: gera SEM erro de módulo E0102/E0103), MD-3161 (laço), MD-3186 (bolsinha: sem erro de módulo E0065), MD-3214 (fecho), /en MD-3161, MD-3086 → PRODUÇÃO (esperar 1–2 min antes de abrir páginas de modelo). Rollback = v109.
+
+## Rodada – sex 11/12 08h15–08h35 (só fonte) – CONCLUÍDA
+- Biblioteca: sem estrutura nova (última E0111; E0108 fecho 05h17 já está na v110).
+- FEITO (fonte p/ v111, NÃO montada): `site\_fonte_site_v111_dedo_e0108.zip` – tools111/patch_dedo_e0108.py: na E0108 com Fecho = "Lingueta na frente" o seletor "Recorte de dedo" some e dedo vira "nao" (mesmo mecanismo da E0008 fecho=fita). Corrige o achado das 06h15 (MD-3230 mostrava "Com recorte de dedo"). Testado: node --check OK; trecho isolado: E0108 lingueta → oculto/nao, E0108 sem trava → visível, E0008 fita igual antes, outras sem efeito.
+- Não refiz a v110 (já conferida) – o patch entra na próxima montagem (v111 em pasta NOVA sobre `_deploy\v110`, trocando VERSAO/?v=).
+- OBS: rótulo "70% do C (base)" da E0111 parece correto (topo = % do C); deixei.
+- PRÓXIMO: **10h15 PUBLICAR v110** (conferir molderto.com.br/config.js = v109 → PRÉVIA com Pyodide real: MD-3136, MD-3161, MD-3186, MD-3214, /en MD-3161, MD-3086 → PRODUÇÃO, esperar 1–2 min antes de abrir páginas de modelo). Rollback = v109. Depois: montar v111 (patch dedo + estruturas novas que chegarem); marcas fictícias arte.js × arte3d.js.
+
+## Rodada – sex 11/12 10h15–10h45 (PUBLICAÇÃO v110) – CONCLUÍDA
+- Conferido antes: molderto.com.br/config.js = v109. Partes `_deploy\v110\k_00…k_18`: SHA-256 50756d88…4cb3 conferido na nuvem e no navegador; 17213/17213 arquivos nas 2 implantações (zip reaproveitado na memória da aba).
+- PRÉVIA (previa.molderto.pages.dev): VERSAO v110; 111 / 3235; 15 URLs = 200. Pyodide real: MD-3136 (E0109) redesenhada C=100 sem erro de módulo E0102/E0103, aviso de onda E/B aparece; MD-3186 (E0111) C=95 sem erro de módulo E0065; 0 erro no console.
+- PRODUÇÃO publicada; esperei ~2 min. molderto.com.br: VERSAO v110; 111 / 3235; 17 URLs = 200 (home pt/en/es/hi, catálogo, preços, assinar, conta, termos, sitemap, catalogo.json, /hi/catalog, /api/eu, faca md-3136/3161/3186, facas/papelao-ondulado); /api/pix?id=x 400 (normal). MD-3161 (laço) redesenhada C=65 OK, seletor "Olhos do laço" presente, 0 erro.
+- OBS: URL das páginas de modelo é /faca/md-NNNN-<slug> (sem slug dá 404 – normal; pegar o slug no sitemap).
+- Não testei nesta rodada: MD-3214 (fecho) e /en MD-3161 com Pyodide (as páginas respondem 200).
+- PRÓXIMO: 12h15 (só fonte) – conferir biblioteca (E0112?); montar v111 sobre `_deploy\v110` (patch dedo E0108 + estruturas novas); fila: marcas fictícias arte.js × arte3d.js. Próxima publicação ≥ 16h15. Rollback = v109.
+
+## Rodada – sex 11/12 12h15–12h35 (montagem v111) – CONCLUÍDA (NÃO publicado)
+- Biblioteca: sem estrutura nova (última E0111).
+- FEITO v111 sobre `_deploy\v110` (SHA 50756d88… conferido): patch_dedo_e0108.py aplicado em assets/modelo.js (resultado idêntico ao modelo.js de conferência do patch; node --check OK); VERSAO/?v= 2026-12-11v110 → v111 (10102 arquivos, 0 restos). Mesma lista de 17213 arquivos, mesma ordem. Partes `_deploy\v111\k_00…k_18`, SHA-256 a164a26a…daca.
+- Conferido (Playwright local): MD-3214 (fecho lingueta) → "Recorte de dedo" oculto/nao; MD-3112 (sem trava) → visível/sim; home pt/en/hi 390, catálogo 1280, MD-3112 390 → 200, VERSAO v111, 0 erro JS, sem rolagem lateral.
+- PRÓXIMO: 14h15 (só fonte) – conferir biblioteca; fila: marcas fictícias arte.js × arte3d.js. **16h15 PUBLICAR v111** (conferir molderto.com.br/config.js = v110 → PRÉVIA: MD-3214 seletor dedo some, MD-3230, MD-3112, /en MD-3161 com Pyodide → PRODUÇÃO, esperar 1–2 min). Rollback = v110.
