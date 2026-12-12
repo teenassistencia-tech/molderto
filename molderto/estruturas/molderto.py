@@ -926,10 +926,12 @@ def export_pdf(st, path, tamanho):
             pg = p.poly; b = pg.bounds; w, h = b[2] - b[0], b[3] - b[1]
             q = pg.representative_point() if not pg.contains(pg.centroid) else pg.centroid
             if getattr(p, 'label_dy', 0): q = Point(q.x, q.y + p.label_dy)   # (27/11 0h17) nome do painel deslocado (nao cair em cima de fenda)
+            if getattr(p, 'label_rel', None): q = Point(b[0] + p.label_rel[0], b[1] + p.label_rel[1])   # (12/12 3h17, banca arte E0025) ponto do nome medido do canto do painel
+            if getattr(p, 'label_w', 0): w = p.label_w                       # largura livre para o nome (vao), em vez da largura do painel
             size = 8 if p.role == 'face' else 5.5
             lab = p.pt.upper() if p.role == 'face' else p.pt
             need = len(lab) * size * 0.2
-            rot = 90 if (h > w * 1.3 and w < need + 2) else 0
+            rot = 90 if (h > w * 1.3 and w < need + 2 and not getattr(p, 'label_norot', False)) else 0
             if (w if rot == 0 else h) < need * 0.8: size = max(3.5, size * (w if rot == 0 else h) / (need * 0.85))
             txt(lab, q.x, q.y, size, rot, bold=(p.role == 'face'))
         for g in pc.glue:
@@ -1090,9 +1092,11 @@ def export_svg(st, path, tamanho):
             pg = p.poly; q = pg.centroid if pg.contains(pg.centroid) else pg.representative_point()
             if getattr(p, 'label_dy', 0): q = Point(q.x, q.y + p.label_dy)
             b = pg.bounds; w = b[2] - b[0]; h = b[3] - b[1]
+            if getattr(p, 'label_rel', None): q = Point(b[0] + p.label_rel[0], b[1] + p.label_rel[1])
+            if getattr(p, 'label_w', 0): w = p.label_w
             size = 3 if p.role == 'face' else 2
             need = len(p.pt) * size * 0.55
-            rot = -90 if (h > w * 1.3 and w < need + 2) else 0
+            rot = -90 if (h > w * 1.3 and w < need + 2 and not getattr(p, 'label_norot', False)) else 0
             if (w if rot == 0 else h) < need: size = max(1.2, size * (w if rot == 0 else h) / (need * 1.05))
             o.append('<text x="%g" y="%g" font-size="%g" transform="rotate(%d %g %g)">%s</text>' % (X(q.x), Y(q.y) + size * .35, R(size), rot, X(q.x), Y(q.y), p.pt))
     o.append('</g></svg>')

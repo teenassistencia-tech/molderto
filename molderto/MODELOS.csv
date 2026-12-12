@@ -3284,3 +3284,53 @@ MD-3282;E0113;"boca=reta; dedo=nao";Saco para hortifruti / feira;Produce bag (V-
 MD-3283;E0113;"boca=serrilhada; dedo=sim";Saquinho de lembrancinha fundo V;Party favor V-bottom bag;Sacolas;90;40;170;Papel offset 90 g
 MD-3284;E0113;"boca=serrilhada; visor=retangular; dedo=nao";Saco para panetone / chocotone com visor;Panettone bag with window;Sacolas;200;90;360;Papel kraft branco 60 g (contato com alimento)
 MD-3285;E0113;"boca=reta; dedo=nao";Saco para bijuteria e acessórios;Jewelry & accessories V-bottom bag;Sacolas;80;40;150;Papel offset 90 g
+MD-3286;E0114;fundo=automatico;Caixa pirâmide para lembrancinha (pequena);Pyramid top favor box (small);Formatos especiais;50;50;50;Cartão triplex 300 g
+MD-3287;E0114;fundo=automatico;Caixa pirâmide para lembrancinha de casamento;Wedding favor pyramid top box;Formatos especiais;60;60;60;Cartão triplex 300 g
+MD-3288;E0114;fundo=automatico;Caixa pirâmide para 1 bombom / trufa;Pyramid top box for 1 truffle;Formatos especiais;40;40;45;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3289;E0114;fundo=encaixado;Caixa pirâmide para 4 brigadeiros;Pyramid top box for 4 brigadeiros;Formatos especiais;80;80;45;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3290;E0114;fundo=encaixado;Caixa torre pirâmide para 2 brigadeiros;Pyramid top tower box for 2 sweets;Formatos especiais;40;80;45;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3291;E0114;fundo=automatico;Caixa pirâmide para bem-casado;Pyramid top box for bem-casado;Formatos especiais;60;60;55;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3292;E0114;fundo=automatico;Caixa pirâmide para batizado / chá de bebê;Baptism / baby shower pyramid box;Formatos especiais;55;55;60;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3293;E0114;fundo=automatico;Caixa pirâmide para mini panetone;Pyramid top box for mini panettone;Formatos especiais;100;100;110;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3294;E0114;"fundo=automatico; visor=retangular";Caixa pirâmide de Natal com visor;Christmas pyramid top box with window;Formatos especiais;80;80;100;Cartão triplex 300 g
+MD-3295;E0114;fundo=automatico;Caixa obelisco alta para vela aromática;Tall obelisk box for candle;Formatos especiais;70;70;120;Cartão triplex 300 g
+MD-3296;E0114;fundo=automatico;Caixa pirâmide para caneca pequena / xícara;Pyramid top box for small mug;Formatos especiais;100;100;100;Cartão triplex 300 g
+MD-3297;E0114;fundo=automatico;Caixa pirâmide para sabonete artesanal;Handmade soap pyramid top box;Formatos especiais;70;50;60;Cartão triplex 300 g
+MD-3298;E0114;fundo=automatico;Caixa pirâmide para cupcake;Pyramid top box for 1 cupcake;Formatos especiais;80;80;75;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3299;E0114;fundo=encaixado;Caixa pirâmide para joias / bijuteria;Jewelry pyramid top box;Formatos especiais;50;50;40;Cartão triplex 300 g
+MD-3300;E0114;"fundo=automatico; visor=redondo";Caixa pirâmide com visor redondo para doces;Pyramid top box with round window;Formatos especiais;70;70;80;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3301;E0114;fundo=automatico;Caixa pirâmide para perfume / óleo essencial;Pyramid top box for perfume bottle;Formatos especiais;50;50;110;Cartão triplex 300 g
+MD-3302;E0114;fundo=automatico;Caixa torre retangular com topo pirâmide;Rectangular tower box with pyramid top;Formatos especiais;120;60;100;Cartão triplex 350 g
+MD-3303;E0114;fundo=automatico;Caixa pirâmide para Páscoa (ovo de 100 g);Easter pyramid box (100 g egg);Formatos especiais;90;90;100;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3304;E0114;fundo=automatico;Caixa pirâmide para Dia das Mães;Mother's Day pyramid top box;Formatos especiais;80;80;90;Cartão triplex 300 g
+MD-3305;E0114;fundo=automatico;Caixa pirâmide para pão de mel (2 unid.);Pyramid top box for 2 honey cakes;Formatos especiais;70;70;75;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3306;E0114;fundo=automatico;Caixa pirâmide para chá / sachês;Tea sachet pyramid top box;Formatos especiais;80;60;70;Cartão triplex 300 g (contato com alimento: face interna sem tinta)
+MD-3307;E0114;"fundo=automatico; topo=40";Caixa pirâmide baixa para presente corporativo;Low pyramid top corporate gift box;Formatos especiais;120;120;100;Cartão triplex 350 g
+MD-3308;E0114;fundo=automatico;Caixa pirâmide grande para presente;Large pyramid top gift box;Formatos especiais;150;150;150;Cartão triplex 350 g
+MD-3309;E0114;fundo=encaixado;Caixa pirâmide para cartão-presente;Gift card pyramid top box;Formatos especiais;100;50;80;Cartão triplex 300 g
+MD-3310;E0114;"fundo=automatico; visor=retangular";Caixa pirâmide para kit de cosméticos com visor;Cosmetics kit pyramid box with window;Formatos especiais;100;70;130;Cartão triplex 300 g
+MD-3311;E0115;"furo=redondo; d=28";Caixa para perfume 15 ml com berço;15 ml perfume box with insert;Tampa encaixada;47;47;95;Cartão triplex 300 g
+MD-3312;E0115;"furo=redondo; d=34";Caixa para perfume 30 ml com berço;30 ml perfume box with insert;Tampa encaixada;53;53;115;Cartão triplex 300 g
+MD-3313;E0115;"furo=redondo; d=40";Caixa para perfume 50 ml com berço;50 ml perfume box with insert;Tampa encaixada;59;59;130;Cartão triplex 350 g
+MD-3314;E0115;"furo=quadrado; d=48";Caixa para perfume 100 ml (frasco quadrado) com berço;100 ml square perfume bottle box with insert;Tampa encaixada;67;67;150;Cartão triplex 350 g
+MD-3315;E0115;"furo=redondo; d=24";Caixa para óleo essencial 10 ml com berço;10 ml essential oil bottle box with insert;Tampa encaixada;43;43;90;Cartão triplex 300 g
+MD-3316;E0115;"furo=redondo; d=26";Caixa para esmalte com berço;Nail polish box with insert;Tampa encaixada;45;45;80;Cartão duplex 300 g
+MD-3317;E0115;"furo=redondo; furos=3; d=26";Caixa kit 3 esmaltes com berço;3 nail polish kit box with insert;Tampa encaixada;125;45;80;Cartão triplex 300 g
+MD-3318;E0115;"furo=redondo; furos=2; d=34";Caixa kit 2 perfumes 30 ml com berço;2 x 30 ml perfume kit box with insert;Tampa encaixada;100;53;115;Cartão triplex 350 g
+MD-3319;E0115;"furo=redondo; d=22";Caixa para roll-on com berço;Roll-on bottle box with insert;Tampa encaixada;41;41;100;Cartão duplex 300 g
+MD-3320;E0115;"furo=redondo; d=60; h=35";Caixa para vela em pote com berço;Candle jar box with insert;Tampa encaixada;79;79;100;Cartão triplex 350 g
+MD-3321;E0115;"furo=redondo; d=60; visor=retangular";Caixa para vela com visor e berço;Candle box with window and insert;Tampa encaixada;79;79;110;Cartão triplex 350 g
+MD-3322;E0115;"furo=redondo; d=60; h=40";Caixa para lâmpada com berço;Light bulb box with insert;Tampa encaixada;79;79;120;Cartão triplex 300 g
+MD-3323;E0115;"furo=redondo; d=46";Caixa para garrafinha de licor 50 ml com berço;50 ml liqueur mini bottle box with insert;Tampa encaixada;65;65;130;Cartão triplex 350 g
+MD-3324;E0115;"furo=redondo; furos=3; d=20";Caixa para 3 ampolas com berço;3 ampoule box with insert;Tampa encaixada;101;39;90;Cartão duplex 300 g
+MD-3325;E0115;"furo=redondo; d=38; visor=redondo";Caixa para perfume 30 ml com visor redondo e berço;30 ml perfume box with round window and insert;Tampa encaixada;57;57;120;Cartão triplex 350 g
+MD-3326;E0115;"furo=quadrado; d=30";Caixa para frasco quadrado 30 ml com berço;30 ml square bottle box with insert;Tampa encaixada;49;49;110;Cartão triplex 300 g
+MD-3327;E0115;"furo=redondo; d=30";Caixa para batom líquido / gloss com berço;Lip gloss box with insert;Tampa encaixada;49;49;120;Cartão duplex 300 g
+MD-3328;E0115;"furo=redondo; d=44";Caixa para sérum / conta-gotas 30 ml com berço;30 ml dropper serum box with insert;Tampa encaixada;63;63;125;Cartão triplex 300 g
+MD-3329;E0115;"furo=redondo; furos=2; d=44";Caixa kit sérum + creme com berço;Serum and cream kit box with insert;Tampa encaixada;118;63;125;Cartão triplex 350 g
+MD-3330;E0115;"furo=redondo; d=50";Caixa para difusor de ambiente com berço;Reed diffuser box with insert;Tampa encaixada;69;69;180;Cartão triplex 350 g
+MD-3331;E0115;"furo=redondo; d=56; h=30";Caixa para pote de creme com berço;Cream jar box with insert;Tampa encaixada;75;75;90;Cartão triplex 300 g
+MD-3332;E0115;"furo=nao; h=30";Caixa com fundo falso elevado (plataforma lisa);Tuck end box with raised false bottom;Tampa encaixada;80;50;120;Cartão triplex 300 g
+MD-3333;E0115;"furo=redondo; d=34; visor=retangular";Caixa para perfume 30 ml com visor e berço;30 ml perfume box with window and insert;Tampa encaixada;53;53;120;Cartão triplex 350 g
+MD-3334;E0115;"furo=redondo; furos=2; d=24";Caixa kit 2 óleos essenciais com berço;2 essential oils kit box with insert;Tampa encaixada;80;43;90;Cartão triplex 300 g
+MD-3335;E0115;"furo=quadrado; d=40; h=35";Caixa para sabonete líquido / frasco quadrado com berço;Square bottle soap box with insert;Tampa encaixada;59;59;160;Cartão triplex 350 g

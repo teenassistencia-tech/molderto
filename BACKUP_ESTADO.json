@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-12 00:36",
+ "atualizado": "2026-12-12 03:52",
  "arquivos": {
   "molderto/CATALOGO.csv": {
-   "mtimeMs": 1797046364624,
+   "mtimeMs": 1797053521484,
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 41945
+   "tamanho": 43828
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
-   "mtimeMs": 1797046364922,
+   "mtimeMs": 1797056881271,
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 193518
+   "tamanho": 200405
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -22,9 +22,9 @@
    "tamanho": 51429
   },
   "molderto/MODELOS.csv": {
-   "mtimeMs": 1797046364938,
+   "mtimeMs": 1797053521499,
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 544465
+   "tamanho": 552952
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -152,9 +152,9 @@
    "mtimeMs": 1795672059273
   },
   "molderto/estruturas/E0025_divisoria_grade.py": {
+   "mtimeMs": 1797056880939,
    "origem": "Molderto/estruturas/E0025_divisoria_grade.py",
-   "tamanho": 5443,
-   "mtimeMs": 1795672059564
+   "tamanho": 10023
   },
   "molderto/estruturas/E0026_tampa_fundo_sem_cola.py": {
    "origem": "Molderto/estruturas/E0026_tampa_fundo_sem_cola.py",
@@ -596,10 +596,20 @@
    "origem": "Molderto/estruturas/E0113_saco_fundo_v.py",
    "tamanho": 15541
   },
+  "molderto/estruturas/E0114_caixa_torre_topo_piramide.py": {
+   "mtimeMs": 1797049846067,
+   "origem": "Molderto/estruturas/E0114_caixa_torre_topo_piramide.py",
+   "tamanho": 14064
+  },
+  "molderto/estruturas/E0115_caixa_berco_integrado.py": {
+   "mtimeMs": 1797053519197,
+   "origem": "Molderto/estruturas/E0115_caixa_berco_integrado.py",
+   "tamanho": 9904
+  },
   "molderto/estruturas/molderto.py": {
-   "mtimeMs": 1797046365305,
+   "mtimeMs": 1797056881206,
    "origem": "Molderto/estruturas/molderto.py",
-   "tamanho": 73109
+   "tamanho": 73665
   },
   "molderto/estruturas/molderto_inclinada.py": {
    "origem": "Molderto/estruturas/molderto_inclinada.py",
@@ -930,6 +940,11 @@
    "origem": "Molderto/revisoes/E0024_tag_revisao.md",
    "tamanho": 989,
    "mtimeMs": 1795672010935
+  },
+  "molderto/revisoes/E0025_divisoria_grade_fendas_2026-12-12_revisao.md": {
+   "mtimeMs": 1797056881477,
+   "origem": "Molderto/revisoes/E0025_divisoria_grade_fendas_2026-12-12_revisao.md",
+   "tamanho": 2236
   },
   "molderto/revisoes/E0025_divisoria_grade_revisao.md": {
    "origem": "Molderto/revisoes/E0025_divisoria_grade_revisao.md",
@@ -1456,6 +1471,16 @@
    "origem": "Molderto/revisoes/E0113_saco_fundo_v_revisao.md",
    "tamanho": 3414
   },
+  "molderto/revisoes/E0114_caixa_torre_topo_piramide_revisao.md": {
+   "mtimeMs": 1797049848981,
+   "origem": "Molderto/revisoes/E0114_caixa_torre_topo_piramide_revisao.md",
+   "tamanho": 2811
+  },
+  "molderto/revisoes/E0115_caixa_berco_integrado_revisao.md": {
+   "mtimeMs": 1797053520832,
+   "origem": "Molderto/revisoes/E0115_caixa_berco_integrado_revisao.md",
+   "tamanho": 3481
+  },
   "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
    "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
    "tamanho": 2750,
@@ -1692,9 +1717,9 @@
    "tamanho": 146319
   },
   "molderto/site/TRABALHO_DEZEMBRO_3.md": {
-   "mtimeMs": 1797046438632,
+   "mtimeMs": 1797056881305,
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_3.md",
-   "tamanho": 32758
+   "tamanho": 38681
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
