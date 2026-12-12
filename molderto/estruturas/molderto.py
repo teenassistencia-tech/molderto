@@ -1071,11 +1071,12 @@ def export_svg(st, path, tamanho):
     o.append('<g id="corte" inkscape:groupmode="layer" inkscape:label="Corte" fill="none" stroke="%s" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round">' % CUT_RGB)
     for pc in st.pieces:
         U = pc.union()
-        o.append('<path id="contorno_%s" d="%s"/>' % (pc.id, d(list(U.exterior.coords[:-1]), True)))
+        # (12/12 0h17, banca corte E0113) ordem de plotter: cortes internos (visor, furos, fendas) ANTES do contorno (a peca nao solta antes da hora)
         for s in pc.internal_cuts(): o.append('<path d="%s"/>' % d(s, False))
         for e in pc.extra_cuts:
             if e.get('tipo') == 'picote': continue
             o.append('<path d="%s"/>' % d(e['pts'], e['closed']))
+        o.append('<path id="contorno_%s" d="%s"/>' % (pc.id, d(list(U.exterior.coords[:-1]), True)))
     o.append('</g>')
     _pic = [(pc, e) for pc in st.pieces for e in pc.extra_cuts if e.get('tipo') == 'picote']
     if _pic:   # (30/11 0h17, banca corte E0084 cupom) camada propria: o faquista monta 1 fio de picote, nao tracos soltos

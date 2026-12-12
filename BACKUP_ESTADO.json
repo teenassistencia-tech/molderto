@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-11 18:35",
+ "atualizado": "2026-12-12 00:36",
  "arquivos": {
   "molderto/CATALOGO.csv": {
-   "mtimeMs": 1796977697527,
+   "mtimeMs": 1797046364624,
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 39920
+   "tamanho": 41945
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
-   "mtimeMs": 1796980691136,
+   "mtimeMs": 1797046364922,
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 188425
+   "tamanho": 193518
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -22,9 +22,9 @@
    "tamanho": 51429
   },
   "molderto/MODELOS.csv": {
-   "mtimeMs": 1796977697524,
+   "mtimeMs": 1797046364938,
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 536743
+   "tamanho": 544465
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -586,10 +586,20 @@
    "origem": "Molderto/estruturas/E0111_caixa_bolsinha.py",
    "tamanho": 22042
   },
+  "molderto/estruturas/E0112_caixa_caneca_berco.py": {
+   "mtimeMs": 1797042697892,
+   "origem": "Molderto/estruturas/E0112_caixa_caneca_berco.py",
+   "tamanho": 12563
+  },
+  "molderto/estruturas/E0113_saco_fundo_v.py": {
+   "mtimeMs": 1797046364938,
+   "origem": "Molderto/estruturas/E0113_saco_fundo_v.py",
+   "tamanho": 15541
+  },
   "molderto/estruturas/molderto.py": {
-   "mtimeMs": 1796794683631,
+   "mtimeMs": 1797046365305,
    "origem": "Molderto/estruturas/molderto.py",
-   "tamanho": 72959
+   "tamanho": 73109
   },
   "molderto/estruturas/molderto_inclinada.py": {
    "origem": "Molderto/estruturas/molderto_inclinada.py",
@@ -1436,6 +1446,16 @@
    "origem": "Molderto/revisoes/E0111_caixa_bolsinha_revisao.md",
    "tamanho": 3873
   },
+  "molderto/revisoes/E0112_caixa_caneca_berco_revisao.md": {
+   "mtimeMs": 1797042701211,
+   "origem": "Molderto/revisoes/E0112_caixa_caneca_berco_revisao.md",
+   "tamanho": 3416
+  },
+  "molderto/revisoes/E0113_saco_fundo_v_revisao.md": {
+   "mtimeMs": 1797046367493,
+   "origem": "Molderto/revisoes/E0113_saco_fundo_v_revisao.md",
+   "tamanho": 3414
+  },
   "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
    "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
    "tamanho": 2750,
@@ -1672,9 +1692,9 @@
    "tamanho": 146319
   },
   "molderto/site/TRABALHO_DEZEMBRO_3.md": {
-   "mtimeMs": 1797023764369,
+   "mtimeMs": 1797046438632,
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_3.md",
-   "tamanho": 27120
+   "tamanho": 32758
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",

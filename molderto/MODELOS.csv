@@ -3234,3 +3234,53 @@ MD-3232;E0108;fecho=lingueta;Caixa para óculos com tampa e trava;Eyewear box wi
 MD-3233;E0108;fecho=lingueta;Caixa para relógio com tampa e trava;Watch box with lid and lock tab;Bandejas;110;90;60;Cartão triplex 350 g
 MD-3234;E0108;fecho=lingueta;Caixa para 2 velas aromáticas com tampa e trava;Box for 2 scented candles with lid and lock tab;Bandejas;180;95;90;Cartão triplex 350 g
 MD-3235;E0108;fecho=lingueta;Caixa para meias com tampa e trava;Socks box with lid and lock tab;Bandejas;220;110;40;Cartão triplex 350 g
+MD-3236;E0112;canecas=1;Caixa para caneca 325 ml (sublimação);Mug box 325 ml (sublimation);Tampa encaixada;130;98;102;Cartão triplex 350 g
+MD-3237;E0112;visor=redondo;Caixa para caneca 325 ml com visor redondo;Mug box 325 ml with round window;Tampa encaixada;130;98;102;Cartão triplex 350 g
+MD-3238;E0112;visor=retangular;Caixa para caneca 325 ml com visor retangular;Mug box 325 ml with rectangular window;Tampa encaixada;130;98;102;Cartão triplex 350 g
+MD-3239;E0112;fundo=encaixado;Caixa para caneca 325 ml fundo encaixado;Mug box 325 ml with tuck bottom;Tampa encaixada;130;98;102;Cartão triplex 350 g
+MD-3240;E0112;"fundo=encaixado; visor=redondo";Caixa para caneca 325 ml visor redondo e fundo encaixado;Mug box 325 ml round window, tuck bottom;Tampa encaixada;130;98;102;Cartão triplex 350 g
+MD-3241;E0112;canecas=1;Caixa para caneca pequena 200 ml;Small mug box 200 ml;Tampa encaixada;104;82;88;Cartão triplex 350 g
+MD-3242;E0112;visor=redondo;Caixa para caneca pequena 200 ml com visor redondo;Small mug box 200 ml with round window;Tampa encaixada;104;82;88;Cartão triplex 350 g
+MD-3243;E0112;d=75;Caixa para caneca de café 250 ml;Coffee mug box 250 ml;Tampa encaixada;122;92;98;Cartão triplex 350 g
+MD-3244;E0112;"d=75; visor=redondo";Caixa para caneca de café 250 ml com visor redondo;Coffee mug box 250 ml with round window;Tampa encaixada;122;92;98;Cartão triplex 350 g
+MD-3245;E0112;d=78;Caixa para caneca infantil 300 ml;Kids' mug box 300 ml;Tampa encaixada;126;94;100;Cartão triplex 350 g
+MD-3246;E0112;d=80;Caixa para xícara de chá;Teacup box;Tampa encaixada;128;96;85;Cartão triplex 350 g
+MD-3247;E0112;d=80;Caixa para caneca de vidro jateada 400 ml;Frosted glass mug box 400 ml;Tampa encaixada;128;96;128;Cartão triplex 350 g
+MD-3248;E0112;d=85;Caixa para caneca 350 ml;Mug box 350 ml;Tampa encaixada;136;102;108;Cartão triplex 350 g
+MD-3249;E0112;"d=85; visor=retangular";Caixa para caneca 350 ml com visor retangular;Mug box 350 ml with rectangular window;Tampa encaixada;136;102;108;Cartão triplex 350 g
+MD-3250;E0112;"d=88; proj=35";Caixa para caneca esmaltada (ágata) 350 ml;Enamel mug box 350 ml;Tampa encaixada;140;104;92;Cartão triplex 350 g
+MD-3251;E0112;d=90;Caixa para caneca grande 450 ml;Large mug box 450 ml;Tampa encaixada;142;106;118;Cartão triplex 350 g
+MD-3252;E0112;"d=90; visor=redondo";Caixa para caneca grande 450 ml com visor redondo;Large mug box 450 ml with round window;Tampa encaixada;142;106;118;Cartão triplex 350 g
+MD-3253;E0112;"alca=18; d=95; proj=40";Caixa para caneca de chopp 500 ml;Beer mug box 500 ml;Tampa encaixada;156;114;150;Micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3254;E0112;"alca=18; d=95; proj=40; visor=retangular";Caixa para caneca de chopp 500 ml com visor;Beer mug box 500 ml with window;Tampa encaixada;156;114;150;Micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3255;E0112;canecas=2;Caixa kit casal 2 canecas 325 ml;Couple kit box for 2 mugs 325 ml;Tampa encaixada;256;98;102;Micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3256;E0112;"canecas=2; visor=retangular";Caixa kit casal 2 canecas 325 ml com visor;Couple kit box for 2 mugs 325 ml with window;Tampa encaixada;256;98;102;Micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3257;E0112;"canecas=2; d=75";Caixa kit 2 canecas de café 250 ml;Kit box for 2 coffee mugs 250 ml;Tampa encaixada;240;94;98;Micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3258;E0112;"canecas=2; d=70";Caixa kit 2 canecas pequenas 200 ml;Kit box for 2 small mugs 200 ml;Tampa encaixada;222;86;90;Cartão triplex 350 g
+MD-3259;E0112;"canecas=2; d=80";Caixa kit 2 xícaras de chá;Kit box for 2 teacups;Tampa encaixada;254;98;85;Micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3260;E0112;"canecas=2; d=85";Caixa kit 2 canecas 350 ml;Kit box for 2 mugs 350 ml;Tampa encaixada;268;104;108;Micro-ondulado onda E (1,5 mm) branco ou kraft
+MD-3261;E0113;"boca=reta; dedo=nao";Saco de pão francês fundo V (5 pães);V-bottom bag for bread rolls (5);Sacolas;150;70;300;Papel kraft natural 60 g (contato com alimento)
+MD-3262;E0113;"boca=reta; dedo=nao";Saco de pão francês fundo V (10 pães);V-bottom bag for bread rolls (10);Sacolas;180;90;360;Papel kraft natural 60 g (contato com alimento)
+MD-3263;E0113;"boca=reta; dedo=nao";Saco de pão francês fundo V (2 pães);V-bottom bag for bread rolls (2);Sacolas;110;55;220;Papel kraft natural 60 g (contato com alimento)
+MD-3264;E0113;"boca=reta; dedo=nao";Saco de pão para baguete;Baguette bag (V-bottom);Sacolas;90;50;550;Papel kraft natural 60 g (contato com alimento)
+MD-3265;E0113;"boca=reta; dedo=nao";Saco de pão para filão / pão italiano;Long loaf bag (V-bottom);Sacolas;130;60;450;Papel kraft natural 60 g (contato com alimento)
+MD-3266;E0113;"boca=reta; dedo=nao";Saco de pão de forma caseiro;Homemade loaf bag (V-bottom);Sacolas;140;100;330;Papel kraft branco 60 g (contato com alimento)
+MD-3267;E0113;"boca=serrilhada; dedo=sim";Saco para pão de queijo (fundo V) P;Cheese bread V-bottom bag S;Sacolas;100;50;180;Papel kraft branco 60 g (contato com alimento)
+MD-3268;E0113;"boca=serrilhada; dedo=sim";Saco para pão de queijo (fundo V) G;Cheese bread V-bottom bag L;Sacolas;140;70;250;Papel kraft branco 60 g (contato com alimento)
+MD-3269;E0113;"boca=serrilhada; dedo=sim";Saco de padaria para salgados;Bakery bag for savory snacks;Sacolas;130;60;240;Papel kraft antigordura 50 g
+MD-3270;E0113;"boca=serrilhada; dedo=sim";Saco para coxinha / pastel (antigordura);Greaseproof bag for fried snacks;Sacolas;120;60;220;Papel kraft antigordura 50 g
+MD-3271;E0113;"boca=reta; dedo=sim";Saco para churros;Churros bag (V-bottom);Sacolas;90;40;250;Papel kraft antigordura 50 g
+MD-3272;E0113;"boca=reta; dedo=sim";Saco de pipoca fundo V P;Popcorn V-bottom bag S;Sacolas;100;50;200;Papel kraft antigordura 50 g
+MD-3273;E0113;"boca=reta; dedo=sim";Saco de pipoca fundo V G;Popcorn V-bottom bag L;Sacolas;140;70;280;Papel kraft antigordura 50 g
+MD-3274;E0113;"boca=reta; dedo=nao";Saco de farmácia P;Pharmacy bag S;Sacolas;100;50;180;Papel offset 90 g
+MD-3275;E0113;"boca=reta; dedo=nao";Saco de farmácia M;Pharmacy bag M;Sacolas;140;70;250;Papel offset 90 g
+MD-3276;E0113;"boca=reta; dedo=nao";Saco de farmácia G;Pharmacy bag L;Sacolas;190;90;330;Papel offset 90 g
+MD-3277;E0113;"boca=serrilhada; dedo=nao";Saco para cookies (fundo V);Cookie V-bottom bag;Sacolas;110;50;200;Papel kraft branco 60 g (contato com alimento)
+MD-3278;E0113;"boca=serrilhada; visor=retangular; dedo=nao";Saco de pão com visor (fundo V);Bread bag with window (V-bottom);Sacolas;150;70;300;Papel kraft branco 60 g (contato com alimento)
+MD-3279;E0113;"boca=serrilhada; visor=retangular; dedo=nao";Saco de cookies com visor (fundo V);Cookie bag with window (V-bottom);Sacolas;120;50;230;Papel kraft branco 60 g (contato com alimento)
+MD-3280;E0113;"boca=reta; visor=retangular; dedo=nao";Saco de café em grãos com visor 250 g;Coffee beans bag with window 250 g;Sacolas;110;60;230;Papel kraft natural 80 g
+MD-3281;E0113;"boca=reta; dedo=nao";Saco de delivery para lanche;Delivery bag for sandwich (V-bottom);Sacolas;160;90;320;Papel kraft natural 80 g
+MD-3282;E0113;"boca=reta; dedo=nao";Saco para hortifruti / feira;Produce bag (V-bottom);Sacolas;170;90;340;Papel kraft natural 80 g
+MD-3283;E0113;"boca=serrilhada; dedo=sim";Saquinho de lembrancinha fundo V;Party favor V-bottom bag;Sacolas;90;40;170;Papel offset 90 g
+MD-3284;E0113;"boca=serrilhada; visor=retangular; dedo=nao";Saco para panetone / chocotone com visor;Panettone bag with window;Sacolas;200;90;360;Papel kraft branco 60 g (contato com alimento)
+MD-3285;E0113;"boca=reta; dedo=nao";Saco para bijuteria e acessórios;Jewelry & accessories V-bottom bag;Sacolas;80;40;150;Papel offset 90 g

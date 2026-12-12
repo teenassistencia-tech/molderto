@@ -1,5 +1,5 @@
 >>> REGISTRO CONTINUA AQUI (TRABALHO_DEZEMBRO_3.md, aberto 10/12 16h45). Histórico anterior: TRABALHO_DEZEMBRO_2.md, TRABALHO_DEZEMBRO.md, TRABALHO_FIMDESEMANA.md (ordens do Paulo, FUNÇÕES C/D, HINDI, DOMÍNIOS estão lá).
->>> ESTADO 11/12 16h25: PRODUÇÃO = **v111** (VERSAO 2026-12-11v111; 111 / 3235; SHA-256 a164a26a…daca; `_deploy\v111`). Rollback = v110 (`_deploy\v110`, SHA 50756d88…4cb3). Próxima publicação: ≥ 22h15 (3 rodadas de trabalho depois), só se houver etapa nova pronta.
+>>> ESTADO 12/12 00h35: v112 MONTADA (E0112, NÃO publicada; `_deploy\v112`, SHA 86f1216d…96f2). PRODUÇÃO = **v111** (VERSAO 2026-12-11v111; 111 / 3235; SHA-256 a164a26a…daca; `_deploy\v111`). Rollback = v110 (`_deploy\v110`, SHA 50756d88…4cb3). Próxima publicação: ≥ 22h15 (3 rodadas de trabalho depois), só se houver etapa nova pronta.
 >>> MÉTODO PUBLICAÇÃO (resumo): device_stage_files das partes → sha256sum na nuvem → Chrome perfil Teen, Pages molderto → Create deployment (JS) → input auxiliar + file_upload 1 parte por chamada (caminho /mnt/user-data/uploads/…) → Blob + SHA no navegador → Preview + previewName 'previa' (setter nativo) → DataTransfer no input .zip → Save and deploy → Continue to project → Create deployment → Production → mesmo zip. NOVO: esperar ~1–2 min depois da Produção antes de abrir páginas de modelo (ver OBS 10/12 16h15).
 
 ## Rodada – qui 10/12 16h15–16h45 (PUBLICAÇÃO v106) – CONCLUÍDA
@@ -122,3 +122,31 @@
 - Produção conferida no Chrome (molderto.com.br): VERSAO v111; 13 URLs = 200 (home pt/en/es/hi, config, catálogo, preços, assinar, conta, catalogo.json, sitemap, /api/eu, molderto.com/config.js = v111).
 - Nada a corrigir. Marcas fictícias arte.js × arte3d.js continua adiada (só estética, refaz ~3000 mockups). FUNÇÃO D espera Paddle.
 - PRÓXIMO: 20h15 (só fonte) – conferir biblioteca; se não houver estrutura nova nem item pronto, a publicação das 22h15 fica dispensada (nada novo depois da v111). Rollback = v110.
+
+## Rodada – sex 11/12 20h15–20h25 (só conferência) – CONCLUÍDA
+- Biblioteca: sem estrutura nova (última E0111; nenhum arquivo alterado depois das 05h17).
+- Produção conferida no Chrome (molderto.com.br): VERSAO v111; 13 URLs = 200 (home pt/en/es/hi, config, catálogo, preços, assinar, conta, catalogo.json, sitemap, /api/eu, molderto.com/config.js = v111).
+- Nada novo depois da v111 → publicação das 22h15 DISPENSADA. Marcas fictícias arte.js × arte3d.js continua adiada (só estética). FUNÇÃO D espera Paddle.
+- PRÓXIMO: 22h15 (só conferência) – conferir biblioteca; se chegar estrutura nova, montar v112 sobre `_deploy\v111` (SHA a164a26a…daca). Rollback = v110.
+
+## Rodada – sex 11/12 22h15–22h25 (só conferência) – CONCLUÍDA
+- Biblioteca: sem estrutura nova (última E0111; nenhum arquivo alterado depois das 05h17).
+- Produção conferida no Chrome (molderto.com.br): VERSAO v111; 13 URLs = 200 (home pt/en/es/hi, config, catálogo, preços, assinar, conta, catalogo.json, sitemap, /api/eu, molderto.com/config.js = v111).
+- Nada novo depois da v111 → publicação dispensada. Marcas fictícias arte.js × arte3d.js continua adiada (só estética). FUNÇÃO D espera Paddle.
+- PRÓXIMO: sáb 00h15 (só conferência) – conferir biblioteca; se chegar estrutura nova, montar v112 sobre `_deploy\v111` (SHA a164a26a…daca). Rollback = v110.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 11–12/12)
+- E0112 Caixa para caneca com berço (Tampa encaixada) – aprovada 4/4 (11/12 23h17). Modelos MD-3236…MD-3260. 2 PEÇAS (caixa + berço): montar o 3D pelo JSON posicao_pecas.berco (origem = canto interno Frente x Lateral esquerda na face interna do fundo; eixo x da faca = C; borda ymin para a Frente; plataforma_z_mm; canecas[] com centro e furo). Furo+fenda do berço em so_cor_info P furos. Variações: canecas=1|2, fundo=automatico|encaixado, visor, trava, d, alca, proj, berco.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 11–12/12) – continuação
+- E0113 Saco de papel fundo V com fole (saco de pão) (Sacolas) – aprovada 4/4 (12/12 00h17). Modelos MD-3261…MD-3285. 3D ACHATADO (igual E0062): Frente fixa (face principal, para_cima (0,1)); foles dobrados para dentro (±180) e Verso atrás; faixa do fundo dobrada 180 para trás (BF aparece nas costas de cabeça para baixo: so_cor, para_cima (0,−1)). Visor = furo da Frente (furos_painel). Variações: boca=reta|serrilhada, dedo=sim|nao, visor=nao|retangular. Limites: C 60–320, L 30 a C−10, A 100–600 e A >= 1,2 C. BIBLIOTECA: molderto.py agora grava no SVG os cortes internos ANTES do contorno (ordem de plotter; nenhuma geometria muda).
+
+## Rodada – sáb 12/12 00h15–00h40 (E0112 CANECA COM BERÇO, montagem v112) – CONCLUÍDA (NÃO publicado)
+- Biblioteca: E0112 nova (11/12 23h17); E0002/E0005/molderto sem mudança (pyc da v111 servem). E0113 (00h17) e molderto.py novo (ordem dos cortes no SVG) chegaram durante a rodada → próxima montagem.
+- Contêiner novo: venv Python 3.12 + numpy 2.0.2 + shapely 2.0.6 + pillow; compila/rgx v101; bt = xform/dominios/matmap v68 + post_gen v59 + seletor_hi v58; gtools = site\tools do PC + i18n_nomes v110 (+26); testx/fixnorma v86; vitrine v72 + ajuste v110 (+E0112); thumb v94; teste srv/t/tm/g3d v109. Base = `_deploy\v111` (SHA a164a26a… conferido).
+- FEITO v112: gx E0112; worker DEPS E0112 → E0002 + E0005 (checa_deps OK); seletores pt/en/es/hi (Canecas, Fundo, Visor, Trava da tampa, Diâmetro da caneca, Fenda da alça, Quanto a alça sai, Altura do berço); 6 mensagens claras novas; 3D: berço DENTRO da caixa ({principal caixa, berco up [0,0,1] modo base folga 1} – lado impresso p/ cima, furos e fenda aparecem pelo visor); catálogo +1 +25 (Tampa encaixada; 7 em micro-ondulado t 1,5; es/hi meus); 78 páginas; 3260 / 112 / Tampa encaixada 379 e 14 em home/catálogo pt/en/es/hi + 26 cards em facas/tampa-encaixada; sitemap 10165; thumb; mockups 600/1200 dos 26 (caixa fechada, marcas fictícias). VERSAO/?v= → 2026-12-12v112.
+- ACHADO/CORRIGIDO: a mensagem do fundo automático da E0005 ("Minimos: C 45, L 35; L <= C; A >= 0,75 L + 10") saía crua em português, também no hindi (vale para os 300+ modelos E0005). Agora mensagem clara pt/en/es/hi marcando C, L, A.
+- Conferido: 75/75 geram (t padrão/0,4/0,5) teste_ok + PDF; 7/7 com t 1,5; regressão 213 páginas: 163 iguais, 50 en/es E0005 = quirk antigo "(ECMA A60.20 (fundo automático))", não sobrescritas; Playwright local 390/1280 (11 URLs incl. /en, /es, /hi/model, facas/tampa-encaixada, home, /hi/catalog, MD-0003, MD-0077) → 200, 0 erro JS, sem rolagem lateral; mensagens conferidas pt/en/es/hi.
+- OBS: material "Micro-ondulado onda E (1,5 mm)" e parecidos têm tradução ruim no en ("Micro-ondulado and flute") – antigo, só estética; o novo "… branco ou kraft" já sai certo.
+- Gravado: `site\_deploy\v112\k_00…k_18`, `site\_fonte_site_v112_e0112.zip` (tools112/LEIA-ME_v112.txt + scripts + nomes + matmap + folha112.jpg + teste/ + assets/gx/thumb/catalogo).
+- PRÓXIMO: 02h15 – montar v113 sobre `_deploy\v112` (E0113 saco fundo V + molderto.py novo: recompilar e regressão SVG/v3d de todas as estruturas – só muda a ORDEM dos cortes no SVG) e, se der tempo na mesma rodada, publicar; senão publicar na rodada seguinte. PRÉVIA com Pyodide real: MD-3236 (gera SEM erro de módulo E0002/E0005, berço dentro no 3D), MD-3255 (kit 2 canecas), /en MD-3243, MD-0077 (mensagem nova com A=40) → PRODUÇÃO (esperar 1–2 min). Rollback = v111.
