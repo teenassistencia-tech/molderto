@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-13 00:35",
+ "atualizado": "2026-12-13 03:41",
  "arquivos": {
   "molderto/CATALOGO.csv": {
-   "mtimeMs": 1797129760841,
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 45175
+   "tamanho": 49123,
+   "mtimeMs": 1797143603998
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
-   "mtimeMs": 1797129761534,
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 202867
+   "tamanho": 211601,
+   "mtimeMs": 1797143604300
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -22,9 +22,9 @@
    "tamanho": 51429
   },
   "molderto/MODELOS.csv": {
-   "mtimeMs": 1797129761192,
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 557700
+   "tamanho": 576406,
+   "mtimeMs": 1797143604007
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -178,8 +178,8 @@
   },
   "molderto/estruturas/E0030_display_balcao.py": {
    "origem": "Molderto/estruturas/E0030_display_balcao.py",
-   "tamanho": 8502,
-   "mtimeMs": 1795675342778
+   "tamanho": 8693,
+   "mtimeMs": 1797132920675
   },
   "molderto/estruturas/E0031_caixa_hexagonal.py": {
    "origem": "Molderto/estruturas/E0031_caixa_hexagonal.py",
@@ -1727,9 +1727,9 @@
    "tamanho": 146319
   },
   "molderto/site/TRABALHO_DEZEMBRO_3.md": {
-   "mtimeMs": 1797132098461,
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_3.md",
-   "tamanho": 52178
+   "tamanho": 55702,
+   "mtimeMs": 1797143604303
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
@@ -2125,6 +2125,46 @@
    "origem": "Teen Quadros Online/02 Mesversario Aurora Borboletas/base/gera.py",
    "tamanho": 7819,
    "mtimeMs": 1796731482160
+  },
+  "molderto/estruturas/E0117_display_degraus.py": {
+   "origem": "Molderto/estruturas/E0117_display_degraus.py",
+   "tamanho": 11323,
+   "mtimeMs": 1797132920399
+  },
+  "molderto/estruturas/E0118_envelope_saco_fole.py": {
+   "origem": "Molderto/estruturas/E0118_envelope_saco_fole.py",
+   "tamanho": 9183,
+   "mtimeMs": 1797136267996
+  },
+  "molderto/estruturas/E0119_display_cesto_chao.py": {
+   "origem": "Molderto/estruturas/E0119_display_cesto_chao.py",
+   "tamanho": 13331,
+   "mtimeMs": 1797139916407
+  },
+  "molderto/estruturas/E0120_papelao_fundo_123.py": {
+   "origem": "Molderto/estruturas/E0120_papelao_fundo_123.py",
+   "tamanho": 10168,
+   "mtimeMs": 1797143603397
+  },
+  "molderto/revisoes/E0117_display_degraus_revisao.md": {
+   "origem": "Molderto/revisoes/E0117_display_degraus_revisao.md",
+   "tamanho": 2524,
+   "mtimeMs": 1797132923336
+  },
+  "molderto/revisoes/E0118_envelope_saco_fole_revisao.md": {
+   "origem": "Molderto/revisoes/E0118_envelope_saco_fole_revisao.md",
+   "tamanho": 2636,
+   "mtimeMs": 1797136271149
+  },
+  "molderto/revisoes/E0119_display_cesto_chao_revisao.md": {
+   "origem": "Molderto/revisoes/E0119_display_cesto_chao_revisao.md",
+   "tamanho": 2466,
+   "mtimeMs": 1797139919987
+  },
+  "molderto/revisoes/E0120_papelao_fundo_123_revisao.md": {
+   "origem": "Molderto/revisoes/E0120_papelao_fundo_123_revisao.md",
+   "tamanho": 3717,
+   "mtimeMs": 1797143603675
   }
  }
 }

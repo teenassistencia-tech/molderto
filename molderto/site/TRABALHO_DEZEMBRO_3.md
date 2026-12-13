@@ -239,3 +239,21 @@
 - nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 22h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
 - Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
 - PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116 espera a fonte certa.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 12–13/12) – continuação
+- E0117 Display de balcão em degraus (escada, 2 a 4 níveis) – aprovada (13/12 00h17), categoria Display de balcão, 25 modelos MD-3361…MD-3385. 3 a 4 PEÇAS: display (bandeja + testeira, construção da E0030) + degrau1..degrau(n-1) (bandejas coladas montadas de boca para baixo). Variações: niveis=3|2|4, degrau=auto|mm, frente, testeira. JSON: posicao_pecas com transformação de cada degrau, params.onda/carga/ficha_faca. E0030_display_balcao.py ganhou parâmetros opcionais _wV/_cs (padrão inalterado: JSON da E0030 idêntico – não precisa republicar a E0030). Biblioteca molderto*.py sem mudança.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 12–13/12) – continuação
+- E0118 Envelope saco com fole e aba (sanfonado) – aprovada (13/12 01h17), categoria Envelopes, 25 modelos MD-3386…MD-3410. 1 PEÇA (base E0113 + Tampo AT + Aba de fechar AF). Variações: fecho=adesivo|sem, aba=reta|bico. 3D achatado com a aba FECHADA sobre a Frente (AT 180°, AF 0°); arte de AT/AF girada 180° (up3d 0,-1). JSON: cola da AF com lado "verso" (fita adesiva; não tira arte da face), 2 pousos sem verniz na Frente (vazio e cheio). Biblioteca molderto*.py e E0113 sem mudança.
+
+## Rodada – dom 13/12 02h15–02h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além de E0116/E0117/E0118 (anotadas acima; última E0118).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 00h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116/E0117/E0118 esperam a fonte certa.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 12–13/12) – continuação
+- E0119 Display cesto de chão (dump bin) com testeira dupla – aprovada (13/12 02h17), categoria Display de balcão, 25 modelos MD-3411…MD-3435. 1 PEÇA (papelão ondulado onda C; BC nos grandes). Variações: frente=50|40|60|70, testeira=dupla|nao, alt_testeira=auto|mm, fundo=encontro|sobrepostas. 3D DE PÉ (params.para_cima_3d [0,1,0]); testeira dupla: faixa TD (90°) + TI (90°) colada por dentro do Verso – TI é a face principal (arte de cabeça para baixo na faca, para_cima 0,−1). JSON: params.interno_visivel (lado de dentro sem impressão), faixa_testeira (TD cor única), guia_arte_verso_mm, pontes, chapa (peça <= 2,05 m), carga (fundo falso obrigatório > 10 kg). Biblioteca molderto*.py sem mudança.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 12–13/12) – continuação
+- E0120 Caixa de papelão com fundo 1-2-3 (engate) – aprovada (13/12 03h17), categoria Papelão ondulado, norma FEFCO 0216, 25 modelos MD-3436…MD-3460. 1 PEÇA (onda E 1,5; onda B 3 nos grandes). Variações: topo=encontro|sobrepostas. 3D DE PÉ (para_cima 0,1,0), Frente = face principal; fundo em 3 camadas (aba 1 por dentro, abas laterais, aba 3 por fora com língua escondida). JSON: cortes internos = 2 fendas da trava + 2 furos de alívio (Ø2,5 E / Ø3 B) na aba 3; vinco extra "pescoco". Sobrepostas: aba maior da Frente por fora (só cor), a do Verso escondida. Biblioteca molderto*.py sem mudança.

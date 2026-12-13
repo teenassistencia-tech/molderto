@@ -13,17 +13,18 @@ CODE, SLUG = 'E0030', 'display_balcao'
 SIZES = [(150, 100, 60), (220, 150, 80), (300, 200, 100)]
 
 
-def build(C, L, A, t=1.5, frente='auto', testeira='auto'):
+def build(C, L, A, t=1.5, frente='auto', testeira='auto', _wV=None, _cs=None):
+    """_wV/_cs (13/12, E0117): faixa do topo da testeira e chanfro da faixa; None = padrao aprovado (t + 0,5 / 1,5)."""
     C, L, A, t = float(C), float(L), float(A), float(t)
     assert C >= 100 and L >= 70 and A >= 40, 'minimos: C 100, L 70, A 40 mm'
-    Bx = R(C + 3 * t); By = R(L + 2 * t + 0.5)          # +t das abas de cola nas laterais; +t+0,5 da testeira interna atras
+    wV = R(t + 0.5) if _wV is None else R(float(_wV))
+    Bx = R(C + 3 * t); By = R(L + t + wV)          # +t das abas de cola nas laterais; +t+0,5 da testeira interna atras
     Hs = R(A + t / 2)                                    # lateral atras (vinco a vinco)
     Hf = R(max(20, round(0.35 * A)) + t / 2) if frente == 'auto' else R(float(frente) + t / 2)   # mesma regra nos 2 modos (altura util + t/2)
     Hf = min(Hf, Hs)
     Ht = R(max(50, min(150, round(0.45 * C)))) if testeira == 'auto' else float(testeira)
     Hb = R(Hs + Ht)                                      # painel de tras (vinco a vinco ate a faixa)
-    wV = R(t + 0.5)                                      # faixa do topo da testeira (vao entre as 2 camadas)
-    Hi = R(Hb - t - 0.5)                                 # camada interna (borda livre ~1 mm acima do fundo)
+    Hi = R(Hb - wV)                                 # camada interna (borda livre ~1 mm acima do fundo)
     Tl = R(t + 1.5)
     wt = R(max(12, min(25, 0.12 * C)))
     c0 = 1.5 if t < 1 else R(t + 1.0)
@@ -66,8 +67,9 @@ def build(C, L, A, t=1.5, frente='auto', testeira='auto'):
     # testeira dupla: faixa (vinco duplo) + camada interna que desce por dentro e trava no fundo
     xi0 = R(2 * t + 0.5); xi1 = R(Bx - 2 * t - 0.5)     # entre as abas de cola de tras
     yT = R(By + Hb)
-    cs_ = min(1.5, wV - 0.3)
-    pc.add('SV', 'Topo da testeira', 'Header top edge', 'reforco', _strip(xi0, xi1, yT, 1, wV, cs_), 'PV', [(xi0 + cs_, yT), (xi1 - cs_, yT)], 90)
+    cs_ = min(1.5, wV - 0.3) if _cs is None else float(_cs)
+    sv = pc.add('SV', 'Topo da testeira', 'Header top edge', 'reforco', _strip(xi0, xi1, yT, 1, wV, cs_) if cs_ > 0 else rect(xi0, yT, xi1, R(yT + wV)), 'PV', [(xi0 + cs_, yT), (xi1 - cs_, yT)], 90)
+    if cs_ == 0: sv.vinco_recuo = (1.0, 1.0)
     y1 = R(yT + wV)
     nt = 2 if C < 260 else 3
     tp, rd, cs = _tabs_far_edge(xi1, xi0, R(y1 + Hi), 1, nt, wt, Tl)
@@ -90,9 +92,9 @@ def build(C, L, A, t=1.5, frente='auto', testeira='auto'):
     pc.cotas_h = [(-Hs, 0, '%g' % Hs), (0, Bx, '%g' % Bx), (Bx, Bx + Hs, '%g' % Hs)]
     pc.cotas_v = [(-Hf, 0, '%g' % Hf), (0, By, '%g' % By), (By, yT, '%g' % Hb), (yT, y1, '%g' % wV), (y1, R(y1 + Hi), '%g' % Hi)]
     pc.checks += [('fundo vinco a vinco na largura = C + 3t', Bx, C + 3 * t, 0.01),
-                  ('fundo vinco a vinco na profundidade = L + 2t + 0,5 (testeira interna)', By, L + 2 * t + 0.5, 0.01),
+                  ('fundo vinco a vinco na profundidade = L + t + faixa (testeira interna)', By, L + t + wV, 0.01),
                   ('lateral atras = A + t/2', Hs, A + t / 2, 0.01),
-                  ('testeira interna = tras - t - 0,5', Hi, Hb - t - 0.5, 0.01),
+                  ('testeira interna = tras - faixa', Hi, Hb - wV, 0.01),
                   ('vao entre as abas de cola de tras >= largura da testeira interna', min(xi1 - xi0, Bx - 4 * t), xi1 - xi0, 0.01)]
     st.pieces.append(pc)
     return st

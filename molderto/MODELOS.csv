@@ -3359,3 +3359,103 @@ MD-3357;E0116;prateleiras=3;Display de chão para bebidas em lata e garrafinhas;
 MD-3358;E0116;prateleiras=auto;Display de chão para meias e acessórios;Floor display for socks and accessories;Display de balcão;350;250;1200;Papelão ondulado onda C (4 mm) branco
 MD-3359;E0116;prateleiras=auto;Display de chão estreito para corredor (30 cm);Narrow aisle floor display (30 cm);Display de balcão;300;250;1300;Papelão ondulado parede dupla BC (6,5 mm) branco
 MD-3360;E0116;prateleiras=6;Display de chão alto com 6 prateleiras;Tall floor display with 6 shelves;Display de balcão;450;300;1700;Papelão ondulado parede dupla BC (6,5 mm) branco
+MD-3361;E0117;niveis=3;Display em degraus para batons (3 níveis);Stepped display for lipsticks (3 tiers);Display de balcão;180;150;80;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3362;E0117;niveis=3;Display em degraus para esmaltes;Stepped display for nail polish;Display de balcão;220;180;100;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3363;E0117;niveis=4;Display em degraus para esmaltes (4 níveis);Stepped display for nail polish (4 tiers);Display de balcão;260;240;130;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3364;E0117;niveis=3;Display em degraus para perfumes;Stepped display for perfumes;Display de balcão;300;240;140;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3365;E0117;niveis=2;Display em degraus para perfumes (2 níveis);Stepped display for perfumes (2 tiers);Display de balcão;280;180;120;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3366;E0117;niveis=3;Display em degraus para cosméticos;Stepped display for cosmetics;Display de balcão;250;210;110;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3367;E0117;niveis=3;Display em degraus para cremes e potes;Stepped display for creams and jars;Display de balcão;280;240;130;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3368;E0117;niveis=3;Display em degraus para bijuteria;Stepped display for costume jewelry;Display de balcão;200;165;90;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3369;E0117;niveis=2;Display em degraus para anéis e brincos;Stepped display for rings and earrings;Display de balcão;160;120;70;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3370;E0117;niveis=3;Display em degraus para relógios;Stepped display for watches;Display de balcão;300;240;120;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3371;E0117;niveis=3;Display em degraus para óculos de sol;Stepped display for sunglasses;Display de balcão;380;300;150;Papelão ondulado onda B (3 mm) branco
+MD-3372;E0117;niveis=3;Display em degraus para chocolates e bombons;stepped display for chocolates;Display de balcão;260;210;110;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-3373;E0117;niveis=3;Display em degraus para barras de chocolate;Stepped display for chocolate bars;Display de balcão;230;170;100;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-3374;E0117;niveis=2;Display em degraus para trufas;Stepped display for truffles;Display de balcão;200;140;90;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-3375;E0117;niveis=3;Display em degraus para doces de Natal;Stepped display for Christmas sweets;Display de balcão;300;240;130;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-3376;E0117;niveis=3;Display em degraus para sabonetes artesanais;Stepped display for handmade soaps;Display de balcão;240;210;100;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-3377;E0117;niveis=3;Display em degraus para velas aromáticas;Stepped display for scented candles;Display de balcão;320;270;140;Papelão ondulado onda B (3 mm) branco
+MD-3378;E0117;niveis=3;Display em degraus para lip balm e hidratante labial;Stepped display for lip balm;Display de balcão;160;150;70;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3379;E0117;niveis=4;Display em degraus para miniaturas e colecionáveis;Stepped display for miniatures and collectibles;Display de balcão;300;280;150;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3380;E0117;niveis=3;Display em degraus para capinhas de celular;Stepped display for phone cases;Display de balcão;300;270;140;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3381;E0117;niveis=3;Display em degraus para vitaminas e suplementos;Stepped display for vitamins and supplements;Display de balcão;280;240;140;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3382;E0117;niveis=2;Display em degraus para cartões-presente;Stepped display for gift cards;Display de balcão;220;150;90;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3383;E0117;niveis=3;Display em degraus para chaveiros e lembrancinhas;Stepped display for keychains and souvenirs;Display de balcão;210;170;95;Papelão micro-ondulado onda E (1,5 mm) kraft
+MD-3384;E0117;niveis=3;Display em degraus grande para balcão de loja;Large stepped counter display;Display de balcão;420;330;160;Papelão ondulado onda B (3 mm) branco
+MD-3385;E0117;niveis=4;Display em degraus para maquiagem (4 níveis);Stepped display for makeup (4 tiers);Display de balcão;320;280;150;Papelão micro-ondulado onda E (1,5 mm) branco
+MD-3386;E0118;"fecho=adesivo; aba=reta";Envelope saco com fole A4 (pasta de documentos);Gusseted envelope A4 (documents);Envelopes;240;40;340;Papel kraft natural 110 g
+MD-3387;E0118;"fecho=adesivo; aba=reta";Envelope saco com fole A4 fino (fole 30 mm);Slim gusseted envelope A4 (30 mm gusset);Envelopes;235;30;330;Papel kraft natural 80 g
+MD-3388;E0118;"fecho=adesivo; aba=reta";Envelope saco com fole C4 (229 x 324);Gusseted envelope C4 (229 x 324);Envelopes;229;30;324;Papel kraft natural 110 g
+MD-3389;E0118;"fecho=adesivo; aba=reta";Envelope saco com fole B4 (250 x 353);Gusseted envelope B4 (250 x 353);Envelopes;250;40;353;Papel kraft natural 110 g
+MD-3390;E0118;"fecho=adesivo; aba=reta";Envelope saco com fole C5 / A5 (162 x 229);Gusseted envelope C5 / A5 (162 x 229);Envelopes;162;30;229;Papel kraft natural 80 g
+MD-3391;E0118;"fecho=adesivo; aba=reta";Envelope saco com fole ofício (documentos ofício);Gusseted envelope legal size;Envelopes;260;40;370;Papel kraft natural 110 g
+MD-3392;E0118;"fecho=sem; aba=reta";Envelope saco com fole para arquivo morto (sem adesivo);Gusseted file envelope (no adhesive);Envelopes;270;50;370;Papel kraft 125 g
+MD-3393;E0118;"fecho=adesivo; aba=reta";Envelope com fole para processo / prontuário;Gusseted envelope for case files;Envelopes;250;60;350;Papel kraft 125 g
+MD-3394;E0118;"fecho=adesivo; aba=reta";Envelope e-commerce com fole para roupa (P);E-commerce gusseted mailer for clothing (S);Envelopes;250;80;345;Papel kraft 125 g
+MD-3395;E0118;"fecho=adesivo; aba=reta";Envelope e-commerce com fole para roupa (M);E-commerce gusseted mailer for clothing (M);Envelopes;300;80;400;Papel kraft 125 g
+MD-3396;E0118;"fecho=adesivo; aba=reta";Envelope e-commerce com fole para roupa (G);E-commerce gusseted mailer for clothing (L);Envelopes;320;100;450;Papel kraft 125 g
+MD-3397;E0118;"fecho=adesivo; aba=reta";Envelope com fole para livro;Gusseted mailer for books;Envelopes;200;50;280;Papel kraft 125 g
+MD-3398;E0118;"fecho=adesivo; aba=reta";Envelope com fole para livros grandes / kit de livros;Gusseted mailer for large books;Envelopes;260;70;340;Papel kraft 125 g
+MD-3399;E0118;"fecho=adesivo; aba=reta";Envelope com fole para caixa de cosméticos (kit);Gusseted mailer for cosmetics kit;Envelopes;180;60;240;Papel kraft 125 g
+MD-3400;E0118;"fecho=adesivo; aba=reta";Envelope com fole para acessórios e bijuteria;Gusseted mailer for accessories;Envelopes;140;30;190;Papel kraft natural 80 g
+MD-3401;E0118;"fecho=adesivo; aba=reta";Envelope com fole para celular e eletrônicos pequenos;Gusseted mailer for phones and small electronics;Envelopes;150;50;210;Papel kraft natural 110 g
+MD-3402;E0118;"fecho=adesivo; aba=reta";Envelope com fole para meias e lingerie;Gusseted mailer for socks and lingerie;Envelopes;170;40;230;Papel kraft natural 80 g
+MD-3403;E0118;"fecho=adesivo; aba=reta";Envelope com fole para camiseta dobrada;Gusseted mailer for folded T-shirt;Envelopes;260;50;330;Papel kraft natural 110 g
+MD-3404;E0118;"fecho=adesivo; aba=reta";Envelope com fole para calça jeans dobrada;Gusseted mailer for folded jeans;Envelopes;280;80;360;Papel kraft 125 g
+MD-3405;E0118;"fecho=adesivo; aba=bico";Envelope com fole para convite / kit de casamento;Gusseted envelope for wedding invitation kit;Envelopes;170;30;235;Papel offset 120 g (impressão em cor)
+MD-3406;E0118;"fecho=adesivo; aba=bico";Envelope com fole para certificado e diploma;Gusseted envelope for certificates;Envelopes;240;30;330;Papel offset 120 g (impressão em cor)
+MD-3407;E0118;"fecho=adesivo; aba=reta";Envelope com fole para catálogo e revistas;Gusseted envelope for catalogs and magazines;Envelopes;235;30;320;Papel kraft natural 110 g
+MD-3408;E0118;"fecho=adesivo; aba=reta";Envelope com fole para amostras de tecido / mostruário;Gusseted envelope for fabric samples;Envelopes;190;40;260;Papel kraft natural 110 g
+MD-3409;E0118;"fecho=sem; aba=reta";Envelope com fole para exames e radiografias;Gusseted envelope for medical exams and X-rays;Envelopes;320;30;420;Papel kraft natural 110 g
+MD-3410;E0118;"fecho=adesivo; aba=bico";Envelope com fole de Natal para presente;Christmas gusseted gift envelope;Envelopes;200;50;270;Papel offset 120 g (impressão em cor)
+MD-3411;E0119;"frente=50; testeira=dupla";Display cesto de chão para pelúcias;Dump bin display for plush toys;Display de balcão;400;400;500;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3412;E0119;"frente=50; testeira=dupla";Display cesto de chão para bolas (promoção);Dump bin display for balls (promo);Display de balcão;500;400;550;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3413;E0119;"frente=40; testeira=dupla";Display cesto para salgadinhos e snacks;Dump bin display for snacks and chips;Display de balcão;400;300;450;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3414;E0119;"frente=60; testeira=dupla";Display cesto para panetones (Natal);Christmas panettone dump bin display;Display de balcão;500;400;500;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3415;E0119;"frente=50; testeira=dupla";Display cesto para chocolates de Páscoa;Easter chocolate dump bin display;Display de balcão;400;400;450;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3416;E0119;"frente=50; testeira=dupla";Display cesto para brinquedos (Dia das Crianças);Toy dump bin display (Children's Day);Display de balcão;560;400;600;Papelão ondulado onda BC (7 mm) kraft ou branco
+MD-3417;E0119;"frente=60; testeira=dupla";Display cesto de chão para garrafas pet e bebidas;Dump bin display for bottled drinks;Display de balcão;400;400;600;Papelão ondulado onda BC (7 mm) kraft ou branco
+MD-3418;E0119;"frente=50; testeira=dupla";Display cesto para pães e biscoitos de padaria;Bakery dump bin display for bread and cookies;Display de balcão;400;300;400;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3419;E0119;"frente=40; testeira=dupla";Display cesto para pilhas e itens de caixa;Checkout dump bin display for batteries and small items;Display de balcão;300;250;350;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3420;E0119;"frente=50; testeira=dupla";Display cesto para livros e gibis em promoção;Dump bin display for books and comics;Display de balcão;400;300;450;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3421;E0119;"frente=70; testeira=dupla";Display cesto para guarda-chuvas;Umbrella dump bin display;Display de balcão;300;300;600;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3422;E0119;"frente=60; testeira=dupla";Display cesto para rolos (papel de presente, tapetes);Dump bin display for rolls (gift wrap, mats);Display de balcão;300;300;700;Papelão ondulado onda BC (7 mm) kraft ou branco
+MD-3423;E0119;"frente=50; testeira=dupla";Display cesto para frutas e legumes (hortifrúti);Produce dump bin display (fruit and vegetables);Display de balcão;560;400;450;Papelão ondulado onda BC (7 mm) kraft ou branco
+MD-3424;E0119;"frente=50; testeira=dupla";Display cesto para pet shop (petiscos e brinquedos);Pet shop dump bin display (treats and toys);Display de balcão;400;400;500;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3425;E0119;"frente=40; testeira=dupla";Display cesto para meias e acessórios;Dump bin display for socks and accessories;Display de balcão;300;300;350;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3426;E0119;"frente=50; testeira=dupla";Display cesto para cosméticos e sabonetes em promoção;Promo dump bin display for cosmetics and soaps;Display de balcão;400;300;400;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3427;E0119;"frente=50; testeira=dupla";Display cesto para material escolar (volta às aulas);Back-to-school dump bin display;Display de balcão;500;400;500;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3428;E0119;"frente=60; testeira=dupla";Display cesto para vinhos e espumantes (Natal);Christmas wine and sparkling wine dump bin display;Display de balcão;500;400;550;Papelão ondulado onda BC (7 mm) kraft ou branco
+MD-3429;E0119;"frente=50; testeira=dupla";Display cesto para farmácia (fraldas e higiene);Pharmacy dump bin display (diapers and hygiene);Display de balcão;560;400;600;Papelão ondulado onda BC (7 mm) kraft ou branco
+MD-3430;E0119;"frente=50; testeira=nao";Cesto de papelão para supermercado (sem testeira);Supermarket corrugated bin (no header);Display de balcão;500;400;450;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3431;E0119;"frente=40; testeira=nao";Cesto de papelão para ofertas na loja (sem testeira);Store sale bin (no header);Display de balcão;400;400;400;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3432;E0119;"frente=50; testeira=dupla; fundo=sobrepostas";Display cesto reforçado para carga pesada;Heavy-duty dump bin display;Display de balcão;500;400;500;Papelão ondulado onda BC (7 mm) kraft ou branco
+MD-3433;E0119;"frente=70; testeira=dupla";Display cesto alto para vassouras e rodos;Tall dump bin display for brooms and mops;Display de balcão;300;300;800;Papelão ondulado onda BC (7 mm) kraft ou branco
+MD-3434;E0119;"frente=50; testeira=dupla";Display cesto para eventos e feiras (brindes);Trade show dump bin display (giveaways);Display de balcão;400;400;500;Papelão ondulado onda C (4 mm) kraft ou branco
+MD-3435;E0119;"frente=60; testeira=dupla";Display cesto para cocos e melancias (hortifrúti);Produce dump bin display for coconuts and watermelons;Display de balcão;560;400;500;Papelão ondulado onda BC (7 mm) kraft ou branco
+MD-3436;E0120;"topo=encontro";Caixa de envio pequena com fundo travado (e-commerce);Small snap lock bottom shipping box (e-commerce);Papelão ondulado;150;100;100;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3437;E0120;"topo=encontro";Caixa de papelão para camiseta dobrada;Snap lock bottom box for folded t-shirt;Papelão ondulado;250;200;80;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3438;E0120;"topo=encontro";Caixa de papelão para tênis (envio);Snap lock bottom shipping box for sneakers;Papelão ondulado;330;210;130;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3439;E0120;"topo=encontro";Caixa de papelão para 1 caneca;Snap lock bottom box for 1 mug;Papelão ondulado;120;120;120;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3440;E0120;"topo=encontro";Caixa de papelão para 2 canecas;Snap lock bottom box for 2 mugs;Papelão ondulado;240;120;120;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3441;E0120;"topo=encontro";Caixa de papelão para garrafa de vinho;Snap lock bottom box for a wine bottle;Papelão ondulado;100;100;340;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3442;E0120;"topo=encontro";Caixa de papelão para livro;Snap lock bottom box for a book;Papelão ondulado;240;170;60;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3443;E0120;"topo=encontro";Caixa de papelão para kit presente;Snap lock bottom gift kit box;Papelão ondulado;300;200;120;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3444;E0120;"topo=sobrepostas";Caixa de papelão para cesta de Natal;Snap lock bottom Christmas hamper box;Papelão ondulado;350;250;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3445;E0120;"topo=encontro";Caixa de papelão para panetone;Snap lock bottom box for panettone;Papelão ondulado;200;200;160;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3446;E0120;"topo=encontro";Caixa de papelão para Dia das Mães (kit beleza);Snap lock bottom box for Mother's Day beauty kit;Papelão ondulado;220;160;100;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3447;E0120;"topo=encontro";Caixa de papelão para ovos de Páscoa (envio);Snap lock bottom shipping box for Easter eggs;Papelão ondulado;300;220;180;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3448;E0120;"topo=encontro";Caixa de papelão para cosméticos (frasco e pote);Snap lock bottom box for cosmetics;Papelão ondulado;180;120;100;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3449;E0120;"topo=encontro";Caixa de papelão para eletrônicos pequenos;Snap lock bottom box for small electronics;Papelão ondulado;200;150;80;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3450;E0120;"topo=encontro";Caixa de papelão para fone de ouvido;Snap lock bottom box for headphones;Papelão ondulado;200;180;90;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3451;E0120;"topo=sobrepostas";Caixa de papelão para peças e ferragens;Snap lock bottom box for parts and hardware;Papelão ondulado;200;150;120;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3452;E0120;"topo=encontro";Caixa de papelão para velas aromáticas (4 un.);Snap lock bottom box for 4 scented candles;Papelão ondulado;200;200;110;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3453;E0120;"topo=encontro";Caixa de papelão para potes de mel / geleia (6 un.);Snap lock bottom box for 6 honey or jam jars;Papelão ondulado;230;155;110;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3454;E0120;"topo=encontro";Caixa de papelão para sabonetes artesanais;Snap lock bottom box for handmade soaps;Papelão ondulado;180;100;60;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3455;E0120;"topo=sobrepostas";Caixa de papelão para mudança (média);Snap lock bottom moving box (medium);Papelão ondulado;400;300;300;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3456;E0120;"topo=sobrepostas";Caixa de papelão para arquivo e documentos;Snap lock bottom box for files and documents;Papelão ondulado;360;260;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3457;E0120;"topo=encontro";Caixa de papelão para brinquedos;Snap lock bottom box for toys;Papelão ondulado;300;200;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3458;E0120;"topo=encontro";Caixa de papelão para calçado infantil;Snap lock bottom box for kids shoes;Papelão ondulado;240;150;90;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3459;E0120;"topo=encontro";Caixa de papelão para roupas (kit 3 peças);Snap lock bottom box for clothing (3 pieces);Papelão ondulado;300;250;100;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3460;E0120;"topo=encontro";Caixa de papelão para garrafas térmicas e squeezes;Snap lock bottom box for tumblers and water bottles;Papelão ondulado;110;110;280;Papelão ondulado onda B (3 mm) kraft ou branco
