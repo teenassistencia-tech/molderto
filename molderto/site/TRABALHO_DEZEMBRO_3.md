@@ -218,3 +218,24 @@
 - ACHADO IMPORTANTE: molderto.com.br agora REDIRECIONA para **nomolde.com.br**; o site está com a marca **NOMOLDE** (título "Nomolde – facas de embalagem prontas para cortar") e config.js já = **2026-12-12v116**. Isso NÃO foi feito por esta tarefa (este registro não fala em Nomolde; v116 estava só montada p/ 20h15). Provavelmente outra sessão/o Paulo (existe pasta "Molde Certo" na Área de Trabalho, não conectada aqui). Não mexi em nada.
 - Conferido em nomolde.com.br: 11 URLs = 200 (home pt/en/es/hi, catálogo, preços, assinar, conta, catalogo.json, /api/eu, sitemap) + MD-0001 pt/en/es (/faca/…, /en/dieline/…, /es/troquel/…) = 200.
 - PRÓXIMO: **NÃO publicar a v116 deste registro às 20h15** (a produção já tem v116 com a marca nova; publicar `_deploy\v116` apagaria a Nomolde). Antes de qualquer publicação, achar a fonte/registro novo da Nomolde (perguntar ao Paulo onde está) e montar em cima dela. Rollback desconhecido para a versão Nomolde – não fazer rollback sem confirmar.
+
+## Rodada – sáb 12/12 20h15–20h20 (só conferência; NADA publicado) – CONCLUÍDA
+- molderto.com.br continua com 302 → nomolde.com.br; nomolde.com.br/config.js já = **2026-12-12v117** (objeto `window.NOMOLDE`). Ou seja: outra sessão/o Paulo segue publicando a Nomolde (v116 e v117 fora deste registro). Site no ar.
+- NÃO publiquei `_deploy\v116` (apagaria a Nomolde). Nada mudado no Cloudflare.
+- Avisei o Paulo (1 notificação) perguntando se esta tarefa deve parar ou onde está a fonte/registro da Nomolde.
+- PRÓXIMO: até o Paulo responder, rodadas só de conferência (site no ar, biblioteca), SEM publicar e SEM rollback. Se ele indicar a pasta/registro da Nomolde, passar a trabalhar em cima dela.
+
+## Rodada – sáb 12/12 22h15–22h25 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova (última E0115 + revisão E0025).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (outra sessão segue publicando: v117 → v119). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- Paulo ainda não respondeu a notificação das 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 12–13/12)
+- E0116 Display de chão com prateleiras (expositor de papelão) – aprovada (12/12 23h17), categoria Display de balcão, 25 modelos MD-3336…MD-3360. 4 PEÇAS: corpo, testeira (interna, separada), prateleira (CORTAR N = params.copias) e rodapé; folhas grandes (corpo G 1329 x 1850 mm: aviso_site traz a folha mínima e a carga). Variações: prateleiras=auto|2..6, testeira, rodape, frente (auto|mm). JSON: params.faces_verso_visivel (faces kraft visíveis para o 3D), posicao_pecas (alturas das prateleiras). Sem mudança na biblioteca (molderto*.py iguais). Se o site agora é a Nomolde, incluir na fonte certa quando o Paulo indicar.
+
+## Rodada – dom 13/12 00h15–00h25 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além da E0116 (anotada acima; última E0116).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 22h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116 espera a fonte certa.
