@@ -4,9 +4,12 @@ Corpo colado de 4 paineis + fundo automatico (ECMA A60, identico a E0029/E0005 a
 das 4 paredes recortada em PONTAS (coroa), ONDAS (escalope) ou RETA. Diferente da E0041 (copo de paredes inclinadas)
 e da E0029 (cachepo de borda reta/dobrada): caixa alta de pipoca de festa/cinema com a boca decorada.
 C x L x A = medida interna; A = altura util do fundo armado ate o VALE da borda (as pontas/ondas somam hp por cima).
-Uso: python E0107_caixa_pipoca.py C L A [t] [--var boca=pontas|ondas|reta]"""
+alca=sim (13/12): as 2 laterais sobem numa alca de cartao (pernas + topo dobrado 90 graus para dentro, pontas sobrepostas e coladas no meio,
+construcao da E0077); laterais com borda reta, Frente/Verso mantem a boca escolhida.
+Uso: python E0107_caixa_pipoca.py C L A [t] [--var boca=pontas|ondas|reta] [--var alca=nao|sim]"""
 import math
 from molderto import Structure, R, fillet
+from shapely.geometry import Polygon, box as sbox
 from molderto import cli
 import E0029_cachepo_fundo_automatico as base
 
@@ -15,7 +18,8 @@ SIZES = [(70, 45, 120), (90, 60, 150), (110, 75, 190)]
 PF = 1.5      # patamar reto de cada lado do vinco (vinco nunca no vertice de um V / no pe de uma ponta)
 RV = 1.5      # raio dos vales (minimo de faca de aco)
 RP = 2.0      # raio das pontas (banca corte: R2 deixa lamina na ponta)
-MG = PF + 1.2  # inicio do desenho: o arredondamento R1,5 come ~1,1 mm do patamar (patamar real >= 1,4 mm)
+MG = PF + 1.2
+ANG_ALCA = 90.0   # topo da alca dobra para dentro da boca  # inicio do desenho: o arredondamento R1,5 come ~1,1 mm do patamar (patamar real >= 1,4 mm)
 
 
 def _arco(cx, cy, r, a0, a1, passo=0.8):
@@ -81,8 +85,10 @@ def topo_ondas(xa, xb, y, s):
     return out, {'n': n, 'base': R(b0), 'flecha': R(s), 'raio_onda': R(Rr), 'saida_graus': R(math.degrees(2 * math.atan(2 * s / b0))), 'vale_reto': R(g)}
 
 
-def build(C, L, A, t=0.4, boca='pontas'):
+def build(C, L, A, t=0.4, boca='pontas', alca='nao'):
     C, L, A, t = float(C), float(L), float(A), float(t)
+    assert alca in ('nao', 'sim'), 'alca = nao | sim'
+    com_alca = alca == 'sim'
     assert boca in ('pontas', 'ondas', 'reta'), 'boca = pontas | ondas | reta'
     assert C >= 50 and L >= 35 and L <= C and A >= max(L * 0.75 + 10, 1.1 * L, 80) and A <= 4 * C, \
         'caixa de pipoca: C >= 50, L >= 35, L <= C, A >= 80 e >= 1,1 L (caixa alta), A <= 4 C'
@@ -110,6 +116,7 @@ def build(C, L, A, t=0.4, boca='pontas'):
     info = {}
     if boca != 'reta':
         for k, (xa, xb) in zip(('V', 'LE', 'F', 'LD'), zip(xs[:-1], xs[1:])):
+            if com_alca and k in ('LE', 'LD'): continue      # laterais com alca: borda reta (raiz limpa das pernas)
             p = pc.panels[k]
             yb = min(y for _, y in p.pts)
             if boca == 'pontas':
@@ -138,7 +145,7 @@ def build(C, L, A, t=0.4, boca='pontas'):
         else:
             pc.checks.append(('vale reto entre ondas >= 3 mm', max(min(v['vale_reto'] for v in info.values()), GMIN), min(v['vale_reto'] for v in info.values()), 0.01))
             pc.checks.append(('saida das ondas <= 76 graus (vale/pe com R1,5 abre >= 28 graus)', min(max(v['saida_graus'] for v in info.values()), 76), max(v['saida_graus'] for v in info.values()), 0.01))
-        pc.checks.append(('altura real da borda (ponta/crista acima do vale) = declarada', R(max(y for k in ('V', 'LE', 'F', 'LD') for _, y in pc.panels[k].pts) - Hh), hp, 0.05))
+        pc.checks.append(('altura real da borda (ponta/crista acima do vale) = declarada', R(max(y for k in (('V', 'F') if com_alca else ('V', 'LE', 'F', 'LD')) for _, y in pc.panels[k].pts) - Hh), hp, 0.05))
     # area da logo na Frente: abaixo da faixa decorada e acima do fundo (0,25 a altura)
     yl0 = R(max(t + 8, 0.25 * Hh)); yl1 = R(Hh - (12 if boca != 'reta' else 8))
     al = [(R(xs[2] + 8), yl0), (R(xs[3] - 8), yl0), (R(xs[3] - 8), yl1), (R(xs[2] + 8), yl1)]
@@ -150,7 +157,63 @@ def build(C, L, A, t=0.4, boca='pontas'):
     pc.box['posicao_uso'] = 'em pe, boca para cima'
     pc.cotas_v = [cv for cv in pc.cotas_v] + ([(Hh, R(Hh + hp), '%g' % hp)] if hp else [])
     st.info_boca = info
+    if com_alca:
+        _alca(st, pc, C, L, A, t, xs, Hh, hp, boca)
     return st
+
+
+def _alca(st, pc, C, L, A, t, xs, Hh, hp, boca):
+    """Alca de cartao nas 2 laterais (construcao E0077): perna vertical no meio da lateral + topo que dobra 90 graus para dentro;
+    as 2 pontas se sobrepoem ov no meio da boca e colam (cola no lado impresso da ponta de baixo, a outra pousa por cima)."""
+    wa = R(min(max(18.0, 0.35 * L), 26.0))
+    assert L >= wa + 16, 'alca: L >= %g (largura da alca + 2 x 8 mm de borda)' % (wa + 16)
+    Hf = R(min(max(0.4 * C + 10, 40.0), 70.0))       # vao livre para a mao acima das pontas/ondas
+    Ha = R(hp + Hf)                                  # perna acima da borda reta da lateral
+    span = R(C + t)                                  # distancia entre os planos das laterais (eixo das paredes)
+    ov = R(min(max(27.0, 0.3 * C), 40.0))          # (banca vinco) minimo 27: faixa de cola >= 23 mm
+    half = R(span / 2.0 + ov / 2.0)
+    rr = R(min(12.0 if wa >= 26 else 10.0, (L - wa) / 2.0 - 3.0))   # (banca corte) R12 na perna de 26 mm
+    st.pt += ' com alça'; st.en = st.en[:-1] + ', with handle)'
+    st.variacoes['alca'] = 'sim'
+    st.params.update({'alca_vao_livre_mm': Hf, 'alca_altura_sobre_lateral_mm': Ha, 'alca_largura_mm': wa, 'alca_sobreposicao_mm': ov,
+                      'altura_total_com_alca': R(A + Ha + t)})
+    ids = {}
+    for k, (xa, xb), sobe in (('LE', (xs[1], xs[2]), 0.0), ('LD', (xs[3], xs[4]), t)):
+        p = pc.panels[k]
+        yb = min(y for _, y in p.pts)
+        xm = (xa + xb) / 2.0
+        a, b = R(xm - wa / 2), R(xm + wa / 2)
+        hv = R(Hh + Ha + sobe)                       # a ponta da LD fica por cima (1 espessura acima)
+        poly = [(xa, yb), (xb, yb), (xb, Hh), (b, Hh), (b, hv), (a, hv), (a, Hh), (xa, Hh)]
+        poly = fillet(poly, {3: rr, 6: rr})
+        p.pts = [(R(x), R(y)) for x, y in poly]
+        p.cover = [(xa, yb), (xb, yb), (xb, Hh), (xa, Hh)]
+        top = fillet([(a, hv), (b, hv), (b, R(hv + half)), (a, R(hv + half))], {2: 4.0, 3: 4.0})
+        aid = 'A' + k[1]
+        pc.add(aid, 'Alça (topo)', 'Handle (top)', 'alca', [(R(x), R(y)) for x, y in top], k, [(b, hv), (a, hv)], ANG_ALCA)
+        ids[k] = (a, b, hv)
+    # cola: ponta da LE (por baixo) recebe cola no lado impresso na faixa da sobreposicao; a da LD pousa por cima
+    a, b, hv = ids['LE']
+    zona = sbox(a - 1, R(hv + half - ov + 1.0), b + 1, R(hv + half + 1))
+    gp = Polygon(pc.panels['AE'].pts).intersection(zona).buffer(-1.5)
+    gpts = [(R(x), R(y)) for x, y in gp.exterior.coords[:-1]]
+    pc.glue.append({'panel': 'AE', 'target': 'AD', 'poly': gpts, 'lado': 'frente', 'nota': 'cola no lado impresso da ponta da alça (sem tinta/verniz nessa faixa); a outra ponta pousa por cima'})
+    pc.no_art.append({'poly': gpts, 'motivo': 'cola da alça', 'tipo': 'proibido'})
+    for a_ in pc.art:
+        if a_['panel'] in ('LE', 'LD'): a_['nota'] = 'lateral + perna da alça (texto na parte de baixo, de pé)'
+    pc.art.append({'panel': 'AD', 'up3d': (0, 0, 1), 'principal': False, 'nota': 'topo da alça (ponta de cima): cor/texto curto ao longo da alça'})
+    pc.art.append({'panel': 'AE', 'up3d': (0, 0, 1), 'principal': False, 'nota': 'ponta de baixo da alça: à vista fora da sobreposição; a faixa sob a AD é cola'})
+    yt = R(Hh + Ha)
+    x0, x1, y0, y1, z0, z1 = pc.box['bbox']
+    pc.box['bbox'] = (x0, x1, y0, R(max(y1, yt + t + 0.5)), z0, z1)
+    pc.box.setdefault('planos_extra', {}).update({'y_alca': (1, yt), 'y_alca_cima': (1, R(yt + t))})
+    pc.checks += [('alça: as 2 pontas se sobrepõem no meio (mm)', 2 * half - span, ov, 0.01),
+                  ('ponta da LD 1 espessura acima (pousa sobre a outra)', R(ids['LD'][2] - ids['LE'][2]), t, 0.01),
+                  ('vão livre da mão acima das pontas/ondas >= 40 mm', min(Hf, 40.0), 40.0, 0.01),
+                  ('borda reta da lateral ao lado da perna >= 8 mm', min((L - wa) / 2.0, 8.0), 8.0, 0.01)]
+    m = st.montagem
+    m.insert(len(m) - 2, 'Alça: dobrar as 2 pontas de cima da alça 90 graus para dentro no vinco; passar cola na faixa verde da ponta da lateral esquerda (lado impresso) e encostar a ponta da lateral direita por cima, sobrepondo %g mm. Segurar 30 s. Carregar só pela alça com conteúdo leve (pipoca, doces).' % ov)
+    st.params['ficha_alca'] = 'curva perna-lateral R %g; vinco do topo da alça 1,5 pt; fibra do cartão no sentido da altura (alça) recomendado; carga leve (até ~0,3 kg); com fibra vertical usar canal um pouco mais largo e vinco mais raso nos 4 vincos dos cantos; produção: montar 2 por folha cabeça-com-pé (180 graus, perna/alça de uma no vão sobre a Frente/Verso da outra, >= 3 mm entre contornos)' % rr
 
 
 if __name__ == '__main__':

@@ -257,3 +257,21 @@
 
 ## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 12–13/12) – continuação
 - E0120 Caixa de papelão com fundo 1-2-3 (engate) – aprovada (13/12 03h17), categoria Papelão ondulado, norma FEFCO 0216, 25 modelos MD-3436…MD-3460. 1 PEÇA (onda E 1,5; onda B 3 nos grandes). Variações: topo=encontro|sobrepostas. 3D DE PÉ (para_cima 0,1,0), Frente = face principal; fundo em 3 camadas (aba 1 por dentro, abas laterais, aba 3 por fora com língua escondida). JSON: cortes internos = 2 fendas da trava + 2 furos de alívio (Ø2,5 E / Ø3 B) na aba 3; vinco extra "pescoco". Sobrepostas: aba maior da Frente por fora (só cor), a do Verso escondida. Biblioteca molderto*.py sem mudança.
+
+## Rodada – dom 13/12 04h15–04h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além de E0116…E0120 (anotadas acima; última E0120).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 02h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0120 esperam a fonte certa.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 12–13/12) – continuação
+- E0107 VARIAÇÃO alca=nao|sim (caixa de pipoca com alça) – aprovada (13/12 04h17, banca 4/4). 25 modelos MD-3461…MD-3485 (variacao "boca=...; alca=sim"). Sem alça o gerador é idêntico ao aprovado. Site: novo seletor "Alça: sem | com" na E0107. Com alça: laterais com borda reta + perna central e ponta da alça (painéis AE/AD) dobrada 90° para dentro, pontas sobrepostas e coladas no meio; 3D DE PÉ, AE/AD horizontais no topo (para_cima 0,0,1 = texto lido da Frente); cola da AE = furo da arte. Biblioteca molderto*.py sem mudança; DEPS iguais (E0029 + molderto_pecas + shapely).
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 12–13/12) – continuação
+- E0120 VARIAÇÃO alca=nao|vazada (caixa de papelão fundo 1-2-3 com alça vazada) – aprovada (13/12 05h17, banca 4/4). 25 modelos MD-3486…MD-3510 (variacao "topo=...; alca=vazada"). Sem alça o gerador é idêntico ao aprovado (JSON só ganha "alca":"nao" nas variações; exemplos padrão regerados). Site: novo seletor "Alça: sem | vazada" na E0120 (exige L >= 150 e A >= 120). Com alça: furo oblongo 90 x 30 nas 2 Laterais (furo das faces LE/LD) + aba menor do topo dobrada por dentro com furo espelho (TLE/TLD 180° em onda E; em onda B/C faixa TSLE/TSLD 90° + aba 90°). C vinco a vinco = C + 3t.
+
+## Rodada – dom 13/12 06h15–06h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além de E0116…E0120 + variações E0107 alça e E0120 alça vazada (anotadas acima).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 04h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0120 e variações esperam a fonte certa.

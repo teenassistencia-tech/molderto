@@ -3459,3 +3459,53 @@ MD-3457;E0120;"topo=encontro";Caixa de papelão para brinquedos;Snap lock bottom
 MD-3458;E0120;"topo=encontro";Caixa de papelão para calçado infantil;Snap lock bottom box for kids shoes;Papelão ondulado;240;150;90;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
 MD-3459;E0120;"topo=encontro";Caixa de papelão para roupas (kit 3 peças);Snap lock bottom box for clothing (3 pieces);Papelão ondulado;300;250;100;Papelão ondulado onda B (3 mm) kraft ou branco
 MD-3460;E0120;"topo=encontro";Caixa de papelão para garrafas térmicas e squeezes;Snap lock bottom box for tumblers and water bottles;Papelão ondulado;110;110;280;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3461;E0107;"boca=pontas; alca=sim";Caixa de pipoca com alça P (festa infantil);Popcorn box with handle S (kids party);Alimentos;60;45;100;Cartão duplex 300 g para alimentos
+MD-3462;E0107;"boca=pontas; alca=sim";Caixa de pipoca com alça M;Popcorn box with handle M;Alimentos;80;55;130;Cartão duplex 350 g para alimentos
+MD-3463;E0107;"boca=pontas; alca=sim";Caixa de pipoca com alça G;Popcorn box with handle L;Alimentos;100;70;170;Cartão triplex 350 g para alimentos
+MD-3464;E0107;"boca=pontas; alca=sim";Caixa de pipoca com alça para cinema em casa;Home cinema popcorn box with handle;Alimentos;90;60;150;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-3465;E0107;"boca=pontas; alca=sim";Caixa de pipoca com alça de circo;Circus popcorn box with handle;Alimentos;90;60;140;Cartão duplex 350 g para alimentos
+MD-3466;E0107;"boca=pontas; alca=sim";Caixa de pipoca com alça para aniversário;Birthday popcorn box with handle;Alimentos;70;50;120;Cartão duplex 300 g para alimentos
+MD-3467;E0107;"boca=pontas; alca=sim";Caixa de pipoca com alça para festa junina;June festival popcorn box with handle;Alimentos;70;50;110;Cartão duplex 300 g para alimentos
+MD-3468;E0107;"boca=pontas; alca=sim";Caixa de pipoca com alça para chá revelação;Gender reveal popcorn box with handle;Alimentos;70;52;120;Cartão duplex 300 g para alimentos
+MD-3469;E0107;"boca=pontas; alca=sim";Caixa de pipoca gourmet com alça;Gourmet popcorn box with handle;Alimentos;95;65;150;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-3470;E0107;"boca=pontas; alca=sim";Caixa de pipoca com alça para Dia das Crianças;Children's Day popcorn box with handle;Alimentos;75;50;125;Cartão duplex 300 g para alimentos
+MD-3471;E0107;"boca=pontas; alca=sim";Caixa lembrancinha com alça (pipoca e doces);Party favor box with handle (popcorn and candy);Alimentos;65;45;105;Cartão duplex 300 g para alimentos
+MD-3472;E0107;"boca=ondas; alca=sim";Caixa de pipoca com alça e borda ondulada P;Scalloped popcorn box with handle S;Alimentos;60;45;100;Cartão duplex 300 g para alimentos
+MD-3473;E0107;"boca=ondas; alca=sim";Caixa de pipoca com alça e borda ondulada M;Scalloped popcorn box with handle M;Alimentos;80;55;130;Cartão duplex 350 g para alimentos
+MD-3474;E0107;"boca=ondas; alca=sim";Caixa de pipoca com alça e borda ondulada G;Scalloped popcorn box with handle L;Alimentos;100;70;170;Cartão triplex 350 g para alimentos
+MD-3475;E0107;"boca=ondas; alca=sim";Caixa de pipoca com alça para casamento;Wedding popcorn box with handle;Alimentos;70;50;115;Cartão duplex 300 g para alimentos
+MD-3476;E0107;"boca=ondas; alca=sim";Caixa de pipoca com alça para chá de bebê;Baby shower popcorn box with handle;Alimentos;62;46;100;Cartão duplex 300 g para alimentos
+MD-3477;E0107;"boca=ondas; alca=sim";Caixa de pipoca de Natal com alça;Christmas popcorn box with handle;Alimentos;90;62;140;Cartão duplex 350 g para alimentos
+MD-3478;E0107;"boca=ondas; alca=sim";Caixa para algodão-doce com alça;Cotton candy box with handle;Alimentos;80;60;145;Cartão duplex 350 g para alimentos
+MD-3479;E0107;"boca=ondas; alca=sim";Caixa para marshmallow e balas com alça;Marshmallow and candy box with handle;Alimentos;65;48;110;Cartão duplex 300 g para alimentos
+MD-3480;E0107;"boca=ondas; alca=sim";Caixa de pipoca de Páscoa com alça (cestinha);Easter popcorn basket box with handle;Alimentos;85;60;120;Cartão duplex 350 g para alimentos
+MD-3481;E0107;"boca=reta; alca=sim";Caixa de pipoca reta com alça P;Straight rim popcorn box with handle S;Alimentos;60;45;100;Cartão duplex 300 g para alimentos
+MD-3482;E0107;"boca=reta; alca=sim";Caixa de pipoca reta com alça G;Straight rim popcorn box with handle L;Alimentos;100;70;170;Cartão triplex 350 g para alimentos
+MD-3483;E0107;"boca=reta; alca=sim";Caixa para amendoim e castanhas com alça;Peanut and nuts box with handle;Alimentos;62;45;95;Cartão duplex 300 g para alimentos com barreira (PE)
+MD-3484;E0107;"boca=reta; alca=sim";Caixa para biscoitos com alça;Cookie box with handle;Alimentos;90;60;130;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-3485;E0107;"boca=reta; alca=sim";Caixa para churros com alça;Churros box with handle;Alimentos;75;50;160;Cartão duplex 350 g para alimentos com barreira (PE)
+MD-3486;E0120;"topo=encontro; alca=vazada";Caixa de papelão com alça vazada pequena;Small snap lock box with hand holes;Papelão ondulado;200;150;150;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3487;E0120;"topo=encontro; alca=vazada";Caixa de papelão com alça para presente;Gift box with hand holes (snap lock bottom);Papelão ondulado;250;180;150;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3488;E0120;"topo=encontro; alca=vazada";Caixa de papelão com alça média;Medium snap lock box with hand holes;Papelão ondulado;300;200;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3489;E0120;"topo=encontro; alca=vazada";Caixa de papelão com alça grande;Large snap lock box with hand holes;Papelão ondulado;400;300;300;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3490;E0120;"topo=encontro; alca=vazada";Caixa kit cesta de café da manhã com alça;Breakfast basket kit box with hand holes;Papelão ondulado;300;200;150;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3491;E0120;"topo=encontro; alca=vazada";Caixa para cesta de Natal com alça;Christmas hamper box with hand holes;Papelão ondulado;350;250;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3492;E0120;"topo=encontro; alca=vazada";Caixa kit churrasco com alça;BBQ kit box with hand holes;Papelão ondulado;300;220;200;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3493;E0120;"topo=encontro; alca=vazada";Caixa para 6 garrafas long neck com alça;Box for 6 long neck bottles with hand holes;Papelão ondulado;280;180;220;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3494;E0120;"topo=encontro; alca=vazada";Caixa para 6 garrafas de cerveja 600 ml com alça;Box for 6 beer bottles (600 ml) with hand holes;Papelão ondulado;260;190;270;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3495;E0120;"topo=encontro; alca=vazada";Caixa para 2 garrafas de vinho com alça (sem divisória);Box for 2 wine bottles with hand holes;Papelão ondulado;320;160;320;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3496;E0120;"topo=encontro; alca=vazada";Caixa para bolo com alça (envio);Cake shipping box with hand holes;Papelão ondulado;250;160;140;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3497;E0120;"topo=encontro; alca=vazada";Caixa quadrada com alça para mudança leve;Square moving box with hand holes (light);Papelão ondulado;300;300;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3498;E0120;"topo=encontro; alca=vazada";Caixa para brinquedos com alça;Toy box with hand holes;Papelão ondulado;400;280;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3499;E0120;"topo=encontro; alca=vazada";Caixa de papelão para 4 potes com alça;Box for 4 jars with hand holes;Papelão ondulado;240;160;160;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3500;E0120;"topo=encontro; alca=vazada";Caixa para tênis com alça;Sneaker box with hand holes;Papelão ondulado;330;210;130;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3501;E0120;"topo=encontro; alca=vazada";Caixa delivery de hortifruti com alça;Produce delivery box with hand holes;Papelão ondulado;300;200;180;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3502;E0120;"topo=encontro; alca=vazada";Caixa de feira / sacolão com alça;Grocery box with hand holes;Papelão ondulado;350;240;240;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3503;E0120;"topo=encontro; alca=vazada";Caixa kit vinho e queijo com alça;Wine and cheese kit box with hand holes;Papelão ondulado;220;150;200;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3504;E0120;"topo=sobrepostas; alca=vazada";Caixa com alça e abas sobrepostas (mais fechada);Snap lock box with hand holes and overlapping top flaps;Papelão ondulado;300;200;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3505;E0120;"topo=sobrepostas; alca=vazada";Caixa grande com alça e abas sobrepostas;Large overlap box with hand holes;Papelão ondulado;400;300;300;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3506;E0120;"topo=sobrepostas; alca=vazada";Caixa para cesta de Páscoa com alça;Easter hamper box with hand holes;Papelão ondulado;350;250;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3507;E0120;"topo=sobrepostas; alca=vazada";Caixa kit Dia das Mães com alça;Mother's Day kit box with hand holes;Papelão ondulado;300;220;180;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3508;E0120;"topo=sobrepostas; alca=vazada";Caixa para presente corporativo com alça;Corporate gift box with hand holes;Papelão ondulado;250;180;150;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3509;E0120;"topo=sobrepostas; alca=vazada";Caixa para enxoval / roupas com alça;Linen and clothing box with hand holes;Papelão ondulado;380;260;280;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3510;E0120;"topo=sobrepostas; alca=vazada";Caixa para eletrônicos leves com alça;Light electronics box with hand holes;Papelão ondulado;320;240;240;Papelão ondulado onda B (3 mm) kraft ou branco
