@@ -350,3 +350,21 @@
 
 ## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 13–14/12) – continuação
 - **E0125 – Cinta para meias com cabeçalho de pendurar (sock wrap)** – Formatos especiais – APROVADA 4/4 (14/12 03h17). Gerador `estruturas\E0125_cinta_meias_pendurar.py` (molderto.py + molderto_pecas; sem DEPS de outra estrutura). C = largura do maço, L = espessura, A = altura da cinta. Seletores sugeridos: "Furo" Euro / Redondo (furo=euro|redondo); "Cabeçalho" Duplo (2 camadas coladas) / Simples (cabecalho=duplo|simples). Cabeçalho acima do tubo (bbox_cobertura só no tubo); 2ª camada HB dobra 180° (up3d em (0,-1) na faca = de pé montada); furos em F e HB (furos_painel). Campo do EAN no Verso em `area_etiqueta`. Modelos MD-3611…MD-3635. Prévia: previas\previa_2026-12-14_0317_E0125_cinta_meias_pendurar.png.
+
+## Rodada – seg 14/12 04h15–04h30 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além de E0116…E0125 + variações E0107 alça e E0120 alça vazada (última alteração E0125, 14/12 03h17).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 02h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- O Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0125 e as variações esperam a fonte certa.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 13–14/12) – continuação
+- **E0126 – Caixa de papelão bliss (3 peças, cabeceiras coladas)** – Papelão ondulado – APROVADA 4/4 (14/12 04h17). Gerador `estruturas\E0126_papelao_bliss_3pecas.py` (só molderto.py; sem DEPS de outra estrutura). Tipo FEFCO 0601. 3 PEÇAS na mesma faca: corpo (Fundo + Frente + Costas + abas de topo) + 2 cabeceiras iguais com 3 abas coladas por dentro (cola no lado impresso = reserva 'proibido'). Seletor sugerido: "Topo" Abas que se encontram / Sobrepostas (abas=encontro|sobrepostas). 3D: montar pelo JSON `posicao_pecas.matrizes` (4x4, cabeceira plana -> corpo plano) descontando `posicao_pecas.deslocamento_layout`; caixa DE PÉ, boca para -Z no referencial do corpo. t padrão 3 (onda B); limites C 150–700, L 100–500, A 60–400, t 2,5–7. Modelos MD-3636…MD-3661 (26). Prévia: previas\previa_2026-12-14_0417_E0126_papelao_bliss.png.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 13–14/12) – continuação
+- **E0126 – NOVAS VARIAÇÕES alca=nao|vazada e respiro=nao|sim** (Caixa de papelão bliss) – APROVADAS 4/4 (14/12 05h17). Gerador `estruturas\E0126_papelao_bliss_3pecas.py` atualizado (sem DEPS novas; sem variação a faca P/M/G é idêntica à já aprovada). Seletores sugeridos: "Alça" Sem / Vazada (exige L >= 150 e A >= 120; furo 90x30 = furo do painel P das 2 cabeceiras); "Respiro" Sem / Com (exige A >= 140; fendas de pé = furos dos painéis F e V do corpo). Com alça o JSON traz produto_max_mm = [C-60, L, A] e aviso de carga. Exemplos `exemplos\E0126_papelao_bliss_3pecas_*_alca-vazada*.*` / `*_respiro-sim.*`. Modelos MD-3662…MD-3686 (variacao "abas=...; alca=vazada; respiro=sim"). Prévia: previas\previa_2026-12-14_0517_E0126_alca_respiro.png.
+
+## Rodada – seg 14/12 06h15–06h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: estruturas aprovadas na noite registradas acima (E0121…E0126 + variações E0126 alça/respiro, última 05h17); nada incluído (esperam a fonte certa da Nomolde).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 04h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- O Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0126 e as variações esperam a fonte certa.

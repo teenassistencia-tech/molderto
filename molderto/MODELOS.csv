@@ -3634,3 +3634,54 @@ MD-3632;E0125;furo=redondo, cabecalho=duplo;Cinta para meia sapatilha (invisíve
 MD-3633;E0125;furo=euro, cabecalho=duplo;Cinta para meias de time (torcedor);Team fan sock wrap;Formatos especiais;100;18;55;Cartão 300 g couchê brilho
 MD-3634;E0125;furo=euro, cabecalho=duplo;Cinta para kit meias Dia dos Pais;Father's Day sock pack wrap;Formatos especiais;105;25;60;Cartão 350 g couchê fosco
 MD-3635;E0125;furo=euro, cabecalho=duplo;Cinta para meias artesanais de tricô;Handmade knit sock wrap;Formatos especiais;100;22;60;Cartão kraft 350 g
+MD-3636;E0126;abas=encontro;Caixa bliss para frutas (caixa de feira);Bliss box for fruit (market crate);Papelão ondulado;500;300;250;Papelão ondulado onda BC (7 mm) kraft
+MD-3637;E0126;abas=encontro;Caixa bliss para tomate;Bliss box for tomatoes;Papelão ondulado;490;320;200;Papelão ondulado onda BC (7 mm) kraft
+MD-3638;E0126;abas=encontro;Caixa bliss para uva (bandeja de exportação);Bliss box for grapes (export);Papelão ondulado;400;300;120;Papelão ondulado onda C (4 mm) kraft
+MD-3639;E0126;abas=encontro;Caixa bliss para manga;Bliss box for mangoes;Papelão ondulado;380;280;120;Papelão ondulado onda C (4 mm) kraft
+MD-3640;E0126;abas=encontro;Caixa bliss para morango (8 cumbucas);Bliss box for strawberries (8 punnets);Papelão ondulado;400;300;100;Papelão ondulado onda B (3 mm) kraft
+MD-3641;E0126;abas=encontro;Caixa bliss para banana;Bliss box for bananas;Papelão ondulado;500;380;240;Papelão ondulado onda BC (7 mm) kraft
+MD-3642;E0126;abas=encontro;Caixa bliss para hortaliças / folhas;Bliss box for leafy vegetables;Papelão ondulado;500;350;200;Papelão ondulado onda C (4 mm) kraft
+MD-3643;E0126;abas=encontro;Caixa bliss para ovos (12 bandejas de 30);Bliss box for eggs (12 trays of 30);Papelão ondulado;620;320;300;Papelão ondulado onda BC (7 mm) kraft
+MD-3644;E0126;abas=encontro;Caixa bliss para peças automotivas;Bliss box for auto parts;Papelão ondulado;400;300;200;Papelão ondulado onda C (4 mm) kraft
+MD-3645;E0126;abas=encontro;Caixa bliss para ferramentas pesadas;Bliss box for heavy tools;Papelão ondulado;450;300;250;Papelão ondulado onda BC (7 mm) kraft
+MD-3646;E0126;abas=encontro;Caixa bliss para livros (mudança);Bliss box for books (moving);Papelão ondulado;400;300;250;Papelão ondulado onda C (4 mm) kraft
+MD-3647;E0126;abas=encontro;Caixa bliss para mudança média;Medium moving bliss box;Papelão ondulado;500;350;350;Papelão ondulado onda C (4 mm) kraft
+MD-3648;E0126;abas=encontro;Caixa bliss para louças e pratos;Bliss box for dishes;Papelão ondulado;450;350;300;Papelão ondulado onda BC (7 mm) kraft
+MD-3649;E0126;abas=encontro;Caixa bliss para garrafas (12 long neck);Bliss box for 12 long neck bottles;Papelão ondulado;280;210;240;Papelão ondulado onda C (4 mm) kraft
+MD-3650;E0126;abas=encontro;Caixa bliss para latas (24 unidades);Bliss box for 24 cans;Papelão ondulado;400;270;125;Papelão ondulado onda B (3 mm) kraft
+MD-3651;E0126;abas=encontro;Caixa bliss para arquivo e documentos;Bliss box for files and documents;Papelão ondulado;380;280;270;Papelão ondulado onda C (4 mm) kraft
+MD-3652;E0126;abas=encontro;Caixa bliss pequena para envio;Small shipping bliss box;Papelão ondulado;250;180;120;Papelão ondulado onda B (3 mm) kraft
+MD-3653;E0126;abas=encontro;Caixa bliss para eletrodoméstico pequeno;Bliss box for small appliance;Papelão ondulado;350;250;250;Papelão ondulado onda C (4 mm) kraft
+MD-3654;E0126;abas=sobrepostas;Caixa bliss com tampa sobreposta para carnes congeladas;Overlap-top bliss box for frozen meat;Papelão ondulado;500;350;150;Papelão ondulado onda BC (7 mm) kraft
+MD-3655;E0126;abas=sobrepostas;Caixa bliss com tampa sobreposta para peixe;Overlap-top bliss box for fish;Papelão ondulado;600;400;150;Papelão ondulado onda BC (7 mm) kraft
+MD-3656;E0126;abas=sobrepostas;Caixa bliss com tampa sobreposta para queijos;Overlap-top bliss box for cheese;Papelão ondulado;400;300;150;Papelão ondulado onda C (4 mm) kraft
+MD-3657;E0126;abas=sobrepostas;Caixa bliss com tampa sobreposta para cesta de Natal;Overlap-top bliss box for Christmas hamper;Papelão ondulado;450;320;200;Papelão ondulado onda C (4 mm) kraft
+MD-3658;E0126;abas=sobrepostas;Caixa bliss com tampa sobreposta para kit de vinhos (6);Overlap-top bliss box for 6 wine bottles;Papelão ondulado;270;180;330;Papelão ondulado onda C (4 mm) kraft
+MD-3659;E0126;abas=sobrepostas;Caixa bliss com tampa sobreposta para material de escritório;Overlap-top bliss box for office supplies;Papelão ondulado;350;250;200;Papelão ondulado onda B (3 mm) kraft
+MD-3660;E0126;abas=sobrepostas;Caixa bliss com tampa sobreposta para mudança (louça);Overlap-top moving bliss box for china;Papelão ondulado;450;350;350;Papelão ondulado onda BC (7 mm) kraft
+MD-3661;E0126;abas=sobrepostas;Caixa bliss com tampa sobreposta para peças industriais;Overlap-top bliss box for industrial parts;Papelão ondulado;600;400;300;Papelão ondulado onda BC (7 mm) kraft
+MD-3662;E0126;"abas=encontro; alca=vazada; respiro=sim";Caixa bliss para frutas com alça e respiro (caixa de feira);Bliss fruit crate with hand holes and vents;Papelão ondulado;500;300;250;Papelão ondulado onda BC (7 mm) kraft
+MD-3663;E0126;"abas=encontro; alca=vazada; respiro=sim";Caixa bliss para tomate com alça e respiro;Bliss tomato box with hand holes and vents;Papelão ondulado;490;320;200;Papelão ondulado onda BC (7 mm) kraft
+MD-3664;E0126;"abas=encontro; alca=vazada; respiro=sim";Caixa bliss para banana com alça e respiro;Bliss banana box with hand holes and vents;Papelão ondulado;500;380;240;Papelão ondulado onda BC (7 mm) kraft
+MD-3665;E0126;"abas=encontro; alca=vazada; respiro=sim";Caixa bliss para laranja com alça e respiro;Bliss orange box with hand holes and vents;Papelão ondulado;500;330;280;Papelão ondulado onda BC (7 mm) kraft
+MD-3666;E0126;"abas=encontro; alca=vazada; respiro=sim";Caixa bliss para batata e cebola com alça e respiro;Bliss potato and onion box with hand holes and vents;Papelão ondulado;500;350;300;Papelão ondulado onda BC (7 mm) kraft
+MD-3667;E0126;"abas=encontro; alca=vazada; respiro=sim";Caixa bliss para hortaliças com alça e respiro;Bliss leafy vegetable box with hand holes and vents;Papelão ondulado;500;350;200;Papelão ondulado onda C (4 mm) kraft
+MD-3668;E0126;"abas=encontro; alca=vazada; respiro=sim";Caixa bliss para manga com alça e respiro;Bliss mango box with hand holes and vents;Papelão ondulado;400;300;150;Papelão ondulado onda C (4 mm) kraft
+MD-3669;E0126;"abas=encontro; alca=vazada; respiro=sim";Caixa bliss para mamão com alça e respiro;Bliss papaya box with hand holes and vents;Papelão ondulado;450;300;160;Papelão ondulado onda C (4 mm) kraft
+MD-3670;E0126;"abas=encontro; alca=vazada; respiro=sim";Caixa bliss para abacate com alça e respiro;Bliss avocado box with hand holes and vents;Papelão ondulado;400;300;160;Papelão ondulado onda C (4 mm) kraft
+MD-3671;E0126;"abas=encontro; alca=vazada; respiro=sim";Caixa bliss para pimentão com alça e respiro;Bliss bell pepper box with hand holes and vents;Papelão ondulado;480;300;180;Papelão ondulado onda C (4 mm) kraft
+MD-3672;E0126;"abas=encontro; respiro=sim";Caixa bliss para flores de corte com respiro;Bliss box for cut flowers with vents;Papelão ondulado;600;300;150;Papelão ondulado onda C (4 mm) kraft
+MD-3673;E0126;"abas=encontro; respiro=sim";Caixa bliss para cogumelos com respiro;Bliss box for mushrooms with vents;Papelão ondulado;400;300;140;Papelão ondulado onda B (3 mm) kraft
+MD-3674;E0126;"abas=encontro; respiro=sim";Caixa bliss para mudas e plantas com respiro;Bliss box for seedlings and plants with vents;Papelão ondulado;500;350;250;Papelão ondulado onda C (4 mm) kraft
+MD-3675;E0126;"abas=encontro; respiro=sim";Caixa bliss para pão e panificados com respiro;Bliss box for bread with vents;Papelão ondulado;500;350;200;Papelão ondulado onda B (3 mm) kraft
+MD-3676;E0126;"abas=encontro; alca=vazada";Caixa bliss para mudança com alça;Moving bliss box with hand holes;Papelão ondulado;500;350;350;Papelão ondulado onda C (4 mm) kraft
+MD-3677;E0126;"abas=encontro; alca=vazada";Caixa bliss para livros com alça;Bliss box for books with hand holes;Papelão ondulado;400;300;250;Papelão ondulado onda C (4 mm) kraft
+MD-3678;E0126;"abas=encontro; alca=vazada";Caixa bliss para arquivo com alça;Bliss archive box with hand holes;Papelão ondulado;400;300;270;Papelão ondulado onda C (4 mm) kraft
+MD-3679;E0126;"abas=encontro; alca=vazada";Caixa bliss para ferramentas com alça;Bliss tool box with hand holes;Papelão ondulado;450;300;250;Papelão ondulado onda BC (7 mm) kraft
+MD-3680;E0126;"abas=encontro; alca=vazada";Caixa bliss para garrafas (12 long neck) com alça;Bliss box for 12 long neck bottles with hand holes;Papelão ondulado;300;220;240;Papelão ondulado onda C (4 mm) kraft
+MD-3681;E0126;"abas=encontro; alca=vazada";Caixa bliss para peças automotivas com alça;Bliss box for auto parts with hand holes;Papelão ondulado;400;300;200;Papelão ondulado onda C (4 mm) kraft
+MD-3682;E0126;"abas=sobrepostas; alca=vazada";Caixa bliss com tampa sobreposta e alça para cesta de Natal;Overlap-top bliss hamper box with hand holes;Papelão ondulado;450;320;200;Papelão ondulado onda C (4 mm) kraft
+MD-3683;E0126;"abas=sobrepostas; alca=vazada";Caixa bliss com tampa sobreposta e alça para louça (mudança);Overlap-top moving bliss box for china with hand holes;Papelão ondulado;450;350;350;Papelão ondulado onda BC (7 mm) kraft
+MD-3684;E0126;"abas=sobrepostas; alca=vazada";Caixa bliss com tampa sobreposta e alça para carnes;Overlap-top bliss meat box with hand holes;Papelão ondulado;500;350;150;Papelão ondulado onda BC (7 mm) kraft
+MD-3685;E0126;"abas=sobrepostas; alca=vazada; respiro=sim";Caixa bliss com tampa sobreposta, alça e respiro para frutas de exportação;Overlap-top export fruit bliss box with hand holes and vents;Papelão ondulado;500;330;250;Papelão ondulado onda BC (7 mm) kraft
+MD-3686;E0126;"abas=sobrepostas; alca=vazada; respiro=sim";Caixa bliss com tampa sobreposta, alça e respiro para uva;Overlap-top grape bliss box with hand holes and vents;Papelão ondulado;400;300;150;Papelão ondulado onda C (4 mm) kraft

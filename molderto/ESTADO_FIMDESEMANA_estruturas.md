@@ -1344,3 +1344,25 @@ Estruturas novas (prioridade do Paulo: comuns mais procuradas; coluna 'popularid
 - Lições: produto macio (meia/tecido) leva vão justo (C−1) e cola obrigatória em kit, não folga +1 de cartão; dobra 180° com furo: espelhar em yF + t/2·~0,6 (furo +0,5 mm); cola de camada dupla em U em volta do furo; union de polígonos com sobreposição de 0,01 cria microsegmento – usar coordenadas exatas.
 - Fila: biblioteca arcos verdadeiros + desenhar area_etiqueta no SVG; E0125 furo borboleta/janela; top wrap de meia (estrutura nova candidata).
 - PRÓXIMO (ordem): (1) ESTRUTURA NOVA comum (top wrap de meia; sacola alça vazada em arco se não for variação da E0001; pizza hexagonal/mailer poligonal só com referência); (2) E0011 faixa 180 em onda B; (3) biblioteca; (4) lista 09/12 05h17. Próximo código livre: E0126. Próximo modelo: MD-3636. 06h17 = RESUMO (E0121 + E0122 + E0123 + E0124 + E0125 + o que vier).
+
+## Rodada 14/12 04h17 (noite 13–14/12) – 1 ESTRUTURA NOVA APROVADA (E0126 caixa de papelão bliss, 3 peças)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe (TRABALHO_DEZEMBRO_3.md). Sem device_bash. Container novo (pip shapely). Inventor: não usado. Rodada começou 04h27.
+- Escolha: FEFCO comum que faltava (série 06, bliss); top wrap de meia descartado (quase igual à E0083 com fole + furo). Pacdora sem bliss/série 06 nas páginas públicas (investigador).
+- E0126 = gerador próprio, 3 peças (corpo + 2 cabeceiras), layout próprio (cabeceiras na coluna do corpo quando cabe em 2050); posicao_pecas com matrizes 4x4 + deslocamento_layout.
+- Banca: r1 vinco REPROVO (cabeceira sem desconto de t / t/2; reserva de cola), corte APROVO c/ ajustes, arte REPROVO (AE/AD trocadas, matrizes, cola 'proibido'), investigador APROVO (tipo FEFCO 0601); r2 4/4 APROVO. revisoes\E0126_papelao_bliss_3pecas_revisao.md. Modelos MD-3636…MD-3661 (26, testados com run_tests, sem nomes repetidos). Total 126 estruturas / 3.661 modelos. Prévia: previas\previa_2026-12-14_0417_E0126_papelao_bliss.png. Anotado no TRABALHO_DEZEMBRO_3.md. Biblioteca sem mudança.
+- Lições: peça colada por dentro de outra – descontar t na largura e t/2 na altura (3D de espessura zero esconde o bojo); várias peças – matriz numérica + deslocamento do layout, conferir esquerda/direita por produto vetorial; cola no lado impresso = reserva 'proibido'.
+- Fila: E0126 furo de mão e respiros na cabeceira, variação 0606 (abas no corpo por fora); biblioteca: sangria recortada pela reserva 'proibido' com folga, fonte embutida no PDF.
+- PRÓXIMO (ordem): (1) ESTRUTURA NOVA comum (pizza hexagonal/mailer poligonal só com referência) ou variação respiros/furo de mão da E0126; (2) E0011 faixa 180 em onda B; (3) biblioteca; (4) lista 09/12 05h17. Próximo código livre: E0127. Próximo modelo: MD-3662. 06h17 = RESUMO (E0121 + E0122 + E0123 + E0124 + E0125 + E0126 + o que vier).
+
+## Rodada 14/12 05h17 (noite 13–14/12) – VARIAÇÕES APROVADAS (E0126 alca=vazada + respiro=sim)
+- Seção "PARA A TAREFA DAS ESTRUTURAS": não existe (TRABALHO_DEZEMBRO_3.md). Sem device_bash. Container novo. Inventor: não usado.
+- Escolha: item (1) da fila – variação furo de mão e respiros da E0126 (hortifruti; meta da noite já cumprida com 6 estruturas novas).
+- Alça: furo 90x30 R15 em cada cabeceira, ponte 35, L >= 150, A >= 120, produto máx. C-60, carga 8/12/18 kg. Respiro: fendas de pé 12x50 (14x50 BC), centro max(45; 0,4 parede), passo >= 80, até 8 por parede, A >= 140. Extra: logo da base com margem 3 quando faixa < 20 (L ~100).
+- Banca: r1 4/4 APROVO com ressalvas (vinco: fenda deitada corta a onda -> de pé; carga; C-60; corte: ficha sem pontes/borracha, BC 14 mm); r2 4/4 APROVO. Revisão acrescentada em revisoes\E0126_papelao_bliss_3pecas_revisao.md. Modelos MD-3662…MD-3686 (25, run_tests OK, sem nomes repetidos). Total 126 estruturas / 3.686 modelos. Prévia: previas\previa_2026-12-14_0517_E0126_alca_respiro.png. Anotado no TRABALHO_DEZEMBRO_3.md. CATALOGO: só a coluna variacoes da E0126. Biblioteca sem mudança.
+- Lições: fenda de ventilação em ondulado de pé no sentido da onda; alça em peça de 1 camada colada = carga conservadora + espaço dos dedos.
+- Fila: E0126 aba de conforto, alça 2 camadas, respiros no fundo/cabeceiras; biblioteca evitar_texto recortado pela faca.
+- PRÓXIMO: 06h17 = RESUMO (E0121, E0122, E0123, E0124, E0125, E0126 + variações alça/respiro da E0126). Depois: estrutura nova comum (pizza hexagonal/mailer poligonal com referência); E0011 faixa 180 em onda B; biblioteca. Próximo código livre: E0127. Próximo modelo: MD-3687.
+
+## Rodada 14/12 06h17 (noite 13–14/12) – RESUMO enviado ao Paulo
+- Aprovadas na noite: E0121, E0122, E0123, E0124, E0125, E0126 (+ variações alça/respiro da E0126). Rascunhos: nenhum. Total 126 estruturas / 3.686 modelos.
+- PRÓXIMO (noite 14–15/12): estrutura nova comum (pizza hexagonal/mailer poligonal com referência); E0011 faixa 180 em onda B; biblioteca. Próximo código livre: E0127. Próximo modelo: MD-3687.

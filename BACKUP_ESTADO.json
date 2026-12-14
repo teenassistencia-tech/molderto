@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-14 03:37",
+ "atualizado": "2026-12-14 07:36",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 53125,
-   "mtimeMs": 1797229742693
+   "tamanho": 54304,
+   "mtimeMs": 1797236885508
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 227830,
-   "mtimeMs": 1797229743026
+   "tamanho": 231957,
+   "mtimeMs": 1797239904868
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -23,8 +23,8 @@
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 606674,
-   "mtimeMs": 1797229742819
+   "tamanho": 616345,
+   "mtimeMs": 1797236885511
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -655,6 +655,11 @@
    "origem": "Molderto/estruturas/E0125_cinta_meias_pendurar.py",
    "tamanho": 13407,
    "mtimeMs": 1797229742073
+  },
+  "molderto/estruturas/E0126_papelao_bliss_3pecas.py": {
+   "origem": "Molderto/estruturas/E0126_papelao_bliss_3pecas.py",
+   "tamanho": 23460,
+   "mtimeMs": 1797236885222
   },
   "molderto/estruturas/molderto.py": {
    "mtimeMs": 1797056881206,
@@ -1591,6 +1596,11 @@
    "tamanho": 3134,
    "mtimeMs": 1797229742357
   },
+  "molderto/revisoes/E0126_papelao_bliss_3pecas_revisao.md": {
+   "origem": "Molderto/revisoes/E0126_papelao_bliss_3pecas_revisao.md",
+   "tamanho": 6319,
+   "mtimeMs": 1797236885835
+  },
   "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
    "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
    "tamanho": 2750,
@@ -1828,8 +1838,8 @@
   },
   "molderto/site/TRABALHO_DEZEMBRO_3.md": {
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_3.md",
-   "tamanho": 70032,
-   "mtimeMs": 1797229743040
+   "tamanho": 73398,
+   "mtimeMs": 1797239767382
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
