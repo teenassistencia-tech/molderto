@@ -386,3 +386,21 @@
 - nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-14v120** (outra sessão publicou de novo: v119 → v120). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
 - O Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
 - PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0126 e as variações esperam a fonte certa.
+
+## Rodada – seg 14/12 14h15–14h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além de E0116…E0126 + variações (última alteração E0126, 14/12 05h17).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-14v120** (igual às 12h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- O Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0126 e as variações esperam a fonte certa.
+
+## Rodada – seg 14/12 16h15–16h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além de E0116…E0126 + variações (última alteração E0126, 14/12 05h17).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-14v120** (igual às 14h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- O Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0126 e as variações esperam a fonte certa.
+
+## Rodada – seg 14/12 18h15–18h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além de E0116…E0126 + variações (última alteração E0126, 14/12 05h17).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-14v121** (outra sessão publicou de novo: v120 → v121). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- O Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0126 e as variações esperam a fonte certa.
