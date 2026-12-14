@@ -311,3 +311,27 @@
 - nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 16h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
 - O Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
 - PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0120 e as variações esperam a fonte certa.
+
+## Rodada – dom 13/12 20h15–20h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além de E0116…E0120 + variações E0107 alça e E0120 alça vazada (última alteração E0120, 05h17).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 18h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- O Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0120 e as variações esperam a fonte certa.
+
+## Rodada – dom 13/12 22h15–22h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além de E0116…E0120 + variações E0107 alça e E0120 alça vazada (última alteração E0120, 05h17).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 20h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- O Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0120 e as variações esperam a fonte certa.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 13–14/12)
+- **E0121 – Caixa de papelão telescópica (tampa e fundo de abas, FEFCO 0320)** – Papelão ondulado – APROVADA 4/4 (13/12 23h17). Gerador `estruturas\E0121_papelao_telescopica_0320.py` (só LIBS: molderto_rsc; sem DEPS de outra estrutura). 2 peças (tampa + fundo), layout próprio empilhado em Y; JSON parametros.folha_total_mm. Seletores sugeridos: "Tampa": Total (até a mesa) / Parcial (altura em mm, 40 até o total); "Abas": Que se encontram / Sobrepostas (topo da tampa vira face da logo). Espessura 2,5 a 7 (onda E dá erro claro: "espessura 2,5 a 7 mm..."). 3D: 2 peças como a E0018 (tampa veste o fundo por fora). Exemplos `exemplos\E0121_papelao_telescopica_0320_*` (P/M/G + 330x200x120 tampa-60 e abas-sobrepostas). Modelos MD-3511…MD-3535 (25).
+
+## Rodada – seg 14/12 00h15–00h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem estrutura nova além de E0116…E0121 + variações E0107 alça e E0120 alça vazada (última alteração E0121, 13/12 23h17).
+- nomolde.com.br (Chrome perfil Teen): título "Nomolde – facas de embalagem prontas para cortar"; config.js = **2026-12-12v119** (igual às 22h15). 10 URLs = 200 (config, home pt/en/es/hi, catálogo, preços, assinar, catalogo.json, /api/eu). Site no ar.
+- O Paulo ainda não respondeu a notificação de sáb 20h15; não mandei outra.
+- PRÓXIMO: igual – rodadas só de conferência, SEM publicar e SEM rollback, até o Paulo indicar a fonte/registro da Nomolde. E0116…E0121 e as variações esperam a fonte certa.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 13–14/12) – continuação
+- **E0122 – Caixa de papelão em cruz (peça única, FEFCO 0401)** – Papelão ondulado – APROVADA 4/4 (14/12 00h17). Gerador `estruturas\E0122_papelao_cruz_0401.py` (só molderto.py; sem DEPS de outra estrutura). Seletor sugerido "Abas": Que se encontram no meio (fecha com 1 fita) / Sobrepostas (tampa inteira, logo no topo). Na ficha publicada: "ver também E0072" (book wrap). Espessura 1,5 a 7 (padrão 3 onda B). 3D: caixa deitada, abertura para cima (como E0072). Exemplos `exemplos\E0122_papelao_cruz_0401_*` (P/M/G + 160x110x30 t1,5 + 250x180x80 abas-sobrepostas). Modelos MD-3536…MD-3560 (25).

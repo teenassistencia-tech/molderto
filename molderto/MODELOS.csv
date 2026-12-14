@@ -3509,3 +3509,53 @@ MD-3507;E0120;"topo=sobrepostas; alca=vazada";Caixa kit Dia das Mães com alça;
 MD-3508;E0120;"topo=sobrepostas; alca=vazada";Caixa para presente corporativo com alça;Corporate gift box with hand holes;Papelão ondulado;250;180;150;Papelão micro-ondulado onda E (1,5 mm) kraft ou branco
 MD-3509;E0120;"topo=sobrepostas; alca=vazada";Caixa para enxoval / roupas com alça;Linen and clothing box with hand holes;Papelão ondulado;380;260;280;Papelão ondulado onda B (3 mm) kraft ou branco
 MD-3510;E0120;"topo=sobrepostas; alca=vazada";Caixa para eletrônicos leves com alça;Light electronics box with hand holes;Papelão ondulado;320;240;240;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3511;E0121;"tampa=total; abas=encontro";Caixa de sapato adulto (tampa e fundo de papelão);Adult shoe box (full telescope corrugated);Papelão ondulado;330;200;120;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3512;E0121;"tampa=total; abas=encontro";Caixa de sapato infantil;Kids shoe box (full telescope);Papelão ondulado;230;150;90;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3513;E0121;"tampa=total; abas=encontro";Caixa para bota cano alto;Tall boot box (full telescope);Papelão ondulado;400;300;150;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3514;E0121;"tampa=total; abas=encontro";Caixa para tênis com tampa;Sneaker box with full telescope lid;Papelão ondulado;350;220;130;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3515;E0121;"tampa=total; abas=encontro";Caixa de mudança com tampa (média);Moving box with lid (medium);Papelão ondulado;450;320;300;Papelão ondulado onda C (4 mm) kraft
+MD-3516;E0121;"tampa=total; abas=encontro";Caixa de mudança com tampa (grande);Moving box with lid (large);Papelão ondulado;550;380;380;Papelão ondulado onda dupla BC (7 mm) kraft
+MD-3517;E0121;"tampa=total; abas=encontro";Caixa telescópica para frutas e hortifrúti;Telescope produce box (fruits and vegetables);Papelão ondulado;500;300;200;Papelão ondulado onda C (4 mm) kraft
+MD-3518;E0121;"tampa=total; abas=encontro";Caixa para 6 kg de manga / mamão;Telescope box for 6 kg mangoes / papayas;Papelão ondulado;400;300;150;Papelão ondulado onda C (4 mm) kraft
+MD-3519;E0121;"tampa=total; abas=encontro";Caixa para uva e morango (bandejas);Telescope box for grape and strawberry punnets;Papelão ondulado;400;300;120;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3520;E0121;"tampa=total; abas=encontro";Caixa para arquivo e documentos A4 com tampa;A4 document storage telescope box;Papelão ondulado;330;240;260;Papelão ondulado onda C (4 mm) kraft
+MD-3521;E0121;"tampa=total; abas=encontro";Caixa para eletrodoméstico pequeno (liquidificador);Small appliance telescope box (blender);Papelão ondulado;250;250;420;Papelão ondulado onda C (4 mm) kraft
+MD-3522;E0121;"tampa=total; abas=encontro";Caixa para micro-ondas / forno elétrico;Microwave / toaster oven telescope box;Papelão ondulado;520;420;340;Papelão ondulado onda dupla BC (7 mm) kraft
+MD-3523;E0121;"tampa=total; abas=sobrepostas";Caixa de presente grande de papelão com tampa (logo no topo);Large corrugated gift box with lid (logo on top);Papelão ondulado;400;300;150;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3524;E0121;"tampa=total; abas=sobrepostas";Caixa para cesta de Natal com tampa;Christmas hamper telescope box;Papelão ondulado;450;350;200;Papelão ondulado onda C (4 mm) kraft
+MD-3525;E0121;"tampa=total; abas=sobrepostas";Caixa para kit churrasco com tampa;Barbecue kit telescope box;Papelão ondulado;500;300;180;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3526;E0121;"tampa=total; abas=sobrepostas";Caixa para enxoval de bebê com tampa;Baby layette telescope box;Papelão ondulado;450;350;250;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3527;E0121;"tampa=total; abas=sobrepostas";Caixa para roupa e e-commerce de moda (tampa e fundo);Fashion e-commerce telescope box;Papelão ondulado;380;280;120;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3528;E0121;"tampa=total; abas=sobrepostas";Caixa para garrafas de vinho deitadas (3 un.);Telescope box for 3 lying wine bottles;Papelão ondulado;350;270;100;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3529;E0121;"tampa=80; abas=encontro";Caixa tampa e fundo para roupas (tampa rasa);Clothing box with shallow telescope lid;Papelão ondulado;400;300;150;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3530;E0121;"tampa=60; abas=encontro";Caixa organizadora com tampa rasa;Storage box with shallow lid;Papelão ondulado;350;250;200;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3531;E0121;"tampa=80; abas=encontro";Caixa para brinquedos com tampa;Toy storage box with lid;Papelão ondulado;450;350;250;Papelão ondulado onda C (4 mm) kraft
+MD-3532;E0121;"tampa=60; abas=encontro";Caixa para camisa social dobrada (tampa rasa);Folded dress shirt box (shallow lid);Papelão ondulado;350;250;80;Papelão ondulado onda B (3 mm) kraft ou branco
+MD-3533;E0121;"tampa=100; abas=encontro";Caixa para quadro / porta-retrato grande;Large picture frame telescope box;Papelão ondulado;600;450;120;Papelão ondulado onda C (4 mm) kraft
+MD-3534;E0121;"tampa=100; abas=sobrepostas";Caixa para pizza congelada / salgados em atacado;Wholesale frozen food telescope box;Papelão ondulado;500;350;200;Papelão ondulado onda C (4 mm) kraft
+MD-3535;E0121;"tampa=120; abas=sobrepostas";Caixa para peças e ferramentas com tampa;Parts and tools telescope box;Papelão ondulado;400;300;250;Papelão ondulado onda C (4 mm) kraft
+MD-3536;E0122;abas=encontro;Caixa em cruz para camiseta dobrada;Cross-wrap box for folded T-shirt;Papelão ondulado;300;220;50;Papelão ondulado onda B (3 mm) kraft
+MD-3537;E0122;abas=encontro;Caixa em cruz para livro grande / álbum;Cross-wrap box for large book / album;Papelão ondulado;320;240;40;Papelão ondulado onda B (3 mm) kraft
+MD-3538;E0122;abas=encontro;Caixa em cruz para notebook;Laptop one piece folder box;Papelão ondulado;400;290;60;Papelão ondulado onda B (3 mm) kraft
+MD-3539;E0122;abas=encontro;Caixa em cruz para tablet;Tablet one piece folder box;Papelão ondulado;280;200;40;Papelão ondulado onda B (3 mm) kraft
+MD-3540;E0122;abas=encontro;Caixa em cruz para quadro / moldura A4;A4 frame cross-wrap box;Papelão ondulado;330;250;40;Papelão ondulado onda B (3 mm) kraft
+MD-3541;E0122;abas=encontro;Caixa em cruz para quadro / moldura A3;A3 frame cross-wrap box;Papelão ondulado;460;340;45;Papelão ondulado onda C (4 mm) kraft
+MD-3542;E0122;abas=encontro;Caixa de envio para tênis;Sneaker shipping cross-wrap box;Papelão ondulado;340;220;130;Papelão ondulado onda B (3 mm) kraft
+MD-3543;E0122;abas=encontro;Caixa de envio e-commerce pequena (P);Small e-commerce one piece folder;Papelão ondulado;200;150;80;Papelão ondulado onda B (3 mm) kraft
+MD-3544;E0122;abas=encontro;Caixa de envio e-commerce média (M);Medium e-commerce one piece folder;Papelão ondulado;300;220;120;Papelão ondulado onda B (3 mm) kraft
+MD-3545;E0122;abas=encontro;Caixa de envio e-commerce grande (G);Large e-commerce one piece folder;Papelão ondulado;400;300;160;Papelão ondulado onda C (4 mm) kraft
+MD-3546;E0122;abas=encontro;Caixa em cruz para jogo de tabuleiro;Board game cross-wrap box;Papelão ondulado;300;300;80;Papelão ondulado onda B (3 mm) kraft
+MD-3547;E0122;abas=encontro;Caixa em cruz para disco de vinil (LP);Vinyl record (LP) cross-wrap box;Papelão ondulado;330;330;30;Papelão ondulado onda B (3 mm) kraft
+MD-3548;E0122;abas=encontro;Caixa para kit de cosméticos (envio);Cosmetics kit shipping folder box;Papelão ondulado;250;180;90;Micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3549;E0122;abas=encontro;Caixa para peça de roupa e acessórios;Apparel and accessories folder box;Papelão ondulado;350;260;80;Papelão ondulado onda B (3 mm) kraft
+MD-3550;E0122;abas=encontro;Caixa para lote de documentos A4;A4 documents bundle folder box;Papelão ondulado;310;225;70;Papelão ondulado onda B (3 mm) kraft
+MD-3551;E0122;abas=encontro;Caixa para piso / revestimento (amostras);Tile samples folder box;Papelão ondulado;320;320;60;Papelão ondulado onda C (4 mm) kraft
+MD-3552;E0122;abas=encontro;Caixa em cruz para bandeja de doces;Sweets tray cross-wrap box;Papelão ondulado;300;200;60;Micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3553;E0122;abas=encontro;Caixa para panetone (envio de 1 unidade);Panettone shipping folder box;Papelão ondulado;200;200;150;Papelão ondulado onda B (3 mm) kraft
+MD-3554;E0122;abas=encontro;Caixa para espelho / vidro pequeno;Small mirror / glass cross-wrap box;Papelão ondulado;500;400;40;Papelão ondulado onda C (4 mm) kraft
+MD-3555;E0122;abas=encontro;Caixa para utilidade doméstica pesada;Heavy household goods folder box;Papelão ondulado;450;350;200;Papelão ondulado onda dupla BC (7 mm) kraft
+MD-3556;E0122;abas=sobrepostas;Caixa de presente em cruz com tampa inteira (logo no topo);Cross-wrap gift box with full lid (logo on top);Papelão ondulado;250;180;80;Papelão ondulado onda B (3 mm) kraft
+MD-3557;E0122;abas=sobrepostas;Caixa para cesta de café da manhã;Breakfast hamper folder box;Papelão ondulado;400;300;120;Papelão ondulado onda C (4 mm) kraft
+MD-3558;E0122;abas=sobrepostas;Caixa assinatura / clube do livro;Subscription / book club folder box;Papelão ondulado;260;190;70;Micro-ondulado onda E (1,5 mm) kraft ou branco
+MD-3559;E0122;abas=sobrepostas;Caixa para camisa social (tampa inteira);Dress shirt folder box with full lid;Papelão ondulado;360;260;60;Papelão ondulado onda B (3 mm) kraft
+MD-3560;E0122;abas=sobrepostas;Caixa para kit Natal (vinho e queijos);Christmas kit folder box (wine and cheese);Papelão ondulado;380;300;110;Papelão ondulado onda C (4 mm) kraft
