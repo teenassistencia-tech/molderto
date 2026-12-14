@@ -3559,3 +3559,78 @@ MD-3557;E0122;abas=sobrepostas;Caixa para cesta de café da manhã;Breakfast ham
 MD-3558;E0122;abas=sobrepostas;Caixa assinatura / clube do livro;Subscription / book club folder box;Papelão ondulado;260;190;70;Micro-ondulado onda E (1,5 mm) kraft ou branco
 MD-3559;E0122;abas=sobrepostas;Caixa para camisa social (tampa inteira);Dress shirt folder box with full lid;Papelão ondulado;360;260;60;Papelão ondulado onda B (3 mm) kraft
 MD-3560;E0122;abas=sobrepostas;Caixa para kit Natal (vinho e queijos);Christmas kit folder box (wine and cheese);Papelão ondulado;380;300;110;Papelão ondulado onda C (4 mm) kraft
+MD-3561;E0123;dedo=sim;Caixa fatia de pizza 1/8 de 25 cm;Pizza slice box 1/8 of 10 in pizza;Alimentos;140;110;30;Micro-ondulado onda E (1,5 mm) kraft
+MD-3562;E0123;dedo=sim;Caixa fatia de pizza 1/8 de 30 cm;Pizza slice box 1/8 of 12 in pizza;Alimentos;165;130;30;Micro-ondulado onda E (1,5 mm) kraft
+MD-3563;E0123;dedo=sim;Caixa fatia de pizza 1/8 de 35 cm;Pizza slice box 1/8 of 14 in pizza;Alimentos;190;155;35;Micro-ondulado onda E (1,5 mm) kraft
+MD-3564;E0123;dedo=sim;Caixa fatia de pizza 1/8 de 40 cm;Pizza slice box 1/8 of 16 in pizza;Alimentos;215;175;40;Micro-ondulado onda E (1,5 mm) kraft
+MD-3565;E0123;dedo=sim;Caixa fatia de pizza gigante 1/8 de 45 cm;Pizza slice box 1/8 of 18 in pizza;Alimentos;245;195;40;Micro-ondulado onda E (1,5 mm) kraft
+MD-3566;E0123;dedo=sim;Caixa fatia de pizza 1/6 de 30 cm;Pizza slice box 1/6 of 12 in pizza;Alimentos;165;165;30;Micro-ondulado onda E (1,5 mm) kraft
+MD-3567;E0123;dedo=sim;Caixa fatia de pizza 1/6 de 35 cm;Pizza slice box 1/6 of 14 in pizza;Alimentos;190;195;35;Micro-ondulado onda E (1,5 mm) kraft
+MD-3568;E0123;dedo=sim;Caixa fatia de pizza 1/10 de 40 cm;Pizza slice box 1/10 of 16 in pizza;Alimentos;215;145;40;Micro-ondulado onda E (1,5 mm) kraft
+MD-3569;E0123;dedo=sim;Caixa fatia de pizza 1/12 de 40 cm;Pizza slice box 1/12 of 16 in pizza;Alimentos;215;125;40;Micro-ondulado onda E (1,5 mm) kraft
+MD-3570;E0123;dedo=sim;Caixa fatia de pizza branca 1/8 de 35 cm;White pizza slice box 1/8 of 14 in;Alimentos;190;155;35;Micro-ondulado onda E (1,5 mm) branco para alimentos
+MD-3571;E0123;respiro=sim;Caixa fatia de pizza com respiro 1/8 de 30 cm;Vented pizza slice box 1/8 of 12 in;Alimentos;165;130;30;Micro-ondulado onda E (1,5 mm) kraft
+MD-3572;E0123;respiro=sim;Caixa fatia de pizza com respiro 1/8 de 35 cm;Vented pizza slice box 1/8 of 14 in;Alimentos;190;155;35;Micro-ondulado onda E (1,5 mm) kraft
+MD-3573;E0123;respiro=sim;Caixa fatia de pizza com respiro 1/8 de 40 cm;Vented pizza slice box 1/8 of 16 in;Alimentos;215;175;40;Micro-ondulado onda E (1,5 mm) kraft
+MD-3574;E0123;respiro=sim;Caixa fatia de pizza com respiro 1/8 de 45 cm;Vented pizza slice box 1/8 of 18 in;Alimentos;245;195;40;Micro-ondulado onda E (1,5 mm) kraft
+MD-3575;E0123;respiro=sim;Caixa fatia de pizza alta com respiro (borda recheada);Vented deep pizza slice box (stuffed crust);Alimentos;200;160;45;Micro-ondulado onda E (1,5 mm) kraft
+MD-3576;E0123;respiro=sim;Caixa fatia de calzone / esfiha aberta com respiro;Vented slice box for calzone / open flatbread;Alimentos;180;140;40;Micro-ondulado onda E (1,5 mm) kraft
+MD-3577;E0123;dedo=sim;Caixa fatia de torta salgada;Savory pie slice box;Alimentos;150;110;50;Micro-ondulado onda E (1,5 mm) branco para alimentos
+MD-3578;E0123;dedo=sim;Caixa fatia de torta doce / cheesecake deitada;Pie / cheesecake slice box (flat);Alimentos;140;100;50;Micro-ondulado onda E (1,5 mm) branco para alimentos
+MD-3579;E0123;dedo=sim;Caixa fatia de quiche;Quiche slice box;Alimentos;130;100;40;Micro-ondulado onda E (1,5 mm) branco para alimentos
+MD-3580;E0123;dedo=sim;Caixa fatia de bolo deitada;Flat cake slice box;Alimentos;140;100;60;Micro-ondulado onda E (1,5 mm) branco para alimentos
+MD-3581;E0123;dedo=sim;Caixa fatia de lasanha / pão de ló triangular;Triangle lasagna / sponge cake slice box;Alimentos;160;120;55;Micro-ondulado onda E (1,5 mm) branco para alimentos
+MD-3582;E0123;dedo=sim;Caixa fatia de pizza doce (brigadeiro / Nutella);Sweet pizza slice box;Alimentos;165;130;30;Micro-ondulado onda E (1,5 mm) branco para alimentos
+MD-3583;E0123;dedo=nao;Caixa fatia de pizza sem lingua (para empilhar);Pizza slice box without finger tab (stackable);Alimentos;190;155;35;Micro-ondulado onda E (1,5 mm) kraft
+MD-3584;E0123;dedo=nao;Caixa fatia de pizza 1/8 de 40 cm sem lingua;Pizza slice box 1/8 of 16 in without tab;Alimentos;215;175;40;Micro-ondulado onda E (1,5 mm) kraft
+MD-3585;E0123;dedo=sim;Caixa fatia de pizza para rodízio / evento;Pizza slice box for events / buffet;Alimentos;190;155;35;Micro-ondulado onda E (1,5 mm) branco para alimentos
+MD-3586;E0124;furo=fenda;Aviso de porta Não Perturbe (hotel);Do Not Disturb door hanger (hotel);Formatos especiais;90;38;220;Cartão 350 g couchê fosco com laminação fosca
+MD-3587;E0124;furo=fenda;Aviso de porta Não Perturbe / Favor Arrumar;Do Not Disturb / Please Clean door hanger;Formatos especiais;100;38;230;Cartão 350 g couchê fosco com laminação fosca
+MD-3588;E0124;furo=fenda, topo=arco;Aviso de porta para pousada (topo arredondado);Guesthouse door hanger (rounded top);Formatos especiais;90;38;220;Cartão 300 g supremo
+MD-3589;E0124;furo=fenda;Aviso de maçaneta para hotel (grande);Large hotel door hanger;Formatos especiais;110;45;280;Cartão 350 g couchê fosco com laminação fosca
+MD-3590;E0124;furo=fenda;Panfleto de porta (porta a porta);Door-to-door flyer hanger;Formatos especiais;100;38;230;Cartão 300 g couchê brilho
+MD-3591;E0124;furo=fenda, cupom=sim;Panfleto de porta com cupom de desconto;Door hanger flyer with tear-off coupon;Formatos especiais;100;38;230;Cartão 300 g couchê brilho
+MD-3592;E0124;furo=fenda, cupom=sim;Aviso de porta com cartão de visita destacável;Door hanger with tear-off business card;Formatos especiais;110;45;280;Cartão 300 g couchê fosco
+MD-3593;E0124;furo=fenda, cupom=sim;Panfleto de pizzaria para maçaneta com cupom;Pizzeria door hanger with coupon;Formatos especiais;100;38;230;Cartão 300 g couchê brilho
+MD-3594;E0124;furo=fenda, cupom=sim;Panfleto de delivery para porta com QR;Delivery door hanger with QR coupon;Formatos especiais;90;38;220;Cartão 300 g couchê brilho
+MD-3595;E0124;furo=fenda;Aviso de condomínio para porta;Condominium notice door hanger;Formatos especiais;90;38;220;Cartão 250 g couchê fosco
+MD-3596;E0124;furo=fenda;Aviso de porta para corretor de imóveis;Real estate agent door hanger;Formatos especiais;100;38;230;Cartão 300 g couchê fosco
+MD-3597;E0124;furo=fenda, cupom=sim;Panfleto de porta para campanha / evento com cupom;Event campaign door hanger with coupon;Formatos especiais;110;45;280;Cartão 300 g couchê brilho
+MD-3598;E0124;furo=fenda, topo=arco;Plaquinha de porta para quarto infantil;Kids room door sign hanger;Formatos especiais;100;38;230;Cartão 350 g supremo com laminação
+MD-3599;E0124;furo=fenda, topo=arco;Aviso de porta Bebê Dormindo;Baby Sleeping door hanger;Formatos especiais;90;38;220;Cartão 350 g supremo com laminação
+MD-3600;E0124;furo=fenda;Aviso de porta Em Reunião / Gravando (escritório);In a Meeting / Recording door hanger (office);Formatos especiais;90;38;220;Cartão 350 g couchê fosco com laminação fosca
+MD-3601;E0124;furo=fenda, topo=arco;Aviso de porta de Natal;Christmas door hanger;Formatos especiais;100;38;230;Cartão 300 g couchê brilho
+MD-3602;E0124;furo=fenda, topo=arco;Plaquinha de maternidade para porta;Maternity room door hanger;Formatos especiais;100;38;230;Cartão 350 g supremo
+MD-3603;E0124;furo=fenda;Aviso de porta de cardápio de café da manhã (hotel);Hotel breakfast menu door hanger;Formatos especiais;110;45;280;Cartão 350 g couchê fosco
+MD-3604;E0124;furo=fenda;Aviso de porta para clínica / consultório;Clinic office door hanger;Formatos especiais;90;38;220;Cartão 350 g couchê fosco com laminação fosca
+MD-3605;E0124;furo=liso;Aviso de porta furo liso para maçaneta de alavanca;Lever handle door hanger (plain hole);Formatos especiais;90;38;220;Cartão 350 g couchê fosco
+MD-3606;E0124;furo=liso;Aviso de porta furo grande para maçaneta de bola;Knob door hanger (large plain hole);Formatos especiais;110;60;280;Cartão 350 g couchê fosco
+MD-3607;E0124;furo=liso, cupom=sim;Aviso de porta furo liso com cupom;Plain hole door hanger with coupon;Formatos especiais;110;60;280;Cartão 300 g couchê brilho
+MD-3608;E0124;furo=fenda;Aviso de porta estreito (porta interna);Narrow door hanger (interior door);Formatos especiais;70;32;200;Cartão 300 g supremo
+MD-3609;E0124;furo=fenda, topo=arco, cupom=sim;Aviso de porta arredondado com cupom;Rounded door hanger with coupon;Formatos especiais;100;38;250;Cartão 300 g couchê brilho
+MD-3610;E0124;furo=fenda;Aviso de porta kraft (ecológico);Kraft door hanger (eco);Formatos especiais;100;38;230;Cartão kraft 300 g
+MD-3611;E0125;furo=euro, cabecalho=duplo;Cinta para 1 par de meias adulto;Sock wrap for 1 pair (adult);Formatos especiais;95;15;50;Cartão 300 g supremo
+MD-3612;E0125;furo=euro, cabecalho=duplo;Cinta para meias infantis;Kids sock wrap;Formatos especiais;70;12;40;Cartão 300 g supremo
+MD-3613;E0125;furo=euro, cabecalho=duplo;Cinta para kit 3 pares de meias;Sock wrap for 3-pair pack;Formatos especiais;110;30;60;Cartão 350 g duplex
+MD-3614;E0125;furo=euro, cabecalho=duplo;Cinta para kit 6 pares de meias;Sock wrap for 6-pair pack;Formatos especiais;100;45;70;Cartão 350 g duplex
+MD-3615;E0125;furo=redondo, cabecalho=duplo;Cinta para meias de bebê;Baby sock wrap;Formatos especiais;60;8;30;Cartão 250 g supremo
+MD-3616;E0125;furo=euro, cabecalho=duplo;Cinta para meia soquete (cano curto);Ankle sock wrap;Formatos especiais;85;12;45;Cartão 300 g supremo
+MD-3617;E0125;furo=euro, cabecalho=duplo;Cinta para meia social masculina;Men's dress sock wrap;Formatos especiais;100;12;55;Cartão 300 g couchê fosco
+MD-3618;E0125;furo=euro, cabecalho=duplo;Cinta para meia esportiva (cano alto);Sports crew sock wrap;Formatos especiais;105;20;55;Cartão 300 g supremo
+MD-3619;E0125;furo=euro, cabecalho=duplo;Cinta para meia de compressão;Compression sock wrap;Formatos especiais;100;18;60;Cartão 350 g couchê fosco
+MD-3620;E0125;furo=euro, cabecalho=duplo;Cinta para meia térmica de inverno;Thermal winter sock wrap;Formatos especiais;110;25;60;Cartão 350 g kraft
+MD-3621;E0125;furo=euro, cabecalho=duplo;Cinta para meia de Natal (presente);Christmas sock wrap (gift);Formatos especiais;95;15;55;Cartão 300 g couchê brilho
+MD-3622;E0125;furo=euro, cabecalho=duplo;Cinta para meia-calça dobrada;Folded tights wrap;Formatos especiais;120;10;60;Cartão 300 g couchê fosco
+MD-3623;E0125;furo=euro, cabecalho=duplo;Cinta para cueca boxer dobrada;Folded boxer briefs wrap;Formatos especiais;130;25;70;Cartão 350 g duplex
+MD-3624;E0125;furo=euro, cabecalho=duplo;Cinta para calcinha dobrada (kit);Folded panties pack wrap;Formatos especiais;110;15;55;Cartão 300 g couchê fosco
+MD-3625;E0125;furo=euro, cabecalho=duplo;Cinta para luvas de malha;Knit gloves wrap;Formatos especiais;90;20;55;Cartão 300 g kraft
+MD-3626;E0125;furo=euro, cabecalho=duplo;Cinta para pano de prato dobrado;Folded tea towel wrap;Formatos especiais;150;20;70;Cartão 350 g kraft
+MD-3627;E0125;furo=euro, cabecalho=duplo;Cinta para faixas de cabelo;Headband pack wrap;Formatos especiais;80;15;45;Cartão 300 g supremo
+MD-3628;E0125;furo=euro, cabecalho=duplo;Cinta para gravata enrolada;Rolled tie wrap;Formatos especiais;70;30;50;Cartão 350 g couchê fosco
+MD-3629;E0125;furo=euro, cabecalho=simples;Cinta simples para meias (econômica);Basic sock wrap (economy);Formatos especiais;95;15;45;Cartão 250 g supremo
+MD-3630;E0125;furo=euro, cabecalho=simples;Cinta kraft para meias (ecológica);Kraft sock wrap (eco);Formatos especiais;95;15;50;Cartão kraft 300 g
+MD-3631;E0125;furo=redondo, cabecalho=simples;Cinta para meias infantis com furo redondo;Kids sock wrap (round hole);Formatos especiais;70;12;40;Cartão 300 g supremo
+MD-3632;E0125;furo=redondo, cabecalho=duplo;Cinta para meia sapatilha (invisível);No-show sock wrap;Formatos especiais;80;10;40;Cartão 250 g supremo
+MD-3633;E0125;furo=euro, cabecalho=duplo;Cinta para meias de time (torcedor);Team fan sock wrap;Formatos especiais;100;18;55;Cartão 300 g couchê brilho
+MD-3634;E0125;furo=euro, cabecalho=duplo;Cinta para kit meias Dia dos Pais;Father's Day sock pack wrap;Formatos especiais;105;25;60;Cartão 350 g couchê fosco
+MD-3635;E0125;furo=euro, cabecalho=duplo;Cinta para meias artesanais de tricô;Handmade knit sock wrap;Formatos especiais;100;22;60;Cartão kraft 350 g

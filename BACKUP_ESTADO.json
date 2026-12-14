@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-14 00:38",
+ "atualizado": "2026-12-14 03:37",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 50703,
-   "mtimeMs": 1797218976795
+   "tamanho": 53125,
+   "mtimeMs": 1797229742693
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 221441,
-   "mtimeMs": 1797218977017
+   "tamanho": 227830,
+   "mtimeMs": 1797229743026
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -23,8 +23,8 @@
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 594738,
-   "mtimeMs": 1797218977005
+   "tamanho": 606674,
+   "mtimeMs": 1797229742819
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -630,6 +630,31 @@
    "origem": "Molderto/estruturas/E0120_papelao_fundo_123.py",
    "tamanho": 16281,
    "mtimeMs": 1797150421351
+  },
+  "molderto/estruturas/E0121_papelao_telescopica_0320.py": {
+   "origem": "Molderto/estruturas/E0121_papelao_telescopica_0320.py",
+   "tamanho": 8579,
+   "mtimeMs": 1797215428403
+  },
+  "molderto/estruturas/E0122_papelao_cruz_0401.py": {
+   "origem": "Molderto/estruturas/E0122_papelao_cruz_0401.py",
+   "tamanho": 13567,
+   "mtimeMs": 1797218973702
+  },
+  "molderto/estruturas/E0123_caixa_fatia_pizza.py": {
+   "origem": "Molderto/estruturas/E0123_caixa_fatia_pizza.py",
+   "tamanho": 19695,
+   "mtimeMs": 1797223086307
+  },
+  "molderto/estruturas/E0124_aviso_porta.py": {
+   "origem": "Molderto/estruturas/E0124_aviso_porta.py",
+   "tamanho": 13074,
+   "mtimeMs": 1797226047150
+  },
+  "molderto/estruturas/E0125_cinta_meias_pendurar.py": {
+   "origem": "Molderto/estruturas/E0125_cinta_meias_pendurar.py",
+   "tamanho": 13407,
+   "mtimeMs": 1797229742073
   },
   "molderto/estruturas/molderto.py": {
    "mtimeMs": 1797056881206,
@@ -1541,6 +1566,31 @@
    "tamanho": 3717,
    "mtimeMs": 1797143603675
   },
+  "molderto/revisoes/E0121_papelao_telescopica_0320_revisao.md": {
+   "origem": "Molderto/revisoes/E0121_papelao_telescopica_0320_revisao.md",
+   "tamanho": 3456,
+   "mtimeMs": 1797215431432
+  },
+  "molderto/revisoes/E0122_papelao_cruz_0401_revisao.md": {
+   "origem": "Molderto/revisoes/E0122_papelao_cruz_0401_revisao.md",
+   "tamanho": 2465,
+   "mtimeMs": 1797218973987
+  },
+  "molderto/revisoes/E0123_caixa_fatia_pizza_revisao.md": {
+   "origem": "Molderto/revisoes/E0123_caixa_fatia_pizza_revisao.md",
+   "tamanho": 2992,
+   "mtimeMs": 1797223090158
+  },
+  "molderto/revisoes/E0124_aviso_porta_revisao.md": {
+   "origem": "Molderto/revisoes/E0124_aviso_porta_revisao.md",
+   "tamanho": 3591,
+   "mtimeMs": 1797226047350
+  },
+  "molderto/revisoes/E0125_cinta_meias_pendurar_revisao.md": {
+   "origem": "Molderto/revisoes/E0125_cinta_meias_pendurar_revisao.md",
+   "tamanho": 3134,
+   "mtimeMs": 1797229742357
+  },
   "molderto/revisoes/REVISAO_GERAL_2026-11-27.md": {
    "origem": "Molderto/revisoes/REVISAO_GERAL_2026-11-27.md",
    "tamanho": 2750,
@@ -1778,8 +1828,8 @@
   },
   "molderto/site/TRABALHO_DEZEMBRO_3.md": {
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_3.md",
-   "tamanho": 66820,
-   "mtimeMs": 1797218977118
+   "tamanho": 70032,
+   "mtimeMs": 1797229743040
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
@@ -2175,26 +2225,6 @@
    "origem": "Teen Quadros Online/02 Mesversario Aurora Borboletas/base/gera.py",
    "tamanho": 7819,
    "mtimeMs": 1796731482160
-  },
-  "molderto/estruturas/E0121_papelao_telescopica_0320.py": {
-   "origem": "Molderto/estruturas/E0121_papelao_telescopica_0320.py",
-   "tamanho": 8579,
-   "mtimeMs": 1797215428403
-  },
-  "molderto/estruturas/E0122_papelao_cruz_0401.py": {
-   "origem": "Molderto/estruturas/E0122_papelao_cruz_0401.py",
-   "tamanho": 13567,
-   "mtimeMs": 1797218973702
-  },
-  "molderto/revisoes/E0121_papelao_telescopica_0320_revisao.md": {
-   "origem": "Molderto/revisoes/E0121_papelao_telescopica_0320_revisao.md",
-   "tamanho": 3456,
-   "mtimeMs": 1797215431432
-  },
-  "molderto/revisoes/E0122_papelao_cruz_0401_revisao.md": {
-   "origem": "Molderto/revisoes/E0122_papelao_cruz_0401_revisao.md",
-   "tamanho": 2465,
-   "mtimeMs": 1797218973987
   }
  }
 }
