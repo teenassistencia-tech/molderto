@@ -3685,3 +3685,104 @@ MD-3683;E0126;"abas=sobrepostas; alca=vazada";Caixa bliss com tampa sobreposta e
 MD-3684;E0126;"abas=sobrepostas; alca=vazada";Caixa bliss com tampa sobreposta e alça para carnes;Overlap-top bliss meat box with hand holes;Papelão ondulado;500;350;150;Papelão ondulado onda BC (7 mm) kraft
 MD-3685;E0126;"abas=sobrepostas; alca=vazada; respiro=sim";Caixa bliss com tampa sobreposta, alça e respiro para frutas de exportação;Overlap-top export fruit bliss box with hand holes and vents;Papelão ondulado;500;330;250;Papelão ondulado onda BC (7 mm) kraft
 MD-3686;E0126;"abas=sobrepostas; alca=vazada; respiro=sim";Caixa bliss com tampa sobreposta, alça e respiro para uva;Overlap-top grape bliss box with hand holes and vents;Papelão ondulado;400;300;150;Papelão ondulado onda C (4 mm) kraft
+MD-3687;E0127;boca=diagonal;Porta-talheres para restaurante 7 x 23 cm;Restaurant cutlery sleeve 7 x 23 cm;Envelopes;60;7;230;Papel kraft 120 g
+MD-3688;E0127;boca=reta;Porta-talheres boca reta 7 x 23 cm;Straight-top cutlery sleeve 7 x 23 cm;Envelopes;60;7;230;Papel kraft 120 g
+MD-3689;E0127;boca=curva;Porta-talheres boca curva 7 x 23 cm;Curved-top cutlery sleeve 7 x 23 cm;Envelopes;60;7;230;Papel offset 120 g
+MD-3690;E0127;"boca=reta; frente=220";Saquinho para talher frente alta 7 x 23 cm;High-front cutlery pouch 7 x 23 cm;Envelopes;60;7;230;Papel kraft 120 g
+MD-3691;E0127;boca=diagonal;Porta-talheres com guardanapo 8,5 x 20 cm;Cutlery pocket with napkin 8.5 x 20 cm;Envelopes;75;7;200;Papel kraft 120 g
+MD-3692;E0127;boca=reta;Envelope para talheres e guardanapo 8,5 x 20 cm;Cutlery and napkin pouch 8.5 x 20 cm;Envelopes;75;7;200;Papel kraft 120 g
+MD-3693;E0127;boca=curva;Bolso para talheres de bistrô 8,5 x 20 cm;Bistro cutlery pocket 8.5 x 20 cm;Envelopes;75;7;200;Papel offset 120 g
+MD-3694;E0127;boca=diagonal;Porta-talheres slim 6,5 x 20 cm;Slim cutlery sleeve 6.5 x 20 cm;Envelopes;57;5;200;Papel kraft 120 g
+MD-3695;E0127;boca=reta;Porta-talher descartável para delivery;Disposable cutlery sleeve for delivery;Envelopes;57;5;200;Papel kraft 120 g
+MD-3696;E0127;boca=curva;Porta-talheres slim boca curva;Slim curved-top cutlery sleeve;Envelopes;57;5;200;Papel offset 120 g
+MD-3697;E0127;boca=diagonal;Porta-talheres grande para churrascaria;Large steakhouse cutlery sleeve;Envelopes;75;10;250;Papel kraft 120 g
+MD-3698;E0127;boca=reta;Porta-talheres grande boca reta;Large straight-top cutlery sleeve;Envelopes;75;10;250;Papel kraft 120 g
+MD-3699;E0127;boca=curva;Porta-talheres para casamento e buffet;Wedding and catering cutlery sleeve;Envelopes;75;10;250;Papel offset 120 g
+MD-3700;E0127;boca=diagonal;Porta-talheres de Natal;Christmas cutlery sleeve;Envelopes;70;8;240;Papel offset 120 g
+MD-3701;E0127;boca=curva;Porta-talheres para ceia de Natal e Ano-Novo;Holiday dinner cutlery sleeve;Envelopes;70;8;240;Papel offset 120 g
+MD-3702;E0127;boca=diagonal;Porta-talheres para Dia dos Namorados;Valentine's dinner cutlery sleeve;Envelopes;65;8;230;Papel offset 120 g
+MD-3703;E0127;boca=curva;Porta-talheres para Dia das Mães;Mother's Day cutlery sleeve;Envelopes;65;8;230;Papel offset 120 g
+MD-3704;E0127;boca=diagonal;Porta-talheres infantil para festa;Kids party cutlery sleeve;Envelopes;55;6;170;Papel offset 120 g
+MD-3705;E0127;boca=reta;Porta-talheres para pizzaria;Pizzeria cutlery sleeve;Envelopes;65;7;220;Papel kraft 120 g
+MD-3706;E0127;boca=reta;Envelope para hashi (comida japonesa);Chopstick sleeve;Envelopes;35;6;210;Papel kraft 120 g
+MD-3707;E0127;boca=diagonal;Envelope para hashi boca diagonal;Diagonal-top chopstick sleeve;Envelopes;35;6;210;Papel offset 120 g
+MD-3708;E0127;boca=reta;Porta-colher para sobremesa e açaí;Dessert and acai spoon sleeve;Envelopes;42;6;170;Papel kraft 120 g
+MD-3709;E0127;boca=curva;Porta-talheres de sobremesa;Dessert cutlery sleeve;Envelopes;50;6;180;Papel offset 120 g
+MD-3710;E0127;boca=reta;Bolso para guardanapo e talheres para hotel;Hotel napkin and cutlery pocket;Envelopes;85;10;240;Papel offset 120 g
+MD-3711;E0127;boca=diagonal;Porta-talheres para food truck;Food truck cutlery sleeve;Envelopes;60;6;210;Papel kraft 120 g
+MD-3712;E0128;dedo=sim;Luva para livro de bolso 11x18;Pocket book slipcase 11x18 cm;Formatos especiais;112;22;182;Cartão triplex 350 g
+MD-3713;E0128;dedo=sim;Luva para livro 12x18;Book slipcase 12x18 cm;Formatos especiais;122;22;182;Cartão triplex 350 g
+MD-3714;E0128;dedo=sim;Luva para livro 14x21 fino;Thin book slipcase 14x21 cm;Formatos especiais;142;14;212;Cartão triplex 350 g
+MD-3715;E0128;dedo=nao;Luva para livro 14x21;Book slipcase 14x21 cm;Formatos especiais;142;24;212;Cartão triplex 350 g
+MD-3716;E0128;dedo=sim;Luva para livro 14x21 grosso;Thick book slipcase 14x21 cm;Formatos especiais;142;40;212;Cartão triplex 350 g
+MD-3717;E0128;dedo=sim;Luva para livro A5 (14,8x21);A5 book slipcase;Formatos especiais;150;22;212;Cartão triplex 350 g
+MD-3718;E0128;dedo=sim;Luva para livro 16x23;Book slipcase 16x23 cm;Formatos especiais;162;26;232;Cartão triplex 350 g
+MD-3719;E0128;dedo=sim;Luva para livro 16x23 grosso;Thick book slipcase 16x23 cm;Formatos especiais;162;42;232;Cartão triplex 350 g
+MD-3720;E0128;dedo=nao;Luva para livro 17x24;Book slipcase 17x24 cm;Formatos especiais;172;30;242;Cartão triplex 350 g
+MD-3721;E0128;dedo=sim;Luva para livro 21x28;Book slipcase 21x28 cm;Formatos especiais;212;22;282;Cartão triplex 350 g
+MD-3722;E0128;dedo=sim;Luva para livro A4 capa dura;A4 hardcover book slipcase;Formatos especiais;218;26;306;Cartão triplex 350 g
+MD-3723;E0128;dedo=sim;Luva para livro infantil 20x20;Children's book slipcase 20x20 cm;Formatos especiais;202;14;202;Cartão triplex 350 g
+MD-3724;E0128;dedo=nao;Luva para livro de fotos 20x20;Photo book slipcase 20x20 cm;Formatos especiais;207;24;207;Cartão triplex 350 g
+MD-3725;E0128;dedo=nao;Luva para álbum de fotos 30x30;Photo album slipcase 30x30 cm;Formatos especiais;307;32;307;Cartão triplex 350 g
+MD-3726;E0128;dedo=sim;Box para 2 livros 14x21;2-book box set slipcase 14x21 cm;Formatos especiais;142;48;212;Cartão triplex 350 g
+MD-3727;E0128;dedo=sim;Box para trilogia 14x21 (3 livros);Trilogy box set slipcase 14x21 cm;Formatos especiais;142;70;212;Cartão triplex 450 g (0,6 mm)
+MD-3728;E0128;dedo=sim;Box para coleção 16x23 (3 livros);3-book box set slipcase 16x23 cm;Formatos especiais;162;80;232;Cartão triplex 450 g (0,6 mm)
+MD-3729;E0128;dedo=nao;Box para 4 livros de bolso;4 pocket books box set slipcase;Formatos especiais;112;84;182;Cartão triplex 450 g (0,6 mm)
+MD-3730;E0128;dedo=sim;Luva para DVD (1 estojo);DVD case slipcase;Formatos especiais;137;16;192;Cartão triplex 350 g
+MD-3731;E0128;dedo=sim;Luva para Blu-ray (1 estojo);Blu-ray case slipcase;Formatos especiais;137;15;173;Cartão triplex 350 g
+MD-3732;E0128;dedo=sim;Box para 3 DVDs;3-DVD box set slipcase;Formatos especiais;137;45;192;Cartão triplex 350 g
+MD-3733;E0128;dedo=sim;Luva para caderno A5 ou planner;A5 notebook / planner slipcase;Formatos especiais;152;24;214;Cartão triplex 350 g
+MD-3734;E0128;dedo=nao;Luva para agenda 2027;2027 diary slipcase;Formatos especiais;147;28;212;Cartão triplex 350 g
+MD-3735;E0128;dedo=sim;Luva para Bíblia média;Medium Bible slipcase;Formatos especiais;142;38;212;Cartão triplex 350 g
+MD-3736;E0128;dedo=sim;Luva para mangá / HQ (2 volumes);2-volume manga slipcase;Formatos especiais;137;34;202;Cartão triplex 350 g
+MD-3737;E0129;janela=retangular;Porta-retrato de papel 10x15 em pé;Paper photo frame 10x15 portrait;Formatos especiais;100;20;150;Cartão triplex 350 g
+MD-3738;E0129;janela=retangular;Porta-retrato de papel 10x15 deitado;Paper photo frame 10x15 landscape;Formatos especiais;150;20;100;Cartão triplex 350 g
+MD-3739;E0129;janela=retangular;Porta-retrato kraft 10x15;Kraft photo frame 10x15;Formatos especiais;100;17;150;Cartão kraft 400 g
+MD-3740;E0129;janela=retangular;Porta-retrato de papel 13x18 em pé;Paper photo frame 13x18 portrait;Formatos especiais;130;22;180;Cartão triplex 350 g
+MD-3741;E0129;janela=retangular;Porta-retrato de papel 13x18 deitado;Paper photo frame 13x18 landscape;Formatos especiais;180;22;130;Cartão triplex 350 g
+MD-3742;E0129;janela=retangular;Porta-retrato de papel 15x21 em pé;Paper photo frame 15x21 portrait;Formatos especiais;150;24;210;Cartão triplex 400 g
+MD-3743;E0129;janela=retangular;Porta-retrato de papel 15x21 deitado;Paper photo frame 15x21 landscape;Formatos especiais;210;24;150;Cartão triplex 400 g
+MD-3744;E0129;janela=retangular;Porta-retrato de papel 15x20;Paper photo frame 15x20;Formatos especiais;150;22;200;Cartão triplex 400 g
+MD-3745;E0129;janela=retangular;Porta-retrato de papel 20x25;Paper photo frame 20x25;Formatos especiais;200;28;250;Cartão triplex 400 g
+MD-3746;E0129;janela=retangular;Porta-retrato de papel 20x30;Paper photo frame 20x30;Formatos especiais;200;30;300;Cartão triplex 400 g
+MD-3747;E0129;janela=retangular;Porta-retrato quadrado 10x10;Square photo frame 10x10;Formatos especiais;100;20;100;Cartão triplex 350 g
+MD-3748;E0129;janela=retangular;Porta-retrato quadrado 15x15;Square photo frame 15x15;Formatos especiais;150;22;150;Cartão triplex 350 g
+MD-3749;E0129;janela=retangular;Porta-retrato para foto Polaroid;Polaroid photo frame;Formatos especiais;88;18;107;Cartão triplex 350 g
+MD-3750;E0129;janela=retangular;Porta-certificado A4 de mesa deitado;A4 certificate easel frame landscape;Formatos especiais;297;28;210;Cartão triplex 400 g
+MD-3751;E0129;janela=retangular;Porta-certificado A4 de mesa em pé;A4 certificate easel frame portrait;Formatos especiais;210;28;297;Cartão triplex 400 g
+MD-3752;E0129;janela=oval;Porta-retrato oval 10x15;Oval photo frame 10x15;Formatos especiais;100;20;150;Cartão triplex 350 g
+MD-3753;E0129;janela=oval;Porta-retrato oval 13x18 para batizado;Oval christening photo frame 13x18;Formatos especiais;130;22;180;Cartão triplex 350 g
+MD-3754;E0129;janela=oval;Porta-retrato oval 15x21 vintage;Vintage oval photo frame 15x21;Formatos especiais;150;24;210;Cartão triplex 400 g
+MD-3755;E0129;"janela=retangular; base=larga";Lembrancinha porta-retrato de casamento 10x15 com nome;Wedding favor photo frame 10x15 with name;Formatos especiais;100;18;150;Cartão triplex 350 g
+MD-3756;E0129;"janela=retangular; base=larga";Lembrancinha porta-retrato de aniversário 10x15;Birthday favor photo frame 10x15;Formatos especiais;100;20;150;Cartão triplex 350 g
+MD-3757;E0129;"janela=retangular; base=larga";Porta-retrato Dia das Mães 13x18 com mensagem;Mother's Day photo frame 13x18 with message;Formatos especiais;130;20;180;Cartão triplex 350 g
+MD-3758;E0129;"janela=retangular; base=larga";Porta-retrato de formatura 15x21 com nome;Graduation photo frame 15x21 with name;Formatos especiais;150;22;210;Cartão triplex 400 g
+MD-3759;E0129;"janela=retangular; base=larga";Porta-retrato foto com Papai Noel 15x21;Santa photo frame 15x21;Formatos especiais;150;24;210;Cartão triplex 400 g
+MD-3760;E0129;"janela=retangular; base=larga";Porta-retrato escolar 13x18 com nome e turma;School photo frame 13x18 with name;Formatos especiais;130;22;180;Cartão triplex 350 g
+MD-3761;E0129;"janela=retangular; cavalete=nao";Moldura de papel para foto 10x15 (sem cavalete);Paper photo mount 10x15 (no easel);Formatos especiais;100;20;150;Cartão triplex 350 g
+MD-3762;E0129;"janela=retangular; cavalete=nao";Moldura de papel para foto 20x30 (sem cavalete);Paper photo mount 20x30 (no easel);Formatos especiais;200;30;300;Cartão triplex 400 g
+MD-3763;E0130;alca=dedos;Caixa para 6 latas 269 ml com furos de dedo;6-pack can box 269 ml with finger holes;Alimentos;176;118;124;Cartão triplex 400 g
+MD-3764;E0130;alca=dedos;Caixa para 6 latas 350 ml com furos de dedo;6-pack can box 350 ml with finger holes;Alimentos;200;134;124;Cartão triplex 400 g
+MD-3765;E0130;alca=dedos;Caixa para 6 latões 473 ml com furos de dedo;6-pack tall can box 473 ml with finger holes;Alimentos;200;134;159;Cartão triplex 450 g (0,6 mm)
+MD-3766;E0130;alca=dedos;Caixa para 6 latas sleek 350 ml com furos de dedo;6-pack sleek can box 350 ml with finger holes;Alimentos;176;118;158;Cartão triplex 400 g
+MD-3767;E0130;alca=dedos;Caixa para 6 latas sleek 310 ml com furos de dedo;6-pack sleek can box 310 ml with finger holes;Alimentos;176;118;140;Cartão triplex 400 g
+MD-3768;E0130;alca=dedos;Caixa para 6 latinhas 220 ml com furos de dedo;6-pack mini can box 220 ml with finger holes;Alimentos;176;118;106;Cartão triplex 400 g
+MD-3769;E0130;alca=nao;Caixa para 6 latas 269 ml sem furo;6-pack can box 269 ml (no holes);Alimentos;176;118;124;Cartão triplex 400 g
+MD-3770;E0130;alca=nao;Caixa para 6 latas 350 ml sem furo;6-pack can box 350 ml (no holes);Alimentos;200;134;124;Cartão triplex 400 g
+MD-3771;E0130;alca=nao;Caixa para 6 latões 473 ml sem furo;6-pack tall can box 473 ml (no holes);Alimentos;200;134;159;Cartão triplex 450 g (0,6 mm)
+MD-3772;E0130;alca=nao;Caixa para 6 latas slim 250 ml de energético;6-pack slim energy drink can box 250 ml;Alimentos;161;107.5;135;Cartão triplex 400 g
+MD-3773;E0130;alca=nao;Caixa para 4 latas slim 250 ml de energético;4-pack slim energy drink can box 250 ml;Alimentos;108;108;135;Cartão triplex 400 g
+MD-3774;E0130;alca=nao;Caixa para 4 latas 269 ml;4-pack can box 269 ml;Alimentos;118;118;124;Cartão triplex 400 g
+MD-3775;E0130;alca=nao;Caixa para 4 latas 350 ml;4-pack can box 350 ml;Alimentos;134;134;124;Cartão triplex 400 g
+MD-3776;E0130;alca=nao;Caixa para 4 latões 473 ml;4-pack tall can box 473 ml;Alimentos;134;134;159;Cartão triplex 400 g
+MD-3777;E0130;alca=nao;Caixa para 4 latas sleek 350 ml;4-pack sleek can box 350 ml;Alimentos;118;118;158;Cartão triplex 400 g
+MD-3778;E0130;alca=nao;Caixa para 4 latas sleek 350 ml em linha;4-pack sleek can box 350 ml (single row);Alimentos;234;59.5;158;Cartão triplex 400 g
+MD-3779;E0130;alca=nao;Caixa para 3 latas 350 ml em linha;3-pack can box 350 ml (single row);Alimentos;200;67.5;124;Cartão triplex 400 g
+MD-3780;E0130;alca=nao;Caixa para 3 latões 473 ml em linha;3-pack tall can box 473 ml (single row);Alimentos;200;67.5;159;Cartão triplex 400 g
+MD-3781;E0130;alca=nao;Caixa para 2 latas 350 ml;2-pack can box 350 ml;Alimentos;134;67.5;124;Cartão triplex 400 g
+MD-3782;E0130;alca=nao;Caixa para 2 latões 473 ml para presente;2-pack tall can gift box 473 ml;Alimentos;134;67.5;159;Cartão triplex 400 g
+MD-3783;E0130;alca=nao;Caixa para 8 latas 350 ml;8-pack can box 350 ml;Alimentos;266;134;124;Cartão triplex 450 g (0,6 mm)
+MD-3784;E0130;alca=nao;Caixa para 8 latas 269 ml;8-pack can box 269 ml;Alimentos;234;118;124;Cartão triplex 450 g (0,6 mm)
+MD-3785;E0130;alca=nao;Caixa para 8 latões 473 ml;8-pack tall can box 473 ml;Alimentos;266;134;159;Cartão triplex 450 g (0,6 mm)
+MD-3786;E0130;alca=nao;Caixa para 12 latas 269 ml;12-pack can box 269 ml;Alimentos;234;176;124;Cartão triplex 450 g (0,6 mm)
+MD-3787;E0130;alca=nao;Caixa para 12 latas 350 ml;12-pack can box 350 ml;Alimentos;266;200;124;Cartão triplex 450 g (0,6 mm)

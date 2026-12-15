@@ -1108,6 +1108,12 @@ def _seta_fora_furo(f, sx, sy, ux, uy, ln):
     """(05/12 00h17, banca corte/arte E0008/E0010 visor) seta "para cima" que cairia dentro de um furo (visor) vai para a
     ponta da faixa da logo (area_logo); sem furo no caminho, nada muda."""
     furos = [Polygon(h_).buffer(2.0) for h_ in f.get('area_segura_furos') or []]
+    pg_ = Polygon(f['poligono']).buffer(0)   # (15/12 01h17, E0128) face baixa (topo/base de poucos mm): a seta que cairia FORA da face vai para o lado do nome, dentro dela
+    if not pg_.buffer(0.01).contains(LineString([(sx, sy), (sx + ux * ln, sy + uy * ln)])):
+        ce_ = pg_.centroid; hs_ = [(x - ce_.x) * ux + (y - ce_.y) * uy for x, y in pg_.exterior.coords]; l2_ = max(2.5, min(ln, max(hs_) - min(hs_) - 4.0))
+        for of_ in (24.0, -24.0, 18.0, -18.0, 12.0, -12.0):
+            qx, qy = ce_.x - uy * of_ - ux * l2_ / 2, ce_.y + ux * of_ - uy * l2_ / 2; sg_ = LineString([(qx, qy), (qx + ux * l2_, qy + uy * l2_)])
+            if pg_.buffer(-1.0).contains(sg_) and not any(h_.intersects(sg_) for h_ in furos): return qx, qy, l2_
     if not furos or not f.get('area_logo'): return sx, sy, ln
     seg = LineString([(sx, sy), (sx + ux * ln, sy + uy * ln)])
     if not any(h_.intersects(seg) for h_ in furos): return sx, sy, ln
