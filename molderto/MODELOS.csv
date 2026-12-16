@@ -3786,3 +3786,79 @@ MD-3784;E0130;alca=nao;Caixa para 8 latas 269 ml;8-pack can box 269 ml;Alimentos
 MD-3785;E0130;alca=nao;Caixa para 8 latões 473 ml;8-pack tall can box 473 ml;Alimentos;266;134;159;Cartão triplex 450 g (0,6 mm)
 MD-3786;E0130;alca=nao;Caixa para 12 latas 269 ml;12-pack can box 269 ml;Alimentos;234;176;124;Cartão triplex 450 g (0,6 mm)
 MD-3787;E0130;alca=nao;Caixa para 12 latas 350 ml;12-pack can box 350 ml;Alimentos;266;200;124;Cartão triplex 450 g (0,6 mm)
+MD-3788;E0131;testeira=sim;Porta-folheto de balcão 10x21 cm (DL);DL counter brochure holder;Display de balcão;104;42;212;Cartão triplex 350 a 400 g (verso branco)
+MD-3789;E0131;testeira=nao;Porta-folheto 10x21 cm sem testeira;DL brochure holder without header;Display de balcão;104;42;212;Cartão triplex 350 a 400 g (verso branco)
+MD-3790;E0131;"testeira=sim; furo=parede";Porta-folheto de parede 10x21 cm;DL wall brochure holder;Display de balcão;104;42;212;Cartão triplex 350 a 400 g (verso branco)
+MD-3791;E0131;testeira=sim;Porta-folheto A5 de balcão;A5 counter leaflet holder;Display de balcão;153;42;212;Cartão triplex 350 a 400 g (verso branco)
+MD-3792;E0131;testeira=nao;Porta-folheto A5 sem testeira;A5 leaflet holder without header;Display de balcão;153;42;212;Cartão triplex 350 a 400 g (verso branco)
+MD-3793;E0131;"testeira=sim; furo=parede";Porta-folheto A5 de parede;A5 wall leaflet holder;Display de balcão;153;38;212;Cartão triplex 350 a 400 g (verso branco)
+MD-3794;E0131;testeira=sim;Porta-folheto A4 de balcão;A4 counter brochure holder (paperboard);Display de balcão;216;47;299;Cartão triplex 450 g (0,6 mm)
+MD-3795;E0131;testeira=nao;Porta-catálogo A4 de balcão;A4 counter catalog holder;Display de balcão;216;45;299;Cartão triplex 450 g (0,6 mm)
+MD-3796;E0131;testeira=sim;Porta-folheto A6 de balcão;A6 counter flyer holder;Display de balcão;110;38;150;Cartão triplex 350 a 400 g (verso branco)
+MD-3797;E0131;"testeira=sim; furo=parede";Porta-folheto A6 de parede;A6 wall flyer holder;Display de balcão;110;38;150;Cartão triplex 350 a 400 g (verso branco)
+MD-3798;E0131;testeira=nao;Porta-folheto A6 sem testeira;A6 flyer holder without header;Display de balcão;110;38;150;Cartão triplex 350 a 400 g (verso branco)
+MD-3799;E0131;testeira=sim;Porta-folheto 4x9 polegadas (rack card);4x9 in rack card holder;Display de balcão;105;46;231;Cartão triplex 350 a 400 g (verso branco)
+MD-3800;E0131;"testeira=sim; furo=parede";Porta-folheto 4x9 polegadas de parede;4x9 in wall rack card holder;Display de balcão;105;46;231;Cartão triplex 350 a 400 g (verso branco)
+MD-3801;E0131;testeira=sim;Porta-folder turístico de recepção (10x21);Hotel lobby travel brochure holder;Display de balcão;104;60;212;Cartão triplex 350 a 400 g (verso branco)
+MD-3802;E0131;testeira=sim;Porta-panfleto 10x15 cm;10x15 cm flyer holder;Display de balcão;104;40;152;Cartão triplex 350 a 400 g (verso branco)
+MD-3803;E0131;testeira=nao;Porta-panfleto 10x15 cm sem testeira;10x15 cm flyer holder without header;Display de balcão;104;40;152;Cartão triplex 350 a 400 g (verso branco)
+MD-3804;E0131;testeira=sim;"Porta-panfleto 15x21 cm ""pegue o seu""";15x21 cm take-one flyer holder;Display de balcão;155;45;212;Cartão triplex 450 g (0,6 mm)
+MD-3805;E0131;testeira=sim;"Caixa ""pegue o seu"" para cupons 10x14 cm";Take-one coupon box 10x14 cm;Display de balcão;104;40;142;Cartão triplex 350 a 400 g (verso branco)
+MD-3806;E0131;testeira=sim;Porta-cardápio delivery para balcão (10x21);Takeaway menu counter holder;Display de balcão;104;50;212;Cartão triplex 350 a 400 g (verso branco)
+MD-3807;E0131;testeira=sim;Porta-postal e cartão-postal 10x15 cm;Postcard display holder 4x6 in;Display de balcão;106;50;152;Cartão triplex 350 a 400 g (verso branco)
+MD-3808;E0131;testeira=sim;Porta-folheto de farmácia e clínica (10x21);Pharmacy and clinic leaflet holder;Display de balcão;104;46;212;Cartão triplex 350 a 400 g (verso branco)
+MD-3809;E0131;"testeira=sim; furo=parede";Porta-folheto de elevador e condomínio (A5);Elevator and lobby A5 leaflet holder;Display de balcão;153;36;212;Cartão triplex 350 a 400 g (verso branco)
+MD-3810;E0131;testeira=sim;Porta-folheto imobiliário 15x21 cm;Real estate flyer counter holder;Display de balcão;153;50;212;Cartão triplex 450 g (0,6 mm)
+MD-3811;E0131;testeira=sim;Porta-revista e jornal de bairro (20,5x27,5 cm);Magazine counter holder 20.5x27.5 cm;Display de balcão;209;47;277;Cartão triplex 450 g (0,6 mm)
+MD-3812;E0131;testeira=sim;Porta-santinho e folheto de igreja (7x13 cm);Church leaflet and prayer card holder;Display de balcão;74;40;132;Cartão triplex 350 a 400 g (verso branco)
+MD-3813;E0131;"testeira=sim; furo=parede";Porta-formulário e folheto de inscrição A5 de parede;A5 wall form holder;Display de balcão;155;36;214;Cartão triplex 350 a 400 g (verso branco)
+MD-3814;E0132;"andares=1; d=16.5; produto=69; furo=redondo";Display para 10 protetores labiais;Lip balm display for 10;Display de balcão;150;70;50;Micro-ondulado E (1,5 mm) verso branco
+MD-3815;E0132;"andares=2; d=16.5; produto=69; furo=redondo";Display para 12 protetores labiais (2 andares);2-tier lip balm display for 12;Display de balcão;190;110;80;Micro-ondulado E (1,5 mm) verso branco
+MD-3816;E0132;"andares=2; d=16.5; produto=69; furo=redondo";Display para 24 protetores labiais (2 andares);2-tier lip balm display for 24;Display de balcão;180;140;80;Micro-ondulado E (1,5 mm) verso branco
+MD-3817;E0132;"andares=1; d=16.5; produto=69; furo=redondo";Display pequeno para protetor labial (cartão 450 g);Small lip balm display (paperboard);Display de balcão;150;70;50;Cartão triplex 450 g (0,6 mm) verso branco
+MD-3818;E0132;"andares=1; d=20; produto=71; furo=redondo";Display para 12 batons;Lipstick display for 12;Display de balcão;200;80;50;Micro-ondulado E (1,5 mm) verso branco
+MD-3819;E0132;"andares=2; d=20; produto=71; furo=redondo";Display para 24 batons (2 andares);2-tier lipstick display for 24;Display de balcão;200;150;95;Micro-ondulado E (1,5 mm) verso branco
+MD-3820;E0132;"andares=2; d=20; produto=71; furo=redondo";Display para 36 batons (2 andares);2-tier lipstick display for 36;Display de balcão;280;150;95;Micro-ondulado E (1,5 mm) verso branco
+MD-3821;E0132;"andares=2; d=21; produto=74; furo=quadrado";Display para batom quadrado 21 mm;Square lipstick display;Display de balcão;200;155;95;Micro-ondulado E (1,5 mm) verso branco
+MD-3822;E0132;"andares=1; d=20; produto=71; furo=redondo";Display pequeno para batom (cartão 450 g);Small lipstick display (paperboard);Display de balcão;150;80;50;Cartão triplex 450 g (0,6 mm) verso branco
+MD-3823;E0132;"andares=1; d=21; produto=72; furo=redondo";Display para roll-on 10 ml (12 frascos);10 ml roll-on display for 12;Display de balcão;205;80;55;Micro-ondulado E (1,5 mm) verso branco
+MD-3824;E0132;"andares=2; d=21; produto=72; furo=redondo";Display para roll-on 10 ml (2 andares);2-tier 10 ml roll-on display;Display de balcão;205;155;95;Micro-ondulado E (1,5 mm) verso branco
+MD-3825;E0132;"andares=2; d=21; produto=72; furo=redondo";Display para óleo essencial roll-on (36 frascos);Essential oil roll-on display;Display de balcão;290;155;95;Micro-ondulado E (1,5 mm) verso branco
+MD-3826;E0132;"andares=1; d=17.5; produto=99; furo=redondo";Display para gloss labial (12 unidades);Lip gloss display for 12;Display de balcão;180;80;60;Micro-ondulado E (1,5 mm) verso branco
+MD-3827;E0132;"andares=2; d=17.5; produto=99; furo=redondo";Display para gloss labial (2 andares);2-tier lip gloss display;Display de balcão;180;140;110;Micro-ondulado E (1,5 mm) verso branco
+MD-3828;E0132;"andares=2; d=20; produto=88; furo=redondo";Display para gloss grande 20 mm (2 andares);2-tier large lip gloss display;Display de balcão;220;150;105;Micro-ondulado E (1,5 mm) verso branco
+MD-3829;E0132;"andares=1; d=28.5; produto=68; furo=redondo";Display para esmalte redondo 15 ml (1 andar);15 ml round nail polish display;Display de balcão;200;95;50;Micro-ondulado E (1,5 mm) verso branco
+MD-3830;E0132;"andares=2; d=28.5; produto=68; furo=redondo";Display para esmalte redondo 15 ml (2 andares);2-tier 15 ml nail polish display;Display de balcão;300;180;110;Micro-ondulado E (1,5 mm) verso branco
+MD-3831;E0132;"andares=2; d=28.5; produto=68; furo=redondo";Display para esmalte 15 ml (manicure e salão);Salon nail polish display;Display de balcão;240;180;90;Micro-ondulado E (1,5 mm) verso branco
+MD-3832;E0132;"andares=1; d=20; produto=50; furo=redondo";Display para frasco conta-gotas 5 ml (20x50 mm);5 ml dropper bottle display;Display de balcão;200;80;45;Micro-ondulado E (1,5 mm) verso branco
+MD-3833;E0132;"andares=2; d=25; produto=60; furo=redondo";Display para frasco conta-gotas 15 ml (25x60 mm);15 ml dropper bottle display;Display de balcão;220;160;90;Micro-ondulado E (1,5 mm) verso branco
+MD-3834;E0132;"andares=1; d=30; produto=80; furo=redondo";Display para frasco conta-gotas 30 ml (30x80 mm);30 ml dropper bottle display;Display de balcão;240;105;60;Micro-ondulado E (1,5 mm) verso branco
+MD-3835;E0132;"andares=2; d=30; produto=80; furo=redondo";Display para sérum 30 ml (2 andares);2-tier 30 ml serum display;Display de balcão;240;195;110;Micro-ondulado E (1,5 mm) verso branco
+MD-3836;E0132;"andares=1; d=35; produto=90; furo=redondo";Display para frascos de 35 mm (50 ml);Display for 35 mm bottles;Display de balcão;250;110;60;Micro-ondulado E (1,5 mm) verso branco
+MD-3837;E0132;"andares=2; d=25; produto=80; furo=redondo";Display para produto redondo 25 mm (altura 80);Display for 25 mm round items;Display de balcão;230;160;100;Micro-ondulado E (1,5 mm) verso branco
+MD-3838;E0132;"andares=1; d=30; produto=70; furo=quadrado";Display para produto quadrado 30 mm (altura 70);Display for 30 mm square items;Display de balcão;230;100;60;Micro-ondulado E (1,5 mm) verso branco
+MD-3839;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa sem cola para 4 brigadeiros;Glueless box for 4 brigadeiros;Alimentos;80;80;40;Cartão duplex 350 g (0,4 mm)
+MD-3840;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa sem cola para 6 brigadeiros;Glueless box for 6 brigadeiros;Alimentos;120;80;40;Cartão duplex 350 g (0,4 mm)
+MD-3841;E0133;"tampa=articulada; visor=retangular; dedo=sim";Caixa sem cola com visor para 6 doces;Glueless window box for 6 treats;Alimentos;120;80;40;Cartão duplex 350 g (0,4 mm)
+MD-3842;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa sem cola para 9 brigadeiros;Glueless box for 9 brigadeiros;Alimentos;120;120;40;Cartão duplex 350 g (0,4 mm)
+MD-3843;E0133;"tampa=articulada; visor=retangular; dedo=sim";Caixa sem cola com visor para 9 doces;Glueless window box for 9 treats;Alimentos;120;120;40;Cartão duplex 350 g (0,4 mm)
+MD-3844;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa sem cola para 12 brigadeiros;Glueless box for 12 brigadeiros;Alimentos;160;120;40;Cartão duplex 350 g (0,4 mm)
+MD-3845;E0133;"tampa=articulada; visor=retangular; dedo=sim";Caixa sem cola com visor para 12 doces;Glueless window box for 12 treats;Alimentos;160;120;40;Cartão duplex 350 g (0,4 mm)
+MD-3846;E0133;"tampa=articulada; visor=retangular; dedo=sim";Caixa comprida sem cola para doces (19 x 9 cm);Long glueless treat box (19 x 9 cm);Alimentos;190;90;40;Cartão duplex 350 g (0,4 mm)
+MD-3847;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa automontável para 25 doces (20 x 20 cm);Self-locking box for 25 treats (20 x 20 cm);Alimentos;200;200;40;Cartão duplex 350 g (0,4 mm)
+MD-3848;E0133;"tampa=articulada; visor=retangular; dedo=sim";Caixa automontável com visor para 25 doces;Self-locking window box for 25 treats;Alimentos;200;200;40;Cartão duplex 350 g (0,4 mm)
+MD-3849;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa sem cola para 30 doces (24 x 19 cm);Glueless box for 30 treats (24 x 19 cm);Alimentos;240;190;40;Cartão triplex 350 a 400 g (0,5 mm)
+MD-3850;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa sem cola para 50 doces (25 x 25 cm);Glueless box for 50 treats (25 x 25 cm);Alimentos;250;250;60;Cartão triplex 400 g (0,6 mm)
+MD-3851;E0133;"tampa=articulada; visor=retangular; dedo=sim";Caixa sem cola com visor para 50 doces;Glueless window box for 50 treats;Alimentos;250;250;60;Cartão triplex 400 g (0,6 mm)
+MD-3852;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa sem cola para brownie (4 un.);Glueless brownie box (4 pcs);Alimentos;140;140;45;Cartão duplex 350 g (0,4 mm)
+MD-3853;E0133;"tampa=articulada; visor=redondo; dedo=sim";Caixa sem cola para cookies com visor redondo;Glueless cookie box with round window;Alimentos;130;130;45;Cartão duplex 350 g (0,4 mm)
+MD-3854;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa sem cola para salgados (festa);Glueless party snack box;Alimentos;220;160;50;Cartão triplex 350 a 400 g (0,5 mm)
+MD-3855;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa automontável para bolo pequeno 20 x 20 x 10 cm;Self-locking cake box 8 x 8 x 4 in;Alimentos;203;203;102;Cartão triplex 350 a 400 g (0,5 mm)
+MD-3856;E0133;"tampa=articulada; visor=retangular; dedo=sim";Caixa automontável para bolo com visor 20 x 20 x 10 cm;Self-locking window cake box 8 x 8 x 4 in;Alimentos;203;203;102;Cartão triplex 350 a 400 g (0,5 mm)
+MD-3857;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa automontável para torta 25 x 25 x 7,5 cm;Self-locking pie box 10 x 10 x 3 in;Alimentos;254;254;76;Cartão triplex 400 g (0,6 mm)
+MD-3858;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa automontável para bolo 25 x 25 x 10 cm;Self-locking cake box 10 x 10 x 4 in;Alimentos;254;254;102;Cartão triplex 400 g (0,6 mm)
+MD-3859;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa automontável para bolo retangular 28 x 20 x 10 cm;Self-locking cake box 11 x 8 x 4 in;Alimentos;279;203;102;Cartão triplex 400 g (0,6 mm)
+MD-3860;E0133;"tampa=articulada; visor=nao; dedo=sim";Caixa sem cola para lembrancinha;Glueless favor box;Alimentos;100;70;35;Cartão duplex 350 g (0,4 mm)
+MD-3861;E0133;"tampa=nao; visor=nao; dedo=nao";Bandeja sem cola para doces 15 x 10 cm;Glueless treat tray 15 x 10 cm;Alimentos;150;100;30;Cartão duplex 350 g (0,4 mm)
+MD-3862;E0133;"tampa=nao; visor=nao; dedo=nao";Bandeja sem cola para salgados 20 x 15 cm;Glueless snack tray 20 x 15 cm;Alimentos;200;150;35;Cartão duplex 350 g (0,4 mm)
+MD-3863;E0133;"tampa=nao; visor=nao; dedo=nao";Bandeja automontável para kit presente 25 x 18 cm;Self-locking gift tray 25 x 18 cm;Bandejas;250;180;50;Cartão triplex 400 g (0,6 mm)

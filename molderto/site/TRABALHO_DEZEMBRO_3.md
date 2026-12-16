@@ -435,3 +435,77 @@
 
 ## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 14–15/12) – continuação
 - **E0130 – Caixa multipack para latas (6 latas com furos de dedo)** – Alimentos – APROVADA 4/4 (15/12 03h17). Gerador `estruturas\E0130_multipack_latas.py` (molderto.py + molderto_pecas.py). Rótulos: C = colunas x diâmetro, L = fileiras x diâmetro, A = altura da lata (+1 a 2 mm em cada). Seletor: "Furos de dedo" Sim / Não (alca=dedos|nao). 3D: caixa deitada com o Topo para cima, dobrar na ordem params.ordem_dobra; pontas em 3 camadas (afastar 1 t para não tremular); furos em furos_painel do Topo. Mostrar params.latas, lata_maxima_mm e peso_estimado_kg e as mensagens do gerador (grade, peso, furos só 3 x 2). Usar t 0,6 nos modelos "450 g (0,6 mm)". Modelos MD-3763…MD-3787 (25). Prévia: previas\previa_2026-12-15_0317_E0130_multipack_latas.png. Não anunciar "o Pacdora não tem" nem carga garantida (sem protótipo).
+
+## Rodada – ter 15/12 04h15–04h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: novas desde as 02h15 = E0129 (02h17) e E0130 (03h17). Total 130 estruturas / 3.787 modelos; no site (v122) 115 / 3.335 → faltam 15 estruturas (E0116…E0130) e 452 modelos, mais as variações.
+- nomolde.com.br: config.js = **2026-12-14v122** (igual às 02h15); 26 URLs = 200 (home pt/en/es/hi, catálogo e buscas, preços, assinar, conta, entrar, sob medida, contato, vetorizador, MD-0001, catalogo.json, /api/eu, sitemap). Nenhum `nomolde-v123.zip` novo em `_deploy`.
+- Nenhuma resposta do Paulo neste registro à pergunta das 02h15; não mandei outra notificação.
+- PRÓXIMO: com o ok do Paulo → montar v123 sobre o `nomolde-vNN.zip` mais alto (conferir com o config.js no ar), PRÉVIA → PRODUÇÃO. Sem resposta → só conferência, sem publicar e sem rollback.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 14–15/12) – continuação
+- **E0131 – Porta-folheto de balcão ou parede (pegue o seu)** – Display de balcão – APROVADA 4/4 (15/12 04h17). Gerador `estruturas\E0131_porta_folheto.py` (precisa de molderto.py, molderto_pecas.py e E0029_cachepo_fundo_automatico.py). Rótulos: C = largura livre (folheto + 3 a 6 mm), L = profundidade da pilha, A = altura do folheto + 2 mm. Seletores: "Testeira" Sim / Não; "Furos de parede" Não / Sim (furo=nao|parede, só com testeira); "Recorte de dedo" Sim / Não; "Altura da frente" auto ou mm (frente=auto|mm). 3D: em pé, Frente para o cliente; dobrar na ordem params.ordem_dobra; a testeira (TT) dobra 180° para DENTRO e a face impressa fica virada para a frente (afastar 1 t para não tremular); furos em furos_painel de V e TT. Mostrar params.folheto_ate, peso_folhetos_kg e as mensagens do gerador. Avisar: no balcão prender com fita dupla face ou encostar na parede. Usar t 0,6 nos modelos "450 g (0,6 mm)". Modelos MD-3788…MD-3813 (26). Prévia: previas\previa_2026-12-15_0417_E0131_porta_folheto.png. Não anunciar "o Pacdora não tem" nem carga garantida (sem protótipo).
+
+## Rodada – ter 15/12 08h15–08h25 (só conferência; NADA publicado) – CONCLUÍDA
+- Não há registro da rodada das 06h15 neste arquivo (não sei se rodou).
+- Biblioteca: nova desde as 04h15 = E0131 (04h17). Faltam no site 16 estruturas (E0116…E0131) e as variações.
+- nomolde.com.br: config.js = **2026-12-14v122** (igual às 04h15); catalogo.json 115 / 3335. 15 URLs principais = 200 + amostra de 44 endereços do sitemap (10399 no total) = 200. Nenhum `nomolde-v123.zip` em `_deploy`.
+- Nenhuma resposta do Paulo neste registro à pergunta das 02h15; não mandei outra notificação.
+- PRÓXIMO: com o ok do Paulo → montar v123 sobre o `nomolde-vNN.zip` mais alto (conferir com o config.js no ar), PRÉVIA → PRODUÇÃO. Sem resposta → só conferência, sem publicar e sem rollback.
+
+## Rodada – ter 15/12 10h15–10h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem arquivo de estrutura novo desde as 08h15 (última E0131, 04h17). Faltam no site 16 estruturas (E0116…E0131) e as variações.
+- nomolde.com.br: config.js = **2026-12-14v122** (igual às 08h15); catalogo.json 115 / 3335. 16 URLs principais = 200 + amostra de 43 endereços do sitemap (10399 no total) = 200. Nenhum `nomolde-v123.zip` em `_deploy`.
+- Nenhuma resposta do Paulo neste registro à pergunta das 02h15; não mandei outra notificação.
+- PRÓXIMO: com o ok do Paulo → montar v123 sobre o `nomolde-vNN.zip` mais alto (conferir com o config.js no ar), PRÉVIA → PRODUÇÃO. Sem resposta → só conferência, sem publicar e sem rollback.
+
+## Rodada – ter 15/12 12h15–12h25 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem arquivo de estrutura novo desde as 10h15 (última E0131, 04h17). Faltam no site 16 estruturas (E0116…E0131) e as variações.
+- nomolde.com.br: config.js = **2026-12-14v122** (igual às 10h15); catalogo.json 115 / 3335. 15 URLs principais = 200 + amostra de 43 endereços do sitemap (10399 no total) = 200. Nenhum `nomolde-v123.zip` em `_deploy`.
+- Página de modelo aberta no Chrome (MD-0874): 3D com arte aparece, medidas, seletores e botão Assinar na tela. Não testei Pix nem download.
+- Nenhuma resposta do Paulo neste registro à pergunta das 02h15; não mandei outra notificação.
+- PRÓXIMO: com o ok do Paulo → montar v123 sobre o `nomolde-vNN.zip` mais alto (conferir com o config.js no ar), PRÉVIA → PRODUÇÃO. Sem resposta → só conferência, sem publicar e sem rollback.
+
+## Rodada – ter 15/12 14h15–14h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem arquivo de estrutura novo desde as 12h15 (última E0131, 04h17). Faltam no site 16 estruturas (E0116…E0131) e as variações.
+- nomolde.com.br: config.js = **2026-12-14v122** (igual às 12h15); catalogo.json 115 / 3335. 18 URLs principais = 200 + amostra de 40 endereços do sitemap (10399 no total) = 200. Nenhum `nomolde-v123.zip` em `_deploy`.
+- Página em inglês aberta no Chrome (/en MD-0874): 3D com arte, medidas e seletores em inglês. Não testei Pix nem download.
+- Nenhuma resposta do Paulo neste registro à pergunta das 02h15; não mandei outra notificação.
+- PRÓXIMO: com o ok do Paulo → montar v123 sobre o `nomolde-vNN.zip` mais alto (conferir com o config.js no ar), PRÉVIA → PRODUÇÃO. Sem resposta → só conferência, sem publicar e sem rollback.
+
+## Rodada – ter 15/12 18h15–18h20 (só conferência; NADA publicado) – CONCLUÍDA
+- Não há registro da rodada das 16h15 neste arquivo (não sei se rodou).
+- Biblioteca: sem arquivo de estrutura novo desde as 14h15 (última E0131, 04h17). Faltam no site 16 estruturas (E0116…E0131) e as variações.
+- nomolde.com.br: config.js = **2026-12-14v122** (igual às 14h15); catalogo.json 115 / 3335. 15 URLs principais = 200 + amostra de 42 endereços do sitemap (10399 no total) = 200. Home aberta no Chrome, 3D aparece. Não testei Pix nem download. Nenhum `nomolde-v123.zip` em `_deploy`.
+- Nenhuma resposta do Paulo neste registro à pergunta das 02h15; não mandei outra notificação.
+- PRÓXIMO: com o ok do Paulo → montar v123 sobre o `nomolde-vNN.zip` mais alto (conferir com o config.js no ar), PRÉVIA → PRODUÇÃO. Sem resposta → só conferência, sem publicar e sem rollback.
+
+## Rodada – ter 15/12 20h15–20h25 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem arquivo de estrutura novo desde as 18h15 (última E0131, 04h17). Faltam no site 16 estruturas (E0116…E0131) e as variações.
+- nomolde.com.br: config.js = **2026-12-14v122** (igual às 18h15); catalogo.json 115 / 3335. 12 URLs principais = 200 + amostra de 41 endereços do sitemap (10399 no total) = 200. Home aberta no Chrome, 3D aparece. Não testei Pix nem download. Nenhum `nomolde-v123.zip` em `_deploy`.
+- PISTA sobre quem publica: a tarefa agendada "Troia — revisão diária da busca do Nomolde" (criada 12/12 20h26; pasta `Molderto\troia\`) diz "não publique nada sozinho (quem arrasta a pasta no Cloudflare é o Paulo)" e usa `site\_deploy\atual\` (pasta que ainda não existe). É texto de outra tarefa, não ordem direta a esta, mas reforça esperar o ok.
+- Nenhuma resposta do Paulo neste registro à pergunta das 02h15; não mandei outra notificação.
+- PRÓXIMO: com o ok do Paulo → montar v123 sobre o `nomolde-vNN.zip` mais alto (conferir com o config.js no ar), PRÉVIA → PRODUÇÃO. Sem resposta → só conferência, sem publicar e sem rollback.
+
+## Rodada – ter 15/12 22h15–22h25 (só conferência; NADA publicado) – CONCLUÍDA
+- Biblioteca: sem arquivo de estrutura novo desde as 20h15 (última E0131, 04h17). Faltam no site 16 estruturas (E0116…E0131) e as variações.
+- nomolde.com.br: config.js = **2026-12-14v122** (igual às 20h15); catalogo.json 115 / 3335. 17 URLs principais = 200 + amostra de 45 endereços do sitemap (10399 no total) = 200. Nenhum `nomolde-v123.zip` em `_deploy`.
+- MD-3310 no Chrome (sem login): 3D com arte aparece; troquei C de 100 para 110 e cliquei em "Desenhar faca": a URL passou a C=110 e a aba Faca mostrou o desenho borrado com "só para assinantes" (esperado), sem erro na tela. Não medi a faca gerada. Não testei Pix nem download de assinante.
+- Nenhuma resposta do Paulo neste registro à pergunta das 02h15; não mandei outra notificação.
+- PRÓXIMO: com o ok do Paulo → montar v123 sobre o `nomolde-vNN.zip` mais alto (conferir com o config.js no ar), PRÉVIA → PRODUÇÃO. Sem resposta → só conferência, sem publicar e sem rollback.
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 15–16/12)
+- **E0132 Display de balcão com berço de furos** (Display de balcão; banca 4/4). Peças: display + berco1 (1 andar) ou display + berco1 + degrau + berco2 (2 andares). Posições e transformações em posicao_pecas (berços e degrau: faca plana já é a peça vista de cima, sem espelhar; display: igual à E0030/E0117). Furos em furos_painel do painel B de cada berço; pisos e frente do berço de trás = só cor (visivel_so_cor com poligono_sangria). Face principal = testeira, só na faixa `visivel` (params.faixa_livre_testeira). Campos do formulário: diâmetro e altura do produto (d, produto) são o que o cliente sabe; mostrar total_produtos, grade_por_andar, carga, interior (verso branco) e as mensagens do gerador. ATENÇÃO: E0030_display_balcao.py ganhou o parâmetro opcional _tl (padrão igual; JSON conferido idêntico): sincronizar os dois arquivos juntos. Não prometer preset de tubete nem de esmalte 8–12 ml (medida não confirmada). Modelos MD-3814…MD-3838 (25). Prévia: previas\previa_2026-12-15_2317_E0132_display_furos.png. Sem protótipo físico.
+
+## Rodada – qua 16/12 00h15–00h23 (conferência + TESTE DAS PENDENTES; NADA publicado) – CONCLUÍDA
+- nomolde.com.br: config.js = **2026-12-14v122** (igual às 22h15); catalogo.json 115 / 3335. 17 URLs principais + 45 sorteadas do sitemap (10399) = 200. Nenhum `nomolde-v123.zip` em `_deploy`. Não testei Pix nem download.
+- Biblioteca: nova = E0132 (15/12 23h17). Faltam no site 17 estruturas (E0116…E0132) e 503 modelos (MD-3336…MD-3838, incluindo as variações E0107 alça, E0120 alça e E0126 alça/respiro).
+- TESTE: gerei os 503 modelos pendentes na nuvem com a biblioteca atual (material do MODELOS.csv → espessura quando está escrita em mm; senão o padrão do gerador): **503/503 teste OK + PDF**. Não olhei os desenhos um a um, nem testei em Pyodide, 3D ou páginas.
+- ATENÇÃO ao montar a v123: em E0124 e E0125 a coluna `variacao` do MODELOS.csv separa por VÍRGULA ("furo=fenda, topo=arco"); as outras usam ponto e vírgula. Se o script só separar por ";", 37 modelos dão AssertionError (aceitar os dois).
+- Modelos pendentes com mesma medida, variação e material, só o nome muda: MD-3337=3339=3340=3352, 3338=3346, 3343=3353, 3349=3354, 3411=3424=3434, 3416=3429, 3418=3426, 3570=3585, 3586=3600=3604, 3591=3593.
+- Script do teste: `site\tools\_valida_pendentes.zip`.
+- Nenhuma resposta do Paulo neste registro à pergunta de 15/12 02h15; não mandei outra notificação.
+- PRÓXIMO: com o ok do Paulo → montar v123 sobre o `nomolde-vNN.zip` mais alto (conferir com o config.js no ar), PRÉVIA → PRODUÇÃO. Sem resposta → só conferência, sem publicar e sem rollback.
+
+
+## ESTRUTURAS NOVAS PARA PUBLICAR (tarefa das estruturas, noite 15–16/12, 0h17)
+- **E0133 Caixa de confeitaria de cantos travados, sem cola** (Alimentos; banca 4/4). 1 peça; variações tampa=articulada|nao (bandeja), visor=nao|retangular|redondo, dedo=sim|nao. Espessura: chamar o gerador SEM t (automático: 0,4; 0,5 com C ou L > 200 ou A > 80; 0,6 com C ou L >= 250); t 0,4 fixo é recusado nas caixas grandes. 3D: abas C** ficam por dentro da lateral e só a ponta em flecha aparece por FORA (visivel_so_cor.visivel, 1 espessura para fora; recortar pelo polígono da aba); fendas são corte simples (sem furo). Título comercial sugerido: "Caixa para doces e confeitaria sem cola (cantos travados)"; buscas: caixa automontável, caixa para brigadeiro, caixa com visor. Não prometer peso máximo. Modelos MD-3839…MD-3863 (25). Prévia: previas\previa_2026-12-16_0017_E0133_cantos_travados.png. Sem protótipo físico.

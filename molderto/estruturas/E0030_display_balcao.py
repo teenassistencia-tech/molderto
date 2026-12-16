@@ -13,8 +13,8 @@ CODE, SLUG = 'E0030', 'display_balcao'
 SIZES = [(150, 100, 60), (220, 150, 80), (300, 200, 100)]
 
 
-def build(C, L, A, t=1.5, frente='auto', testeira='auto', _wV=None, _cs=None):
-    """_wV/_cs (13/12, E0117): faixa do topo da testeira e chanfro da faixa; None = padrao aprovado (t + 0,5 / 1,5)."""
+def build(C, L, A, t=1.5, frente='auto', testeira='auto', _wV=None, _cs=None, _tl=None):
+    """_wV/_cs (13/12, E0117): faixa do topo da testeira e chanfro da faixa; None = padrao aprovado (t + 0,5 / 1,5). _tl (15/12, E0132): comprimento da lingueta da testeira; None = t + 1,5."""
     C, L, A, t = float(C), float(L), float(A), float(t)
     assert C >= 100 and L >= 70 and A >= 40, 'minimos: C 100, L 70, A 40 mm'
     wV = R(t + 0.5) if _wV is None else R(float(_wV))
@@ -25,7 +25,7 @@ def build(C, L, A, t=1.5, frente='auto', testeira='auto', _wV=None, _cs=None):
     Ht = R(max(50, min(150, round(0.45 * C)))) if testeira == 'auto' else float(testeira)
     Hb = R(Hs + Ht)                                      # painel de tras (vinco a vinco ate a faixa)
     Hi = R(Hb - wV)                                 # camada interna (borda livre ~1 mm acima do fundo)
-    Tl = R(t + 1.5)
+    Tl = R(t + 1.5) if _tl is None else R(float(_tl))
     wt = R(max(12, min(25, 0.12 * C)))
     c0 = 1.5 if t < 1 else R(t + 1.0)
     st = Structure(CODE, SLUG, 'Display de balcao (expositor com testeira)', 'Counter display box with header', 'Display de balcão',

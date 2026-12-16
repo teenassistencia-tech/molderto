@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-15 03:36",
+ "atualizado": "2026-12-16 00:36",
  "arquivos": {
   "molderto/CATALOGO.csv": {
    "origem": "Molderto/CATALOGO.csv",
-   "tamanho": 57131,
-   "mtimeMs": 1797316166592
+   "tamanho": 59568,
+   "mtimeMs": 1797391984612
   },
   "molderto/ESTADO_FIMDESEMANA_estruturas.md": {
    "origem": "Molderto/ESTADO_FIMDESEMANA_estruturas.md",
-   "tamanho": 239039,
-   "mtimeMs": 1797316167002
+   "tamanho": 245942,
+   "mtimeMs": 1797391985027
   },
   "molderto/INVENCOES.csv": {
    "origem": "Molderto/INVENCOES.csv",
@@ -23,8 +23,8 @@
   },
   "molderto/MODELOS.csv": {
    "origem": "Molderto/MODELOS.csv",
-   "tamanho": 630451,
-   "mtimeMs": 1797316166999
+   "tamanho": 644410,
+   "mtimeMs": 1797391984879
   },
   "molderto/estruturas/E0001_sacola_papel.py": {
    "origem": "Molderto/estruturas/E0001_sacola_papel.py",
@@ -178,8 +178,8 @@
   },
   "molderto/estruturas/E0030_display_balcao.py": {
    "origem": "Molderto/estruturas/E0030_display_balcao.py",
-   "tamanho": 8693,
-   "mtimeMs": 1797132920675
+   "tamanho": 8810,
+   "mtimeMs": 1797388874802
   },
   "molderto/estruturas/E0031_caixa_hexagonal.py": {
    "origem": "Molderto/estruturas/E0031_caixa_hexagonal.py",
@@ -1838,8 +1838,8 @@
   },
   "molderto/site/TRABALHO_DEZEMBRO_3.md": {
    "origem": "Molderto/site/TRABALHO_DEZEMBRO_3.md",
-   "tamanho": 85056,
-   "mtimeMs": 1797316167168
+   "tamanho": 97320,
+   "mtimeMs": 1797391985040
   },
   "molderto/site/TRABALHO_FIMDESEMANA.md": {
    "origem": "Molderto/site/TRABALHO_FIMDESEMANA.md",
@@ -2275,6 +2275,36 @@
    "origem": "Molderto/revisoes/E0130_multipack_latas_revisao.md",
    "tamanho": 2238,
    "mtimeMs": 1797316158041
+  },
+  "molderto/revisoes/E0131_porta_folheto_revisao.md": {
+   "origem": "Molderto/revisoes/E0131_porta_folheto_revisao.md",
+   "tamanho": 2229,
+   "mtimeMs": 1797319979311
+  },
+  "molderto/revisoes/E0132_display_furos_revisao.md": {
+   "origem": "Molderto/revisoes/E0132_display_furos_revisao.md",
+   "tamanho": 1937,
+   "mtimeMs": 1797388874933
+  },
+  "molderto/revisoes/E0133_caixa_cantos_travados_revisao.md": {
+   "origem": "Molderto/revisoes/E0133_caixa_cantos_travados_revisao.md",
+   "tamanho": 2169,
+   "mtimeMs": 1797391984586
+  },
+  "molderto/estruturas/E0131_porta_folheto.py": {
+   "origem": "Molderto/estruturas/E0131_porta_folheto.py",
+   "tamanho": 15124,
+   "mtimeMs": 1797319979042
+  },
+  "molderto/estruturas/E0132_display_furos.py": {
+   "origem": "Molderto/estruturas/E0132_display_furos.py",
+   "tamanho": 16775,
+   "mtimeMs": 1797388874528
+  },
+  "molderto/estruturas/E0133_caixa_cantos_travados.py": {
+   "origem": "Molderto/estruturas/E0133_caixa_cantos_travados.py",
+   "tamanho": 15508,
+   "mtimeMs": 1797391981345
   }
  }
 }
